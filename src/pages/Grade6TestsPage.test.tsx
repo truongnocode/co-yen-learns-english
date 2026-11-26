@@ -186,3 +186,52 @@ describe('exam modes', () => {
     expect(screen.getByText('1 câu / bài cần tự đối chiếu hoặc nhờ cô chấm, không tính trong điểm trên. Đây là kết quả phần tự động, chưa phải điểm toàn bộ đề gốc.')).toBeInTheDocument();
   });
 });
+
+describe('November 2026 collection', () => {
+  const nov: Grade6Exam = {
+    ...fixture, id: 'ck1-g8-2026-03', title: 'Đề 03', subtitle: 'Tiếng Anh 8 · Cuối học kỳ I · Đề tháng 11/2026',
+    scopeHtml: '<ul><li>Unit 4–6</li></ul>',
+    audio: [{ title: 'Bài nghe 1', src: '/data/grade8-ck1-2026/audio/ck1-g8-2026-03-1.mp3', duration: 60, sourceName: 'Task 1.mp3', sectionIds: ['s1'], transcript: 'Speaker A: Vy lives near the market.' }],
+    sections: [{ ...fixture.sections[0], questions: [
+      { ...fixture.sections[0].questions[0], explanation: '<p>Trong bài nghe: <em>Vy lives near the market.</em></p>' },
+      { ...fixture.sections[0].questions[1], explanation: '<p>Phủ định của <strong>are</strong> là <strong>are not</strong>.</p>' },
+    ] }],
+  };
+  const open = (mode: string) => render(<MemoryRouter initialEntries={[`/grade/8/de-thang-11-2026/ck1-g8-2026-03?mode=${mode}`]}><Routes><Route path="/grade/8/de-thang-11-2026/:examId" element={<Grade6TestsPage grade={8} collection="nov2026" />} /></Routes></MemoryRouter>);
+  it('loads its own folder, links back to its catalog and reveals explanations and the transcript only after answering', async () => {
+    const fetchMock = vi.fn().mockResolvedValue({ ok: true, headers: { get: () => 'application/json' }, json: async () => nov });
+    vi.stubGlobal('fetch', fetchMock);
+    open('practice'); await enter();
+    expect(fetchMock.mock.calls[0][0]).toBe('/data/grade8-ck1-2026/ck1-g8-2026-03.json');
+    expect(await screen.findByRole('heading', { name: 'Đề 03 · Cuối kỳ I' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Chọn đề khác' })).toHaveAttribute('href', '/grade/8/de-thang-11-2026');
+    expect(screen.getByText('Nội dung kiểm tra của đề')).toBeInTheDocument();
+    expect(screen.queryByText('Giải thích')).not.toBeInTheDocument();
+    expect(screen.queryByText('Xem lời bài nghe')).not.toBeInTheDocument();
+    fireEvent.click(within(screen.getByRole('article', { name: 'Câu 1' })).getByRole('button', { name: 'T · Đúng' }));
+    expect(within(screen.getByRole('article', { name: 'Câu 1' })).getByText('Giải thích')).toBeInTheDocument();
+    expect(screen.queryByText('Xem lời bài nghe')).not.toBeInTheDocument();
+    const second = screen.getByRole('article', { name: 'Câu 2' });
+    fireEvent.change(within(second).getByRole('textbox'), { target: { value: 'are not' } });
+    fireEvent.click(within(second).getByRole('button', { name: 'Kiểm tra câu này' }));
+    expect(within(second).getByText('Giải thích')).toBeInTheDocument();
+    expect(screen.getByText('Xem lời bài nghe')).toBeInTheDocument();
+    expect(localStorage.getItem(studentKey(nov.id, 'practice'))).toContain('"q1":"T"');
+    expect(attemptKey(nov.id, 'practice')).toBe('coyen:grade8:v1:ck1-g8-2026-03:practice');
+  });
+  it('rejects paper numbers outside the collection', async () => {
+    render(<MemoryRouter initialEntries={['/grade/8/de-thang-11-2026/ck1-g8-2026-16?mode=test']}><Routes><Route path="/grade/8/de-thang-11-2026/:examId" element={<Grade6TestsPage grade={8} collection="nov2026" />} /></Routes></MemoryRouter>);
+    expect(await screen.findByText('Không tìm thấy đề này.')).toBeInTheDocument();
+  });
+  it('labels submitted results with the collection so rankings do not mix papers', async () => {
+    const { sendExamSubmission } = await import('@/lib/examSubmissions');
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, headers: { get: () => 'application/json' }, json: async () => nov }));
+    open('test'); await enter();
+    await screen.findByRole('article', { name: 'Câu 1' });
+    fireEvent.click(screen.getByRole('button', { name: 'Nộp bài và xem kết quả' }));
+    fireEvent.click(screen.getByRole('button', { name: /^Nộp bài$/ }));
+    expect(await screen.findByText('Xem lời bài nghe')).toBeInTheDocument();
+    await vi.waitFor(() => expect(sendExamSubmission).toHaveBeenCalled());
+    expect(vi.mocked(sendExamSubmission).mock.calls.at(-1)![1]).toMatchObject({ examId: 'ck1-g8-2026-03', examTitle: 'Tháng 11/2026 · Đề 03', grade: 8 });
+  });
+});

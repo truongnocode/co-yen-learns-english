@@ -1,0 +1,747 @@
+{
+  "id": "ck1-g8-2026-04",
+  "number": 4,
+  "title": "Đề 04",
+  "subtitle": "Tiếng Anh 8 · Global Success · Cuối học kỳ I · Đề tháng 11/2026",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A: LISTENING (2,0ps)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I.Listen to a conversation and decide if the statements are true (T) or false (F)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>Question </strong><strong>1</strong>. Sarah is a teacher.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>1</strong>. Sarah is a teacher.</p>",
+          "explanation": "<p>Bài nghe: <em>\"I love <strong>teaching</strong> and I really enjoy working with the children <strong>in my class</strong>…\"</em> – Sarah yêu nghề dạy học và thích làm việc với học sinh lớp mình; cô ấy còn nói về giờ lên lớp ở trường. Vậy Sarah là giáo viên → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>Question 2</strong>. She usually arrives at work at nine o ’clock.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "referenceHtml": "<p><strong>Question 2</strong>. She usually arrives at work at nine o ’clock.</p>",
+          "explanation": "<p>Bài nghe: <em>\"School starts at nine o'clock, but I always get there <strong>at half past eight</strong>.\"</em> – Trường bắt đầu lúc 9 giờ nhưng Sarah luôn đến lúc <strong>8 giờ 30</strong>. Câu đề nói cô đến lúc 9 giờ → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>Question 3</strong>. Sarah always brings a sandwich from home.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "referenceHtml": "<p><strong>Question 3</strong>. Sarah always brings a sandwich from home.</p>",
+          "explanation": "<p>Bài nghe: <em>\"I <strong>usually</strong> bring something with me from home, or <strong>sometimes I get a sandwich from the school canteen</strong>.\"</em> – Sarah thường mang đồ ăn từ nhà, thỉnh thoảng mua bánh mì kẹp ở căng tin. Câu đề nói cô <em>always</em> (luôn luôn) mang bánh mì kẹp từ nhà → sai → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>Question 4</strong>. She often has work to do in the evening</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "referenceHtml": "<p><strong>Question 4</strong>. She often has work to do in the evening</p>",
+          "explanation": "<p>Bài nghe: <em>\"You have your evenings free? – Not really. <strong>I often have work to do.</strong>\"</em> – Buổi tối Sarah thường vẫn còn việc phải làm. Khớp với câu đề → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>Question 5</strong>. She never goes out during the week</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "referenceHtml": "<p><strong>Question 5</strong>. She never goes out during the week</p>",
+          "explanation": "<p>Bài nghe: <em>\"Do you go out during the week? – <strong>Very rarely</strong>, because I like to go to bed early.\"</em> – Sarah <strong>rất hiếm khi</strong> ra ngoài trong tuần. <em>Rarely</em> (hiếm khi) khác <em>never</em> (không bao giờ), nên câu đề sai → <strong>F</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen and circle the correct answers A, B or C.",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p>Question 6. Minority children usually learn to work at _____.</p>\n<p>A. twelve                 B. ten                          C. six</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "referenceHtml": "<p>Question 6. Minority children usually learn to work at _____.</p>\n<p>A. twelve                 B. ten                          C. six</p>",
+          "explanation": "<p>Bài nghe: <em>\"They learn to work from an early age, <strong>usually at six</strong>.\"</em> – Các em học làm việc từ rất nhỏ, thường là từ <strong>sáu tuổi</strong>. Mười hai (A) và mười (B) không được nhắc đến. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p>Question 7. Girls _____.</p>\n<p>A. weave clothing                 B. do the gardening                  C. catch fish</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "referenceHtml": "<p>Question 7. Girls _____.</p>\n<p>A. weave clothing                 B. do the gardening                  C. catch fish</p>",
+          "explanation": "<p>Bài nghe: <em>\"Girls help look after the house, care for smaller children, <strong>weave clothing</strong> and prepare food.\"</em> – Con gái giúp trông nhà, chăm em, <strong>dệt vải may quần áo</strong> và nấu ăn. <em>Catch fish</em> (C) là việc của con trai; <em>do the gardening</em> (B) không được nhắc. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p>Question 8. Boys _____.</p>\n<p>A. prepare food                  B. raise livestock                 C. do housework </p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "referenceHtml": "<p>Question 8. Boys _____.</p>\n<p>A. prepare food                  B. raise livestock                 C. do housework </p>",
+          "explanation": "<p>Bài nghe: <em>\"Boys learn to do what their fathers do. They grow crops, <strong>raise the family's livestock</strong> and catch fish.\"</em> – Con trai trồng trọt, <strong>chăn nuôi gia súc</strong> và bắt cá. <em>Prepare food</em> (A) và việc nhà (C) là việc của con gái. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p>Question 9. Children learn traditions through _____.</p>\n<p>A. work                     B. music                  C. stories </p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "referenceHtml": "<p>Question 9. Children learn traditions through _____.</p>\n<p>A. work                     B. music                  C. stories </p>",
+          "explanation": "<p>Bài nghe: <em>\"Children listen to <strong>stories</strong> or legends of heroes from their grandparents. … This is how the elders pass on traditions and knowledge to their children.\"</em> – Trẻ nghe ông bà kể chuyện, truyền thuyết; đó là cách người già truyền lại truyền thống. Vậy trẻ học truyền thống qua <strong>những câu chuyện</strong>. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p>Question 10. The number of minority children going to school is _____.</p>\n<p>A. going up            B. going down           C. staying the same </p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "referenceHtml": "<p>Question 10. The number of minority children going to school is _____.</p>\n<p>A. going up            B. going down           C. staying the same </p>",
+          "explanation": "<p>Bài nghe: <em>\"Nowadays, <strong>more and more</strong> minority children are going to school.\"</em> – Ngày nay, <strong>ngày càng nhiều</strong> trẻ em dân tộc thiểu số đi học. Cấu trúc <strong>more and more</strong> = ngày càng nhiều, tức là số lượng đang <strong>tăng lên</strong> (<em>going up</em>). Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B: LANGUAGE FOCUS (2,0 ps)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "I. Choose the best answer A, B, C or D to complete the sentences.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>Question 11: </strong>. There are 54 _________ groups in Viet Nam. </p>\n<p>A. ethnic               B. ethnology            C. ethnicity                            D. ethnological </p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question 11: </strong>. There are 54 _________ groups in Viet Nam. </p>\n<p>A. ethnic               B. ethnology            C. ethnicity                            D. ethnological </p>",
+          "explanation": "<p>Chỗ trống đứng trước danh từ <em>groups</em> nên cần <strong>tính từ</strong>: <strong>ethnic groups</strong> = các dân tộc. <em>Ethnology</em> (dân tộc học) và <em>ethnicity</em> (sắc tộc) là danh từ; <em>ethnological</em> là tính từ nhưng nghĩa là \"thuộc ngành dân tộc học\" (như <em>Museum of Ethnology</em>), không đi với <em>groups</em>. Dịch: Việt Nam có 54 dân tộc. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>Question </strong><strong>12</strong><strong>: </strong> ___________  ethnic group has a large population, the Tay or the Ede?</p>\n<p> A. What\t\tB. Why                   C. Which\t\t                       D. Who</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>12</strong><strong>: </strong> ___________  ethnic group has a large population, the Tay or the Ede?</p>\n<p> A. What\t\tB. Why                   C. Which\t\t                       D. Who</p>",
+          "explanation": "<p>Câu hỏi đưa ra <strong>hai lựa chọn</strong> (<em>the Tay or the Ede?</em>) và có danh từ <em>ethnic group</em> ngay sau chỗ trống → dùng <strong>Which + N</strong> (… nào). Dịch: Dân tộc nào có dân số đông, người Tày hay người Ê Đê? <em>What</em> không dùng khi chọn trong số lựa chọn cho sẵn; <em>Why, Who</em> sai nghĩa. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "13",
+          "html": "<p><strong>Question </strong><strong>13</strong><strong>: </strong>Mr Nam dislikes _______ the Net in the evening.</p>\n<p>A. to surf</p>\n<p>B. surf</p>\n<p>C. surfed</p>\n<p>D. surfing</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>13</strong><strong>: </strong>Mr Nam dislikes _______ the Net in the evening.</p>\n<p>A. to surf</p>\n<p>B. surf</p>\n<p>C. surfed</p>\n<p>D. surfing</p>",
+          "explanation": "<p>Cấu trúc: <strong>dislike + V-ing</strong> (không thích làm gì). <em>surf the Net</em> = lướt mạng. Dịch: Ông Nam không thích lướt mạng vào buổi tối. <em>To surf, surf, surfed</em> không đúng dạng sau <em>dislike</em>. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "14",
+          "html": "<p><strong>Question </strong><strong>14</strong><strong>: </strong>You will fail the exam_________you study harder.</p>\n<p>A. because</p>\n<p>B. unless</p>\n<p>C. if</p>\n<p>D. when</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>14</strong><strong>: </strong>You will fail the exam_________you study harder.</p>\n<p>A. because</p>\n<p>B. unless</p>\n<p>C. if</p>\n<p>D. when</p>",
+          "explanation": "<p><strong>unless = if … not</strong> (trừ khi, nếu không). Câu điều kiện loại 1: <em>You will fail the exam <strong>unless</strong> you study harder.</em> = <em>You will fail the exam if you don't study harder.</em> – Bạn sẽ trượt nếu không học chăm hơn. Dùng <em>if</em> (C) thì nghĩa thành \"học chăm hơn sẽ trượt\" – vô lý; <em>because</em>, <em>when</em> cũng sai nghĩa. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "15",
+          "html": "<p><strong>Question </strong><strong>15:</strong> A: Do you fancy going out for a drink?    - B: ____________</p>\n<p>A. I usually drink tea.</p>\n<p>B. Sure, thanks.</p>\n<p>C. Why are you asking? </p>\n<p>D. No, I prefer coffee.</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>15:</strong> A: Do you fancy going out for a drink?    - B: ____________</p>\n<p>A. I usually drink tea.</p>\n<p>B. Sure, thanks.</p>\n<p>C. Why are you asking? </p>\n<p>D. No, I prefer coffee.</p>",
+          "note": "Đáp án gốc ghi C (\"Why are you asking?\"). Sửa thành B (\"Sure, thanks.\"): đây là cách nhận lời mời \"Do you fancy…?\" tự nhiên, lịch sự; C là hỏi vặn lại, không phải lời đáp phù hợp.",
+          "explanation": "<p><strong>Do you fancy + V-ing?</strong> là lời mời (Bạn có muốn … không?). Đáp lời đồng ý lịch sự: <strong>Sure, thanks.</strong> (Chắc chắn rồi, cảm ơn). A (Mình thường uống trà) và D (Không, mình thích cà phê hơn) không trả lời lời mời đi chơi; C (Sao bạn hỏi vậy?) là hỏi vặn lại, không lịch sự. Đáp án gốc ghi C là chưa đúng; đáp án đúng: <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "16",
+          "html": "<p><strong>Question </strong><strong>16</strong><strong>:</strong><strong> </strong>The local people are kind and ________to visitors.</p>\n<p>A. well-trained</p>\n<p>B. hospitable</p>\n<p>C. vast</p>\n<p>D. picturesque</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>16</strong><strong>:</strong><strong> </strong>The local people are kind and ________to visitors.</p>\n<p>A. well-trained</p>\n<p>B. hospitable</p>\n<p>C. vast</p>\n<p>D. picturesque</p>",
+          "explanation": "<p><strong>hospitable</strong> = hiếu khách, đi với <em>kind</em> và <em>to visitors</em>. <em>Well-trained</em> (được đào tạo bài bản), <em>vast</em> (rộng lớn – tả vùng đất), <em>picturesque</em> (đẹp như tranh – tả phong cảnh) không dùng để tả thái độ với du khách. Dịch: Người dân địa phương tốt bụng và hiếu khách với du khách. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "17",
+          "html": "<p><strong>Question </strong><strong>17</strong>:  What does “DIY” stand for? - “Do it ______________.”</p>\n<p>A. you\t\t\tB. yourself\t\tC. yourselves\t\tD. your</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>17</strong>:  What does “DIY” stand for? - “Do it ______________.”</p>\n<p>A. you\t\t\tB. yourself\t\tC. yourselves\t\tD. your</p>",
+          "explanation": "<p><strong>DIY = Do It Yourself</strong> – tự mình làm (tự sửa, tự trang trí nhà cửa…). <em>Yourself</em> là đại từ phản thân, dùng khi người làm và người nhận hành động là một. <em>Yourselves</em> là số nhiều, <em>you/your</em> không phải đại từ phản thân. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "18",
+          "html": "<p><strong>Question </strong><strong>18</strong>. In his free time, he likes to ………… fish and ………… pigs. </p>\n<p>A. catch/ feed</p>\n<p>B. feed/ catch</p>\n<p>C. herd/ pick</p>\n<p>D. pick/ herd</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>18</strong>. In his free time, he likes to ………… fish and ………… pigs. </p>\n<p>A. catch/ feed</p>\n<p>B. feed/ catch</p>\n<p>C. herd/ pick</p>\n<p>D. pick/ herd</p>",
+          "explanation": "<p>Kết hợp từ: <strong>catch fish</strong> (bắt cá) và <strong>feed pigs</strong> (cho lợn ăn). B đảo ngược thành <em>feed fish / catch pigs</em> – không hợp nghĩa ở đây; <em>herd</em> (chăn) đi với trâu bò, <em>pick</em> (hái) đi với hoa quả. Dịch: Lúc rảnh, anh ấy thích bắt cá và cho lợn ăn. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q9",
+          "number": "19",
+          "html": "<p><strong>Question </strong><strong>19</strong>: The Museum of Ethnology is _________ interesting museum in Ha Noi.</p>\n<p><strong>A</strong>. a</p>\n<p><strong>B</strong>. an</p>\n<p><strong>C</strong>. the  </p>\n<p><strong>D</strong>. Ø </p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>19</strong>: The Museum of Ethnology is _________ interesting museum in Ha Noi.</p>\n<p><strong>A</strong>. a</p>\n<p><strong>B</strong>. an</p>\n<p><strong>C</strong>. the  </p>\n<p><strong>D</strong>. Ø </p>",
+          "explanation": "<p>Sau chỗ trống là <em>interesting museum</em> – danh từ đếm được số ít, nói chung \"một bảo tàng thú vị\". Từ <em>interesting</em> bắt đầu bằng <strong>nguyên âm</strong> /ɪ/ nên dùng <strong>an</strong>. Không dùng <em>the</em> vì không có so sánh nhất (<em>the most interesting</em>). Dịch: Bảo tàng Dân tộc học là một bảo tàng thú vị ở Hà Nội. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q10",
+          "number": "20",
+          "html": "<p><strong>Question </strong><strong>20</strong>.  It usually rains __________ in my country than in yours.</p>\n<p>A. heavier</p>\n<p>B. more heavier</p>\n<p>C. more heavily</p>\n<p>D. most heavily</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>20</strong>.  It usually rains __________ in my country than in yours.</p>\n<p>A. heavier</p>\n<p>B. more heavier</p>\n<p>C. more heavily</p>\n<p>D. most heavily</p>",
+          "explanation": "<p>Có <em>than</em> → so sánh hơn. Chỗ trống bổ nghĩa cho động từ <em>rains</em> nên cần <strong>trạng từ</strong>: <em>heavily</em>. Trạng từ đuôi -ly dùng <strong>more + adv + than</strong> → <em>more heavily</em>. <em>Heavier</em> là tính từ, <em>more heavier</em> sai (thừa <em>more</em>), <em>most heavily</em> là so sánh nhất. Dịch: Ở nước tôi trời thường mưa to hơn ở nước bạn. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "PART C – READING (2.0 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s7",
+      "title": "I. Choose the correct word marked A, B, or C fill each blank in the following passage.",
+      "part": "READING",
+      "introHtml": "<p>The British spend their free time in different ways. People generally use it to relax. But many people also take part (21) _____ voluntary work, especially for charities. People spend a lot of their free time at home, where the most (22) ____ leisure activity is watching television, the average viewing time being 25 hours a week. People often record programs on video so that they can watch them later.</p>\n<p>Reading is also a favorite way of spending leisure time. The British spend a lot of time (23) ______________ newspapers and magazines. In the summer gardening is popular. And in winter it is often replaced by “Do-it-yourself’, when people spend their time improving or repairing their homes. (24) _____________ people have pets to look after taking the dog for a daily walk is a regular routine.</p>",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "21",
+          "html": "<p><strong>Question </strong><strong>2</strong><strong>1</strong>. A. on\tB. in\tC. at\t\tD. for</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>2</strong><strong>1</strong>. A. on\t           B. in\tC. at\t\tD. for</p>",
+          "explanation": "<p>Cụm cố định: <strong>take part in</strong> = tham gia. <em>But many people also take part <strong>in</strong> voluntary work…</em> – Nhưng nhiều người cũng tham gia công việc tình nguyện, đặc biệt cho các tổ chức từ thiện. Các giới từ <em>on, at, for</em> không đi với <em>take part</em>. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "22",
+          "html": "<p><strong>Question </strong><strong>2</strong>2. A. free\tB. rare\tC. popular\t\tD. unpopular</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>2</strong>2. A. free\t           B. rare\tC. popular\t\tD. unpopular</p>",
+          "explanation": "<p>Cấu trúc so sánh nhất <em>the most + adj</em>; hoạt động xem tivi với 25 giờ/tuần chắc chắn là <strong>phổ biến nhất</strong> → <strong>popular</strong>. Dịch: … nơi mà hoạt động giải trí phổ biến nhất là xem tivi. <em>Rare</em> (hiếm), <em>unpopular</em> (không phổ biến) trái nghĩa; <em>free</em> (miễn phí, rảnh) không hợp. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s7-q3",
+          "number": "23",
+          "html": "<p><strong>Question </strong><strong>2</strong><strong>3</strong>. A. to read\tB. read\tC. reads\t\tD. reading</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>2</strong><strong>3</strong>. A. to read        B. read\tC. reads\t\tD. reading</p>",
+          "explanation": "<p>Cấu trúc: <strong>spend + time + V-ing</strong> (dành thời gian làm gì). <em>The British spend a lot of time <strong>reading</strong> newspapers and magazines.</em> – Người Anh dành nhiều thời gian đọc báo và tạp chí. <em>To read, read, reads</em> sai cấu trúc. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s7-q4",
+          "number": "24",
+          "html": "<p><strong>Question </strong><strong>2</strong><strong>4</strong>. A. many\tB. few\tC. much\t\tD. a lot</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>2</strong><strong>4</strong>. A. many\t       B. few\tC. much\t\tD. a lot</p>",
+          "explanation": "<p><em>people</em> là danh từ đếm được số nhiều nên dùng <strong>many</strong> (nhiều). <em>Much</em> dùng với danh từ không đếm được; <em>a lot</em> phải có <em>of</em> (<em>a lot of people</em>); <em>few</em> (rất ít) không hợp với ý \"dắt chó đi dạo là thói quen thường ngày\" của nhiều người. Dịch: Nhiều người nuôi thú cưng nên dắt chó đi dạo hằng ngày là việc quen thuộc. Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "II. Read the following passage and circle the letter A, B, C, or D to indicate the correct answer to each of the questions.",
+      "part": "READING",
+      "introHtml": "<p><strong>Leisure</strong> activities are things people usually do in their free time for fun and relaxation. Different people enjoy different kinds of leisure activities depending on their interests and personalities. Some teenagers love outdoor activities such as playing football, cycling, going camping, or going for a walk in the park because they can stay healthy, enjoy the fresh air, and make new friends. Others prefer indoor activities like reading books, watching movies, listening to music, or playing computer games to relax and entertain themselves after a busy school day.</p>\n<p>In many families, weekends are a wonderful time for leisure. Parents and children can spend more quality time together. They may go on a picnic, visit grandparents, go shopping, or simply cook a special meal at home and enjoy it. Spending time together helps family members feel closer, share their feelings, and become happier.</p>\n<p>Leisure activities are very important because they help us relax after studying or working hard. They also make our lives more interesting, reduce stress, and help us learn new things.</p>",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "25",
+          "html": "<p>Question 25. What is the main idea of the passage?<br><strong>A</strong>. Teenagers and their hobbies<br><strong>B</strong>. The importance of leisure activities<br><strong>C</strong>. How to study hard at school<br><strong>D</strong>. Family life at weekends</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>Question 25. What is the main idea of the passage?<br><strong>A</strong>. Teenagers and their hobbies<br><strong>B</strong>. The importance of leisure activities<br><strong>C</strong>. How to study hard at school<br><strong>D</strong>. Family life at weekends</p>",
+          "explanation": "<p>Đoạn 1 nói về các loại hoạt động giải trí, đoạn 2 nói về giải trí cùng gia đình cuối tuần, và đoạn 3 kết luận: <em>\"Leisure activities are <strong>very important</strong> because they help us relax…\"</em>. Ý bao trùm cả bài là <strong>tầm quan trọng của các hoạt động giải trí</strong>. A và D chỉ là một đoạn nhỏ; C không được nói đến. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "26",
+          "html": "<p>Question 26. The word <strong>they</strong> in paragraph 2 refers to _______.<br><strong>A</strong>. teenagers  \t<strong>B</strong>. parents  \t<strong>C</strong>. families\t\t<strong>D</strong>. friends</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>Question 26. The word <strong>they</strong> in paragraph 2 refers to _______.<br><strong>A</strong>. teenagers  \t<strong>B</strong>. parents  \t<strong>C</strong>. families\t\t<strong>D</strong>. friends</p>",
+          "explanation": "<p>Câu đứng trước: <em>\"In many <strong>families</strong>, weekends are a wonderful time for leisure. <strong>Parents and children</strong> can spend more quality time together. <strong>They</strong> may go on a picnic, visit grandparents…\"</em> – <em>They</em> chỉ bố mẹ và con cái, tức là <strong>các gia đình</strong>. Không thể chỉ riêng <em>parents</em> (B) vì cả bố mẹ và con cùng đi; <em>teenagers</em>, <em>friends</em> không xuất hiện ở đoạn 2. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s8-q3",
+          "number": "27",
+          "html": "<p>Question 27. The word <strong>relax</strong> in paragraph 3 is closest in meaning to _______.<br><strong>A</strong>. rest  \t\t<strong>B</strong>. work  \t\t<strong>C</strong>. move\t\t<strong>D</strong>. travel</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>Question 27. The word <strong>relax</strong> in paragraph 3 is closest in meaning to _______.<br><strong>A</strong>. rest  \t\t<strong>B</strong>. work  \t\t<strong>C</strong>. move\t\t<strong>D</strong>. travel</p>",
+          "explanation": "<p><em>\"They help us <strong>relax</strong> after studying or working hard.\"</em> – <em>relax</em> = thư giãn, nghỉ ngơi sau khi làm việc vất vả, gần nghĩa nhất với <strong>rest</strong> (nghỉ ngơi). <em>Work</em> (làm việc) gần như trái nghĩa; <em>move</em> (di chuyển), <em>travel</em> (đi du lịch) không cùng nghĩa. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s8-q4",
+          "number": "28",
+          "html": "<p>Question 28. Which of the following is NOT mentioned as a leisure activity?<br><strong>A</strong>. Reading books  \t\t\t<strong>B</strong>. Playing computer games  </p>\n<p><strong>C</strong>. Doing homework \t\t\t<strong>D</strong>. Going camping</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>Question 28. Which of the following is NOT mentioned as a leisure activity?<br><strong>A</strong>. Reading books  \t\t\t<strong>B</strong>. Playing computer games  </p>\n<p><strong>C</strong>. Doing homework \t\t\t<strong>D</strong>. Going camping</p>",
+          "explanation": "<p>Dạng <strong>NOT mentioned</strong>. Bài có nhắc: <em>reading books</em> (A), <em>playing computer games</em> (B), <em>going camping</em> (D). <em>Doing homework</em> (làm bài tập về nhà) không được nhắc như một hoạt động giải trí – bài chỉ nói giải trí giúp thư giãn <em>after a busy school day</em>. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "III. Choose the best answer (A, B, C or D) for the following picture or sign.",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "29",
+          "html": "<p>Question 29. <strong>What does this sign mean?</strong></p>\n<p><img src=\"/data/grade8-ck1-2026/images/5e3bc92054afa7bc.png\" alt=\"Biển cấm hút thuốc: điếu thuốc bị gạch chéo trong vòng tròn đỏ\" loading=\"lazy\"></p>\n<p>A. You can smoke here.</p>\n<p>B. You can’t smoke here.</p>\n<p>C.  You can buy cigarettes here.</p>\n<p>D. You can’t buy cigarettes here</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>Question 29. <strong>What does this sign mean?</strong></p>\n<p>A. You can smoke here.</p>\n<p>B. You can’t smoke here.</p>\n<p>C.  You can buy cigarettes here.</p>\n<p>D. You can’t buy cigarettes here</p>",
+          "explanation": "<p>Biển hình tròn viền đỏ có gạch chéo trên điếu thuốc đang cháy là <strong>biển cấm hút thuốc</strong> (No smoking) → <strong>You can’t smoke here.</strong> – Bạn không được hút thuốc ở đây. A trái nghĩa; C, D nói về việc mua thuốc lá – biển không nói đến chuyện mua bán. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "30",
+          "html": "<p>Question 30. The sign “KEEP OFF THE GRASS” means: <br>A. You must not walk on the grass.<br>B. You must water the grass.<br>C. You can sit on the grass.<br>D. You can play football on the grass.</p>\n<p><img src=\"/data/grade8-ck1-2026/images/fd91205d5edd70b0.png\" alt=\"Biển Please Keep Off The Grass\" loading=\"lazy\"></p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>Question 30. The sign “KEEP OFF THE GRASS” means: <br>A. You must not walk on the grass.<br>B. You must water the grass.<br>C. You can sit on the grass.<br>D. You can play football on the grass.</p>",
+          "explanation": "<p><strong>Keep off the grass</strong> = Không giẫm lên cỏ (<em>keep off</em> = tránh xa, không bước vào). Vậy biển có nghĩa <strong>You must not walk on the grass.</strong> C và D (được ngồi, được đá bóng trên cỏ) trái nghĩa; B (phải tưới cỏ) không liên quan. Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "PART D – WRITING (2.0 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "I. Put the following words and phrases in correct order to make sentences. Choose A, B, C or D.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "31",
+          "html": "<p><strong>Question 31:</strong> Living / is /interesting / in the city / in the countryside./ more/ than / living /</p>\n<p>A. Living in the city is more interesting than living in the countryside. </p>\n<p>B. Living is more interesting in the city than living in the countryside.</p>\n<p>C. Living in the city is interesting more than living in the countryside.</p>\n<p>D. Living in the countryside is as interesting than living in the city.</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>Question 31:</strong> Living / is /interesting / in the city / in the countryside./ more/ than / living /</p>\n<p>A. Living in the city is more interesting than living in the countryside. </p>\n<p>B. Living is more interesting in the city than living in the countryside.</p>\n<p>C. Living in the city is interesting more than living in the countryside.</p>\n<p>D. Living in the countryside is as interesting than living in the city.</p>",
+          "explanation": "<p>So sánh hơn với tính từ dài: <strong>S + be + more + adj + than + …</strong>; hai vế so sánh phải cùng dạng: <em>Living in the city</em> ↔ <em>living in the countryside</em>. Đáp án: <strong>Living in the city is more interesting than living in the countryside.</strong> – Sống ở thành phố thú vị hơn sống ở nông thôn. B tách <em>Living</em> khỏi <em>in the city</em>; C sai vị trí <em>more</em>; D dùng <em>as … than</em> sai cấu trúc. Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "II.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "32",
+          "html": "<p>Question 32. Rearrange the following sentences (A–E) to make a meaningful paragraph about leisure activities.</p>\n<p>A. Some prefer watching movies or listening to music at home.<br>B. In short, free time activities are very important for teenagers.<br>C. Teenagers today have many ways to relax after school.<br>D. These activities help them reduce stress and stay healthy.<br>E. Others like doing sports such as football or badminton with friends.</p>\n<p>A. C – A – E – D – B<br>B. B – C – A – E – D<br>C. A – E – B – C – D<br>D. C – E – A – D – B</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>Question 32. Rearrange the following sentences (A–E) to make a meaningful paragraph about leisure activities.</p>\n<p>A. Some prefer watching movies or listening to music at home.<br>B. In short, free time activities are very important for teenagers.<br>C. Teenagers today have many ways to relax after school.<br>D. These activities help them reduce stress and stay healthy.<br>E. Others like doing sports such as football or badminton with friends.</p>\n<p>A. C – A – E – D – B<br>B. B – C – A – E – D<br>C. A – E – B – C – D<br>D. C – E – A – D – B</p>",
+          "explanation": "<p>Câu chủ đề mở đoạn: <strong>C</strong> <em>Teenagers today have many ways to relax after school.</em> → hai ý liệt kê theo cặp <strong>Some … / Others …</strong>: <strong>A</strong> (<em>Some prefer…</em>) rồi <strong>E</strong> (<em>Others like…</em>) → <strong>D</strong> <em>These activities help them…</em> (<em>these activities</em> chỉ các hoạt động vừa nêu) → kết đoạn <strong>B</strong> <em>In short, …</em>. Thứ tự C – A – E – D – B. Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "III. Complete the second sentence so that it means the same as the sentence before",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "33",
+          "html": "<p><strong>Question </strong><strong>33:</strong> Nam doesn’t speak French as fluently as his brother.</p>\n<p>=&gt;Nam’s brother speaks …………………………………………………..</p>",
+          "kind": "text",
+          "answers": [
+            "French more fluently than Nam",
+            "French more fluently than Nam does",
+            "French more fluently than he does",
+            "Nam's brother speaks French more fluently than Nam.",
+            "Nam's brother speaks French more fluently than Nam does."
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>33:</strong> Nam doesn’t speak French as fluently as his brother.</p>\n<p>=&gt;Nam’s brother speaks French more fluently than his brother …..</p>",
+          "note": "Đáp án gốc viết \"…more fluently than his brother\" (sai người so sánh). Sửa thành \"…more fluently than Nam (does)\".",
+          "explanation": "<p>Câu gốc: Nam nói tiếng Pháp <strong>không trôi chảy bằng</strong> anh trai (<em>not as + adv + as</em>) → anh trai Nam nói <strong>trôi chảy hơn</strong> Nam. Trạng từ dài: <strong>more + adv + than</strong>. Đáp án: <strong>Nam’s brother speaks French more fluently than Nam (does).</strong> Đáp án gốc viết <em>\"than his brother\"</em> là nhầm, vì chủ ngữ đã là anh trai của Nam nên phải so sánh với <em>Nam</em>.</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "34",
+          "html": "<p><strong>Question </strong><strong>34: </strong>My brother likes to play soccer with his peers after school.  </p>\n<p>=&gt;My brother enjoys……………………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "playing soccer with his peers after school",
+            "My brother enjoys playing soccer with his peers after school."
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>34: </strong>My brother likes to play soccer with his peers after school.  </p>\n<p>=&gt;My brother enjoys playing soccer with his peers after school …</p>",
+          "explanation": "<p><strong>like to + V</strong> = <strong>enjoy + V-ing</strong> (thích làm gì). Sau <em>enjoy</em> động từ luôn ở dạng V-ing: <em>to play</em> → <em>playing</em>. Đáp án: <strong>My brother enjoys playing soccer with his peers after school.</strong> – Anh trai tôi thích chơi bóng đá với bạn bè sau giờ học. Lỗi hay gặp: viết <em>enjoys to play</em>.</p>"
+        },
+        {
+          "id": "s13-q3",
+          "number": "35",
+          "html": "<p><strong>Question </strong><strong>35:</strong> Jack has a new laptop; however, he never logs on his account on the Facebook. </p>\n<p>=&gt; Although ……………………………………………………………………..</p>",
+          "kind": "text",
+          "answers": [
+            "Jack has a new laptop, he never logs on his account on the Facebook",
+            "Although Jack has a new laptop, he never logs on his account on the Facebook."
+          ],
+          "referenceHtml": "<p><strong>Question </strong><strong>35:</strong> Jack has a new laptop; however, he never logs on his account on the Facebook. </p>\n<p>=&gt; Although Jack has a new laptop, he never logs on his account on the Facebook</p>",
+          "explanation": "<p><strong>S + V; however, S + V</strong> (…; tuy nhiên …) → <strong>Although + S + V, S + V</strong> (Mặc dù …, …). Bỏ <em>however</em>, đặt <em>Although</em> trước mệnh đề thứ nhất, hai mệnh đề ngăn bằng dấu phẩy. Đáp án: <strong>Although Jack has a new laptop, he never logs on his account on the Facebook.</strong> – Mặc dù Jack có máy tính xách tay mới, cậu ấy không bao giờ đăng nhập tài khoản Facebook.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "III. Write a short paragraph (80-100 words) about how teenagers should deal with stress.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "1",
+          "html": "<p><strong>* The following cues may help you:</strong></p>\n<p> - Eat well and get enough sleep.</p>\n<p> - Talk with someone you trust.</p>\n<p> - Do more outdoor activities. </p>",
+          "kind": "manual",
+          "answers": [],
+          "referenceHtml": "<p><strong>Topic: How teenagers should deal with stress</strong></p>\n<p>Teenagers often face a lot of stress from school and daily life, so it is important for them to know how to relax. First, they should turn off computers and smartphones for a while to avoid spending too much time online. They can go outside, enjoy nature, or do some exercise to feel better. Getting enough sleep by going to bed early also helps the body and mind stay healthy. Moreover, talking with friends or teachers can make them feel supported and less stressed.</p>",
+          "explanation": "<p>Bài viết tự luận, cô chấm tay. Dàn ý gợi ý:</p>\n<ul>\n<li><strong>Mở đoạn:</strong> nêu vấn đề – <em>Teenagers often face a lot of stress from school and daily life, so it is important for them to know how to deal with it.</em></li>\n<li><strong>Thân đoạn:</strong> 3 cách theo gợi ý, nối bằng <em>First, Second, Moreover</em>: ăn uống đủ chất và ngủ đủ giấc; tâm sự với người mình tin tưởng (bố mẹ, thầy cô, bạn bè); tham gia nhiều hoạt động ngoài trời.</li>\n<li><strong>Kết đoạn:</strong> <em>By doing these things, teenagers can feel happier and less stressed.</em></li>\n</ul>\n<p>Cấu trúc nên dùng: <strong>should + V</strong> để khuyên, <strong>help + O + V</strong>, <strong>It is important (for sb) to + V</strong>. Từ vựng: <em>pressure, stressed, relax, get enough sleep, trust, outdoor activities</em>.</p>\n<p>Đoạn mẫu (theo đáp án): <em>Teenagers often face a lot of stress from school and daily life, so it is important for them to know how to relax. First, they should turn off computers and smartphones for a while to avoid spending too much time online. They can go outside, enjoy nature, or do some exercise to feel better. Getting enough sleep by going to bed early also helps the body and mind stay healthy. Moreover, talking with friends or teachers can make them feel supported and less stressed.</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "PART E – SPEAKING(2.0 POINTS)",
+      "part": "SPEAKING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "I",
+          "kind": "manual",
+          "answers": [],
+          "html": "<p><strong>I. Answer the personal questions.</strong></p>\n<p>1. What is your full name?</p>\n<p>2. How may people are there in your family ?</p>\n<p>3. What do you do in your free time?</p>",
+          "explanation": "<p>Phần trả lời câu hỏi cá nhân, giám khảo chấm theo độ trôi chảy, phát âm và việc trả lời đúng ý. Trả lời thành câu đầy đủ và thêm một chi tiết:</p>\n<ul>\n<li><em>What is your full name?</em> → <em>My full name is Nguyen Minh Anh.</em></li>\n<li><em>How many people are there in your family?</em> → <em>There are four people in my family: my parents, my sister and me.</em> (câu hỏi <em>How many … are there</em> → trả lời <em>There are …</em>).</li>\n<li><em>What do you do in your free time?</em> → <em>In my free time, I often read comics and play badminton with my friends.</em> (dùng thì hiện tại đơn với <em>often, usually</em>).</li>\n</ul>"
+        },
+        {
+          "id": "s15-q2",
+          "number": "II",
+          "kind": "manual",
+          "answers": [],
+          "html": "<p><strong>II. Talk about the topic.</strong></p>\n<p>1- Chủ đề: The benefits of living  in the countryside- Unit 2</p>\n<p>2- Chủ đề: What you should and shouldn’t do when attend the OK-Om-Boc Festival - Unit 5</p>\n<p>3- Chủ đề: The benefits of learning online- Unit 6</p>",
+          "explanation": "<p>Phần nói theo chủ đề: chọn 1 trong 3 chủ đề, nói khoảng 1–2 phút theo bố cục <strong>mở bài – 2 hoặc 3 ý chính có ví dụ – kết bài</strong>. Gợi ý ý chính:</p>\n<ul>\n<li><strong>Lợi ích sống ở nông thôn:</strong> <em>fresh air, peaceful, friendly and hospitable people, low cost of living, fresh food</em>.</li>\n<li><strong>Nên/không nên làm ở lễ hội Ok Om Bok:</strong> dùng <em>should / shouldn’t + V</em> – <em>You should dress formally at the worshipping ceremony. You should join the lantern contests. You shouldn’t make noise during the ceremony.</em></li>\n<li><strong>Lợi ích học trực tuyến:</strong> <em>study anywhere, save travelling time, use many online resources, learn at your own speed</em>.</li>\n</ul>\n<p>Bài nói mẫu (chủ đề 1): <em>I think living in the countryside has many benefits. First, the air is fresh and the environment is clean, so people are healthier. Second, life there is peaceful and slow. People are friendly and always help each other. Finally, the cost of living is low because people can grow their own vegetables. That’s why many people want to live in the countryside.</em></p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "NGHE 1.mp3",
+      "sourceHash": "f91248e5f5c4406e652d5693796a4a243dce21abcc6b79ed67ccf1f4cf7d0fe2",
+      "src": "/data/grade8-ck1-2026/audio/ck1-g8-2026-04-1.mp3",
+      "duration": 153.286531,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Exercise 3. Listen to a conversation and decide if the statements are true or false.\nA: Hi, Sarah. How's your new job?\nSarah: It's great. I love teaching and I really enjoy working with the children in my class, but it's hard work too.\nA: Do you start early in the morning?\nSarah: Yes. School starts at nine o'clock, but I always get there at half past eight. Then I have lessons all morning.\nA: Do you get a lunch break?\nSarah: Yes. I usually bring something with me from home, or sometimes I get a sandwich from the school canteen. Then I have a few more lessons in the afternoon, and school finishes at four o'clock.\nA: Oh, that's good. You have your evenings free?\nSarah: Not really. I often have work to do.\nA: So you don't have much free time then?\nSarah: Well, I always go to the gym after work for about an hour. When I get home, I just finish my work and then watch TV or read a book.\nA: Do you go out during the week?\nSarah: Very rarely, because I like to go to bed early.\nA: I see. Well, at least you never work at weekends.\nSarah: That's true.\nA: Let's go to the cinema on Saturday night then.\nSarah: What a great idea.\nNow listen again. (The conversation is read a second time.)"
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "NGHE 2.mp3",
+      "sourceHash": "70c407cbadee25d5bc5d742b4314ee8fbcaa8940ea43808323aec9d3406f68bc",
+      "src": "/data/grade8-ck1-2026/audio/ck1-g8-2026-04-2.mp3",
+      "duration": 98.138163,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Unit 4. Ethnic groups of Viet Nam. Page 47. Skills 2. Listening. Activity 3. Listen again and circle the correct answer A, B or C.\nEthnic minority children might live a life different from that of most Kinh children. They spend some of their time helping their parents inside and outside the house. They learn to work from an early age, usually at six. Girls help look after the house, care for smaller children, weave clothing and prepare food. Boys learn to do what their fathers do. They grow crops, raise the family's livestock and catch fish.\nIn the evening, the family often gathers round the open fire. Children listen to stories or legends of heroes from their grandparents. They also listen to adults talk about their work. This is how the elders pass on traditions and knowledge to their children.\nNowadays, more and more minority children are going to school. There, they meet children from other ethnic groups. They play new games and learn new things."
+    }
+  ],
+  "sourceHash": "b38e06f981ada67cb23981fbde273f95656cf3bf2ea9506b0449ec031f4af152",
+  "sourceFolder": "04. ĐỀ THAM KHẢO ANH 8 - CK1 - VEDEC",
+  "scopeHtml": "<ul><li>Nghe (2 điểm): 5 câu Đúng/Sai về một ngày của Sarah (Unit 3) và 5 câu chọn A/B/C về trẻ em dân tộc thiểu số (Unit 4).</li><li>Kiến thức ngôn ngữ (2 điểm): 10 câu – từ vựng, từ để hỏi, động từ chỉ sự yêu/ghét, câu điều kiện, giao tiếp, đại từ, động từ, mạo từ, so sánh.</li><li>Đọc (2 điểm): điền từ vào bài về cách người Anh dùng thời gian rảnh, đọc hiểu về hoạt động giải trí, 2 câu biển báo.</li><li>Viết (2 điểm): chọn câu sắp xếp đúng, sắp xếp câu thành đoạn văn, 3 câu viết lại (so sánh trạng từ, động từ chỉ sự yêu thích, liên từ), đoạn văn 80–100 từ về cách tuổi teen đối phó với căng thẳng.</li><li>Nói (2 điểm): trả lời câu hỏi cá nhân và nói về 1 chủ đề (lợi ích sống ở nông thôn, điều nên/không nên làm ở lễ hội Ok Om Bok, lợi ích học trực tuyến).</li></ul>",
+  "reviewed": true
+}

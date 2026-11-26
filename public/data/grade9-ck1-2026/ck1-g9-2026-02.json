@@ -1,0 +1,749 @@
+{
+  "id": "ck1-g9-2026-02",
+  "number": 2,
+  "title": "Đề 02",
+  "subtitle": "Tiếng Anh 9 · Global Success · Cuối học kỳ I · Đề tháng 11/2026",
+  "sourceHash": "3d52cfc1c4fcb437db213cc9a20e730e626408eed9f733f9104e51bd382054e2",
+  "sourceFolder": "02. ĐỀ THAM KHẢO ANH 9 - CK1 - VEDEC",
+  "reviewed": true,
+  "scopeHtml": "<ul><li>A. Listening (2,5 điểm): nghe và chọn True/False (5 câu, Unit 1 – Local community); nghe và chọn A, B, C (5 câu, Unit 5 – Our experiences).</li><li>B. Language focus (2,5 điểm): phát âm âm /w/, trọng âm (Unit 4, 5); 8 câu trắc nghiệm: cụm động từ, từ để hỏi + to V, quá khứ tiếp diễn, từ vựng và collocation Unit 5, từ trái nghĩa, tìm lỗi sai, sắp xếp hội thoại.</li><li>C. Reading (2,5 điểm): điền từ vào đoạn văn (Unit 5 – Our experiences), đọc hiểu trắc nghiệm (Unit 4 – Remembering the past).</li><li>D. Writing (2,5 điểm): sắp xếp từ thành câu (Unit 3, 4, 5), viết lại câu (hiện tại hoàn thành, câu điều kiện loại 1 với Unless, câu ước), viết đoạn văn về một kỷ niệm khó quên (Unit 5).</li></ul>",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "A. LISTENING (2,5 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen to Tessa talking to her classmate, Robert, about a school project, then decide if the following statements are true (T) or false (F). (1,25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1. </strong>The project is about music in America. </p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "referenceHtml": "<p><strong>1. </strong>The project is about music in America. <strong>F</strong></p>",
+          "explanation": "<p>Lời bài nghe: Tessa hỏi <em>\"The one about Australian music?\"</em>, Robert sửa lại: <em>\"But it's about <strong>African</strong> music, remember?\"</em> (Nhưng dự án là về âm nhạc châu Phi mà, nhớ không?).</p>\n<p>Đề nói dự án về âm nhạc <strong>Mỹ</strong> (<em>America</em>) → <strong>False</strong>. \"American rap\" chỉ là thể loại Tessa yêu thích, không phải chủ đề dự án – bẫy nghe nhầm.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2</strong><strong>. </strong>Robert has got some information through a radio program. </p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "referenceHtml": "<p><strong>2</strong><strong>. </strong>Robert has got some information through a radio program. <strong>T</strong></p>",
+          "explanation": "<p>Robert nói: <em>\"I haven't read anything, but I <strong>heard something on the radio</strong> and made some notes.\"</em> (Mình chưa đọc gì cả, nhưng mình nghe được vài thông tin trên đài và đã ghi chép lại.)</p>\n<p>→ Robert có thông tin qua một chương trình radio: <strong>True</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> The project must be finished by the end of their holidays. </p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "referenceHtml": "<p><strong>3.</strong> The project must be finished by the end of their holidays. <strong>F</strong></p>",
+          "explanation": "<p>Khi Tessa hỏi lúc nào phải nộp dự án, Robert trả lời: <em>\"On the last day of the month, <strong>just before the holidays start</strong>.\"</em> (Vào ngày cuối tháng, ngay trước khi kỳ nghỉ bắt đầu.)</p>\n<p>Đề nói phải xong <em>by the end of their holidays</em> (trước khi kỳ nghỉ kết thúc) → sai: <strong>False</strong>. Chú ý cặp <em>before the holidays start</em> ≠ <em>end of the holidays</em>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> The friends will work together on the project tomorrow afternoon. </p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "referenceHtml": "<p><strong>4.</strong> The friends will work together on the project tomorrow afternoon. <strong>T</strong></p>",
+          "explanation": "<p>Tessa rủ: <em>\"Can we work on the project together? After lessons this afternoon?\"</em> Robert đáp: <em>\"<strong>Tomorrow's better.</strong> I've got other homework tonight.\"</em></p>\n<p>Hai bạn đồng ý làm cùng nhau vào ngày mai (sau giờ học), không phải chiều nay → câu \"will work together on the project tomorrow afternoon\" là <strong>True</strong> theo đáp án.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5</strong><strong>.</strong> Robert is less keen on drums.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "referenceHtml": "<p><strong>5</strong><strong>.</strong> Robert is less keen on drums. <strong>F</strong></p>",
+          "explanation": "<p>Robert nói: <em>\"I love the guitar and I like classical piano music too. But <strong>drums are more exciting</strong>, so let's write about those.\"</em></p>\n<p>Robert thấy trống thú vị hơn và muốn viết về trống, tức là cậu ấy <em>rất thích</em> trống. Đề nói Robert <em>less keen on drums</em> (kém hứng thú với trống) → <strong>False</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen and choose the best option. You will listen TWICE. (1,25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Who did the speaker travel to Can Tho with? </p>\n<p><strong>A.</strong> His family \t\t\t<strong>B.</strong> His best friend\t\t<strong>C.</strong> A tour guide</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "referenceHtml": "<p><strong>6.</strong> Who did the speaker travel to Can Tho with? </p>\n<p><strong>A.</strong> His family \t\t\t<strong>B.</strong><strong> His best friend</strong>\t\t<strong>C.</strong> A tour guide</p>",
+          "explanation": "<p>Câu đầu bài nghe: <em>\"Last year, I travelled to Can Tho with <strong>my best friend</strong>.\"</em> (Năm ngoái, tôi đi Cần Thơ cùng bạn thân.)</p>\n<p>→ <strong>B. His best friend</strong>. Bài không nhắc đến gia đình hay hướng dẫn viên.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> How long did they stay in Can Tho? </p>\n<p><strong>A.</strong> Five days \t\t\t\t<strong>B.</strong> Seven days \t\t<strong>C.</strong> Ten days </p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "referenceHtml": "<p><strong>7.</strong> How long did they stay in Can Tho? </p>\n<p><strong>A.</strong> Five days \t\t\t\t<strong>B.</strong><strong> Seven days</strong> \t\t<strong>C.</strong> Ten days </p>",
+          "explanation": "<p>Lời bài nghe: <em>\"We stayed for <strong>seven days</strong> in a small guest house near the river.\"</em> (Chúng tôi ở bảy ngày trong một nhà nghỉ nhỏ gần sông.)</p>\n<p>→ <strong>B. Seven days</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> What did they visit on the second day? </p>\n<p><strong>A.</strong> A rice noodle village\t\t<strong>B.</strong> A floating market \t<strong>C.</strong> A pagoda </p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "referenceHtml": "<p><strong>8.</strong> What did they visit on the second day? </p>\n<p><strong>A.</strong><strong> A rice noodle village</strong>\t\t<strong>B.</strong> A floating market \t<strong>C.</strong> A pagoda </p>",
+          "explanation": "<p>Lời bài nghe: <em>\"On the second day, we visited a traditional village, where we saw <strong>how rice noodles are made</strong>.\"</em> (Ngày thứ hai, chúng tôi thăm một làng truyền thống và xem cách làm bún/hủ tiếu.)</p>\n<p>→ <strong>A. A rice noodle village</strong>. Bẫy: chợ nổi (B) được thăm <em>every morning</em> (mỗi sáng), không phải riêng ngày thứ hai; chùa (C) không được nhắc.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> What local dish did they try at the night market? </p>\n<p><strong>A.</strong> Banh mi \t\t\t\t<strong>B.</strong> Pho \t\t\t<strong>C.</strong> Banh tet and Hu tieu</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "referenceHtml": "<p><strong>9.</strong> What local dish did they try at the night market? </p>\n<p><strong>A.</strong> Banh mi \t\t\t\t<strong>B.</strong> Pho \t\t\t<strong>C.</strong><strong> Banh tet and Hu tieu</strong></p>",
+          "explanation": "<p>Lời bài nghe: <em>\"One evening, we went to a night market and tried some local dishes, like <strong>banh tet and hu tieu</strong>.\"</em> (Một buổi tối, chúng tôi đi chợ đêm và thử các món địa phương như bánh tét và hủ tiếu.)</p>\n<p>→ <strong>C. Banh tet and Hu tieu</strong>. Bánh mì và phở không được nhắc đến.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> What did they see on Saturday night? </p>\n<p><strong>A.</strong> A traditional dance performance\t\t\t\t<strong>B.</strong> A tribal dance show</p>\n<p><strong>C.</strong> An eco – tour</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "referenceHtml": "<p><strong>10.</strong> What did they see on Saturday night? </p>\n<p><strong>A.</strong><strong> A traditional dance performance</strong><strong>\t</strong>\t\t\t<strong>B.</strong> A tribal dance show</p>\n<p><strong>C.</strong> An eco – tour</p>",
+          "explanation": "<p>Lời bài nghe: <em>\"On Saturday night, we saw <strong>a traditional dance performance</strong>, which was one of the highlights of our trip.\"</em> (Tối thứ Bảy, chúng tôi xem một buổi biểu diễn múa truyền thống – một trong những điểm nhấn của chuyến đi.)</p>\n<p>→ <strong>A</strong>. B (<em>tribal dance</em> – múa của bộ tộc) và C (<em>eco-tour</em> – du lịch sinh thái) không có trong bài.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "B. LANGUAGE FOCUS (2,5 POINTS)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "Choose the letter (A, B, C or D) to indicate the word that has the underlined part PRONOUNCED differently.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11</strong><strong>.</strong> <strong>A.</strong> <strong><u>w</u></strong>eight\t\t\t<strong>B.</strong> takea<strong><u>w</u></strong>ay\t\t\t<strong>C.</strong> <strong><u>w</u></strong>rong \t\t\t<strong>D.</strong> <strong><u>w</u></strong>onderful</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "referenceHtml": "<p><strong>11</strong><strong>.</strong> <strong>A.</strong> <strong><u>w</u></strong>eight\t\t\t<strong>B.</strong> takea<strong><u>w</u></strong>ay\t\t\t<strong>C.</strong> <strong><u>w</u></strong>rong \t\t\t<strong>D.</strong> <strong><u>w</u></strong>onderful</p>",
+          "explanation": "<p>Phần gạch chân là chữ <strong>w</strong>:</p>\n<ul><li>A. <em>weight</em> /weɪt/ – đọc /w/</li>\n<li>B. <em>takeaway</em> /ˈteɪkəweɪ/ – đọc /w/</li>\n<li>C. <em>wrong</em> /rɒŋ/ – chữ <strong>w câm</strong> (không đọc)</li>\n<li>D. <em>wonderful</em> /ˈwʌndəfl/ – đọc /w/</li></ul>\n<p>→ Đáp án <strong>C</strong>. Ghi nhớ: <em>w</em> đứng trước <em>r</em> thường câm: <em>write, wrong, wrap, wrist</em>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Choose the letter (A, B, C or D) to indicate the word which has different STRESS syllable from the others.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "12",
+          "html": "<p><strong>12</strong>. <strong>A.</strong> magnificent\t\t<strong>B.</strong> memorable\t\t<strong>C.</strong> development\t\t<strong>D.</strong> activity</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "referenceHtml": "<p><strong>12</strong>. <strong>A.</strong> magnificent\t\t<strong>B.</strong><strong> memorable</strong>\t\t<strong>C.</strong> development\t\t<strong>D.</strong> activity</p>",
+          "explanation": "<ul><li>A. <em>magnificent</em> /mæɡˈnɪfɪsnt/ – trọng âm âm tiết 2</li>\n<li>B. <em>memorable</em> /ˈmemərəbl/ – trọng âm âm tiết 1</li>\n<li>C. <em>development</em> /dɪˈveləpmənt/ – trọng âm âm tiết 2</li>\n<li>D. <em>activity</em> /ækˈtɪvəti/ – trọng âm âm tiết 2</li></ul>\n<p>→ Đáp án <strong>B</strong>. Mẹo: từ tận cùng <em>-ity</em> nhấn vào âm tiết ngay trước <em>-ity</em> (<em>acTIVity</em>); hậu tố <em>-ment, -able</em> không làm thay đổi trọng âm của từ gốc (<em>deVElop → deVElopment</em>, <em>MEmory → MEmorable</em>).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Choose the correct answer (A, B, C, D) to indicate the correct answer to each of the following questions",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "13",
+          "html": "<p><strong>13. </strong>He needs to ________ drinking soda to improve his health.</p>\n<p><strong>A.</strong> cut down on\t\t<strong>B.</strong> run out of\t\t<strong>C.</strong> carry out\t\t\t<strong>D.</strong> find out</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "referenceHtml": "<p><strong>13. </strong>He needs to ________ drinking soda to improve his health.</p>\n<p><strong>A.</strong><strong> cut down on</strong>\t\t<strong>B.</strong> run out of\t\t<strong>C.</strong> carry out\t\t\t<strong>D.</strong> find out</p>",
+          "explanation": "<p>Cụm động từ <strong>cut down on</strong> = cắt giảm: <em>He needs to cut down on drinking soda to improve his health.</em> = Anh ấy cần uống ít nước ngọt có ga để cải thiện sức khoẻ.</p>\n<p>Loại B <em>run out of</em> (hết, cạn kiệt), C <em>carry out</em> (tiến hành), D <em>find out</em> (tìm ra) – sai nghĩa.</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "14",
+          "html": "<p><strong>14. </strong>I don&#x27;t know _______ to ask for help with my project - my brother or my classmate. </p>\n<p><strong>A.</strong> what\t\t\t<strong>B.</strong> how\t\t<strong>C.</strong> when\t\t\t<strong>D.</strong> who</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "referenceHtml": "<p><strong>14. </strong>I don&#x27;t know _______ to ask for help with my project - my brother or my classmate. </p>\n<p><strong>A.</strong> what\t\t\t<strong>B.</strong> how\t\t<strong>C.</strong> when\t\t\t<strong>D.</strong><strong> who</strong></p>",
+          "explanation": "<p>Cấu trúc <strong>từ để hỏi + to V</strong>; gợi ý phía sau <em>my brother or my classmate</em> (anh trai hay bạn cùng lớp) là <strong>người</strong> → <strong>who</strong>: <em>I don't know who to ask for help</em> = Tôi không biết nên nhờ ai giúp.</p>\n<p>Loại A <em>what</em> (cái gì), B <em>how</em> (cách nào), C <em>when</em> (khi nào) – không chỉ người.</p>"
+        },
+        {
+          "id": "s7-q3",
+          "number": "15",
+          "html": "<p><strong>15. </strong>Yesterday, she ________ for the bus when it finally came.</p>\n<p><strong>A.</strong> waited\t\t\t<strong>B.</strong> was waiting\t<strong>C.</strong> has waited\t\t\t<strong>D.</strong> waits</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "referenceHtml": "<p><strong>15. </strong>Yesterday, she ________ for the bus when it finally came.</p>\n<p><strong>A.</strong> waited\t\t\t<strong>B.</strong><strong> was waiting</strong>\t<strong>C.</strong> has waited\t\t\t<strong>D.</strong> waits</p>",
+          "explanation": "<p><strong>Quá khứ tiếp diễn + when + quá khứ đơn</strong>: hành động đang diễn ra (đang chờ xe buýt) thì hành động khác xảy ra (xe buýt đến).</p>\n<p><em>Yesterday, she <strong>was waiting</strong> for the bus when it finally came.</em> Dấu hiệu: <em>Yesterday</em> và <em>came</em> (quá khứ). Loại C, D (thì hiện tại), A (quá khứ đơn không diễn tả \"đang chờ\").</p>"
+        },
+        {
+          "id": "s7-q4",
+          "number": "16",
+          "html": "<p><strong>16</strong>. I felt ________ when I walked into the wrong classroom.</p>\n<p><strong>A.</strong> amazing\t\t\t<strong>B.</strong> exhilarating\t<strong>C.</strong> helpless\t\t\t<strong>D.</strong> embarrassed</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "referenceHtml": "<p><strong>16</strong>. I felt ________ when I walked into the wrong classroom.</p>\n<p><strong>A.</strong> amazing\t\t\t<strong>B.</strong> exhilarating\t<strong>C.</strong> helpless\t\t\t<strong>D.</strong><strong> embarrassed</strong></p>",
+          "explanation": "<p>Tính từ chỉ <strong>cảm xúc của người</strong> dùng đuôi <strong>-ed</strong>: <em>I felt <strong>embarrassed</strong> when I walked into the wrong classroom.</em> = Tôi thấy xấu hổ khi đi nhầm lớp.</p>\n<p>A <em>amazing</em> và B <em>exhilarating</em> (đuôi -ing, mô tả sự vật, lại mang nghĩa tích cực), C <em>helpless</em> (bất lực) không hợp tình huống đi nhầm lớp.</p>"
+        },
+        {
+          "id": "s7-q5",
+          "number": "17",
+          "html": "<p><strong>17</strong>. When the teacher asked me the question, my mind ______, and I couldn’t remember anything.</p>\n<p><strong>A.</strong> went empty\t\t<strong>B.</strong> went blank\t<strong>C.</strong> became exhausted\t<strong>D.</strong> became amazing</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "referenceHtml": "<p><strong>17</strong>. When the teacher asked me the question, my mind ______, and I couldn’t remember anything.</p>\n<p><strong>A.</strong> went empty\t\t<strong>B.</strong><strong> went blank</strong>\t<strong>C.</strong> became exhausted\t<strong>D.</strong> became amazing</p>",
+          "explanation": "<p>Thành ngữ <strong>one's mind went blank</strong> = đầu óc trống rỗng: <em>my mind went blank, and I couldn’t remember anything</em>.</p>\n<p>A <em>went empty</em> không phải cách nói tự nhiên; C <em>became exhausted</em> (kiệt sức), D <em>became amazing</em> (trở nên tuyệt vời) sai nghĩa. Đây là cụm từ vựng Unit 5.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Choose the letter (A, B, C or D) to indicate the word OPPOSITE in meaning to the underlined word.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "18",
+          "html": "<p><strong>18. </strong>The school performance yesterday was a <strong><u>memorable</u></strong> event for all the students. </p>\n<p><strong>A.</strong> unforgettable\t\t<strong>B.</strong> forgettable \t<strong>C.</strong> special\t\t\t<strong>D.</strong> significant</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "referenceHtml": "<p><strong>18. </strong>The school performance yesterday was a <strong><u>memorable</u></strong> event for all the students. </p>\n<p><strong>A.</strong> unforgettable\t\t<strong>B.</strong><strong> forgettable</strong> \t<strong>C.</strong> special\t\t\t<strong>D.</strong> significant</p>",
+          "explanation": "<p><em>memorable</em> = đáng nhớ. Từ <strong>trái nghĩa</strong>: <strong>forgettable</strong> (dễ quên, không có gì đáng nhớ).</p>\n<p>A <em>unforgettable</em> (không thể quên) là <em>đồng nghĩa</em> – bẫy; C <em>special</em> (đặc biệt), D <em>significant</em> (quan trọng) gần nghĩa với <em>memorable</em>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "Choose the letter (A, B, C or D) to indicate the underlined part that needs correction in the following question.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "19",
+          "html": "<p><strong>19. </strong><strong><u>The more</u></strong> confident you <strong><u>are</u></strong>, the <strong><u>good</u></strong> you&#x27;ll do in the <strong><u>60-minute</u></strong> test. </p>\n<p><strong>A.</strong> The more\t\t\t<strong>B.</strong> are\t\t\t<strong>C.</strong> good \t\t\t<strong>D.</strong> 60-minute</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "referenceHtml": "<p><strong>19. </strong><strong><u>The more</u></strong> confident you <strong><u>are</u></strong>, the <strong><u>good</u></strong> you&#x27;ll do in the <strong><u>60-minute</u></strong> test. </p>\n<p><strong>A.</strong> The more\t\t\t<strong>B.</strong> are\t\t\t<strong>C.</strong><strong> good</strong> \t\t\t<strong>D.</strong> 60-minute</p>",
+          "explanation": "<p>Lỗi ở <strong>C (good)</strong> → sửa thành <strong>better</strong>.</p>\n<p>So sánh kép <em>The + so sánh hơn…, the + so sánh hơn…</em>: vế đầu là <em>The more confident</em>, nên vế sau cũng phải là so sánh hơn. <em>good/well</em> → <strong>better</strong>: <em>the better you'll do in the 60-minute test</em>.</p>\n<p>D <em>60-minute</em> đúng: tính từ ghép số + danh từ dùng danh từ số ít (<em>a 60-minute test</em>, không viết <em>60-minutes</em>).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "Choose the best arrangement of sentences to form a meaningful exchange.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s10-q1",
+          "number": "20",
+          "html": "<p><strong>20. Choose the best arrangement of sentences to form a meaningful exchange.</strong> </p>\n<p><strong>a.</strong> Tom: May I come in? I&#x27;m terribly sorry for being late. </p>\n<p><strong>b.</strong> Ms. Hoa: Oh, I see. But please prepare everything before coming to class next time. </p>\n<p><strong>c.</strong> Ms. Hoa: Alright. Why were you late? </p>\n<p><strong>d.</strong> Tom: I forgot my book and had to go back to get it.</p>\n<p><strong>A.</strong> a - b - c – d\t\t<strong>B.</strong> b - a - c – d\t<strong>C.</strong> a - c - d - b \t\t<strong>D.</strong> c - d - b - a</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "referenceHtml": "<p><strong>20. Choose the best arrangement of sentences to form a meaningful exchange.</strong> </p>\n<p><strong>a.</strong> Tom: May I come in? I&#x27;m terribly sorry for being late. </p>\n<p><strong>b.</strong> Ms. Hoa: Oh, I see. But please prepare everything before coming to class next time. </p>\n<p><strong>c.</strong> Ms. Hoa: Alright. Why were you late? </p>\n<p><strong>d.</strong> Tom: I forgot my book and had to go back to get it.</p>\n<p><strong>A.</strong> a - b - c – d\t\t<strong>B.</strong> b - a - c – d\t<strong>C.</strong><strong> a - c - d - b</strong> \t\t<strong>D.</strong> c - d - b - a</p>",
+          "explanation": "<p>Thứ tự đúng: <strong>a – c – d – b</strong>.</p>\n<ul><li>a – Tom xin vào lớp và xin lỗi vì đến muộn.</li>\n<li>c – Cô Hoa: Được rồi. Sao em đến muộn?</li>\n<li>d – Tom: Em quên sách và phải quay về lấy.</li>\n<li>b – Cô Hoa: À, cô hiểu. Lần sau nhớ chuẩn bị đầy đủ trước khi đến lớp nhé.</li></ul>\n<p>Mẹo: câu hỏi <em>Why were you late?</em> phải đứng ngay trước câu trả lời lý do (d); <em>Oh, I see</em> là phản hồi sau khi nghe lý do.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "C. READING (2,5 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s12",
+      "title": "I. Read and choose letter A, B, C or D to indicate the correct answer fill in each blank. (1,25 points)",
+      "part": "READING",
+      "introHtml": "<p>For the last two years, I have been living in Bangladesh with my parents and my baby sister. We moved here from England, and at first I didn&#x27;t like it <strong>(21)</strong> ________ I missed all my school friends. Most students arrive at school in the morning, books in hand, and return home in the afternoon, with <strong>(22)</strong> ________ of homework. This is the idea we have when we think of schools. However, some schools, like the boat schools in Bangladesh, are a little different from what I was used to.</p>\n<p>Twice a year, there are heavy rainstorms in Bangladesh which cover the area with lots of water. This leaves millions of people without clean water, electricity, and other important things. It becomes difficult for children to go<strong> </strong>to schools and for those schools to keep their doors open. To solve these <strong>(23)</strong> ________, some people thought of a <strong>(24)</strong> ________ idea to help the children. They built houses, health centres and schools that move around on top of the water.</p>\n<p>Now there are almost 100 boat schools. Each of these schools gets electricity from the sun and has one laptop computer with internet and even a small library. These boat schools are a school and a school bus, all in one. Whenever there&#x27;s too much water and every other service is closed, these types of schools are still open. They (<strong>25</strong>) ________ their students from the side of the rivers, and then stop somewhere so that classes can begin. After the lessons are finished, the boat schools return the students to their homes and another group of students is picked up. About 70,000 children have used the boat schools since they started, fifteen years ago.</p>",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "21",
+          "html": "<p><strong>21. </strong><strong>A.</strong> because \t\t<strong>B.</strong> although\t\t\t<strong>C.</strong> so\t\t\t<strong>D.</strong> however</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "referenceHtml": "<p><strong>21. </strong><strong>A.</strong><strong> because</strong> \t\t<strong>B.</strong> although\t\t\t<strong>C.</strong> so\t\t\t<strong>D.</strong> however</p>",
+          "explanation": "<p>Vế sau <em>I missed all my school friends</em> (tôi nhớ các bạn ở trường cũ) là <strong>lý do</strong> khiến tác giả lúc đầu không thích Bangladesh → <strong>because</strong>.</p>\n<p>B <em>although</em> (mặc dù – tương phản), C <em>so</em> (vì vậy – kết quả), D <em>however</em> (tuy nhiên – không nối hai mệnh đề trực tiếp) đều sai quan hệ nghĩa.</p>"
+        },
+        {
+          "id": "s12-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> <strong>A.</strong> lot\t\t\t<strong>B.</strong> lots \t\t\t<strong>C.</strong> many\t\t<strong>D.</strong> much</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "referenceHtml": "<p><strong>22.</strong> <strong>A.</strong> lot\t\t\t<strong>B.</strong><strong> lots</strong> \t\t\t<strong>C.</strong> many\t\t<strong>D.</strong> much</p>",
+          "explanation": "<p>Cụm <strong>lots of + N</strong> = nhiều: <em>with <strong>lots</strong> of homework</em>. Từ <em>of</em> đứng ngay sau chỗ trống là dấu hiệu.</p>\n<p>A <em>lot</em> phải có <em>a</em> (<em>a lot of</em>); C <em>many</em> và D <em>much</em> không đi với <em>of</em> trước danh từ không xác định (<em>much homework</em>, không phải <em>much of homework</em>).</p>"
+        },
+        {
+          "id": "s12-q3",
+          "number": "23",
+          "html": "<p><strong>23.</strong> <strong>A.</strong> ideas\t\t\t<strong>B.</strong> reasons\t\t\t<strong>C.</strong> problems \t\t<strong>D.</strong> solutions</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "referenceHtml": "<p><strong>23.</strong> <strong>A.</strong> ideas\t\t\t<strong>B.</strong> reasons\t\t\t<strong>C.</strong><strong> problems</strong> \t\t<strong>D.</strong> solutions</p>",
+          "explanation": "<p>Đoạn văn vừa kể các khó khăn: mất nước sạch, điện; trẻ em khó đến trường; trường khó mở cửa. <em>To solve these <strong>problems</strong></em> = Để giải quyết những vấn đề này.</p>\n<p>Collocation <strong>solve a problem</strong>. A <em>ideas</em>, B <em>reasons</em>, D <em>solutions</em> không đi với <em>solve</em> theo nghĩa này (giải quyết \"giải pháp\" là vô lý).</p>"
+        },
+        {
+          "id": "s12-q4",
+          "number": "24",
+          "html": "<p><strong>24.</strong> <strong>A.</strong> helpless\t\t<strong>B.</strong> brilliant \t\t\t<strong>C.</strong> bad\t\t\t<strong>D.</strong> dangerous</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "referenceHtml": "<p><strong>24.</strong> <strong>A.</strong> helpless\t\t<strong>B.</strong><strong> brilliant</strong> \t\t\t<strong>C.</strong> bad\t\t\t<strong>D.</strong> dangerous</p>",
+          "explanation": "<p><em>some people thought of a <strong>brilliant</strong> idea to help the children</em> = một số người đã nghĩ ra một ý tưởng tuyệt vời để giúp trẻ em (xây trường học nổi trên mặt nước).</p>\n<p>A <em>helpless</em> (bất lực), C <em>bad</em> (tồi), D <em>dangerous</em> (nguy hiểm) mang nghĩa tiêu cực, trái với kết quả tốt được kể sau đó. Collocation: <em>a brilliant idea</em>.</p>"
+        },
+        {
+          "id": "s12-q5",
+          "number": "25",
+          "html": "<p><strong>25. </strong><strong>A.</strong> pick up \t\t<strong>B.</strong> get around\t\t\t<strong>C.</strong> come back\t\t<strong>D.</strong> drop off</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "referenceHtml": "<p><strong>25. </strong><strong>A.</strong><strong> pick up</strong><strong> </strong>\t\t<strong>B.</strong> get around\t\t\t<strong>C.</strong> come back\t\t<strong>D.</strong> drop off</p>",
+          "explanation": "<p>Cụm động từ <strong>pick up</strong> = đón (ai đó). <em>They <strong>pick up</strong> their students from the side of the rivers</em> = Thuyền đón học sinh từ bờ sông, rồi dừng ở đâu đó để bắt đầu lớp học.</p>\n<p>Câu sau cũng xác nhận: <em>another group of students is <strong>picked up</strong></em>. D <em>drop off</em> (thả xuống) là việc làm sau buổi học; B <em>get around</em> (đi lại), C <em>come back</em> (quay lại) không có tân ngữ <em>their students</em>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "II. Read the passage and choose the correct answer A, B, C, or D. (1,25 points)",
+      "part": "READING",
+      "introHtml": "<p>Remembering the past is important because it helps us understand who we are and how we have grown. When I think about my childhood, many happy memories come back to me. I remember spending weekends at my grandparents&#x27; house, where my cousins and I played in the garden and listened to old stories. My grandfather often told us about his school days and how life was different many years ago. Those stories taught me to appreciate what I have today. I also remember my first years at school. I was shy, but my teachers were kind and helped me feel confident. Sometimes, when I look at old photos, I feel both happy and a little nostalgic. They remind me of simple moments, like my first school trip or my birthday parties with friends. Remembering the past helps me value my experiences and makes me more grateful for the people in my life.</p>",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "26",
+          "html": "<p><strong>26</strong><strong>. What can we infer about the writer&#x27;s relationship with their grandparents?</strong></p>\n<p><strong>A.</strong> The writer rarely visited them.</p>\n<p><strong>B.</strong> The writer felt bored when staying with them.</p>\n<p><strong>C.</strong> The writer preferred staying at home instead.</p>\n<p><strong>D.</strong> The writer enjoyed spending time and listening to their stories.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "referenceHtml": "<p><strong>26</strong><strong>. What can we infer about the writer&#x27;s relationship with their grandparents?</strong></p>\n<p><strong>A.</strong> The writer rarely visited them.</p>\n<p><strong>B.</strong> The writer felt bored when staying with them.</p>\n<p><strong>C.</strong> The writer preferred staying at home instead.</p>\n<p><strong>D.</strong><strong> The writer enjoyed spending time and listening to their stories.</strong></p>",
+          "explanation": "<p>Bằng chứng: <em>I remember spending weekends at my grandparents' house, where my cousins and I played in the garden and listened to old stories.</em> Tác giả nhắc lại với cảm xúc vui vẻ (<em>many happy memories</em>).</p>\n<p>→ Có thể suy ra tác giả thích dành thời gian bên ông bà và nghe ông bà kể chuyện: <strong>D</strong>. A, B, C trái với nội dung bài.</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "27",
+          "html": "<p><strong>27</strong><strong>. Why does the writer likely appreciate life more after listening to their grandfather&#x27;s stories?</strong></p>\n<p><strong>A.</strong> Because the stories were funny and entertaining.</p>\n<p><strong>B.</strong> Because their grandfather&#x27;s stories helped them understand how life was different in the past.</p>\n<p><strong>C.</strong> Because the writer wanted to become a storyteller.</p>\n<p><strong>D.</strong> Because the writer disliked modern life.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "referenceHtml": "<p><strong>27</strong><strong>. Why does the writer likely appreciate life more after listening to their grandfather&#x27;s stories?</strong></p>\n<p><strong>A.</strong> Because the stories were funny and entertaining.</p>\n<p><strong>B.</strong><strong> </strong><strong>Because their grandfather&#x27;s stories helped them understand how life was different in the past.</strong></p>\n<p><strong>C.</strong> Because the writer wanted to become a storyteller.</p>\n<p><strong>D.</strong> Because the writer disliked modern life.</p>",
+          "explanation": "<p>Câu trong bài: <em>My grandfather often told us about his school days and <strong>how life was different many years ago</strong>. Those stories taught me to appreciate what I have today.</em></p>\n<p>→ Những câu chuyện giúp tác giả hiểu cuộc sống ngày xưa khác thế nào, nên biết trân trọng hiện tại: <strong>B</strong>.</p>\n<p>A (chuyện hài hước), C (muốn làm người kể chuyện), D (ghét cuộc sống hiện đại) không có trong bài.</p>"
+        },
+        {
+          "id": "s13-q3",
+          "number": "28",
+          "html": "<p><strong>28</strong><strong>. Which detail best shows that the writer has become more confident over time?</strong></p>\n<p><strong>A.</strong> The writer was shy in the first years at school.</p>\n<p><strong>B.</strong> The writer&#x27;s teachers helped them feel confident.</p>\n<p><strong>C.</strong> The writer looked at old photos.</p>\n<p><strong>D.</strong> The writer played in the garden with cousins.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "referenceHtml": "<p><strong>28</strong><strong>. Which detail best shows that the writer has become more confident over time?</strong></p>\n<p><strong>A.</strong> The writer was shy in the first years at school.</p>\n<p><strong>B.</strong><strong> The writer&#x27;s teachers helped them feel confident.</strong></p>\n<p><strong>C.</strong> The writer looked at old photos.</p>\n<p><strong>D.</strong> The writer played in the garden with cousins.</p>",
+          "explanation": "<p>Câu trong bài: <em>I was shy, but my teachers were kind and <strong>helped me feel confident</strong>.</em></p>\n<p>→ Chi tiết cho thấy tác giả tự tin hơn theo thời gian là việc thầy cô giúp em cảm thấy tự tin: <strong>B</strong>.</p>\n<p>A chỉ nói tác giả <em>từng</em> nhút nhát (trạng thái ban đầu), không cho thấy sự thay đổi; C, D không liên quan đến sự tự tin.</p>"
+        },
+        {
+          "id": "s13-q4",
+          "number": "29",
+          "html": "<p><strong>29</strong><strong>. What is the overall purpose of looking at old photos, according to the writer?</strong></p>\n<p><strong>A.</strong> To compare appearance with friends</p>\n<p><strong>B.</strong> To prepare for school assignments</p>\n<p><strong>C.</strong> To remember simple and meaningful moments</p>\n<p><strong>D.</strong> To organize family photo albums</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "referenceHtml": "<p><strong>29</strong><strong>. What is the overall purpose of looking at old photos, according to the writer?</strong></p>\n<p><strong>A.</strong> To compare appearance with friends</p>\n<p><strong>B.</strong> To prepare for school assignments</p>\n<p><strong>C.</strong><strong> To remember simple and meaningful moments</strong></p>\n<p><strong>D.</strong> To organize family photo albums</p>",
+          "explanation": "<p>Câu trong bài: <em>Sometimes, when I look at old photos… They remind me of <strong>simple moments</strong>, like my first school trip or my birthday parties with friends.</em></p>\n<p>→ Xem ảnh cũ giúp tác giả nhớ lại những khoảnh khắc giản dị mà ý nghĩa: <strong>C</strong>. A, B, D không được nhắc đến.</p>"
+        },
+        {
+          "id": "s13-q5",
+          "number": "30",
+          "html": "<p><strong>30</strong><strong>. Which sentence best summarises the main message of the passage?</strong></p>\n<p><strong>A.</strong> Remembering the past helps people appreciate life and personal growth.</p>\n<p><strong>B.</strong> Childhood memories are more important than present experiences.</p>\n<p><strong>C.</strong> School life is always better when teachers are kind.</p>\n<p><strong>D.</strong> People should take more photos to save memories.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "referenceHtml": "<p><strong>30</strong><strong>. Which sentence best summarises the main message of the passage?</strong></p>\n<p><strong>A.</strong><strong> Remembering the past helps people appreciate life and personal growth.</strong></p>\n<p><strong>B.</strong> Childhood memories are more important than present experiences.</p>\n<p><strong>C.</strong> School life is always better when teachers are kind.</p>\n<p><strong>D.</strong> People should take more photos to save memories.</p>",
+          "explanation": "<p>Câu đầu và câu cuối bài nêu thông điệp chính: <em>Remembering the past … helps us understand who we are and how we have grown</em> và <em>Remembering the past helps me value my experiences and makes me more grateful…</em></p>\n<p>→ <strong>A. Remembering the past helps people appreciate life and personal growth.</strong></p>\n<p>B (kỷ niệm tuổi thơ quan trọng hơn hiện tại) quá cực đoan; C và D chỉ là chi tiết, không phải ý chính.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "D. WRITING (2,5 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s15",
+      "title": "I. Rearrange the words or phrases to make complete sentences (0,75 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "31",
+          "html": "<p><strong>31</strong><strong>. </strong>our children / need / from / to protect / of the Internet. / We / the dangers /</p>\n<p><strong>→ </strong>_______________________________________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "We need to protect our children from the dangers of the Internet."
+          ],
+          "referenceHtml": "<p><strong>31</strong><strong>. </strong>our children / need / from / to protect / of the Internet. / We / the dangers /</p>\n<p><strong>→ We need to protect our children from the dangers of the Internet.</strong></p>",
+          "explanation": "<p>Câu đúng: <strong>We need to protect our children from the dangers of the Internet.</strong></p>\n<p>Cấu trúc <strong>need + to V</strong> và <strong>protect somebody from something</strong> = bảo vệ ai khỏi cái gì. <em>We</em> viết hoa nên đứng đầu; <em>of the Internet.</em> có dấu chấm nên đứng cuối.</p>"
+        },
+        {
+          "id": "s15-q2",
+          "number": "32",
+          "html": "<p><strong>32. </strong>of flora / for / Cat Tien National Park / is famous / and fauna. / its diversity /</p>\n<p><strong>→ </strong>_______________________________________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "Cat Tien National Park is famous for its diversity of flora and fauna."
+          ],
+          "referenceHtml": "<p><strong>32. </strong>of flora / for / Cat Tien National Park / is famous / and fauna. / its diversity /</p>\n<p><strong>→ Cat Tien National Park is famous for its diversity of flora and fauna.</strong></p>",
+          "explanation": "<p>Câu đúng: <strong>Cat Tien National Park is famous for its diversity of flora and fauna.</strong></p>\n<p>Cấu trúc <strong>be famous for + N</strong> = nổi tiếng về; <em>diversity of flora and fauna</em> = sự đa dạng của hệ động thực vật.</p>"
+        },
+        {
+          "id": "s15-q3",
+          "number": "33",
+          "html": "<p><strong>33. </strong>I / wish / a dishwasher / I had / the / to do / for / washing-up / every day. / me / </p>\n<p><strong>→ </strong>_______________________________________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "I wish I had a dishwasher to do the washing-up for me every day."
+          ],
+          "referenceHtml": "<p><strong>33. </strong>I / wish / a dishwasher / I had / the / to do / for / washing-up / every day. / me / </p>\n<p><strong>→ I wish I had a dishwasher to do the washing-up for me every day.</strong></p>",
+          "explanation": "<p>Câu đúng: <strong>I wish I had a dishwasher to do the washing-up for me every day.</strong></p>\n<p>Câu ước ở hiện tại: <em>S + wish + S + V2</em> (<em>had</em>); <em>to do the washing-up</em> (để rửa bát) chỉ mục đích; <em>for me</em> (cho tôi), <em>every day</em> đứng cuối câu.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "title": "II. Rewrite the sentences without changing their original meanings, using the cues given. (0,75 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s16-q1",
+          "number": "34",
+          "html": "<p><strong>34. </strong>The last time I saw my uncle was two weeks ago. </p>\n<p><strong>→ </strong>I haven’t<strong> </strong>_____________________________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "seen my uncle for two weeks",
+            "seen my uncle for 2 weeks",
+            "I haven’t seen my uncle for two weeks.",
+            "I haven’t seen my uncle for 2 weeks."
+          ],
+          "referenceHtml": "<p><strong>34. </strong>The last time I saw my uncle was two weeks ago. </p>\n<p><strong>→ </strong><strong>I haven’t </strong><strong>seen my uncle for 2 weeks.</strong></p>",
+          "explanation": "<p>Đáp án: <em>I haven’t <strong>seen my uncle for two weeks</strong>.</em></p>\n<p>Công thức: <em>The last time + S + V2 + was + khoảng thời gian + ago</em> → <em>S + haven’t/hasn’t + V3 + for + khoảng thời gian</em>. <em>saw</em> → V3 <strong>seen</strong>; <em>two weeks ago</em> → <em>for two weeks</em> (viết <em>2 weeks</em> cũng được).</p>\n<p>Lỗi hay gặp: dùng <em>since two weeks</em> – sau <em>since</em> phải là mốc thời gian, khoảng thời gian dùng <em>for</em>.</p>"
+        },
+        {
+          "id": "s16-q2",
+          "number": "35",
+          "html": "<p><strong>35. </strong>Attend the class regularly and you can pass the test easily.</p>\n<p><strong>→ </strong>Unless ________________________________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "you attend the class regularly, you can’t pass the test easily",
+            "you attend the class regularly, you cannot pass the test easily",
+            "you attend the class regularly, you won’t be able to pass the test easily",
+            "Unless you attend the class regularly, you can’t pass the test easily.",
+            "Unless you attend the class regularly, you cannot pass the test easily."
+          ],
+          "referenceHtml": "<p><strong>35. </strong>Attend the class regularly and you can pass the test easily.</p>\n<p><strong>→ </strong><strong>Unless you attend the class regularly, you can’t pass the test easily.</strong></p>",
+          "explanation": "<p>Đáp án: <em>Unless <strong>you attend the class regularly, you can’t pass the test easily</strong>.</em></p>\n<p>Câu gốc dạng <em>Mệnh lệnh + and + S + can/will + V</em> = <em>If you attend…, you can pass…</em>. Đổi sang <strong>Unless</strong> (= If … not) thì vế chính phải đổi sang <strong>phủ định</strong> để giữ nghĩa: <em>Nếu bạn không đi học đều thì bạn không thể đỗ dễ dàng.</em></p>\n<p>Lỗi hay gặp: <em>Unless you attend…, you can pass…</em> (sai nghĩa) hoặc <em>Unless you don't attend</em> (thừa phủ định).</p>"
+        },
+        {
+          "id": "s16-q3",
+          "number": "36",
+          "html": "<p><strong>36. </strong>She doesn’t have much experience in cooking.</p>\n<p><strong>→</strong><strong> </strong>She wishes<strong> </strong>____________________________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "she had much experience in cooking",
+            "she had more experience in cooking",
+            "she had a lot of experience in cooking",
+            "She wishes she had much experience in cooking.",
+            "She wishes she had more experience in cooking."
+          ],
+          "referenceHtml": "<p><strong>36. </strong>She doesn’t have much experience in cooking.</p>\n<p><strong>→</strong><strong> She wishes she had much experience in cooking.</strong></p>",
+          "explanation": "<p>Đáp án: <em>She wishes <strong>she had much experience in cooking</strong>.</em></p>\n<p><strong>Câu ước ở hiện tại</strong>: <em>S + wish(es) + S + V2</em>. Câu gốc phủ định <em>doesn’t have</em> → ước điều ngược lại, lùi thì: <em>she <strong>had</strong></em>.</p>\n<p>Trong câu khẳng định, người bản xứ hay nói <em>more experience</em> hoặc <em>a lot of experience</em> hơn <em>much experience</em>; các cách này đều được chấp nhận.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "title": "Write a paragraph (100–120 words) about one unforgettable memory of yours. (1,0 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s17-q1",
+          "number": "37",
+          "html": "<p><strong>37. Write a paragraph (100–120 words) about one unforgettable memory of yours. (1,0 point)</strong></p>",
+          "kind": "manual",
+          "answers": [],
+          "referenceHtml": "<p><strong>37. Write a paragraph (100</strong><strong>–</strong><strong>120 words) about one unforgettable memory of yours.</strong><strong> (1</strong><strong>,0</strong><strong> </strong><strong>point</strong><strong>)</strong></p>",
+          "explanation": "<p><strong>Dàn ý 3 phần</strong> (viết thành MỘT đoạn văn 100–120 từ):</p>\n<ul><li><strong>Mở đoạn:</strong> giới thiệu kỷ niệm khó quên (là gì, khi nào).</li>\n<li><strong>Thân đoạn:</strong> kể diễn biến – ở đâu, với ai, chuyện gì xảy ra, bạn đã làm gì (quá khứ đơn, quá khứ tiếp diễn, từ nối <em>First, Then, Suddenly, Finally</em>).</li>\n<li><strong>Kết đoạn:</strong> cảm xúc và bài học, vì sao bạn nhớ mãi.</li></ul>\n<p><strong>Từ vựng gợi ý:</strong> <em>unforgettable, memorable, exciting, nervous, proud, embarrassed, my mind went blank, it taught me…</em>.</p>\n<p><strong>Đoạn mẫu:</strong> <em>One of my most unforgettable memories is my first trip to Can Tho with my family two years ago. We got up very early to visit Cai Rang Floating Market. While we were sitting on a small boat, I saw hundreds of boats selling fruit and vegetables on the river. It was so colourful and exciting. Then we tried a bowl of hot hu tieu right on the boat. In the afternoon, we visited a fruit garden and picked some fresh mangoes. That evening, I felt tired but very happy. The trip helped me understand more about life in the Mekong Delta, and I will never forget it.</em></p>\n<p><strong>Tiêu chí chấm thông thường (1,0 điểm):</strong> hình thức một đoạn có mở – thân – kết; nội dung đủ ý, có chi tiết; từ vựng và cấu trúc đa dạng; mạch lạc, liên kết.</p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "BÀI NGHE 1.mp3",
+      "sourceHash": "2e039dcc48c3acf8c392ef7d04523aca9069ec9fe410356bb404f2c33f387016",
+      "src": "/data/grade9-ck1-2026/audio/ck1-g9-2026-02-1.mp3",
+      "duration": 80.90229,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Narrator: You will hear Tessa talking to her classmate, Robert, about a school project.\nRobert: Have you started the project for Mr. Lee yet, Tessa?\nTessa: The one about Australian music? Mum loves that. She'll help me.\nRobert: But it's about African music, remember?\nTessa: Oh, yes. I don't know anything about that. My favourite is American rap.\nRobert: I can help you. I've got some good information.\nTessa: Have you got a book about it then, Robert?\nRobert: I haven't read anything, but I heard something on the radio and made some notes.\nTessa: Maybe we should get a CD too.\nRobert: Good idea.\nTessa: When do we have to give the project to Mr. Lee?\nRobert: On the last day of the month, just before the holidays start.\nTessa: That means we've only got seven days.\nRobert: That's right.\nTessa: Can we work on the project together? After lessons this afternoon?\nRobert: Tomorrow's better. I've got other homework tonight.\nTessa: OK. And do we have to write about all the different instruments?\nRobert: No. We can choose which one to write about. I love the guitar and I like classical piano music too. But drums are more exciting, so let's write about those."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "BÀI NGHE 2.wav",
+      "sourceHash": "ed2d071fce468d8df4ab3aafd70399e56fcb5abe84041de6c3847ba307629252",
+      "src": "/data/grade9-ck1-2026/audio/ck1-g9-2026-02-2.mp3",
+      "duration": 65.890958,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Last year, I travelled to Can Tho with my best friend. We decided to visit because we heard a lot about the famous floating markets and beautiful rivers in the Mekong Delta. We stayed for seven days in a small guest house near the river.\nEvery morning, we took a boat ride to visit the floating market, where people sell fruit, vegetables, and many other things from their boats.\nOn the second day, we visited a traditional village, where we saw how rice noodles are made. It was really interesting to learn about the local culture.\nOne evening, we went to a night market and tried some local dishes, like banh tet and hu tieu. The food was delicious.\nWe also visited Ninh Kieu Wharf, where we took a walk and watched the sunset.\nOn Saturday night, we saw a traditional dance performance, which was one of the highlights of our trip.\nOn the last day, we bought some handmade souvenirs to bring back home.\nOverall, it was an amazing experience, and I would love to visit Can Tho again!"
+    }
+  ]
+}

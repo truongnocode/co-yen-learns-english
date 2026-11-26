@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, CheckCircle2, ClipboardCheck, Headphones, RotateCcw, Save, Zap } from 'lucide-react';
+import { ArrowLeft, ArrowRight, CheckCircle2, ClipboardCheck, Headphones, Lightbulb, RotateCcw, Save, Zap } from 'lucide-react';
 import PageShell from '@/components/PageShell';
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
-import { MIDTERM_EXAM_COUNTS, isValidMidtermExamId, type ExamGrade, attemptKey, examResult, isAutoScored, isCorrectExamAnswer, newAttempt, restoreAttempt, type ExamAttempt, type ExamMode, type ExamQuestion, type ExamSummary, type Grade6Exam } from '@/lib/grade6Exam';
+import { EXAM_COLLECTIONS, isValidCollectionExamId, type ExamCollectionId, type ExamGrade, attemptKey, examResult, isAutoScored, isCorrectExamAnswer, newAttempt, restoreAttempt, type ExamAttempt, type ExamMode, type ExamQuestion, type ExamSummary, type Grade6Exam } from '@/lib/grade6Exam';
 import './grade6-tests.css';
 import { splitExamChoices } from '@/lib/examChoiceLayout';
 import { compactExamHtml, compactExamInstruction } from '@/lib/compactExamContent';
@@ -15,8 +15,8 @@ import { plainExamText, nextExamRevision, studentAttemptKey, studentIdentityKey,
 const button = 'inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 font-bold text-primary-foreground transition-colors hover:bg-primary/90 disabled:opacity-50';
 const secondary = 'inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-card px-4 py-3 font-bold hover:bg-muted';
 
-async function getData<T,>(grade: ExamGrade, path: string, signal: AbortSignal): Promise<T> {
-  const response = await fetch(`/data/grade${grade}-midterm/${path}`, { signal, cache: 'no-cache' });
+async function getData<T,>(collection: ExamCollectionId, grade: ExamGrade, path: string, signal: AbortSignal): Promise<T> {
+  const response = await fetch(`/data/${EXAM_COLLECTIONS[collection].folder(grade)}/${path}`, { signal, cache: 'no-cache' });
   if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) throw new Error('Không tải được đề. Em hãy thử lại.');
   return response.json();
 }
@@ -34,32 +34,34 @@ function ModePicker({ mode, onChange }: { mode: ExamMode; onChange: (mode: ExamM
   </fieldset>;
 }
 
-function ExamCatalog({ grade }: { grade: ExamGrade }) {
+function ExamCatalog({ grade, collection }: { grade: ExamGrade; collection: ExamCollectionId }) {
+  const config = EXAM_COLLECTIONS[collection];
+  const count = config.counts[grade] ?? 0;
   const [exams, setExams] = useState<ExamSummary[]>([]);
   const [mode, setMode] = useState<ExamMode>('practice');
   const [error, setError] = useState('');
   const [retry, setRetry] = useState(0);
   useEffect(() => {
     const controller = new AbortController(); setError('');
-    getData<ExamSummary[]>(grade, 'index.json', controller.signal).then(setExams).catch(e => { if (!controller.signal.aborted) setError(e.message); });
+    getData<ExamSummary[]>(collection, grade, 'index.json', controller.signal).then(setExams).catch(e => { if (!controller.signal.aborted) setError(e.message); });
     return () => controller.abort();
-  }, [grade, retry]);
+  }, [collection, grade, retry]);
   return <PageShell><main className="mx-auto max-w-5xl px-4 pb-16 pt-28 sm:px-6">
     <Link to={`/grade/${grade}`} className="inline-flex items-center gap-2 text-sm font-bold text-muted-foreground hover:text-primary"><ArrowLeft className="h-4 w-4" /> Lớp {grade}</Link>
     <header className="my-6 rounded-3xl bg-primary p-6 text-primary-foreground sm:p-9">
-      <span className="text-sm font-bold opacity-85">GLOBAL SUCCESS · VEDEC 2026</span>
-      <h1 className="mt-2 font-display text-3xl font-extrabold sm:text-4xl">Cùng ôn thi giữa kỳ I</h1>
-      <p className="mt-3 max-w-2xl leading-relaxed opacity-90">{MIDTERM_EXAM_COUNTS[grade]} đề Tiếng Anh lớp {grade}, có bài nghe và đáp án. Chọn cách học, chọn một đề và bắt đầu nhé!</p>
-      <div className="mt-5 flex flex-wrap gap-3 text-sm font-bold"><span className="rounded-full bg-white/15 px-3 py-1.5">{MIDTERM_EXAM_COUNTS[grade]} đề tham khảo</span><span className="flex items-center gap-2 rounded-full bg-white/15 px-3 py-1.5"><Headphones className="h-4 w-4" /> Có file nghe gốc</span></div>
+      <span className="text-sm font-bold opacity-85">{config.badge}</span>
+      <h1 className="mt-2 font-display text-3xl font-extrabold sm:text-4xl">{config.heading}</h1>
+      <p className="mt-3 max-w-2xl leading-relaxed opacity-90">{count} đề Tiếng Anh lớp {grade}, có bài nghe và đáp án{collection === 'nov2026' ? ' giải thích chi tiết từng câu' : ''}. Chọn cách học, chọn một đề và bắt đầu nhé!</p>
+      <div className="mt-5 flex flex-wrap gap-3 text-sm font-bold"><span className="rounded-full bg-white/15 px-3 py-1.5">{count} đề tham khảo</span><span className="flex items-center gap-2 rounded-full bg-white/15 px-3 py-1.5"><Headphones className="h-4 w-4" /> Có file nghe gốc</span>{collection === 'nov2026' && <span className="rounded-full bg-white/15 px-3 py-1.5">Có giải thích đáp án</span>}</div>
     </header>
     <ModePicker mode={mode} onChange={setMode} />
     <p className="my-5 text-sm leading-relaxed text-muted-foreground">Phần viết đoạn văn và nói để em tự luyện, đối chiếu hướng dẫn hoặc nhờ cô chấm. Bài làm được lưu trên trình duyệt của thiết bị này.</p>
     {error ? <div role="alert" className="rounded-2xl border p-5">{error}<button className={`${secondary} ml-3`} onClick={() => setRetry(x => x + 1)}>Thử lại</button></div> : !exams.length ? <p role="status">Đang tải danh sách đề…</p> : <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {exams.map(exam => <Link key={exam.id} to={`/grade/${grade}/tests/${exam.id}?mode=${mode}`} className="group rounded-2xl border border-border bg-card p-5 shadow-1 transition hover:-translate-y-1 hover:shadow-2">
-        <div className="mb-4 flex items-center justify-between"><span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 font-display text-xl font-extrabold text-primary">{String(exam.number).padStart(2, '0')}</span><Headphones className="h-5 w-5 text-primary" aria-hidden /></div>
+      {exams.map(exam => <Link key={exam.id} to={`/grade/${grade}/${config.segment}/${exam.id}?mode=${mode}`} className="group rounded-2xl border border-border bg-card p-5 shadow-1 transition hover:-translate-y-1 hover:shadow-2">
+        <div className="mb-4 flex items-center justify-between"><span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 font-display text-xl font-extrabold text-primary">{String(exam.number).padStart(2, '0')}</span>{exam.audioCount > 0 && <Headphones className="h-5 w-5 text-primary" aria-hidden />}</div>
         <h2 className="font-display text-xl font-extrabold">{exam.title}</h2>
-        <p className="mt-1 text-sm text-muted-foreground">Giữa học kỳ I · Tiếng Anh {grade}</p>
-        <p className="mt-3 text-sm text-muted-foreground">{exam.questionCount} câu / bài · {exam.audioCount} file nghe</p>
+        <p className="mt-1 text-sm text-muted-foreground">{config.term} · Tiếng Anh {grade}</p>
+        <p className="mt-3 text-sm text-muted-foreground">{exam.questionCount} câu / bài · {exam.audioCount ? `${exam.audioCount} file nghe` : 'Không có phần nghe'}</p>
         <span className="mt-5 flex items-center gap-2 font-bold text-primary">{mode === 'practice' ? 'Vào luyện tập' : 'Vào làm bài'}<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
       </Link>)}
     </div>}
@@ -81,6 +83,14 @@ function RichText({ value }: { value: string }) {
   // Only trusted static HTML produced by the local DOCX importer; never student HTML.
   const compact = useMemo(() => compactExamHtml(value), [value]);
   return <div className="exam-source" lang="en" dangerouslySetInnerHTML={{ __html: compact }} />;
+}
+
+function Explanation({ value, title }: { value: string; title: string }) {
+  // Reviewed Vietnamese explanations from the static exam data (never student input).
+  return <div className="exam-explanation mt-3 rounded-xl border border-primary/20 bg-card p-3" lang="vi">
+    <p className="mb-1 flex items-center gap-1.5 font-extrabold text-primary"><Lightbulb className="h-4 w-4" aria-hidden />{title}</p>
+    <div dangerouslySetInnerHTML={{ __html: value }} />
+  </div>;
 }
 
 function QuestionCard({ question: q, attempt, mode, onAnswer, onCheck }: { question: ExamQuestion; attempt: ExamAttempt; mode: ExamMode; onAnswer: (id: string, answer: string) => void; onCheck: (id: string) => void }) {
@@ -105,6 +115,7 @@ function QuestionCard({ question: q, attempt, mode, onAnswer, onCheck }: { quest
     {q.note && (!scored || revealed) && <p className="mt-4 rounded-xl bg-muted p-3 text-sm leading-relaxed">{q.note}</p>}
     {revealed && <div role="status" className={`mt-4 rounded-xl p-4 text-sm leading-relaxed ${scored && correct ? 'bg-success/10' : 'bg-muted'}`}>
       {scored ? <><p className="font-extrabold">{!value.trim() ? 'Em chưa trả lời câu này.' : correct ? '✓ Chính xác!' : q.kind === 'text' ? 'Câu trả lời chưa khớp đáp án mẫu.' : 'Em chưa chọn đúng.'}</p><p className="mt-1">Đáp án{q.kind === 'text' ? ' mẫu' : ''}: <strong lang="en">{q.kind === 'text' ? q.answers[0] : q.answers.join(' / ')}</strong></p></> : <p className="font-semibold">{q.kind === 'manual' ? 'Em có thể nhờ cô xem và chấm bài này.' : 'Câu này không tính vào điểm tự động.'}</p>}
+      {q.explanation && <Explanation value={q.explanation} title={q.kind === 'manual' ? 'Gợi ý làm bài' : 'Giải thích'} />}
       {q.referenceHtml && <details className="mt-3"><summary className="cursor-pointer font-bold text-primary">{q.kind === 'manual' ? 'Xem hướng dẫn / bài tham khảo' : 'Xem đối chiếu đáp án'}</summary><div className="mt-3"><RichText value={q.referenceHtml} /></div></details>}
     </div>}
   </article>;
@@ -120,13 +131,14 @@ function readMidtermAttempt(exam: Grade6Exam, mode: ExamMode, identity?: Student
     return legacy?.identity && studentIdentityKey(legacy.identity) === studentIdentityKey(identity) ? legacy : null;
   } catch { return null; }
 }
-function ExamPlayer(props: { exam: Grade6Exam; mode: ExamMode; grade: ExamGrade }) {
+function ExamPlayer(props: { exam: Grade6Exam; mode: ExamMode; grade: ExamGrade; collection: ExamCollectionId }) {
   const [student, setStudent] = useState<{ identity: StudentIdentity; resumeUnnamed: boolean } | null>(null);
   const legacy = readMidtermAttempt(props.exam, props.mode);
-  if (!student) return <ExamStudentStart title={`${props.exam.title} · Lớp ${props.grade}`} hasUnnamed={!!legacy && !legacy.identity && !legacy.submitted} saved={identity => { const value = readMidtermAttempt(props.exam, props.mode, identity); return value ? { answered: Object.values(value.answers).filter(a => a.trim()).length, submitted: value.submitted } : null; }} onStart={(identity, resumeUnnamed) => setStudent({ identity, resumeUnnamed })} />;
+  if (!student) return <ExamStudentStart title={`${props.exam.title} · ${EXAM_COLLECTIONS[props.collection].term} · Lớp ${props.grade}`} hasUnnamed={!!legacy && !legacy.identity && !legacy.submitted} saved={identity => { const value = readMidtermAttempt(props.exam, props.mode, identity); return value ? { answered: Object.values(value.answers).filter(a => a.trim()).length, submitted: value.submitted } : null; }} onStart={(identity, resumeUnnamed) => setStudent({ identity, resumeUnnamed })} />;
   return <StudentExamPlayer {...props} student={student.identity} resumeUnnamed={student.resumeUnnamed} onChangeStudent={() => setStudent(null)} />;
 }
-function StudentExamPlayer({ exam, mode, grade, student, resumeUnnamed, onChangeStudent }: { exam: Grade6Exam; mode: ExamMode; grade: ExamGrade; student: StudentIdentity; resumeUnnamed: boolean; onChangeStudent: () => void }) {
+function StudentExamPlayer({ exam, mode, grade, collection, student, resumeUnnamed, onChangeStudent }: { exam: Grade6Exam; mode: ExamMode; grade: ExamGrade; collection: ExamCollectionId; student: StudentIdentity; resumeUnnamed: boolean; onChangeStudent: () => void }) {
+  const config = EXAM_COLLECTIONS[collection];
   const questions = useMemo(() => exam.sections.flatMap(s => s.questions), [exam]);
   const listeningSections = exam.sections.filter(s => s.part === 'LISTENING' && s.questions.length);
   const storageKey = studentAttemptKey(attemptKey(exam.id, mode), student);
@@ -145,7 +157,7 @@ function StudentExamPlayer({ exam, mode, grade, student, resumeUnnamed, onChange
   const answered = questions.filter(q => !!attempt.answers[q.id]?.trim()).length;
   const unanswered = questions.length - answered;
   const questionSources = useMemo(() => exam.sections.flatMap(section => section.questions.map(q => ({ id: q.id, number: q.number, section: compactExamInstruction(section.title), context: plainExamText(compactExamHtml(section.introHtml)), prompt: plainExamText(compactExamHtml(q.html, { questionNumber: q.number, manual: q.kind === 'manual' })), options: q.options ?? [], expected: q.answers }))), [exam]);
-  const submissionValue = useMemo(() => ({ version: 1 as const, grade, examId: exam.id, examTitle: exam.title, mode, startedAt: attempt.startedAt, finishedAt: attempt.finishedAt ?? Math.max(attempt.startedAt, attempt.revision ?? attempt.startedAt), state: attempt.submitted ? 'submitted' as const : 'in_progress' as const, revision: attempt.revision, answered, ...examResult(questions, attempt.answers), questions: questionSources.map((source, i) => ({ ...source, answer: attempt.answers[source.id] ?? '', status: !isAutoScored(questions[i]) ? 'manual' as const : isCorrectExamAnswer(questions[i], attempt.answers[source.id] ?? '') ? 'correct' as const : 'incorrect' as const })) }), [grade, exam.id, exam.title, mode, attempt, answered, questionSources, questions]);
+  const submissionValue = useMemo(() => ({ version: 1 as const, grade, examId: exam.id, examTitle: config.titlePrefix + exam.title, mode, startedAt: attempt.startedAt, finishedAt: attempt.finishedAt ?? Math.max(attempt.startedAt, attempt.revision ?? attempt.startedAt), state: attempt.submitted ? 'submitted' as const : 'in_progress' as const, revision: attempt.revision, answered, ...examResult(questions, attempt.answers), questions: questionSources.map((source, i) => ({ ...source, answer: attempt.answers[source.id] ?? '', status: !isAutoScored(questions[i]) ? 'manual' as const : isCorrectExamAnswer(questions[i], attempt.answers[source.id] ?? '') ? 'correct' as const : 'incorrect' as const })) }), [grade, exam.id, exam.title, config.titlePrefix, mode, attempt, answered, questionSources, questions]);
   useEffect(() => {
     try { localStorage.setItem(storageKey, JSON.stringify(attempt)); setStorageError(false); } catch { setStorageError(true); }
   }, [attempt, storageKey]);
@@ -162,10 +174,11 @@ function StudentExamPlayer({ exam, mode, grade, student, resumeUnnamed, onChange
   });
   return <>
     <div className="my-6 flex flex-wrap items-start justify-between gap-4">
-      <div><p className="text-sm font-bold text-primary">{mode === 'practice' ? 'LUYỆN TẬP · CHẤM NGAY' : 'LÀM BÀI KIỂM TRA · CHẤM SAU KHI NỘP'}</p><h1 className="mt-2 font-display text-3xl font-extrabold">{exam.title} · Giữa kỳ I</h1><p className="mt-2 text-sm text-muted-foreground">{exam.subtitle}</p></div>
+      <div><p className="text-sm font-bold text-primary">{mode === 'practice' ? 'LUYỆN TẬP · CHẤM NGAY' : 'LÀM BÀI KIỂM TRA · CHẤM SAU KHI NỘP'}</p><h1 className="mt-2 font-display text-3xl font-extrabold">{exam.title} · {config.term}</h1><p className="mt-2 text-sm text-muted-foreground">{exam.subtitle}</p></div>
       <div className="flex flex-wrap gap-2"><button className={secondary} onClick={onChangeStudent}>Đổi học sinh</button><button className={secondary} onClick={() => setConfirm('reset')}><RotateCcw className="h-4 w-4" /> Làm lại</button></div>
     </div>
     <p className="mb-3 text-sm font-bold">{identity.studentName} · {identity.className}</p>
+    {exam.scopeHtml && <details className="mb-4 rounded-2xl border border-border bg-card p-4 text-sm"><summary className="cursor-pointer font-bold text-primary">Nội dung kiểm tra của đề</summary><div className="exam-explanation mt-3" lang="vi" dangerouslySetInnerHTML={{ __html: exam.scopeHtml }} /></details>}
     <div className="sticky top-20 z-20 mb-6 rounded-2xl border border-border bg-card/95 p-4 shadow-1 backdrop-blur-sm">
       <div className="flex flex-wrap items-center justify-between gap-3"><p className="text-sm font-bold">{attempt.submitted ? 'Đã nộp bài' : `Đã làm ${answered}/${questions.length} câu / bài`}</p><span className={`flex items-center gap-1 text-xs ${storageError ? 'text-destructive' : 'text-muted-foreground'}`}><Save className="h-3 w-3" />{storageError ? 'Không lưu được trên thiết bị này' : 'Lưu trên thiết bị này'}</span></div>
       <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-muted"><div className="h-full bg-primary transition-all" style={{ width: `${answered / Math.max(1, questions.length) * 100}%` }} /></div>
@@ -188,13 +201,14 @@ function StudentExamPlayer({ exam, mode, grade, student, resumeUnnamed, onChange
         <h3 className="mb-2 flex items-center gap-2 font-display text-lg font-extrabold"><Headphones className="h-5 w-5 text-primary" /> Nghe cùng bài</h3>
         <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{exam.audio.length === 1 && listeningSections.length > 1 ? 'File nghe đầy đủ dùng chung cho các phần nghe của đề. Em có thể tua đến phần đang làm.' : 'Nghe file bên dưới để trả lời các câu hỏi trong phần này. Em có thể tạm dừng, tua và nghe lại.'}</p>
         <AudioTrack track={track} sectionId={section.id} startAt={section.audioStart} />
+        {track.transcript && (track.sectionIds ?? [section.id]).every(id => exam.sections.find(s => s.id === id)?.questions.every(q => attempt.submitted || (mode === 'practice' && (attempt.checked.includes(q.id) || !isAutoScored(q))))) && <details className="mt-3 rounded-2xl border border-border bg-card p-4"><summary className="cursor-pointer font-bold text-primary">Xem lời bài nghe</summary><p className="mt-3 whitespace-pre-line text-sm leading-relaxed" lang="en">{track.transcript}</p></details>}
       </div>}
       {section.introHtml && <div className="mb-4 rounded-2xl border border-border bg-card p-4 sm:p-6"><RichText value={section.introHtml} /></div>}
       <div className="space-y-3">{section.questions.map(q => <QuestionCard key={q.id} question={q} attempt={attempt} mode={mode} onAnswer={onAnswer} onCheck={id => setAttempt(current => ({ ...current, checked: [...new Set([...current.checked, id])] }))} />)}</div>
     </section>; })}</div>
     <div className="my-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-border bg-card p-5">
       <p className="text-sm text-muted-foreground">{attempt.submitted ? 'Em có thể làm lại hoặc thử một đề khác.' : `${unanswered} câu / bài chưa trả lời. Em vẫn có thể nộp và xem kết quả.`}</p>
-      {attempt.submitted ? <Link to={`/grade/${grade}/tests`} className={button}>Chọn đề khác <ArrowRight className="h-4 w-4" /></Link> : <button className={button} onClick={() => setConfirm('submit')}><ClipboardCheck className="h-4 w-4" /> Nộp bài và xem kết quả</button>}
+      {attempt.submitted ? <Link to={`/grade/${grade}/${config.segment}`} className={button}>Chọn đề khác <ArrowRight className="h-4 w-4" /></Link> : <button className={button} onClick={() => setConfirm('submit')}><ClipboardCheck className="h-4 w-4" /> Nộp bài và xem kết quả</button>}
     </div>
     <AlertDialog open={confirm !== null} onOpenChange={open => { if (!open) setConfirm(null); }}><AlertDialogContent><AlertDialogHeader><AlertDialogTitle>{confirm === 'reset' ? 'Làm lại từ đầu?' : 'Em muốn nộp bài?'}</AlertDialogTitle><AlertDialogDescription>{confirm === 'reset' ? 'Bài làm đã lưu của đề này trong chế độ hiện tại sẽ được thay bằng một lượt làm mới.' : unanswered ? `Còn ${unanswered} câu / bài chưa trả lời. Khi nộp, em sẽ xem được kết quả và đáp án; câu chấm tự động chưa trả lời tính là chưa đúng.` : 'Sau khi nộp, em sẽ xem được kết quả và đáp án từng câu.'}</AlertDialogDescription></AlertDialogHeader>{confirm === 'submit' && <p className="text-sm font-bold">{identity.studentName} · {identity.className}</p>}<AlertDialogFooter><AlertDialogCancel>Quay lại</AlertDialogCancel><AlertDialogAction onClick={() => {
       const action = confirm; setConfirm(null);
@@ -204,7 +218,8 @@ function StudentExamPlayer({ exam, mode, grade, student, resumeUnnamed, onChange
   </>;
 }
 
-function ExamDetail({ examId, grade }: { examId: string; grade: ExamGrade }) {
+function ExamDetail({ examId, grade, collection }: { examId: string; grade: ExamGrade; collection: ExamCollectionId }) {
+  const config = EXAM_COLLECTIONS[collection];
   const [exam, setExam] = useState<Grade6Exam | null>(null);
   const [error, setError] = useState('');
   const [retry, setRetry] = useState(0);
@@ -214,17 +229,17 @@ function ExamDetail({ examId, grade }: { examId: string; grade: ExamGrade }) {
   const [setupMode, setSetupMode] = useState<ExamMode>('practice');
   useEffect(() => {
     const controller = new AbortController(); setExam(null); setError('');
-    if (!isValidMidtermExamId(grade, examId)) { setError('Không tìm thấy đề này.'); return; }
-    getData<Grade6Exam>(grade, examId + '.json', controller.signal).then(setExam).catch(e => { if (!controller.signal.aborted) setError(e.message); });
+    if (!isValidCollectionExamId(collection, grade, examId)) { setError('Không tìm thấy đề này.'); return; }
+    getData<Grade6Exam>(collection, grade, examId + '.json', controller.signal).then(setExam).catch(e => { if (!controller.signal.aborted) setError(e.message); });
     return () => controller.abort();
-  }, [examId, grade, retry]);
+  }, [collection, examId, grade, retry]);
   return <PageShell><main className="mx-auto max-w-4xl px-4 pb-12 pt-28 sm:px-6">
-    <Link to={`/grade/${grade}/tests`} className="inline-flex items-center gap-2 text-sm font-bold text-muted-foreground hover:text-primary"><ArrowLeft className="h-4 w-4" /> Chọn đề khác</Link>
-    {error ? <div role="alert" className="mt-8 rounded-2xl border p-5">{error}<button className={`${secondary} ml-3`} onClick={() => setRetry(x => x + 1)}>Thử lại</button></div> : !exam ? <p role="status" className="py-10">Đang mở đề…</p> : selected !== 'practice' && selected !== 'test' ? <div className="py-8"><h1 className="mb-6 font-display text-3xl font-extrabold">{exam.title} · Giữa kỳ I · Lớp {grade}</h1><ModePicker mode={setupMode} onChange={setSetupMode} /><button className={`${button} mt-6`} onClick={() => setParams({ mode: setupMode })}>Bắt đầu làm bài <ArrowRight className="h-4 w-4" /></button></div> : <ExamPlayer key={exam.id + mode} exam={exam} mode={mode} grade={grade} />}
+    <Link to={`/grade/${grade}/${config.segment}`} className="inline-flex items-center gap-2 text-sm font-bold text-muted-foreground hover:text-primary"><ArrowLeft className="h-4 w-4" /> Chọn đề khác</Link>
+    {error ? <div role="alert" className="mt-8 rounded-2xl border p-5">{error}<button className={`${secondary} ml-3`} onClick={() => setRetry(x => x + 1)}>Thử lại</button></div> : !exam ? <p role="status" className="py-10">Đang mở đề…</p> : selected !== 'practice' && selected !== 'test' ? <div className="py-8"><h1 className="mb-6 font-display text-3xl font-extrabold">{exam.title} · {config.term} · Lớp {grade}</h1><ModePicker mode={setupMode} onChange={setSetupMode} /><button className={`${button} mt-6`} onClick={() => setParams({ mode: setupMode })}>Bắt đầu làm bài <ArrowRight className="h-4 w-4" /></button></div> : <ExamPlayer key={exam.id + mode} exam={exam} mode={mode} grade={grade} collection={collection} />}
   </main></PageShell>;
 }
 
-export default function Grade6TestsPage({ grade = 6 }: { grade?: ExamGrade }) {
+export default function Grade6TestsPage({ grade = 6, collection = 'midterm' }: { grade?: ExamGrade; collection?: ExamCollectionId }) {
   const { examId } = useParams();
-  return examId ? <ExamDetail key={grade + examId} examId={examId} grade={grade} /> : <ExamCatalog key={grade} grade={grade} />;
+  return examId ? <ExamDetail key={collection + grade + examId} examId={examId} grade={grade} collection={collection} /> : <ExamCatalog key={collection + grade} grade={grade} collection={collection} />;
 }

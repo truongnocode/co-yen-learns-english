@@ -12,6 +12,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import unicodedata
 import xml.etree.ElementTree as ET
 import zipfile
 from html.parser import HTMLParser
@@ -331,25 +332,47 @@ def answer_for(q, k, kind):
 
 def main():
     global OUT, REVIEW, DATA_URL, GRADE
-    ap=argparse.ArgumentParser();ap.add_argument('source',type=Path);ap.add_argument('--audio',action='store_true');ap.add_argument('--grade',type=int,choices=[6,7,8,9],default=6);args=ap.parse_args()
-    OUT=BASE/f'public/data/grade{args.grade}-midterm';REVIEW=BASE/f'tmp/grade{args.grade}-import';DATA_URL=f'/data/grade{args.grade}-midterm'
+    ap=argparse.ArgumentParser();ap.add_argument('source',type=Path);ap.add_argument('--audio',action='store_true');ap.add_argument('--grade',type=int,choices=[6,7,8,9],default=6)
+    # ck1 = end-of-term I papers published as the November 2026 collection.
+    ap.add_argument('--collection',choices=['midterm','ck1'],default='midterm');ap.add_argument('--dump',action='store_true',help='write raw paper/key text for review')
+    ap.add_argument('--overwrite-reviewed',action='store_true',help='replace reviewed CK1 JSON with a fresh draft');args=ap.parse_args()
+    ck1=args.collection=='ck1'
+    folder=f'grade{args.grade}-ck1-2026' if ck1 else f'grade{args.grade}-midterm'
+    OUT=BASE/f'public/data/{folder}';REVIEW=BASE/(f'tmp/grade{args.grade}-ck1-import' if ck1 else f'tmp/grade{args.grade}-import');DATA_URL=f'/data/{folder}'
     GRADE=args.grade
     OUT.mkdir(parents=True,exist_ok=True);REVIEW.mkdir(parents=True,exist_ok=True)
     manifest=[];reports=[];used_audio=set()
-    override_path=BASE/f'scripts/grade{args.grade}-vedec-overrides.json'
+    override_path=BASE/(f'scripts/grade{args.grade}-ck1-overrides.json' if ck1 else f'scripts/grade{args.grade}-vedec-overrides.json')
     overrides=json.loads(override_path.read_text(encoding='utf-8')) if override_path.exists() else {}
-    for directory in sorted(args.source.iterdir()):
-        if not directory.is_dir() or not re.match(r'^\d{2}\.',directory.name):continue
-        num=directory.name[:2];exam_id=('vedec-2026-' if args.grade==6 else f'vedec-g{args.grade}-2026-')+num
+    prefix=f'ck1-g{args.grade}-2026-' if ck1 else 'vedec-2026-' if args.grade==6 else f'vedec-g{args.grade}-2026-'
+    directories=[d for d in sorted(args.source.iterdir()) if d.is_dir() and re.match(r'^\d{2}\.',d.name)]
+    for index,directory in enumerate(directories):
+        # CK1 source folders skip numbers; papers are renumbered 01, 02… for students.
+        num=f'{index+1:02d}' if ck1 else directory.name[:2];exam_id=prefix+num
         previous=json.loads((OUT/(exam_id+'.json')).read_text(encoding='utf-8')) if (OUT/(exam_id+'.json')).exists() else {}
-        if args.grade==8:
+        if args.grade==8 or ck1:
             docs=list(directory.glob('*.docx'))
-            key,= [f for f in docs if 'ĐÁP ÁN' in f.name.upper()]
-            paper,= [f for f in docs if f!=key and 'NỘI DUNG' not in f.name.upper()]
+            upper=lambda f: unicodedata.normalize('NFC',f.name).upper()
+            key,= [f for f in docs if 'ĐÁP ÁN' in upper(f) and not f.stem.endswith('BOR')]
+            paper,= [f for f in docs if f!=key and 'NỘI DUNG' not in upper(f) and 'ĐÁP ÁN' not in upper(f)]
         else:
             paper=next(directory.glob('2.*.docx'));key=next(f for f in directory.glob('3.*.docx') if not f.stem.endswith('BOR'))
+        if args.dump:
+            target=REVIEW/'dump'/num;target.mkdir(parents=True,exist_ok=True)
+            for label,path,is_key in (('paper',paper,False),('key',key,True)):
+                lines=[]
+                for b in read_doc(path,exam_id,is_key):
+                    marked=''.join('⟦'+ch+'⟧' if i in set(b['marks']) else ch for i,ch in enumerate(b['text'])).replace('⟧⟦','')
+                    images=re.findall(r'<img src="([^"]+)"',b['html'])
+                    lines.append(('[TF] ' if b.get('tf') else '')+(f"[auto {b['autoNumber']}] " if b.get('autoNumber') else '')+marked+(' [IMG '+' '.join(images)+']' if images else '')+(f" [TF-answer {b['tfAnswer']}]" if b.get('tfAnswer') else ''))
+                (target/f'{label}.txt').write_text('\n'.join(lines),encoding='utf-8')
+            scope=[f for f in docs if 'NỘI DUNG' in upper(f)] if ck1 else []
+            if scope:(target/'scope.txt').write_text('\n'.join(b['text'] for b in read_doc(scope[0],exam_id,True)),encoding='utf-8')
+            (target/'source.txt').write_text(f'folder: {directory.name}\npaper: {paper.name}\nkey: {key.name}\naudio: '+', '.join(f.name for f in sorted(directory.iterdir()) if f.suffix.lower() in ('.mp3','.wav','.wma','.m4a')),encoding='utf-8')
         src_sections=sections(read_doc(paper,exam_id)); key_sections=sections(read_doc(key,exam_id,True))
-        exam={'id':exam_id,'number':int(num),'title':f'Đề {int(num):02d}', 'subtitle':f'Tiếng Anh {args.grade} · Global Success · Giữa học kỳ I · VEDEC 2026','sections':[],'audio':[], 'sourceHash':hashlib.sha256(paper.read_bytes()).hexdigest()}
+        term='Cuối học kỳ I · Đề tháng 11/2026' if ck1 else 'Giữa học kỳ I · VEDEC 2026'
+        exam={'id':exam_id,'number':int(num),'title':f'Đề {int(num):02d}', 'subtitle':f'Tiếng Anh {args.grade} · Global Success · {term}','sections':[],'audio':[], 'sourceHash':hashlib.sha256(paper.read_bytes()).hexdigest()}
+        if ck1:exam['sourceFolder']=unicodedata.normalize('NFC',directory.name)
         reports.append(f'\nEXAM {num} source sections={len(src_sections)} key sections={len(key_sections)}')
         for si,s in enumerate(src_sections):
             intro,qs=questions(s)
@@ -412,7 +435,7 @@ def main():
         audio_files=sorted(f for f in directory.iterdir() if f.suffix.lower() in ('.mp3','.wav','.wma','.m4a'))
         # Reviewed source order: grade 6 paper 14 has reversed track names;
         # grade 8 paper 14 must play part I.mp3 before part 2.wav.
-        if (args.grade==6 or args.grade==8) and num=='14':audio_files.reverse()
+        if not ck1 and (args.grade==6 or args.grade==8) and num=='14':audio_files.reverse()
         for ai,f in enumerate(audio_files):
             name=f'{exam_id}-{ai+1}.mp3';dest=OUT/'audio'/name
             source_hash=hashlib.sha256(f.read_bytes()).hexdigest()
@@ -433,7 +456,10 @@ def main():
             # Empty speaking placeholders are retained as headings, not fake tasks.
             for s in exam['sections']:
                 if s['part']=='SPEAKING' and all(re.fullmatch(r'\W*The end\W*',clean(re.sub('<[^>]+>','',q['html'])),re.I) for q in s['questions']):s['questions']=[]
-        (OUT/(exam_id+'.json')).write_text(json.dumps(exam,ensure_ascii=False,indent=2),encoding='utf-8')
+        if ck1 and previous.get('reviewed') and not args.overwrite_reviewed:
+            # Reviewed CK1 papers (answers, explanations, transcripts) are the source of truth.
+            exam=previous
+        else:(OUT/(exam_id+'.json')).write_text(json.dumps(exam,ensure_ascii=False,indent=2),encoding='utf-8')
         used_audio.update(Path(a['src']).name for a in exam['audio'])
         manifest.append({k:exam[k] for k in ('id','number','title','subtitle')} | {'questionCount':sum(len(s['questions']) for s in exam['sections']), 'audioCount':len(exam['audio'])})
     (OUT/'index.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -441,13 +467,13 @@ def main():
     if GRADE==9:
         # Worked examples contain irrelevant checkmark-search screenshots.
         # Prune only generated images not retained by the reviewed paper HTML.
-        retained=''.join(p.read_text(encoding='utf-8') for p in OUT.glob('vedec-*.json'))
+        retained=''.join(p.read_text(encoding='utf-8') for p in OUT.glob(prefix+'*.json'))
         for generated in (OUT/'images').glob('*'):
             if generated.name not in retained:generated.unlink()
     if GRADE in (7,8,9):
         # Only remove generated recordings superseded by reviewed mappings.
         # Original teacher files are never modified.
-        for generated in (OUT/'audio').glob(f'vedec-g{GRADE}-2026-*.mp3'):
+        for generated in (OUT/'audio').glob(prefix+'*.mp3'):
             if generated.name not in used_audio:generated.unlink()
     print(f'Imported {len(manifest)} papers. Review: {REVIEW / "review.txt"}')
 

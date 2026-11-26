@@ -1,0 +1,682 @@
+{
+  "id": "ck1-g6-2026-04",
+  "number": 4,
+  "title": "Đề 04",
+  "subtitle": "Tiếng Anh 6 · Global Success · Cuối học kỳ I · Đề tháng 11/2026",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "A. LISTENING (2,5 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen to the conversation between Khang and Vy and tick √ True or False. You will listen TWICE. (1,25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Vy lives in the suburbs of Ho Chi Minh City.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Vy nói: <em>“I live in the suburbs of Ho Chi Minh City.”</em> (Mình sống ở ngoại ô TP Hồ Chí Minh). Đúng như đề → <strong>True</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> There are many shops, restaurants and art galleries near Vy's house.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Vy nói: <em>“There are also many shops, restaurants and art galleries here.”</em> (Ở đây còn có nhiều cửa hàng, nhà hàng và phòng tranh). → <strong>True</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> The streets in Vy's neighbourhood are narrow and quiet.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Vy nói: <em>“The streets are wide.”</em> (Đường phố rộng) và cuối bài còn nói <em>“the streets are noisy and crowded”</em> (ồn ào và đông đúc). Đề nói <em>narrow and quiet</em> (hẹp và yên tĩnh) là sai cả hai ý → <strong>False</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Vy thinks the people in her neighbourhood are friendly and helpful.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Vy nói: <em>“The people here are helpful and friendly.”</em> (Mọi người ở đây hay giúp đỡ và thân thiện). → <strong>True</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> The air near Vy's house is clean because there aren't any factories nearby.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Vy nói: <em>“There are also some factories near here. So the air isn't very clean.”</em> (Gần đây có vài nhà máy nên không khí không sạch lắm). Đề nói ngược lại cả hai ý → <strong>False</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen to some children talking about their New Year holiday and mark the letter A, B, C, or D to indicate the correct answer to fill in the blank in each of the following questions. You will listen TWICE. (1,25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> During Songkran, Thai people throw ______ at each other.</p><p><strong>A.</strong> water</p><p><strong>B.</strong> money</p><p><strong>C.</strong> salt</p><p><strong>D.</strong> flower</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bạn Thái Lan nói: <em>“During the festival, we throw water at others…”</em> (Trong lễ hội, chúng mình té nước vào người khác). Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Thai people believe they can wash away ______ during Songkran.</p><p><strong>A.</strong> stress</p><p><strong>B.</strong> fat</p><p><strong>C.</strong> food</p><p><strong>D.</strong> bad luck</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>“…we throw water at others to wash away bad luck.”</em> (té nước để gột rửa xui xẻo). <strong>bad luck</strong> = điều xui xẻo. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> People usually stay at home during Christmas because of the bad ______.</p><p><strong>A.</strong> feast</p><p><strong>B.</strong> holiday</p><p><strong>C.</strong> turkey</p><p><strong>D.</strong> weather</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bạn ở Anh nói: <em>“The weather is cold and snowy, so we stay at home and have a feast.”</em> (Thời tiết lạnh và có tuyết nên chúng mình ở nhà ăn tiệc). Lý do ở nhà là thời tiết xấu → <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> The name \"Nochevieja\" in Spain means ______________.</p><p><strong>A.</strong> happiness</p><p><strong>B.</strong> midnight</p><p><strong>C.</strong> the old night</p><p><strong>D.</strong> good luck</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài nghe: <em>“New Year's Eve in Spain is called Nochevieja. It means the old night.”</em> (Đêm Giao thừa ở Tây Ban Nha gọi là Nochevieja, nghĩa là “đêm cũ”). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> People in Spain eat 12 grapes at midnight to have 12 happy _____.</p><p><strong>A.</strong> nights</p><p><strong>B.</strong> lucks</p><p><strong>C.</strong> years</p><p><strong>D.</strong> months</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>“…we always eat twelve grapes to have good luck and happiness for all months of the New Year.”</em> 12 quả nho ứng với 12 <strong>tháng</strong> hạnh phúc trong năm mới. Chọn <strong>D</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "B. LANGUAGE FOCUS (2,5 POINTS)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "I. Phonetics (0,5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> <strong>Circle the letter A, B, C or D to indicate the word whose underlined part is pronounced differently from the others.</strong></p><p><strong>A.</strong> <u>s</u>ure\t<strong>B.</strong> <u>s</u>ink\t<strong>C.</strong> <u>s</u>uburb\t<strong>D.</strong> <u>s</u>pecial</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>sink</em> /sɪŋk/, <em>suburb</em> /ˈsʌbɜːb/, <em>special</em> /ˈspeʃl/: chữ <u>s</u> đầu từ đọc là /s/. Riêng <em>sure</em> /ʃʊə/ có <u>s</u> đọc là /ʃ/ (giống “sugar”). Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>12.</strong> <strong>Circle the letter A, B, C or D to indicate the word that differs from the rest in the position of the main stress.</strong></p><p><strong>A.</strong> invite\t<strong>B.</strong> receive\t<strong>C.</strong> begin\t<strong>D.</strong> visit</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>invite</em> /ɪnˈvaɪt/, <em>receive</em> /rɪˈsiːv/, <em>begin</em> /bɪˈɡɪn/ nhấn âm tiết thứ hai. <em>visit</em> /ˈvɪzɪt/ nhấn âm tiết thứ nhất. Chọn <strong>D</strong>. Mẹo: nhiều động từ hai âm tiết nhấn âm thứ hai, nhưng <em>visit</em> là ngoại lệ hay gặp.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "II. Circle the letter A, B, C or D to complete each of the following sentences. (1,0 point)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "13",
+          "html": "<p><strong>13.</strong> The _________ is the first person to enter your house in the New Year.</p><p><strong>A.</strong> relative</p><p><strong>B.</strong> visitor</p><p><strong>C.</strong> first-footer</p><p><strong>D.</strong> neighbour</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Người đầu tiên bước vào nhà bạn trong năm mới gọi là <strong>first-footer</strong> (người xông đất). Đây là từ vựng Unit 6. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "14",
+          "html": "<p><strong>14.</strong> Ha Long Bay is famous __________ its scenic rock formations.</p><p><strong>A.</strong> to</p><p><strong>B.</strong> with</p><p><strong>C.</strong> for</p><p><strong>D.</strong> by</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Cụm cố định <strong>be famous for</strong> = nổi tiếng về. Vịnh Hạ Long nổi tiếng với các khối đá đẹp. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "15",
+          "html": "<p><strong>15.</strong> It is ______ to live far from shops and supermarkets.</p><p><strong>A.</strong> easy</p><p><strong>B.</strong> inconvenient</p><p><strong>C.</strong> convenient</p><p><strong>D.</strong> comfortable</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sống xa cửa hàng và siêu thị thì <strong>inconvenient</strong> (bất tiện). <em>convenient</em> (tiện lợi), <em>easy</em> (dễ), <em>comfortable</em> (thoải mái) đều trái nghĩa. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "16",
+          "html": "<p><strong>16.</strong> It's very quiet. There aren't ______ people on the street on the first day of the New Year.</p><p><strong>A.</strong> little</p><p><strong>B.</strong> many</p><p><strong>C.</strong> much</p><p><strong>D.</strong> few</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>people</em> là danh từ đếm được số nhiều, câu phủ định <em>There aren't</em> → dùng <strong>many</strong>: Không có nhiều người trên phố. <em>little, much</em> đi với danh từ không đếm được. Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "III. Give the correct form of the verb. Write your answers in the blanks. (1,0 point)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "17",
+          "html": "<p><strong>17.</strong> My brothers <strong>(not/ drink)</strong> ____ coffee at the moment.</p>",
+          "kind": "text",
+          "answers": [
+            "aren't drinking",
+            "are not drinking"
+          ],
+          "referenceHtml": "<p>My brothers aren't drinking coffee at the moment.</p>",
+          "explanation": "<p><em>at the moment</em> (lúc này) → thì <strong>hiện tại tiếp diễn</strong>, phủ định: <em>am/is/are + not + V-ing</em>. <em>My brothers</em> số nhiều → <strong>aren't drinking</strong> (= are not drinking).</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "18",
+          "html": "<p><strong>18.</strong> He (<strong>like</strong>) ____ eating fruits such as apples, watermelon and oranges.</p>",
+          "kind": "text",
+          "answers": [
+            "likes"
+          ],
+          "referenceHtml": "<p>He likes eating fruits such as apples, watermelon and oranges.</p>",
+          "explanation": "<p>Câu nói về sở thích → thì <strong>hiện tại đơn</strong>. Chủ ngữ <em>He</em> số ít nên thêm <em>-s</em>: <strong>likes</strong>. Nhớ: <em>like + V-ing</em> (thích làm gì).</p>"
+        },
+        {
+          "id": "s7-q3",
+          "number": "19",
+          "html": "<p><strong>19.</strong> These students always <strong>(wear)</strong> ____ uniforms at school.</p>",
+          "kind": "text",
+          "answers": [
+            "wear"
+          ],
+          "referenceHtml": "<p>These students always wear uniforms at school.</p>",
+          "explanation": "<p><em>always</em> (luôn luôn) là dấu hiệu thì <strong>hiện tại đơn</strong>. <em>These students</em> số nhiều nên giữ nguyên động từ: <strong>wear</strong>.</p>"
+        },
+        {
+          "id": "s7-q4",
+          "number": "20",
+          "html": "<p><strong>20.</strong> What time (<strong>you</strong>, <strong>have</strong>) ____ lunch every day?</p>",
+          "kind": "text",
+          "answers": [
+            "do you have"
+          ],
+          "referenceHtml": "<p>What time do you have lunch every day?</p>",
+          "explanation": "<p><em>every day</em> (mỗi ngày) → thì <strong>hiện tại đơn</strong>. Câu hỏi: <em>What time + do + you + động từ nguyên mẫu?</em> → <strong>do you have</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "C. READING (2,5 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s9",
+      "title": "I. Read the passage and choose the correct answer A, B, C or D for each blank. (1,25 points)",
+      "part": "READING",
+      "introHtml": "<p><strong>Hoi An in Quang Nam</strong> is a peaceful and <strong>(21)</strong> __________ town in Viet Nam. It is famous for its old streets, ancient houses and lanterns. The town looks even more beautiful at night when the lights are turned on. Visitors can enjoy walking along the <strong>(22)</strong> __________ streets and exploring many small shops and cafés. You can also join a cooking class or learn how to make lanterns <strong>(23)</strong> __________. There are many tasty local dishes that you should <strong>(24)</strong> _________ while you are here. Each year, Hoi An <strong>(25)</strong> __________ thousands of visitors from all over the world.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong></p><p><strong>A.</strong> busy</p><p><strong>B.</strong> modern</p><p><strong>C.</strong> historic</p><p><strong>D.</strong> industrial</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Hội An nổi tiếng với phố cổ, nhà cổ và đèn lồng, đi cùng <em>peaceful</em> (yên bình) → <strong>historic</strong> (cổ kính, có bề dày lịch sử). <em>modern</em> (hiện đại), <em>industrial</em> (công nghiệp), <em>busy</em> (nhộn nhịp) không hợp. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong></p><p><strong>A.</strong> crowded</p><p><strong>B.</strong> narrow</p><p><strong>C.</strong> noisy</p><p><strong>D.</strong> empty</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Phố cổ Hội An có những con phố <strong>narrow</strong> (nhỏ hẹp) để du khách thích thú đi dạo. <em>crowded, noisy</em> (đông, ồn) không phải điều để “enjoy”; <em>empty</em> (vắng tanh) trái với việc có nhiều cửa hàng. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "23",
+          "html": "<p><strong>23.</strong></p><p><strong>A.</strong> ourselves</p><p><strong>B.</strong> itself</p><p><strong>C.</strong> themselves</p><p><strong>D.</strong> yourself</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Chủ ngữ của câu là <em>You</em> (<em>You can also join…</em>) nên đại từ phản thân là <strong>yourself</strong>: tự bạn làm đèn lồng. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "24",
+          "html": "<p><strong>24.</strong></p><p><strong>A.</strong> avoid</p><p><strong>B.</strong> try</p><p><strong>C.</strong> imagine</p><p><strong>D.</strong> ignore</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>many tasty local dishes that you should ___</em>: nhiều món ngon địa phương mà bạn nên <strong>try</strong> (thử). <em>avoid</em> (tránh), <em>ignore</em> (bỏ qua) trái nghĩa. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q5",
+          "number": "25",
+          "html": "<p><strong>25.</strong></p><p><strong>A.</strong> attracts</p><p><strong>B.</strong> creates</p><p><strong>C.</strong> builds</p><p><strong>D.</strong> discovers</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>attract visitors</strong> = thu hút du khách. Mỗi năm Hội An thu hút hàng nghìn du khách từ khắp thế giới. Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "II. Read the passage carefully, then choose the correct answer (A, B, C or D) for the questions below. (1,25 points)",
+      "part": "READING",
+      "introHtml": "<p><strong>NOISY NEIGHBOURS</strong></p><p>Do you sometimes have problems with your neighbours such as noise or littering?</p><p>Well, the people of Pilton in Somerset, England have such problems every summer. For three or four days every year, the village is full of people of all ages who come here for the annual Glastonbury pop music festival. They usually stay in tents, caravans and motorhomes. They leave drink cans and papers all over the streets. The music plays until the early hours of the morning, and you can hear people talking and singing all night. The quiet country village becomes a nightmare to live in and some villagers are even thinking of moving to another village. A villager said last year: “I don't want to stop the Glastonbury Festival. I just want the fans to enjoy the festival without disturbing normal village life.”</p>",
+      "questions": [
+        {
+          "id": "s10-q1",
+          "number": "26",
+          "html": "<p><strong>26.</strong> What happens in Pilton, Somerset every summer?</p><p><strong>A.</strong> The neighbours are noisy.</p><p><strong>B.</strong> There are many villagers.</p><p><strong>C.</strong> There is a pop music festival.</p><p><strong>D.</strong> The villagers litter the streets</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài đọc: mỗi mùa hè, ngôi làng đầy người <em>“who come here for the annual Glastonbury pop music festival”</em> (đến dự lễ hội nhạc pop Glastonbury hằng năm). Người xả rác là khách chứ không phải dân làng (D sai). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s10-q2",
+          "number": "27",
+          "html": "<p><strong>27.</strong> Visitors litter the streets with ________.</p><p><strong>A.</strong> tents</p><p><strong>B.</strong> caravans</p><p><strong>C.</strong> motorhomes</p><p><strong>D.</strong> cans and papers</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài đọc: <em>“They leave drink cans and papers all over the streets.”</em> (Họ vứt lon nước và giấy khắp đường). Lều, xe kéo, nhà di động là nơi họ ở. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s10-q3",
+          "number": "28",
+          "html": "<p><strong>28.</strong> How long is the pop music festival every year?</p><p><strong>A.</strong> One night.</p><p><strong>B.</strong> The whole summer.</p><p><strong>C.</strong> Three or four days.</p><p><strong>D.</strong> The whole year.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài đọc: <em>“For three or four days every year, the village is full of people…”</em> (Mỗi năm, trong ba hoặc bốn ngày…). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s10-q4",
+          "number": "29",
+          "html": "<p><strong>29.</strong> What is Pilton like during the rest of the year?</p><p><strong>A.</strong> A noisy place.</p><p><strong>B.</strong> A quiet village.</p><p><strong>C.</strong> A nightmare.</p><p><strong>D.</strong> A music concert.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài đọc: <em>“The quiet country village becomes a nightmare…”</em> (Ngôi làng quê yên tĩnh trở thành cơn ác mộng) – chỉ vào dịp lễ hội. Thời gian còn lại Pilton là <strong>một ngôi làng yên tĩnh</strong>. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s10-q5",
+          "number": "30",
+          "html": "<p><strong>30.</strong> The villagers just want to _________.</p><p><strong>A.</strong> have a normal life as usual</p><p><strong>B.</strong> stop the fans enjoying the festival</p><p><strong>C.</strong> move far away</p><p><strong>D.</strong> put an end to the festival</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "note": "Đáp án gốc không đánh dấu câu này; đáp án A được chọn theo câu nói của người dân trong bài.",
+          "explanation": "<p>Một người dân nói: <em>“I don't want to stop the Glastonbury Festival. I just want the fans to enjoy the festival without disturbing normal village life.”</em> (Tôi không muốn dừng lễ hội, chỉ muốn khách vui chơi mà không làm phiền cuộc sống bình thường của làng). Vậy dân làng chỉ muốn có cuộc sống bình thường như mọi khi → <strong>A</strong>. B, D trái với câu nói.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "D. WRITING (2,5 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s12",
+      "title": "I. Complete the second sentence so that it means the same as the sentence before. (0,75 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong> It is very important that you arrive on time at school.</p><p>→ You ____</p>",
+          "kind": "text",
+          "answers": [
+            "must arrive on time at school",
+            "have to arrive on time at school",
+            "You must arrive on time at school",
+            "You have to arrive on time at school",
+            "must arrive at school on time",
+            "You must arrive at school on time"
+          ],
+          "referenceHtml": "<p>→ You must/ (have to) arrive on time at school.</p>",
+          "explanation": "<p><em>It is very important that you…</em> (Việc bạn… là rất quan trọng) = <strong>You must / have to + động từ nguyên mẫu</strong> (Bạn phải…). Viết: <em>You must (have to) arrive on time at school.</em></p>"
+        },
+        {
+          "id": "s12-q2",
+          "number": "32",
+          "html": "<p><strong>32.</strong> My house is bigger than Nam's house.</p><p>→ Nam's house ____</p>",
+          "kind": "text",
+          "answers": [
+            "is smaller than my house",
+            "is smaller than mine",
+            "Nam's house is smaller than my house",
+            "Nam's house is smaller than mine"
+          ],
+          "referenceHtml": "<p>→ Nam's house is smaller than my house.</p>",
+          "explanation": "<p>Nhà mình <strong>lớn hơn</strong> nhà Nam → nhà Nam <strong>nhỏ hơn</strong> nhà mình. Đổi chỗ hai chủ ngữ, dùng tính từ trái nghĩa: <em>bigger → smaller</em>. Viết: <em>Nam's house is smaller than my house (mine).</em></p>"
+        },
+        {
+          "id": "s12-q3",
+          "number": "33",
+          "html": "<p><strong>33.</strong> Not many people can understand his lecture.</p><p>→ Only ____</p>",
+          "kind": "text",
+          "answers": [
+            "a few people can understand his lecture",
+            "Only a few people can understand his lecture"
+          ],
+          "referenceHtml": "<p>→ Only a few people can understand his lecture.</p>",
+          "explanation": "<p><em>Not many people</em> (không nhiều người) = <strong>Only a few people</strong> (chỉ một vài người). Viết: <em>Only a few people can understand his lecture.</em> (Chỉ vài người hiểu được bài giảng của thầy ấy).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "II. Reorder the words to make complete sentences. (0,75 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "34",
+          "html": "<p><strong>34.</strong> beautiful/ has/ Viet Nam/ many/ landscapes/ .</p>",
+          "kind": "text",
+          "answers": [
+            "Viet Nam has many beautiful landscapes",
+            "Vietnam has many beautiful landscapes"
+          ],
+          "referenceHtml": "<p>→ Viet Nam has many beautiful landscapes.</p>",
+          "explanation": "<p>Trật tự: <strong>Chủ ngữ + động từ + many + tính từ + danh từ</strong>. Tính từ <em>beautiful</em> đứng trước danh từ <em>landscapes</em>: <em>Viet Nam has many beautiful landscapes.</em> (Việt Nam có nhiều phong cảnh đẹp).</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "35",
+          "html": "<p><strong>35.</strong> hill/ be/ higher/ can’t/ mountain/ than/ a/ a/ .</p>",
+          "kind": "text",
+          "answers": [
+            "A hill can't be higher than a mountain",
+            "A hill cannot be higher than a mountain"
+          ],
+          "referenceHtml": "<p>→ A hill can't be higher than a mountain.</p>",
+          "explanation": "<p>Sau <em>can’t</em> là động từ nguyên mẫu <em>be</em>; so sánh hơn <em>higher than</em>. Câu: <em>A hill can't be higher than a mountain.</em> (Một ngọn đồi không thể cao hơn một ngọn núi).</p>"
+        },
+        {
+          "id": "s13-q3",
+          "number": "36",
+          "html": "<p><strong>36.</strong> the way/ could/ me/ Tan Ky House/ to/ you/ tell/ ?</p>",
+          "kind": "text",
+          "answers": [
+            "Could you tell me the way to Tan Ky House?"
+          ],
+          "referenceHtml": "<p>→ Could you tell me the way to Tan Ky House?</p>",
+          "explanation": "<p>Câu hỏi đường lịch sự: <strong>Could you tell me the way to + địa điểm?</strong> → <em>Could you tell me the way to Tan Ky House?</em> (Bạn có thể chỉ cho tôi đường đến Nhà cổ Tấn Ký không?).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "III. Write a paragraph about your neighbourhood (about 60 words), using the cues below: (1 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "III",
+          "html": "<p>Where is your neighbourhood? (in the city, near a city, in the country, in the mountains, etc.)</p><p>What can you see in your neighbourhood? (streets, houses, trees, hills, shopping centres, schools, cinemas, etc.)</p><p>What are the streets/ the houses/ the shops, etc. in your neighbourhood like?</p><p>Do you like living in your neighbourhood? Why/ Why not?</p>",
+          "kind": "manual",
+          "answers": [],
+          "referenceHtml": "<p>My neighbourhood is in the city. There are many houses, schools, and shops near my home. The streets are clean and wide, and the people are very friendly and kind. There is also a park. I often play with my friends there. I like living in my neighbourhood because it is beautiful, safe, and convenient.</p>",
+          "explanation": "<p><strong>Dàn ý 3 phần:</strong> (1) Mở đầu: khu phố ở đâu (<em>My neighbourhood is in/near…</em>). (2) Thân bài: có những gì (<em>There is/There are…</em>), đường phố, nhà cửa, con người ra sao (<em>wide, clean, quiet, friendly…</em>). (3) Kết: em có thích sống ở đây không và vì sao (<em>I like living here because…</em>).</p><p>Dùng thì hiện tại đơn, tính từ miêu tả, <em>because</em> để nêu lý do; viết khoảng 60 từ.</p><p><strong>Đoạn mẫu (từ đáp án):</strong> <em>My neighbourhood is in the city. There are many houses, schools, and shops near my home. The streets are clean and wide, and the people are very friendly and kind. There is also a park. I often play with my friends there. I like living in my neighbourhood because it is beautiful, safe, and convenient.</em></p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "BÀI NGHE 1.wma",
+      "sourceHash": "f9af8072ec87203c33cc0bbf6daa661128a9010600a9d340042a9dd976c812da",
+      "src": "/data/grade6-ck1-2026/audio/ck1-g6-2026-04-1.mp3",
+      "duration": 46.8,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Khang: Where do you live, Vy?\nVy: I live in the suburbs of Ho Chi Minh City.\nKhang: What do you like about it?\nVy: There are many things I like about it. There's a big market near my house. There are also many shops, restaurants and art galleries here. The streets are wide. The people here are helpful and friendly.\nKhang: What do you dislike about it?\nVy: The schools are too far away. There are also some factories near here. So the air isn't very clean. And the streets are noisy and crowded."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "BÀI NGHE 2.wma",
+      "sourceHash": "158454d3cf43b7f32702a5d1e5862679f1c95b9303317bfdc5a2ca7b100365d8",
+      "src": "/data/grade6-ck1-2026/audio/ck1-g6-2026-04-2.mp3",
+      "duration": 52.66,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Thai child: In Thailand, we have Songkran. It occurs in April. During the festival, we throw water at others to wash away bad luck. Many tourists enjoy it very much.\nEnglish child: In England, Christmas and New Year's Eve holidays last for three weeks. The weather is cold and snowy, so we stay at home and have a feast. We usually eat turkey and pudding.\nSpanish child: New Year's Eve in Spain is called Nochevieja. It means the old night. Most of us stay at home until midnight and we always eat twelve grapes to have good luck and happiness for all months of the New Year."
+    }
+  ],
+  "sourceHash": "9e34c79b6689d99b989ff665dafe2331169d912381a372e782e3199d64d8bb2d",
+  "sourceFolder": "06. ĐỀ THAM KHẢO ANH 6 - CK1 - VEDEC",
+  "reviewed": true,
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): Đúng/Sai về khu phố của Vy; chọn A–D về lễ đón năm mới ở Thái Lan, Anh, Tây Ban Nha.</li><li>Kiến thức ngôn ngữ (2,5 điểm): ngữ âm, trọng âm, từ vựng Tết – kỳ quan – khu phố, chia động từ hiện tại đơn và hiện tại tiếp diễn.</li><li>Đọc (2,5 điểm): điền từ bài về phố cổ Hội An, đọc hiểu “Noisy neighbours”.</li><li>Viết (2,5 điểm): viết lại câu, sắp xếp từ thành câu, viết đoạn văn khoảng 60 từ về khu phố.</li></ul>"
+}

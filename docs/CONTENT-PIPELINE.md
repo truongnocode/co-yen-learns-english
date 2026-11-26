@@ -289,6 +289,10 @@ Pipeline này KHÔNG cần Gemini.
 5. (Tuỳ chọn) đưa lên Firestore: `node scripts/migrate-json-to-firestore.mjs --only=exams`.
 6. Commit + push `main` để deploy (xem [OPERATIONS.md](./OPERATIONS.md)).
 
+### Thêm một bộ đề giữa kỳ / cuối kỳ lớp 6–9 (VEDEC, file Word của cô)
+- Giữa kỳ I: `scripts/import-grade6-vedec.py` — xem `GRADE6-VEDEC-IMPORT.md` … `grade9-vedec-import.md`.
+- Đề tháng 11/2026 (cuối kỳ I, lớp 6, 8, 9): cùng script với `--collection ck1`, rồi rà từng đề, viết giải thích, chạy `scripts/validate-ck1-2026.py` — xem `NOV2026-CK1-IMPORT.md`. Bộ đề mới khác thì thêm một mục vào `EXAM_COLLECTIONS` (`src/lib/grade6Exam.ts`) và route trong `src/App.tsx`.
+
 ### Thêm một unit SGK lớp 3–9 (thủ công + skill)
 1. Thả file giáo trình vào Claude Code và yêu cầu "thêm unit" → skill `content-processor` chạy 7 bước, ghi vào `public/data/sgk_eng{N}_data.json` (thêm key trong `units`).
 2. (Tuỳ chọn) sinh lời giải: `node scripts/generate_explanations.cjs` (cần Gemini key).

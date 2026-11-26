@@ -7,6 +7,7 @@ English learning platform for Vietnamese students (grades 3–10). Production: *
 - **Self-study lessons** by grade, aligned to SGK iLearn Smart Start (grades 3-9) and Global Success (grade 10)
 - **Practice games**: word matching, listen-and-choose, sentence puzzles, shadowing, flashcard matching, listen-to-picture
 - **Practice exams**: Multi-part grade-10 mock tests with auto-grading and explanations
+- **Term exams (grades 6–9)**: VEDEC midterm papers (`/grade/N/tests`) and the November 2026 end-of-term collection for grades 6, 8, 9 (`/grade/N/de-thang-11-2026`) with original audio, transcripts and Vietnamese explanations — see `docs/NOV2026-CK1-IMPORT.md`
 - **Progress tracking**: quiz history, streaks, virtual pet that evolves with study activity
 - **Admin panel** (teacher-only): upload Word/PDF → AI-parsed JSON → publish exams without code changes
 

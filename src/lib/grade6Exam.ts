@@ -4,9 +4,38 @@ export const MIDTERM_EXAM_COUNTS = { 6: 18, 7: 18, 8: 17, 9: 16 } as const;
 export type ExamGrade = keyof typeof MIDTERM_EXAM_COUNTS;
 export const isExamGrade = (grade: number): grade is ExamGrade => grade in MIDTERM_EXAM_COUNTS;
 export function isValidMidtermExamId(grade: ExamGrade, id: string) {
-  const prefix = grade === 6 ? 'vedec-2026-' : `vedec-g${grade}-2026-`;
+  return isValidCollectionExamId('midterm', grade, id);
+}
+
+// November 2026 = the teacher's end-of-term I (cuối kỳ I) papers, kept as their own collection.
+export const NOV2026_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 6: 14, 8: 15, 9: 14 };
+export type ExamCollectionId = 'midterm' | 'nov2026';
+export interface ExamCollection {
+  id: ExamCollectionId;
+  counts: Partial<Record<ExamGrade, number>>;
+  /** Route segment after /grade/:grade/. */
+  segment: string;
+  /** Folder under public/data. */
+  folder: (grade: ExamGrade) => string;
+  idPrefix: (grade: ExamGrade) => string;
+  /** Short label shown next to a paper title, e.g. "Đề 01 · Giữa kỳ I". */
+  term: string;
+  /** Distinguishes papers with the same title in results and rankings. */
+  titlePrefix: string;
+  badge: string;
+  heading: string;
+}
+export const EXAM_COLLECTIONS: Record<ExamCollectionId, ExamCollection> = {
+  midterm: { id: 'midterm', counts: MIDTERM_EXAM_COUNTS, segment: 'tests', folder: g => `grade${g}-midterm`, idPrefix: g => g === 6 ? 'vedec-2026-' : `vedec-g${g}-2026-`, term: 'Giữa kỳ I', titlePrefix: '', badge: 'GLOBAL SUCCESS · VEDEC 2026', heading: 'Cùng ôn thi giữa kỳ I' },
+  nov2026: { id: 'nov2026', counts: NOV2026_EXAM_COUNTS, segment: 'de-thang-11-2026', folder: g => `grade${g}-ck1-2026`, idPrefix: g => `ck1-g${g}-2026-`, term: 'Cuối kỳ I', titlePrefix: 'Tháng 11/2026 · ', badge: 'ĐỀ THÁNG 11/2026 · CUỐI KỲ I', heading: 'Đề tháng 11/2026 · Ôn thi cuối kỳ I' },
+};
+export const hasCollectionGrade = (collection: ExamCollectionId, grade: number): grade is ExamGrade => !!EXAM_COLLECTIONS[collection].counts[grade as ExamGrade];
+export function isValidCollectionExamId(collection: ExamCollectionId, grade: ExamGrade, id: string) {
+  const config = EXAM_COLLECTIONS[collection];
+  const prefix = config.idPrefix(grade);
   const number = id.slice(prefix.length);
-  return id.startsWith(prefix) && /^\d{2}$/.test(number) && Number(number) >= 1 && Number(number) <= MIDTERM_EXAM_COUNTS[grade];
+  const count = config.counts[grade] ?? 0;
+  return id.startsWith(prefix) && /^\d{2}$/.test(number) && Number(number) >= 1 && Number(number) <= count;
 }
 
 export interface ExamQuestion {
@@ -19,6 +48,8 @@ export interface ExamQuestion {
   referenceHtml?: string;
   note?: string;
   unscored?: boolean;
+  /** Vietnamese explanation (trusted static HTML from the reviewed data), shown once revealed. */
+  explanation?: string;
 }
 export interface ExamSection {
   id: string;
@@ -34,7 +65,10 @@ export interface Grade6Exam {
   title: string;
   subtitle: string;
   sections: ExamSection[];
-  audio: { title: string; src: string; duration: number; sectionIds?: string[]; sourceName: string }[];
+  /** Listening transcript is revealed only after the matching questions are answered. */
+  audio: { title: string; src: string; duration: number; sectionIds?: string[]; sourceName: string; transcript?: string }[];
+  /** Short summary of the teacher's "nội dung kiểm tra" sheet. */
+  scopeHtml?: string;
 }
 export interface ExamSummary {
   id: string;
@@ -56,7 +90,7 @@ export interface ExamAttempt {
   startedAt: number;
 }
 export const newAttempt = (): ExamAttempt => ({ submissionId: crypto.randomUUID(), revision: Date.now(), answers: {}, checked: [], submitted: false, startedAt: Date.now() });
-export const attemptKey = (id: string, mode: ExamMode) => `coyen:grade${id.startsWith('vedec-g9-') ? 9 : id.startsWith('vedec-g8-') ? 8 : id.startsWith('vedec-g7-') ? 7 : 6}:v1:${id}:${mode}`;
+export const attemptKey = (id: string, mode: ExamMode) => `coyen:grade${id.match(/^(?:vedec|ck1)-g([6-9])-/)?.[1] ?? 6}:v1:${id}:${mode}`;
 
 // Short answers accept case, punctuation, apostrophe and contraction variants.
 // They deliberately do not use fuzzy matching, which could accept wrong grammar.

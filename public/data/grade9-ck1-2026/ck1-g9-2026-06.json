@@ -1,0 +1,730 @@
+{
+  "id": "ck1-g9-2026-06",
+  "number": 6,
+  "title": "Đề 06",
+  "subtitle": "Tiếng Anh 9 · Global Success · Cuối học kỳ I · Đề tháng 11/2026",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "A. LISTENING (2.0 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "PART 1. Listen to the recording about school in the past and decide whether the statements are True (T) or False (F). You will listen to the recording TWICE. (1.0 pt)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> One-room schoolhouses had more than thirty students at a time.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "referenceHtml": "<p><strong>1.</strong> One-room schoolhouses had more than thirty students at a time.</p>",
+          "explanation": "<p>Bài nghe: <em>\"Most of the one-room schoolhouses only had about <strong>15 to 20 children</strong>.\"</em></p><p>Dịch: Hầu hết các trường một phòng học chỉ có khoảng 15 đến 20 học sinh.</p><p>Câu đề nói <em>more than thirty students</em> (hơn 30 học sinh) → khác con số trong bài → <strong>F (False)</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> The teacher in a one-room schoolhouse taught all subjects.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "referenceHtml": "<p><strong>2.</strong> The teacher in a one-room schoolhouse taught all subjects.</p>",
+          "explanation": "<p>Bài nghe: <em>\"The one-room schoolhouses had just one teacher… <strong>The teacher also taught all subjects</strong>.\"</em></p><p>Dịch: Trường một phòng học chỉ có một giáo viên… Giáo viên đó dạy tất cả các môn.</p><p>Khớp hoàn toàn với câu đề → <strong>T (True)</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Reciting was a common activity in one-room schoolhouses</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "referenceHtml": "<p><strong>3.</strong> Reciting was a common activity in one-room schoolhouses</p>",
+          "explanation": "<p>Bài nghe: <em>\"In one-room schoolhouses, students did <strong>a lot of reciting</strong> and memorizing. Reciting means that they said out loud what they learned.\"</em></p><p>Dịch: Ở trường một phòng học, học sinh đọc thuộc lòng và ghi nhớ rất nhiều. <em>Reciting</em> nghĩa là nói to những gì đã học.</p><p><em>a lot of reciting</em> = đọc thuộc lòng là hoạt động phổ biến (<em>common activity</em>) → <strong>T (True)</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Students only had to memorise poems in one-room schoolhouses.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "referenceHtml": "<p><strong>4.</strong> Students only had to memorise poems in one-room schoolhouses.</p>",
+          "explanation": "<p>Bài nghe: <em>\"They were often asked to memorize poems. They had to memorize <strong>famous speeches and important facts, too</strong>.\"</em></p><p>Dịch: Học sinh thường phải học thuộc thơ, và còn phải học thuộc cả những bài diễn văn nổi tiếng và các sự kiện quan trọng.</p><p>Câu đề có từ <strong>only</strong> (chỉ học thuộc thơ) → sai, vì ngoài thơ còn diễn văn và sự kiện → <strong>F (False)</strong>. Mẹo: câu T/F có từ tuyệt đối như <em>only, all, never</em> thường là bẫy.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5</strong><strong>. </strong>All students in this school were the same age<strong>.</strong></p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "referenceHtml": "<p><strong>5</strong><strong>. </strong>All students in this school were the same age<strong>.</strong></p>",
+          "explanation": "<p>Bài nghe: <em>\"That teacher instructed all students <strong>from the age of 5 or 6, up to ages 13 or 14, or even older</strong>.\"</em></p><p>Dịch: Giáo viên dạy tất cả học sinh từ 5–6 tuổi đến 13–14 tuổi, thậm chí lớn hơn.</p><p>Học sinh nhiều độ tuổi khác nhau học chung, nên câu <em>All students in this school were the same age</em> (cùng tuổi) → <strong>F (False)</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "PART 2. Listen to the recording about a girl’s experience at school and choose the correct answer (A, B, C, or D). You will listen to the recording TWICE. (1.0 pt)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6</strong>. Who originally lent the book to Hoa?</p>\n<p>A. Linh\t\tB. Mai\tC. other classmates       D. the teacher</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>6</strong>. Who originally lent the book to Hoa?</p>\n<p>A. Linh\t\tB. Mai\tC. other classmates       D. the teacher</p>",
+          "explanation": "<p>Bài nghe: <em>\"I borrowed a book from <strong>Mai</strong>, one of my peers.\"</em> Cuối bài: <em>\"I could finally return it to Mai…\"</em> và bài học <em>\"return what I borrowed to the original lender only\"</em>.</p><p>Dịch: Tôi mượn một cuốn sách của Mai, một bạn cùng lớp.</p><p>Người cho mượn ban đầu (<em>original lender</em>) là Mai; Linh chỉ là người mượn lại từ Hoa. → Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7</strong>. Why did Hoa feel helpless?</p>\n<p>A. Mai asked for the book back, but Hoa didn’t have it.</p>\n<p>B. The teacher scolded Hoa.</p>\n<p>C. Linh refused to give the book back.     </p>\n<p>D. Mai wanted a new book. </p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>7</strong>. Why did Hoa feel helpless?</p>\n<p>A. Mai asked for the book back, but Hoa didn’t have it.</p>\n<p>B. The teacher scolded Hoa.</p>\n<p>C. Linh refused to give the book back.     </p>\n<p>D. Mai wanted a new book. </p>",
+          "explanation": "<p>Bài nghe: <em>\"Mai took the book from Linh, but <strong>still asked me to return it</strong>. I felt helpless and almost burst into tears.\"</em></p><p>Dịch: Mai đã lấy lại sách từ Linh nhưng vẫn đòi tôi trả sách. Tôi thấy bất lực và suýt bật khóc.</p><p>Hoa bất lực vì Mai đòi sách mà Hoa không còn giữ sách → A. Loại B (cô giáo không mắng Hoa), C (Linh đã đưa sách cho Mai, không phải từ chối trả), D (Mai không cần sách mới). → Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8</strong><strong>.</strong> What did the form teacher ask Linh to do?</p>\n<p>A. Buy a new book for Mai.        \t\t B. Apologize to Mai.</p>\n<p>C. Return the book to Hoa.                 \t D. Give Mai some money.</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>8</strong><strong>.</strong> What did the form teacher ask Linh to do?</p>\n<p>A. Buy a new book for Mai.        \t\t B. Apologize to Mai.</p>\n<p>C. Return the book to Hoa.                 \t D. Give Mai some money.</p>",
+          "explanation": "<p>Bài nghe: <em>\"Then she said to Linh, '<strong>Linh, give the book back to Hoa.</strong> You took it from Hoa.'\"</em></p><p>Dịch: Rồi cô nói với Linh: \"Linh, trả sách lại cho Hoa. Em đã mượn nó từ Hoa mà.\"</p><p>Cô yêu cầu Linh trả sách cho Hoa → C. Lời xin lỗi (<em>with an apology</em>) là Linh tự nói với Hoa sau đó, không phải với Mai; mua sách mới hay đưa tiền không được nhắc. → Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9</strong>. How did Mai react after the teacher’s solution?</p>\n<p>A. She apologized immediately.           \t B. She stood quietly.</p>\n<p>C. She felt ashamed of her trick.          \t D. She felt so happy.</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>9</strong>. How did Mai react after the teacher’s solution ?</p>\n<p>A. She apologized immediately.           \t B. She stood quietly.</p>\n<p>C. She felt ashamed of her trick.          \t D. She felt so happy.</p>",
+          "explanation": "<p>Bài nghe: <em>\"I could finally return it to Mai, who then <strong>felt ashamed about her trick</strong>.\"</em></p><p>Dịch: Cuối cùng tôi trả được sách cho Mai, và lúc đó Mai thấy xấu hổ vì trò mánh khóe của mình.</p><p>Bẫy: <em>\"They stood there saying nothing\"</em> (đứng im) xảy ra <strong>trước</strong> khi vấn đề được giải quyết, và nói về cả Mai và Linh; câu hỏi hỏi phản ứng của Mai sau cùng. → Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong>  Who learnt a lesson from this experience: remember to return what she borrowed to the original lender only.</p>\n<p>  A.Hoa  \t \t B.Mai      \tC.Linh      \t\tD.Hoa’s peers</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>10.</strong>  Who learnt a lesson from this experience: remember to return what she borrowed to the original lender only.</p>\n<p>  A.Hoa  \t \t B.Mai      \tC.Linh      \t\tD.Hoa’s peers</p>",
+          "explanation": "<p>Câu cuối bài: <em>\"<strong>I</strong> also learned a lesson: I will return what I borrowed to the original lender only.\"</em></p><p>Người kể chuyện xưng \"I\" chính là <strong>Hoa</strong> – cô giáo nói <em>\"You took it from Hoa\"</em> và Linh trả sách lại cho \"me\".</p><p>Dịch bài học: Tôi sẽ chỉ trả đồ đã mượn cho đúng người cho mượn ban đầu. → Chọn <strong>A</strong>.</p>"
+        }
+      ],
+      "audioStart": 153
+    },
+    {
+      "id": "s4",
+      "title": "B. KNOWLEDGE OF LANGUAGE (2.0 POINTS)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "PART 1: Read the following passage and choose the correct answer A, B, C or D. (1.0 pt)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p>Respect for ancestors is a vital element of Vietnamese culture. In the past, families lived in (11) ________ households, with grandparents, parents, and children all sharing a roof. Ancestral altars were a prominent feature in every home, adorned with fresh flowers, incense, and (12) ________ of food and drink. Special ceremonies were held throughout the year to honor (13) ________ relatives. During Tet, the Vietnamese New Year, feasts were prepared (14) ________ ancestral spirits back to the home. Families would gather around the altar, sharing stories and expressing gratitude. This deep respect for the past ensured a strong sense of family identity and continuity, with traditions passed (15) ________ from generation to generation.</p>",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11</strong>.  A. extended                \tB. nuclear      \tC. communal          D. common</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>11</strong>.  A. extended                \tB. nuclear      \tC. communal          D. common</p>",
+          "explanation": "<p>Câu giải thích ngay sau chỗ trống: <em>with grandparents, parents, and children all sharing a roof</em> (ông bà, bố mẹ, con cái sống chung một nhà) → đó là <strong>extended households / extended family</strong> (gia đình nhiều thế hệ).</p><p>Loại B <em>nuclear</em> (gia đình hạt nhân – chỉ bố mẹ và con), C <em>communal</em> (thuộc cộng đồng), D <em>common</em> (phổ biến, chung).</p><p>→ Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>12</strong>.  A. offers       \tB. offered     \tC. offering         \t    D. Offerings    </p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>12</strong>.  A. offers       \tB. offered     \tC. offering         \t    D. Offerings    </p>",
+          "explanation": "<p>Chỗ trống đứng sau <em>and</em>, song song với các danh từ <em>fresh flowers, incense</em> → cần <strong>danh từ</strong>. Cụm <em>offerings of food and drink</em> = lễ vật, đồ cúng gồm đồ ăn thức uống.</p><p><em>offering</em> (danh từ đếm được) dùng số nhiều <strong>offerings</strong> vì có nhiều món cúng.</p><p>Loại A <em>offers</em> (lời đề nghị/động từ), B <em>offered</em> (động từ quá khứ), C <em>offering</em> (số ít, không hợp với nhiều món). → Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "13",
+          "html": "<p><strong>13</strong>. A. current                        B. existing          \tC. deceased    \t    D. present</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>13</strong>. A. current                        B. existing          \tC. deceased    \t    D. present</p>",
+          "explanation": "<p>Ngữ cảnh thờ cúng tổ tiên: các nghi lễ để tưởng nhớ người thân <strong>đã khuất</strong> → <strong>deceased relatives</strong>.</p><p>Loại A <em>current</em> (hiện tại), B <em>existing</em> (đang tồn tại), D <em>present</em> (có mặt, hiện tại) – đều chỉ người còn sống, trái với ý \"tổ tiên\".</p><p>Dịch: Các nghi lễ đặc biệt được tổ chức quanh năm để tưởng nhớ người thân đã khuất. → Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "14",
+          "html": "<p><strong>14</strong>. A. welcoming   \tB. welcome         \tC.  to welcome       D. Welcomed</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>14</strong>. A. welcoming   \tB. welcome         \tC.  to welcome       D. Welcomed</p>",
+          "explanation": "<p>Chỗ trống chỉ <strong>mục đích</strong> của việc chuẩn bị cỗ: <em>feasts were prepared <strong>to welcome</strong> ancestral spirits back to the home</em> (cỗ được chuẩn bị để đón ông bà tổ tiên về nhà).</p><p>Ghi nhớ: <strong>to V</strong> chỉ mục đích (= <em>in order to V</em>).</p><p>Loại A <em>welcoming</em>, B <em>welcome</em>, D <em>Welcomed</em> – không diễn tả mục đích sau một mệnh đề bị động hoàn chỉnh. → Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "15",
+          "html": "<p><strong>15</strong>. A. up               \tB. on                    \tC. off                      D. down</p>",
+          "kind": "choice",
+          "answers": [
+            "D",
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>15</strong>. A. up               \tB. on                    \tC. off                      D. down</p>",
+          "explanation": "<p>Cụm động từ <strong>pass down (from generation to generation)</strong> = truyền lại (từ đời này sang đời khác).</p><p><em>traditions passed down from generation to generation</em> = truyền thống được lưu truyền qua các thế hệ.</p><p>Đây là cụm được học trong Unit 4 nên đáp án là <strong>D</strong>. Tuy nhiên <em>pass on</em> (truyền lại cho người sau) cũng dùng được trong câu này (<em>traditions passed on from generation to generation</em>), nên hệ thống chấp nhận cả <strong>B</strong>.</p><p>Loại A <em>pass up</em> (bỏ lỡ cơ hội) và C <em>pass off</em> (diễn ra, mạo nhận là…) – sai nghĩa.</p>",
+          "note": "Đáp án gốc chỉ ghi D (passed down). \"Passed on from generation to generation\" cũng đúng nghĩa và ngữ pháp, nên chấp nhận cả B."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "PART 2: Read the following leaflet and mark the letter A, B, C, or D on your answer sheet to indicate the correct word or phrase that best fits each of the numbered blanks. (1.0pt)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>🌿</strong><strong> LEAFLET: TAKE CARE OF YOUR HEALTH</strong></p>\n<p>Stay Healthy – Stay Happy!</p>\n<p>Taking care of your health is easier than you think!</p>\n<p>Eat more fruit and (16) ______ every day. Drink plenty of water and sleep at least eight hours a day .</p>\n<p>Do exercise regularly - go jogging, cycle, or take up yoga.</p>\n<p>You should avoid junk food and (17) ______down on sugary drinks.</p>\n<p>Remember, if you (18) ______ after your body, it (19) ______ keep you strong and full of (20) ______!</p>",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "16",
+          "html": "<p><strong>16</strong><strong> </strong>A. meat\t\tB. vegetables\t\tC. hot dog\t           D. pizza</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>16</strong><strong> </strong>A. meat\t\tB. vegetables\t\tC. hot dog\t           D. pizza</p>",
+          "explanation": "<p>Collocation quen thuộc: <strong>fruit and vegetables</strong> (rau quả). Tờ rơi khuyên sống khỏe nên ăn nhiều trái cây và <strong>rau</strong> mỗi ngày.</p><p>Loại A <em>meat</em> (thịt – không phải lời khuyên \"ăn nhiều hơn\"), C <em>hot dog</em>, D <em>pizza</em> (đồ ăn nhanh – trái với lời khuyên tránh <em>junk food</em> ở câu sau).</p><p>→ Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "17",
+          "html": "<p><strong>17</strong><strong>.</strong>A. slow\t\tB. turn\t\tC. cut\t\t\t D. sit</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>17</strong><strong>.</strong>A. slow\t\tB. turn\t\tC. cut\t\t\t D. sit</p>",
+          "explanation": "<p>Phía sau đã in sẵn <em>down on</em> → cụm động từ <strong>cut down on</strong> = cắt giảm (lượng ăn uống thứ gì).</p><p><em>You should avoid junk food and cut down on sugary drinks.</em> (Bạn nên tránh đồ ăn vặt và hạn chế đồ uống có đường.)</p><p>Loại A <em>slow down</em> (chậm lại), B <em>turn down</em> (từ chối, vặn nhỏ), D <em>sit down</em> (ngồi xuống) – không đi với <em>on</em> theo nghĩa này. → Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "18",
+          "html": "<p><strong>18</strong><strong>.</strong>A. look\t\tB. looks\t\tC. looked\t\t D. look after</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>18</strong><strong>.</strong>A. look\t\tB. looks\t\tC. looked\t\t D. look after</p>",
+          "explanation": "<p>Câu điều kiện loại 1: <strong>If + S + V (hiện tại đơn), S + will + V</strong>. Chủ ngữ <em>you</em> → động từ nguyên mẫu <strong>look</strong>.</p><p>Chữ <em>after</em> đã in sẵn sau chỗ trống → chỉ điền <em>look</em> để thành <em>look after your body</em> (chăm sóc cơ thể).</p><p>Loại B <em>looks</em> (chủ ngữ ngôi 3 số ít), C <em>looked</em> (điều kiện loại 2), D <em>look after</em> (lặp lại <em>after</em>). → Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "19",
+          "html": "<p><strong>19</strong><strong>.</strong>A. will\t\tB. would\t\tC. is\t\t\t D. has</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>19</strong><strong>.</strong>A. will\t\tB. would\t\tC. is\t\t\t D. has</p>",
+          "explanation": "<p>Mệnh đề chính của câu điều kiện loại 1: <strong>S + will + V nguyên mẫu</strong> → <em>it <strong>will</strong> keep you strong</em>.</p><p>Loại B <em>would</em> (điều kiện loại 2, không hợp với <em>if you look</em> ở hiện tại), C <em>is</em>, D <em>has</em> (không đứng trước động từ nguyên mẫu <em>keep</em>).</p><p>Dịch: Nếu bạn chăm sóc cơ thể, nó sẽ giữ cho bạn khỏe mạnh. → Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s6-q5",
+          "number": "20",
+          "html": "<p><strong>20</strong><strong>.</strong>A. power\t\tB. force\t\tC. energy\t\t D. vitamin</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>20</strong><strong>.</strong>A. power\t\tB. force\t\tC. energy\t\t D. vitamin</p>",
+          "explanation": "<p>Collocation: <strong>full of energy</strong> = tràn đầy năng lượng.</p><p><em>it will keep you strong and full of energy!</em> (cơ thể sẽ giúp bạn khỏe mạnh và tràn đầy năng lượng).</p><p>Loại A <em>power</em> (sức mạnh, quyền lực), B <em>force</em> (lực, sức ép), D <em>vitamin</em> – không tạo thành cụm tự nhiên với <em>full of</em> để nói về sức khỏe con người. → Chọn <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "C. READING (2.0 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s8",
+      "title": "PART 1: Read the following passage and choose the correct answer A, B, C or D. (1.0 pt)",
+      "part": "READING",
+      "introHtml": "<p>We went camping at Ba Vi National Park, 60 kilometers to the west of Ha Noi. Our teacher chose this location as it is not far from Ha Noi and is famous as a mountainous ecological tourism centre. It is home to hundreds of wildlife species, so we had a chance to get into a real natural habitat. We went there on a coach. We set off early and because the road was a bit bumpy and tricky, we were tired when we arrived. After about two hours, we finally reached the campsite in Ngoc Hoa cave area. We set up our camps before exploring the park. We explored the rich nature in the Botanical Garden, trying to take deep breaths of the fresh air and enjoying the diversity of the flora there. We took photos of the places we saw. At night, we burnt wood for a campfire. We sat around the fire and sang and danced. We also had team-building activities, which were exciting and memorable. On the next day, we went trekking to Thuong Temple - a national cultural monument at Tan Vien Peak. We learnt much about the culture associated with the legend Son Tinh and Thuy Tinh from our guide.</p>",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "21",
+          "html": "<p><strong>21. The passage is mainly about _____.</strong></p>\n<p>A. the beauty of Ba Vi National Park</p>\n<p>B. a camping location at Ba Vi National Park</p>\n<p>C. the experience of the author at Ba Vi National Park</p>\n<p>D. the nature of Ba Vi National Park</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>21. The passage is mainly about _____.</strong></p>\n<p>A. the beauty of Ba Vi National Park</p>\n<p>B. a camping location at Ba Vi National Park</p>\n<p>C. the experience of the author at Ba Vi National Park</p>\n<p>D. the nature of Ba Vi National Park</p>",
+          "explanation": "<p>Bài kể lại chuyến cắm trại của \"chúng tôi\" từ lúc xuất phát, dựng trại, khám phá vườn thực vật, đốt lửa trại đến ngày hôm sau đi bộ lên đền Thượng – tức là <strong>trải nghiệm của tác giả</strong> ở Vườn quốc gia Ba Vì.</p><p>Loại A, D (vẻ đẹp / thiên nhiên chỉ là một phần), B (địa điểm cắm trại chỉ là bối cảnh, không phải nội dung chính).</p><p>Mẹo: bài kể theo trình tự thời gian, ngôi \"we\" → thường là \"experience\". → Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "22",
+          "html": "<p><strong>22. The teacher chose the location because it is - _____.</strong></p>\n<p>A. just on the outskirts of Ha Noi</p>\n<p>B. to the west of Ha Noi</p>\n<p>C. very far from Ha Noi</p>\n<p>D. a famous mountainous ecological tourism centre</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>22. The teacher chose the location because it is - _____.</strong></p>\n<p>A. just on the outskirts of Ha Noi</p>\n<p>B. to the west of Ha Noi</p>\n<p>C. very far from Ha Noi</p>\n<p>D. a famous mountainous ecological tourism centre</p>",
+          "explanation": "<p>Bằng chứng: <em>Our teacher chose this location as it is not far from Ha Noi and is <strong>famous as a mountainous ecological tourism centre</strong>.</em></p><p>Dịch: Cô giáo chọn nơi này vì không xa Hà Nội và nổi tiếng là trung tâm du lịch sinh thái vùng núi.</p><p>Loại A (bài không nói \"ngay ngoại ô\"), B (vị trí phía tây chỉ là thông tin địa lý, không phải lý do), C (ngược với <em>not far</em>). → Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s8-q3",
+          "number": "23",
+          "html": "<p><strong>23. The park is home to hundreds of wildlife species, so students can _____</strong></p>\n<p>A. take a lot of amazing photos</p>\n<p>B. explore a real natural habitat</p>\n<p>C. avoid pollution</p>\n<p>D. see wild animals easily</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>23. The park is home to hundreds of wildlife species, so students can _____</strong></p>\n<p>A. take a lot of amazing photos</p>\n<p>B. explore a real natural habitat</p>\n<p>C. avoid pollution</p>\n<p>D. see wild animals easily</p>",
+          "explanation": "<p>Bằng chứng: <em>It is home to hundreds of wildlife species, so we had a chance to <strong>get into a real natural habitat</strong>.</em></p><p>Dịch: Nơi đây là nhà của hàng trăm loài động vật hoang dã, nên chúng tôi có cơ hội vào một môi trường sống tự nhiên thật sự. <em>get into</em> ≈ <em>explore</em>.</p><p>Loại A (chụp ảnh được nhắc nhưng không phải kết quả của \"home to hundreds of wildlife species\"), C, D không có trong bài. → Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s8-q4",
+          "number": "24",
+          "html": "<p><strong>24. The students were tired because ______</strong></p>\n<p>A. they didn&#x27;t eat breakfast</p>\n<p>B. they set off too early</p>\n<p>C. the road was a little bumpy and tricky</p>\n<p>D. the itinerary was difficult to follow</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>24. The students were tired because ______</strong></p>\n<p>A. they didn&#x27;t eat breakfast</p>\n<p>B. they set off too early</p>\n<p>C. the road was a little bumpy and tricky</p>\n<p>D. the itinerary was difficult to follow</p>",
+          "explanation": "<p>Bằng chứng: <em>We set off early and <strong>because the road was a bit bumpy and tricky</strong>, we were tired when we arrived.</em></p><p>Dịch: Chúng tôi khởi hành sớm và vì đường hơi gập ghềnh, khó đi nên đến nơi ai cũng mệt.</p><p>Bẫy B: <em>set off early</em> có trong bài nhưng không phải nguyên nhân (từ <em>because</em> đứng trước <em>the road…</em>). A, D không được nhắc. → Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s8-q5",
+          "number": "25",
+          "html": "<p><strong>25. At the camping site, the students did NOT _____.</strong></p>\n<p>A. make a campfire</p>\n<p>B. sing and dance together</p>\n<p>C. have team-building activities</p>\n<p>D. perform a tribal dance</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>25. At the camping site, the students did NOT _____.</strong></p>\n<p>A. make a campfire</p>\n<p>B. sing and dance together</p>\n<p>C. have team-building activities</p>\n<p>D. perform a tribal dance</p>",
+          "explanation": "<p>Câu hỏi NOT: tìm hoạt động <strong>không</strong> có trong bài.</p><p>Bài viết: <em>At night, we burnt wood for a campfire. We sat around the fire and sang and danced. We also had team-building activities…</em> → A (đốt lửa trại), B (hát và nhảy), C (hoạt động gắn kết đội nhóm) đều có.</p><p>D <em>perform a tribal dance</em> (biểu diễn điệu múa bộ tộc) không được nhắc. → Chọn <strong>D</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "PART 2: Choose the correct answer A, B, C, or D to fill in each blank in the following passage. (1.0 pt)",
+      "part": "READING",
+      "introHtml": "<p>There are differences in terms of food habits between past and present lifestyles. People used to grow food like fruits, vegetables, and (26) ____. They raised fish in ponds and livestock on farms. They always had (27) ____ food. Their diet contained a lot of vegetables and fruits. They were, therefore, healthier and didn&#x27;t need much extra (28) ____ because their daily work kept their bodies running. They had few diseases, especially those related to their digestive system. At present, technology has turned agriculture into mass (29) ____. Pesticides are used to assure fruitful crops. People keep their food in the fridge for some days or weeks before using it. Ready-made food at markets uses preservatives to keep it (30) ____. People eat more spicy fried food. Fast food is another major factor in modern food habits. </p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "26",
+          "html": "<p><strong>26</strong>. \tA. cereal            \tB. bananas                 C. cattle               D. carrots</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>26</strong>. \tA. cereal            \tB. bananas                 C. cattle               D. carrots</p>",
+          "explanation": "<p><em>grow food like fruits, vegetables, and ____</em>: cần một loại cây trồng <strong>khác</strong> với rau và quả → <strong>cereal</strong> (ngũ cốc: lúa, ngô…).</p><p>Loại B <em>bananas</em> (thuộc nhóm trái cây), D <em>carrots</em> (thuộc nhóm rau) – trùng với hai từ đã liệt kê; C <em>cattle</em> (gia súc) không \"trồng\" được, và câu sau đã nói <em>livestock on farms</em>.</p><p>→ Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "27",
+          "html": "<p><strong>27</strong><strong>.</strong> \tA. convenient    \tB. ready-made     \tC. fresh                D. old</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>27</strong><strong>.</strong> \tA. convenient    \tB. ready-made     \tC. fresh                D. old</p>",
+          "explanation": "<p>Người xưa tự trồng trọt, nuôi cá, chăn nuôi → luôn có đồ ăn <strong>fresh</strong> (tươi).</p><p>Đối chiếu với đoạn sau: ngày nay mới có <em>ready-made food</em> và để đồ ăn trong tủ lạnh nhiều ngày → A <em>convenient</em>, B <em>ready-made</em> là đặc điểm hiện đại; D <em>old</em> (cũ) trái ý.</p><p>→ Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "28",
+          "html": "<p><strong>28</strong>. \tA. food              \tB. exercise           \tC. energy             D. medicine</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>28</strong>. \tA. food              \tB. exercise           \tC. energy             D. medicine</p>",
+          "explanation": "<p>Bằng chứng ngay sau chỗ trống: <em>because their daily work kept their bodies running</em> (vì công việc hằng ngày đã giúp cơ thể vận động).</p><p>→ Người xưa không cần tập thể dục thêm: <em>didn't need much extra <strong>exercise</strong></em>.</p><p>Loại A <em>food</em>, C <em>energy</em>, D <em>medicine</em> – không có quan hệ nguyên nhân với \"lao động giúp cơ thể vận động\". → Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "29",
+          "html": "<p><strong>29</strong>. \tA. crops             \tB. farming           \tC. storage             D. production</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>29</strong>. \tA. crops             \tB. farming           \tC. storage             D. production</p>",
+          "explanation": "<p>Collocation: <strong>mass production</strong> = sản xuất hàng loạt.</p><p><em>technology has turned agriculture into mass production</em> = công nghệ đã biến nông nghiệp thành sản xuất hàng loạt; câu sau nói về thuốc trừ sâu để đảm bảo mùa màng bội thu.</p><p>Loại A <em>mass crops</em>, B <em>mass farming</em>, C <em>mass storage</em> – không phải cụm cố định với nghĩa này. → Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s9-q5",
+          "number": "30",
+          "html": "<p><strong>30</strong><strong>.</strong> \tA. shorter          \tB. longer              \tC. stronger           D. healthier</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>30</strong><strong>.</strong> \tA. shorter          \tB. longer              \tC. stronger           D. healthier</p>",
+          "explanation": "<p>Chất bảo quản (<em>preservatives</em>) dùng để giữ thực phẩm được <strong>lâu hơn</strong>: cấu trúc <em>keep it + tính từ so sánh</em> → <em>keep it <strong>longer</strong></em>.</p><p>Loại A <em>shorter</em> (ngắn hơn – ngược nghĩa), C <em>stronger</em>, D <em>healthier</em> (chất bảo quản không làm đồ ăn khỏe hơn).</p><p>→ Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "D. WRITING (2.0 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "PART 1: Choose the correct answer A, B, C or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text. (1.0 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "31",
+          "html": "<p><strong>3</strong><strong>1</strong><strong>: </strong></p>\n<p>a: OK. I have visited Co Loa Citadel.</p>\n<p>b: Can you tell me about one historical place you have visited?</p>\n<p>c: It is located in Dong Anh District, Ha Noi.</p>\n<p>d: Where is it located?</p>\n<p>A. a-b-c-d\tB. b-a-c-d\tC. b-a-d-c\tD. c-d-b-a</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>3</strong><strong>1</strong><strong>: </strong></p>\n<p>a: OK. I have visited Co Loa Citadel.</p>\n<p>b: Can you tell me about one historical place you have visited?</p>\n<p>c: It is located in Dong Anh District, Ha Noi.</p>\n<p>d: Where is it located?</p>\n<p>A. a-b-c-d\tB. b-a-c-d\tC. b-a-d-c\tD. c-d-b-a</p>",
+          "explanation": "<p>Trình tự hỏi – đáp:</p><ul><li><strong>b</strong>: <em>Can you tell me about one historical place you have visited?</em> (câu hỏi mở đầu)</li><li><strong>a</strong>: <em>OK. I have visited Co Loa Citadel.</em></li><li><strong>d</strong>: <em>Where is it located?</em></li><li><strong>c</strong>: <em>It is located in Dong Anh District, Ha Noi.</em></li></ul><p>Câu trả lời (c) phải đứng ngay sau câu hỏi <em>Where…?</em> (d). → b-a-d-c, chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s11-q2",
+          "number": "32",
+          "html": "<p><strong>3</strong><strong>2</strong><strong>:</strong><strong> </strong></p>\n<p>a: Yes, I did.</p>\n<p>b: It was a brilliant sci-fi and we were so thrilled to see the space exploration of the hero.</p>\n<p>c: How was the film?</p>\n<p>d: Kate, did you go to see the new film with Mi last weekend?</p>\n<p>A. a-b-c-d\t\t\t B. b-c-d-a\t\t\tC. d-c-a-b\t\tD. d-a-c-b</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>3</strong><strong>2</strong><strong>:</strong><strong> </strong></p>\n<p>a: Yes, I did.</p>\n<p>b: It was a brilliant sci-fi and we were so thrilled to see the space exploration of the hero.</p>\n<p>c: How was the film?</p>\n<p>d: Kate, did you go to see the new film with Mi last weekend?</p>\n<p>A. a-b-c-d\t\t\t B. b-c-d-a\t\t\tC. d-c-a-b\t\tD. d-a-c-b</p>",
+          "explanation": "<p>Trình tự:</p><ul><li><strong>d</strong>: <em>Kate, did you go to see the new film with Mi last weekend?</em></li><li><strong>a</strong>: <em>Yes, I did.</em> (trả lời câu hỏi Yes/No với <em>did</em>)</li><li><strong>c</strong>: <em>How was the film?</em></li><li><strong>b</strong>: <em>It was a brilliant sci-fi…</em> (trả lời <em>How was…?</em>)</li></ul><p>Mẹo: <em>Yes, I did</em> chỉ đáp được câu hỏi bắt đầu bằng <em>Did…?</em> → d-a-c-b, chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s11-q3",
+          "number": "33",
+          "html": "<p><strong>3</strong><strong>3</strong><strong>:</strong><strong> </strong></p>\n<p>a: I attended a course on soft skills with a group of young trainers</p>\n<p>b: We worked in groups on different projects. We also learned to solve problems.  We had various experiences.</p>\n<p>c: What did you do?</p>\n<p>d: What course did you attend?</p>\n<p>A. d-a-c-b                          B. b-c-a-d\t \t\t C. c-a-d-b\t\tD. d-b-a-c</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>3</strong><strong>3</strong><strong>:</strong><strong> </strong></p>\n<p>a: I attended a course on soft skills with a group of young trainers</p>\n<p>b: We worked in groups on different projects. We also learned to solve problems.             We had various experiences.</p>\n<p>c: What did you do?</p>\n<p>d: What course did you attend?</p>\n<p>A. d-a-c-b                          B. b-c-a-d\t \t\t C. c-a-d-b\t\tD. d-b-a-c</p>",
+          "explanation": "<p>Trình tự:</p><ul><li><strong>d</strong>: <em>What course did you attend?</em></li><li><strong>a</strong>: <em>I attended a course on soft skills…</em></li><li><strong>c</strong>: <em>What did you do?</em></li><li><strong>b</strong>: <em>We worked in groups on different projects…</em></li></ul><p>Mỗi câu hỏi đi liền với câu trả lời của nó: d → a, c → b. → d-a-c-b, chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s11-q4",
+          "number": "34",
+          "html": "<p><strong>  3</strong><strong>4</strong><strong>:</strong><strong> </strong></p>\n<p>a: It looks that way. There isn&#x27;t a lot of trash all over the place. How about your hometown?</p>\n<p>b: I like the fresh air here. I guess it&#x27;s because there are no factories around.</p>\n<p>c: Yeah. And I think the local authority does a great job. They keep the streets clean.</p>\n<p>d: I wish I could live in Da Lat. It&#x27;s such a healthy place to live.</p>\n<p>A. <strong> </strong><strong> </strong>d-c-b-a                           B. a-b-c-d\t           C. d-b-c-a                D. b-a-d-c</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>  3</strong><strong>4</strong><strong>:</strong><strong> </strong></p>\n<p>a: It looks that way. There isn&#x27;t a lot of trash all over the place. How about your hometown?</p>\n<p>b: I like the fresh air here. I guess it&#x27;s because there are no factories around.</p>\n<p>c: Yeah. And I think the local authority does a great job. They keep the streets clean.</p>\n<p>d: I wish I could live in Da Lat. It&#x27;s such a healthy place to live.</p>\n<p>A. <strong> </strong><strong> </strong>d-c-b-a                           B. a-b-c-d\t           C. d-b-c-a                D. b-a-d-c</p>",
+          "explanation": "<p>Trình tự:</p><ul><li><strong>d</strong>: <em>I wish I could live in Da Lat. It's such a healthy place to live.</em> (mở đầu)</li><li><strong>b</strong>: <em>I like the fresh air here. I guess it's because there are no factories around.</em></li><li><strong>c</strong>: <em>Yeah. And I think the local authority does a great job. They keep the streets clean.</em></li><li><strong>a</strong>: <em>It looks that way. There isn't a lot of trash all over the place. How about your hometown?</em></li></ul><p><em>Yeah. And…</em> (c) là lời đồng tình bổ sung cho (b); <em>It looks that way</em> (a) đáp lại ý \"đường phố sạch\" của (c) rồi chuyển chủ đề bằng câu hỏi. → d-b-c-a, chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s11-q5",
+          "number": "35",
+          "html": "<p><strong>    3</strong><strong>5</strong><strong>:</strong><strong> </strong></p>\n<p>a. Those are great goals! For nutrition, it&#x27;s important to focus on eating a balanced diet. You can start by making small changes, like swapping out sugary drinks for water or choosing fruits instead of candies.</p>\n<p>b. That&#x27;s great that you&#x27;re interested in making healthy choices! What are some of the changes you&#x27;ve thought about making?</p>\n<p>c. Well, I know I need to eat healthier, but it&#x27;s hard to know what to eat. And I want to start exercising more, but I don&#x27;t know how to start.</p>\n<p>d.  Hi! I want to talk to you about healthy living. I&#x27;ve tried to make some changes in my life to be healthier, but I&#x27;m not sure where to start.</p>\n<p>A.  b-a-c-d                 B. d-b-c-a                       C .c-a-b-d                 D. d-b-a-c</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>    3</strong><strong>5</strong><strong>:</strong><strong> </strong></p>\n<p>a: Those are great goals! For nutrition, it&#x27;s important to focus on eating a balanced diet. You can start by making small changes, like swapping out sugary drinks for water or choosing fruits instead of candies.</p>\n<p>b. That&#x27;s great that you&#x27;re interested in making healthy choices! What are some of the changes you&#x27;ve thought about making?</p>\n<p>c. Well, I know I need to eat healthier, but it&#x27;s hard to know what to eat. And I want to start exercising more, but I don&#x27;t know how to start.</p>\n<p>d.  Hi! I want to talk to you about healthy living. I&#x27;ve tried to make some changes in my life to be healthier, but I&#x27;m not sure where to start.</p>\n<p>A .  b-a-c-d                 B. d-b-c-a                       C .c-a-b-d                 D. d-b-a-c</p>",
+          "explanation": "<p>Trình tự:</p><ul><li><strong>d</strong>: <em>Hi! I want to talk to you about healthy living…</em> (lời chào, mở đầu)</li><li><strong>b</strong>: <em>That's great… What are some of the changes you've thought about making?</em></li><li><strong>c</strong>: <em>Well, I know I need to eat healthier… And I want to start exercising more…</em> (trả lời câu hỏi của b)</li><li><strong>a</strong>: <em>Those are great goals! For nutrition, …</em> (nhận xét và khuyên)</li></ul><p><em>Those are great goals</em> (a) phải đứng sau khi người kia nêu mục tiêu (c); câu có <em>Hi!</em> đứng đầu. → d-b-c-a, chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "PART 2: Write a paragraph of 100 to 120 words about the things that have changed in your family in the past 10 years. You might use the following suggestions. (1.0 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "Viết",
+          "html": "<p>+family type/ members</p>\n<p>+ home facilities </p>\n<p>+ ways of spending free time</p>\n<p>+ relationships among members </p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p><strong>Gợi ý dàn ý 3 phần:</strong></p><ul><li><em>Mở đoạn:</em> Gia đình em đã thay đổi nhiều trong 10 năm qua.</li><li><em>Thân đoạn:</em> (1) kiểu gia đình, thành viên (trước sống cùng ông bà – gia đình nhiều thế hệ, nay…); (2) tiện nghi trong nhà (trước chỉ có TV nhỏ, quạt; nay có tủ lạnh, máy giặt, điều hòa, wifi…); (3) cách dùng thời gian rảnh (trước ngồi trò chuyện, nay xem phim, dùng điện thoại, đi chơi cuối tuần…); (4) quan hệ giữa các thành viên.</li><li><em>Kết đoạn:</em> cảm nghĩ về những thay đổi đó.</li></ul><p><strong>Cấu trúc nên dùng:</strong> <em>used to + V</em>, HTHT (<em>has changed, have bought</em>), so sánh (<em>more modern, closer</em>), từ nối <em>Ten years ago, Now, Moreover, However</em>.</p><p><strong>Đoạn mẫu:</strong> <em>My family has changed a lot in the past ten years. Ten years ago, we lived in an extended family with my grandparents in a small house. Now my grandparents still live with us, but we have moved to a bigger flat. Our home facilities have also changed. In the past, we only had a small TV and an electric fan. Now we have a smart TV, a fridge, a washing machine and an air conditioner, so housework is much easier. The ways we spend our free time are different, too. We used to sit and chat after dinner, but now we often watch films together or go out at weekends. However, the relationship among my family members is still very close. I love my family very much.</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "E. SPEAKING (2.0 POINTS)",
+      "part": "SPEAKING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "Nói",
+          "html": "<p><strong>-Part 1: Choose one of the topics below and present it. (1m)</strong></p>\n<p>Topic 1: Talk about your most pleasant or unpleasant experience </p>\n<p>Topic 2: Talk about the changes in your family in the past 10 years.</p>\n<p><strong>-Part 2: Answer the questions relating to the topics. (1m)</strong></p>\n<p><strong>Topic 1: </strong></p>\n<p>Questions:</p>\n<p>+ What is your most pleasant/ unpleasant experience?</p>\n<p>+ What happened then?</p>\n<p>+ When did it happen?</p>\n<p>+ Where did it happen?</p>\n<p>+ Who were you with?</p>\n<p>+ How did you feel?</p>\n<p><strong>Topic 2: </strong></p>\n<p>Questions:</p>\n<p>+What type of family is it?</p>\n<p>+What modern facilities does your family have now?</p>\n<p>+How do your family members spend free time together?</p>\n<p>+How is the relationship between the family members?</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p><strong>Cách làm bài nói (2 điểm):</strong></p><ul><li><em>Part 1 (1 điểm):</em> chọn 1 trong 2 chủ đề, nói khoảng 1 phút theo bố cục: giới thiệu → các ý chính → cảm nghĩ.</li><li><em>Part 2 (1 điểm):</em> trả lời các câu hỏi gợi ý của chủ đề đã chọn, mỗi câu trả lời đủ câu, có lý do / chi tiết.</li></ul><p><strong>Topic 1 – trải nghiệm:</strong> dùng QKĐ và trả lời đủ <em>What / When / Where / Who / What happened / How did you feel</em>. Mẫu: <em>My most pleasant experience was a trip to Ha Long Bay with my class last summer. We went there by coach. We swam, went kayaking and visited Sung Sot Cave. I felt very happy and excited because I made many good memories with my friends.</em></p><p><strong>Topic 2 – thay đổi trong gia đình:</strong> nói về kiểu gia đình, tiện nghi hiện đại, cách dùng thời gian rảnh, quan hệ giữa các thành viên; dùng <em>used to</em>, HTHT và từ so sánh (<em>bigger, more modern</em>).</p><p>Tiêu chí thường chấm: đúng chủ đề, đủ ý, phát âm rõ ràng, dùng đúng thì, trả lời trôi chảy các câu hỏi.</p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe đầy đủ",
+      "sourceName": "Nghe cuoi ki 1 AV9-.mp3",
+      "sourceHash": "e3a631ff652697a6f628aa700b9cd231e592a4afbbb17a0478fb51c397d06af2",
+      "src": "/data/grade9-ck1-2026/audio/ck1-g9-2026-06-1.mp3",
+      "duration": 345.272041,
+      "sectionIds": [
+        "s2",
+        "s3"
+      ],
+      "transcript": "This is the listening test.\nPart one. Listen to the recording about school in the past and decide whether the statements are true or false.\n\nIn the 1800s and early 1900s, most children went to school in one-room schoolhouses. At that time, most people lived on farms. The farms were spread out. One-room schoolhouses were built because there weren't many children in the farm areas. Most of the one-room schoolhouses only had about 15 to 20 children.\nThe one-room schoolhouses had just one teacher. That teacher instructed all students from the age of 5 or 6, up to ages 13 or 14, or even older. The teacher also taught all subjects.\nIn one-room schoolhouses, students did a lot of reciting and memorizing. Reciting means that they said out loud what they learned. The teacher would ask a question, and the students would stand up and recite the answer. Students also did a lot of memorizing. They were often asked to memorize poems. They had to memorize famous speeches and important facts, too.\n\n(The recording is played again.)\n\nThis is the end of part one.\nNow look at part two. Listen to the recording about a girl's experience at school and choose the correct answer A, B, C, or D.\n\nI will never forget that terrible day when I was bullied by my classmates. I borrowed a book from Mai, one of my peers. When I finished it, another girl, Linh, in our group wanted to read it, so she asked to borrow it. Without much thinking, I gave the book to Linh, who then gave it back to Mai after finishing it. Mai took the book from Linh, but still asked me to return it. I felt helpless and almost burst into tears.\nI decided to tell our form teacher. After listening to my whole story, our form teacher asked Mai, \"Mai, do you really want another copy of the same book?\" Then she said to Linh, \"Linh, give the book back to Hoa. You took it from Hoa.\" They stood there saying nothing. Then our teacher asked, \"Where is the book now?\" Mai got it out from her backpack and gave it back to Linh. Linh gave it back to me with an apology. I could finally return it to Mai, who then felt ashamed about her trick.\nI also learned a lesson: I will return what I borrowed to the original lender only.\n\n(The recording is played again.)\n\nThat is the end of part two."
+    }
+  ],
+  "sourceHash": "e34056b404a4a188e1e0d8f59c91ada23adae9b3bd2cd71884e6c690a4abd713",
+  "sourceFolder": "06. ĐỀ THAM KHẢO ANH 9 - CK1 - VEDEC",
+  "scopeHtml": "<ul><li>Nghe (2 điểm): chọn True/False về trường học ngày xưa (Unit 4 <em>Remembering the past</em>); chọn A, B, C, D về một trải nghiệm ở trường (Unit 5 <em>Our experiences</em>).</li><li>Kiến thức ngôn ngữ (2 điểm): đọc điền từ về tục thờ cúng tổ tiên (Unit 4) và tờ rơi về sức khỏe.</li><li>Đọc (2 điểm): đọc hiểu về chuyến cắm trại ở Ba Vì (Unit 5); điền từ về thói quen ăn uống xưa và nay (Unit 6 <em>Vietnamese lifestyle</em>).</li><li>Viết (2 điểm): sắp xếp hội thoại theo tình huống giao tiếp; viết đoạn văn 100–120 từ về những thay đổi trong gia đình em 10 năm qua.</li><li>Nói (2 điểm): trình bày một chủ đề (trải nghiệm vui/buồn nhất hoặc thay đổi trong gia đình) và trả lời 4 câu hỏi liên quan.</li></ul>",
+  "reviewed": true
+}

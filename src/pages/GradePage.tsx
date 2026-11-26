@@ -1,4 +1,4 @@
-import { MIDTERM_EXAM_COUNTS, isExamGrade } from '@/lib/grade6Exam';
+import { MIDTERM_EXAM_COUNTS, NOV2026_EXAM_COUNTS, hasCollectionGrade, isExamGrade } from '@/lib/grade6Exam';
 import { useParams, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
@@ -96,6 +96,13 @@ const GradePage = () => {
       </div>
 
       <div className="max-w-3xl mx-auto px-5 pb-20">
+        {hasCollectionGrade('nov2026', grade) && (
+          <button onClick={() => navigate(`/grade/${grade}/de-thang-11-2026`)} className="mb-4 flex w-full items-center gap-4 rounded-2xl bg-primary p-5 text-left text-primary-foreground shadow-1 transition hover:shadow-2">
+            <ClipboardList className="h-9 w-9 shrink-0" />
+            <span className="flex-1"><span className="block font-display text-xl font-extrabold">Đề tháng 11/2026 · Cuối kỳ I</span><span className="mt-1 block text-sm">{NOV2026_EXAM_COUNTS[grade]} đề Global Success · Có bài nghe · Giải thích từng câu</span></span>
+            <ArrowLeft className="h-5 w-5 rotate-180" />
+          </button>
+        )}
         {isExamGrade(grade) && (
           <button onClick={() => navigate(`/grade/${grade}/tests`)} className="mb-6 flex w-full items-center gap-4 rounded-2xl bg-accent p-5 text-left text-accent-foreground shadow-1 transition hover:shadow-2">
             <ClipboardList className="h-9 w-9 shrink-0" />

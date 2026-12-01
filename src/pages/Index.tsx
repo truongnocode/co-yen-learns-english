@@ -1,6 +1,6 @@
 import { useCallback } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, BookOpen, Sparkles, Trophy } from "lucide-react";
+import { ArrowRight, BookOpen, GraduationCap, MapPin, Phone, Sparkles, Trophy } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import PageShell from "@/components/PageShell";
 import { useAuth } from "@/contexts/AuthContext";
@@ -13,6 +13,13 @@ import bookUrl from "@/assets/emoji/open-book.png";
 import pencilUrl from "@/assets/emoji/pencil.png";
 import rocketUrl from "@/assets/emoji/rocket.png";
 import starUrl from "@/assets/emoji/star.png";
+
+const TEACHER = {
+  name: "Cô giáo Bùi Yến",
+  address: "Xóm 3, Hải Sơn",
+  phone: "0344 139948",
+  tel: "+84344139948",
+};
 
 const smooth = { duration: 0.6, ease: [0.22, 1, 0.36, 1] as const };
 const float = (d: number, delay = 0) => ({
@@ -71,6 +78,20 @@ const Index = () => {
               >
                 {onboarded ? "Vào lớp học" : "Bắt đầu học"} <ArrowRight className="h-5 w-5" aria-hidden />
               </button>
+            </div>
+
+            {/* ── Thông tin cô giáo ── */}
+            <div className="mx-auto mt-8 max-w-xl rounded-2xl border-2 border-primary/25 bg-card p-4 text-left shadow-1 sm:p-5 lg:mx-0">
+              <div className="flex items-center gap-3">
+                <span className="rounded-xl bg-primary/10 p-2.5 text-primary"><GraduationCap className="h-6 w-6" aria-hidden /></span>
+                <p className="font-display text-xl font-extrabold text-foreground sm:text-2xl">{TEACHER.name}</p>
+              </div>
+              <div className="mt-3 flex flex-col gap-2 text-base font-semibold text-foreground sm:flex-row sm:flex-wrap sm:gap-x-6">
+                <span className="inline-flex items-center gap-2"><MapPin className="h-5 w-5 shrink-0 text-accent" aria-hidden /> {TEACHER.address}</span>
+                <a href={`tel:${TEACHER.tel}`} className="inline-flex items-center gap-2 font-extrabold text-primary hover:underline">
+                  <Phone className="h-5 w-5 shrink-0" aria-hidden /> {TEACHER.phone}
+                </a>
+              </div>
             </div>
           </motion.div>
 
@@ -154,7 +175,11 @@ const Index = () => {
       <section className="px-4 pb-12 sm:px-6" aria-labelledby="leaderboard-heading"><div className="mx-auto max-w-6xl rounded-3xl border border-xp/50 bg-xp/10 p-5 sm:p-8"><div className="flex flex-wrap items-center justify-between gap-4"><div><h2 id="leaderboard-heading" className="flex items-center gap-3 font-display text-2xl font-extrabold"><Trophy className="h-7 w-7 text-primary" aria-hidden /> Bảng xếp hạng</h2><p className="mt-2 text-sm text-muted-foreground">Cùng ghi điểm mỗi ngày · Xem thành tích theo từng khối</p></div><Link to="/leaderboard" className="inline-flex min-h-11 items-center rounded-xl bg-primary px-5 font-bold text-primary-foreground">Xem xếp hạng →</Link></div><div className="mt-5 grid grid-cols-5 gap-2">{[6, 7, 8, 9, 10].map(g => <Link key={g} to={`/leaderboard?grade=${g}`} className="rounded-xl border bg-card py-3 text-center text-sm font-extrabold text-primary hover:border-primary sm:text-base">Lớp {g}</Link>)}</div></div></section>
 
       <footer className="border-t border-border py-8 text-center">
-        <p className="text-sm font-semibold text-muted-foreground">© 2026 Học tiếng Anh cùng cô Yến ❤️</p>
+        <p className="font-display text-base font-extrabold text-foreground">{TEACHER.name}</p>
+        <p className="mt-1 text-sm font-semibold text-muted-foreground">
+          {TEACHER.address} · <a href={`tel:${TEACHER.tel}`} className="font-bold text-primary hover:underline">{TEACHER.phone}</a>
+        </p>
+        <p className="mt-3 text-sm font-semibold text-muted-foreground">© 2026 Học tiếng Anh cùng cô Yến ❤️</p>
       </footer>
     </PageShell>
   );

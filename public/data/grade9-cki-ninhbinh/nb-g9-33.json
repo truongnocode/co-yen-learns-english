@@ -1,0 +1,733 @@
+{
+  "id": "nb-g9-33",
+  "number": 33,
+  "title": "Đề 33",
+  "subtitle": "Tiếng Anh 9 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E9-37",
+  "sourceHash": "9bab5f6c156951cc6efc2c7eff70c2d5cc167fa2bb1849623b9651c5883faa62",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "LISTENING (2,5 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen and choose the best answer.",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> How long was Grandma's summer holiday when she was a pupil?</p><p><strong>A.</strong> One month.</p><p><strong>B.</strong> Two months.</p><p><strong>C.</strong> Three months.</p><p><strong>D.</strong> Four months.</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"Grandma, you say that you had <strong>three months</strong> for summer holiday…?\" – \"Right.\"</em></p><p>Dịch: Bà nói kỳ nghỉ hè của bà dài ba tháng phải không? – Đúng vậy. → Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> When did Grandma have lessons during the school year?</p><p><strong>A.</strong> In the morning only.</p><p><strong>B.</strong> In the afternoon only.</p><p><strong>C.</strong> Both in the morning and afternoon.</p><p><strong>D.</strong> In the evening.</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"No, we had lessons <strong>in the morning only</strong>.\"</em></p><p>Dịch: Không, chúng tôi chỉ học vào buổi sáng. → Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Which of the following subjects did Grandma NOT study at school?</p><p><strong>A.</strong> English.</p><p><strong>B.</strong> Mathematics.</p><p><strong>C.</strong> History.</p><p><strong>D.</strong> Computer science.</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"We didn't have music and arts, or <strong>computer science</strong>.\"</em></p><p>Dịch: Chúng tôi không có môn âm nhạc, mỹ thuật hay tin học. Trong các đáp án chỉ có <em>Computer science</em> được nhắc đến → Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> How did Grandma usually go to school?</p><p><strong>A.</strong> By bicycle.</p><p><strong>B.</strong> On foot.</p><p><strong>C.</strong> By bus.</p><p><strong>D.</strong> By car.</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"Well, we <strong>walked</strong> all the time… we were walking barefoot.\"</em></p><p>Dịch: Chúng tôi lúc nào cũng đi bộ, thậm chí đi chân trần. <em>On foot</em> = đi bộ → Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Which of the following was a traditional game Grandma played during break time?</p><p><strong>A.</strong> Playing video games.</p><p><strong>B.</strong> Playing badminton.</p><p><strong>C.</strong> Playing hide-and-seek.</p><p><strong>D.</strong> Playing computer games.</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"We played traditional games such as <strong>hide-and-seek</strong>, tug of war, skipping…\"</em></p><p>Dịch: Chúng tôi chơi các trò chơi truyền thống như trốn tìm, kéo co, nhảy dây. Trò điện tử thời đó chưa có → Chọn <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen and decide whether the following statement are true or false",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Nowadays, delivery people aren’t commonly seen in the city.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"Nowadays delivery people are <strong>commonly seen</strong> in our city.\"</em></p><p>Dịch: Ngày nay người giao hàng được thấy rất phổ biến trong thành phố. Câu đề nói <em>aren’t commonly seen</em> (không phổ biến) → trái nội dung → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Mr. Nam is approximately 40 years old.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"Mr Nam is <strong>about 40 years old</strong>…\"</em></p><p><em>approximately</em> = <em>about</em> (khoảng) → khớp → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Mr. Nam wears a yellow uniform.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"…usually wears a <strong>yellow uniform</strong>.\"</em></p><p>Dịch: Chú thường mặc đồng phục màu vàng → khớp → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Mr. Nam calls to check if the family is at home before delivering parcels.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"Before he brings a parcel to our house, he always <strong>calls to check if we are at home</strong>.\"</em></p><p>Dịch: Trước khi mang hàng đến, chú luôn gọi để kiểm tra xem gia đình có ở nhà không → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Mr. Nam refused to leave the parcel with the neighbor when the family was not at home.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"My father asked him to leave the parcel with our neighbour. Mr Nam <strong>found our neighbour</strong> and called us before giving the parcel to her.\"</em></p><p>Dịch: Chú Nam đã tìm hàng xóm và đưa hàng cho bà ấy, không hề từ chối. Câu đề nói <em>refused</em> (từ chối) → sai → <strong>F</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B – LANGUAGE FOCUS",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "II. Choose the best answer A, B, C or D to complete the sentences:",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Unless we have a laptop connected to the Internet, we __________ be able to make a video conference.</p><p><strong>A.</strong> do</p><p><strong>B.</strong> will</p><p><strong>C.</strong> won’t</p><p><strong>D.</strong> doesn’t</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><strong>Unless</strong> = <em>If … not</em>. Câu điều kiện loại 1: <em>Unless + S + V(hiện tại), S + will / won't + V</em>.</p><p>Dịch: Nếu chúng ta không có laptop kết nối Internet thì sẽ không thể họp video. Vì <em>unless</em> đã mang nghĩa phủ định nên mệnh đề chính dùng <em>won’t be able to</em> → <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> They wrap the final ________________ in two layers of leaves to preserve its fragrance before selling it to consumers.</p><p><strong>A.</strong> productive</p><p><strong>B.</strong> productively</p><p><strong>C.</strong> produce</p><p><strong>D.</strong> product</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Sau <em>the final</em> cần một <strong>danh từ</strong>. <em>product</em> (sản phẩm) là danh từ đếm được, hợp nghĩa: <em>the final product</em> = sản phẩm hoàn thiện.</p><p><em>productive</em> là tính từ, <em>productively</em> là trạng từ, <em>produce</em> là động từ/danh từ (nông sản) không hợp nghĩa → <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Let's find out when _______ the cultural exchange event.</p><p><strong>A.</strong> attending</p><p><strong>B.</strong> to attend</p><p><strong>C.</strong> attended</p><p><strong>D.</strong> attend</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Cấu trúc: <strong>từ để hỏi (when, where, how…) + to V</strong>. <em>when to attend</em> = khi nào nên tham dự.</p><p>Dịch: Hãy tìm hiểu xem khi nào tham dự sự kiện giao lưu văn hóa. → <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Tuan wishes he ______ English perfectly well.</p><p><strong>A.</strong> hasn’t spoken</p><p><strong>B.</strong> spoke</p><p><strong>C.</strong> speak</p><p><strong>D.</strong> is speaking</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><strong>wish + S + V quá khứ đơn</strong> diễn tả điều ước không có thật ở hiện tại.</p><p>Dịch: Tuấn ước mình nói tiếng Anh thật giỏi. → <em>spoke</em> → <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> The cafeteria was crowded and noisy at lunch today. It was so _______ that I decided to eat outside.</p><p><strong>A.</strong> pleasant</p><p><strong>B.</strong> touching</p><p><strong>C.</strong> unpleasant</p><p><strong>D.</strong> amazing</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Căng tin đông và ồn ào nên khiến tôi quyết định ăn ngoài trời → trải nghiệm <strong>khó chịu</strong> = <em>unpleasant</em>.</p><p><em>pleasant</em> (dễ chịu), <em>touching</em> (cảm động), <em>amazing</em> (tuyệt vời) đều trái nghĩa mạch câu → <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Circle the letter A, B, C or D to indicate the underlined part that needs correction in the sentence.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Nam <u>has</u> many toy cars; <u>however</u>, he <u>never</u> plays with <u>it</u>.</p><p><strong>A.</strong> has</p><p><strong>B.</strong> however</p><p><strong>C.</strong> never</p><p><strong>D.</strong> it</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Đại từ <em>it</em> thay cho <em>many toy cars</em> (danh từ số nhiều) nên phải dùng <strong>them</strong>.</p><p>Sửa: <em>he never plays with <strong>them</strong></em>. Dịch: Nam có nhiều xe đồ chơi nhưng cậu ấy không bao giờ chơi chúng. → <strong>D</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Choose the best answer A, B, C or D to complete the sentences:",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Jane _______ her exam results yet, so she is feeling very anxious about how she performed.</p><p><strong>A.</strong> hasn’t received</p><p><strong>B.</strong> received</p><p><strong>C.</strong> was receiving</p><p><strong>D.</strong> didn’t receive</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Dấu hiệu <strong>yet</strong> (chưa) → thì <strong>hiện tại hoàn thành</strong> phủ định: <em>hasn’t + V3</em>. Kết quả (đang lo lắng) còn liên quan đến hiện tại.</p><p>Dịch: Jane vẫn chưa nhận được kết quả thi nên rất lo. → <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "8",
+          "html": "<p><strong>8.</strong> I need to ______ sugary snacks for better health.</p><p><strong>A.</strong> carry out</p><p><strong>B.</strong> get on with</p><p><strong>C.</strong> run out of</p><p><strong>D.</strong> cut down on</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><strong>cut down on</strong> = cắt giảm (ăn ít đi). Hợp nghĩa: cần giảm đồ ăn vặt nhiều đường để khỏe hơn.</p><p>Các cụm khác: <em>carry out</em> (tiến hành), <em>get on with</em> (hòa hợp / tiếp tục làm), <em>run out of</em> (hết sạch) → <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s7-q3",
+          "number": "9",
+          "html": "<p><strong>9.</strong> . Hoa ______ English grammar all morning to improve her skills.</p><p><strong>A.</strong> studied</p><p><strong>B.</strong> to study</p><p><strong>C.</strong> was studying</p><p><strong>D.</strong> study</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><strong>all morning</strong> (suốt buổi sáng) nhấn mạnh hành động kéo dài trong quá khứ → thì <strong>quá khứ tiếp diễn</strong> <em>was studying</em>.</p><p>Dịch: Hoa học ngữ pháp tiếng Anh suốt buổi sáng để nâng cao kỹ năng. → <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s7-q4",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Leo and Luna are at the railway station<br><strong>Leo:</strong> Could you please show me the way to Nam Dinh city? - <strong>Luna:</strong> _______.</p><p><strong>A.</strong> My pleasure.</p><p><strong>B.</strong> Not at all.</p><p><strong>C.</strong> Thank you.</p><p><strong>D.</strong> Goodbye</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Khi được nhờ giúp đỡ, đáp lại lịch sự bằng <strong>My pleasure.</strong> (Rất sẵn lòng.) Luna đồng ý chỉ đường.</p><p><em>Not at all</em> dùng đáp lại lời cảm ơn / xin lỗi; <em>Thank you</em> và <em>Goodbye</em> không hợp tình huống → <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "PART C – READING",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s9",
+      "title": "I. Choose the best answer (A, B, C or D) for the following picture or sign.",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "1",
+          "html": "<p><img src=\"/data/grade9-cki-ninhbinh/images/f59003b33b072f38.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>1.</strong> What does this sign mean?</p><p><strong>A.</strong> Using mobile phones is allowed when pumping gas.</p><p><strong>B.</strong> Using mobile phones is prohibited when pumping gas.</p><p><strong>C.</strong> Making a phone call is allowed while pumping gas.</p><p><strong>D.</strong> Using a mobile phone isn’t dangerous when pumping gas.</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Biển ghi <em>DANGER – DON’T USE CELL PHONE WHILE PUMPING GAS</em> và có hình điện thoại bị gạch chéo.</p><p>Dịch: Nguy hiểm – không dùng điện thoại khi đang đổ xăng. Nghĩa là việc dùng điện thoại bị <strong>cấm</strong> (<em>prohibited</em>) → <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "2",
+          "html": "<blockquote><p><strong>Art workshop</strong><br>Saturdays 10.30 – 12.30<br>From 15 September for 5 weeks<br>Suitable for all abilities</p></blockquote><p><strong>2.</strong> Which information is correct from the announcement?</p><p><strong>A.</strong> There will be five workshops each week.</p><p><strong>B.</strong> You don’t have to be talented to go to the workshop.</p><p><strong>C.</strong> The final workshop is on Saturday, 15 September.</p><p><strong>D.</strong> The workshop is for good painters.</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Thông báo: <em>Art workshop – Saturdays 10.30–12.30 – From 15 September for 5 weeks – <strong>Suitable for all abilities</strong></em> (phù hợp mọi trình độ).</p><p>Vậy không cần có tài năng mới tham gia được → <strong>B</strong>. Loại A (mỗi tuần chỉ 1 buổi, vào thứ Bảy), C (15/9 là ngày <em>bắt đầu</em>, kéo dài 5 tuần nên buổi cuối không thể là 15/9), D (dành cho mọi trình độ, không chỉ người vẽ giỏi).</p>",
+          "note": "Đáp án gốc ghi C; nhưng thông báo ghi 15 September là ngày bắt đầu của khóa 5 tuần nên buổi cuối không thể vào ngày đó, còn “Suitable for all abilities” khớp với B. Vì vậy sửa thành B."
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "II. Read the following passage and circle the letter A, B, C or D to indicate the correct word or phrase that best fits each of the numbered blanks.",
+      "part": "READING",
+      "introHtml": "<p>In spite of its many (1)_______, living in the city also brings lots of disadvantages. The first problem is that citizens have to (2) _________ traffic congestions every day. This problem is even worse in the rush hour when so many people run out to work and are stuck on streets for hours. Moreover, ambulance and fire engine sometimes can't get in time to complete duty, which (3)_________a lot of serious loss. High cost of living is also a serious issue in the city, especially in metropolitan cities. More and more people find it difficult to live on their modest salaries when prices are going up all the time. Financial pressure makes city dwellers become constantly stressed and tired. Another drawback of the city life is the (4)______ air caused by exhaust emissions from millions of vehicles, construction dust and the lack of green trees. This negatively affects residents' health. Many people suffer from respiratory problems such as lung cancer, sore throat or asthma.</p>",
+      "questions": [
+        {
+          "id": "s10-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Blank (1): In spite of its many _______</p><p><strong>A.</strong> profits</p><p><strong>B.</strong> benefits</p><p><strong>C.</strong> drawbacks</p><p><strong>D.</strong> difficulties</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>In spite of</em> (mặc dù) chỉ sự đối lập: mặc dù có nhiều <strong>lợi ích</strong> (<em>benefits</em>), sống ở thành phố vẫn có nhiều bất lợi (<em>disadvantages</em>).</p><p><em>drawbacks</em> và <em>difficulties</em> cùng nghĩa tiêu cực nên không tạo được sự đối lập; <em>profits</em> (lợi nhuận) không hợp → <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s10-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Blank (2): citizens have to _________ traffic congestions every day.</p><p><strong>A.</strong> deal with</p><p><strong>B.</strong> get on with</p><p><strong>C.</strong> at</p><p><strong>D.</strong> by</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><strong>deal with</strong> = đối phó, giải quyết, xử lý. Người dân thành phố phải <em>đối mặt với</em> tắc đường hằng ngày.</p><p><em>get on with</em> mang nghĩa hòa hợp với ai; <em>at</em>, <em>by</em> là giới từ, không đứng sau <em>have to</em> → <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s10-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Blank (3): … which _________ a lot of serious loss.</p><p><strong>A.</strong> does</p><p><strong>B.</strong> takes</p><p><strong>C.</strong> gets</p><p><strong>D.</strong> makes</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Cụm <strong>make a loss / make losses</strong> = gây ra thiệt hại. Xe cứu thương, xe cứu hỏa đến chậm <em>gây ra</em> nhiều thiệt hại nghiêm trọng (động từ chia số ít vì <em>which</em> thay cho cả mệnh đề).</p><p>Các động từ còn lại không kết hợp với <em>loss</em> theo nghĩa này → <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s10-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Blank (4): the _______ air caused by exhaust emissions…</p><p><strong>A.</strong> pollutant</p><p><strong>B.</strong> pollute</p><p><strong>C.</strong> polluted</p><p><strong>D.</strong> pollution</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Trước danh từ <em>air</em> cần một <strong>tính từ</strong>: <em>polluted air</em> = không khí bị ô nhiễm.</p><p><em>pollutant</em> (chất gây ô nhiễm) và <em>pollution</em> là danh từ, <em>pollute</em> là động từ → <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "III. Read the following passage and circle the letter A, B, C, or D to indicate the correct answer to each of the questions.",
+      "part": "READING",
+      "introHtml": "<p><strong>Ancestor worship - a fine tradition of Viet Nam</strong></p><p>Ancestor worship is a ritual practice showing respect to deceased family members that reminds people of their roots. Most Vietnamese families have an ancestral altar at a <strong>prominent</strong> place of the house. The ancestral altar is set with ancestral tablets and pictures, together with an incense container. Two candles are placed on the sides of the altar to represent the Sun on the left and the Moon on the right.</p><p>During the Lunar New Year festival, the Vietnamese at home and abroad carefully cook traditional dishes to put on the home altar to worship their ancestors. Children are obliged to respect their parents in life and to remember them after they die.</p><p>On special occasions like ancestors' death anniversaries or the Lunar New Year. Special rites consist of making offerings of fruits, foods and wine, lighting the candles and burning incense before praying in front of the altar. Tet is an occasion for people to invite the souls of their ancestors to join the family's Tet celebration.</p><p>The altar may also be decorated with a branch of peach blossoms in warm pink to drive away evil spirits and bad luck. The ancestral altar is a symbol of the country's culture that shows its respect for all the past, the present day, and the future.</p>",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What is the passage mainly about?</p><p><strong>A.</strong> Traditional dishes served during the Lunar New Year in Viet Nam.</p><p><strong>B.</strong> The importance and practices of ancestor worship in Vietnamese culture.</p><p><strong>C.</strong> The ways Vietnamese people celebrate special family occasions.</p><p><strong>D.</strong> The history of ancestral altars in Vietnamese houses.</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Cả bài nói về <strong>tục thờ cúng tổ tiên</strong>: ý nghĩa (thể hiện lòng kính trọng, nhớ nguồn cội), bàn thờ, lễ vật, nghi thức. Đây là ý chính → <strong>B</strong>.</p><p>A, C chỉ là chi tiết nhỏ; D (lịch sử bàn thờ) bài không đề cập.</p>"
+        },
+        {
+          "id": "s11-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Which of the following statements is TRUE according to the passage?</p><p><strong>A.</strong> Most Vietnamese families place their ancestral altars outside their houses.</p><p><strong>B.</strong> Children only need to respect their parents while they are alive.</p><p><strong>C.</strong> People burn incense and make offerings on special occasions.</p><p><strong>D.</strong> Peach blossoms are used to invite ancestors' souls to the Tet celebration.</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài đọc: <em>\"Special rites consist of making offerings of fruits, foods and wine, lighting the candles and <strong>burning incense</strong>…\"</em> vào các dịp đặc biệt → <strong>C</strong>.</p><p>Loại A (bàn thờ đặt ở nơi trang trọng <em>trong</em> nhà), B (phải nhớ cha mẹ cả sau khi mất), D (hoa đào để xua đuổi tà ma, không phải để mời tổ tiên).</p>"
+        },
+        {
+          "id": "s11-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> The word \"prominent\" in paragraph 1 is closest in meaning to ________.</p><p><strong>A.</strong> easily seen</p><p><strong>B.</strong> common</p><p><strong>C.</strong> clean</p><p><strong>D.</strong> pleasant</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><strong>prominent</strong> = nổi bật, dễ thấy. <em>a prominent place of the house</em> = nơi dễ thấy / trang trọng nhất trong nhà. Nghĩa gần nhất: <em>easily seen</em> → <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s11-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> What can be inferred from the passage about ancestor worship in Viet Nam?</p><p><strong>A.</strong> It helps Vietnamese people maintain family traditions and remember their roots.</p><p><strong>B.</strong> It is only practised by Vietnamese people living in the countryside.</p><p><strong>C.</strong> It is mainly a way for families to wish for wealth and success.</p><p><strong>D.</strong> It has become less important to younger generations.</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài mở đầu nói tục thờ cúng <em>\"reminds people of their roots\"</em> và cuối bài gọi bàn thờ là biểu tượng văn hóa thể hiện sự tôn trọng quá khứ, hiện tại, tương lai → giúp giữ gìn truyền thống gia đình và nhớ nguồn cội → <strong>A</strong>.</p><p>B, C, D không có căn cứ trong bài.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "PART D – WRITING",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s13",
+      "title": "1. Choose the correct arrangement of the sentences to make a meaningful email in each of the following questions",
+      "part": "WRITING",
+      "introHtml": "<p>Dear Jennifer,</p><p>a. If there’s anything you’d like to share or talk about regarding the exams, I’m here for you.</p><p>b. I trust this letter finds you well. It’s Mai, your close friend.</p><p>c. Looking forward to catching up soon and hearing all about it!</p><p>d. I understand that exam periods can be quite stressful, so I hope you managed to take breaks and relax a bit.</p><p>e. I recently heard about the exams you had a few days ago and I was eager to know how everything went. How did you find the papers? I’m genuinely curious to hear about your experience.</p><p>Best wishes,<br>Mai.</p>",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Choose the correct arrangement of the sentences to make a meaningful email.</p><p><strong>A.</strong> d - e - a - c - b</p><p><strong>B.</strong> b - d - e - c - a</p><p><strong>C.</strong> a - b - e - d - c</p><p><strong>D.</strong> b - e - d - a - c</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Thư mở đầu bằng lời chào và tự giới thiệu: <strong>b</strong> (<em>I trust this letter finds you well. It’s Mai…</em>). Tiếp theo nêu lý do viết thư: <strong>e</strong> (nghe nói về kỳ thi), rồi <strong>d</strong> (hiểu kỳ thi căng thẳng), <strong>a</strong> (sẵn sàng lắng nghe), cuối cùng <strong>c</strong> (mong sớm gặp lại).</p><p>Thứ tự: <strong>b – e – d – a – c</strong> → <strong>D</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "2. Choose the correct arrangement of the sentences to make a meaningful paragraph in each of the following questions",
+      "part": "WRITING",
+      "introHtml": "<p>a. In short, taking care of your health is a lifelong task, but it’s worth it!</p><p>b. Another good habit is to exercise regularly. Whether it’s walking, running, or playing sports, physical activity helps to strengthen the heart, muscles, and bones.</p><p>c. First, eating balanced meals is crucial. Foods such as fruits, vegetables, and whole grains give our bodies the energy and nutrients they need. Also, it’s important to drink plenty of water every day to stay hydrated and keep our organs working well.</p><p>d. Health is very important for everyone, especially for young people. To keep our health in good condition, we need to follow some simple steps.</p><p>e. Lastly, getting enough sleep is essential. Sleeping for 7 to 9 hours every night allows our bodies to rest and recover so that we will have enough energy for the next day.</p>",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Choose the correct arrangement of the sentences to make a meaningful paragraph.</p><p><strong>A.</strong> d - c - b - e - a</p><p><strong>B.</strong> d - b - e - a - c</p><p><strong>C.</strong> c - b - e - d - a</p><p><strong>D.</strong> d - c - e - b - a</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Câu mở đoạn là <strong>d</strong> (giới thiệu chủ đề sức khỏe). Các ý triển khai theo từ nối: <strong>c</strong> (<em>First</em>), <strong>b</strong> (<em>Another good habit</em>), <strong>e</strong> (<em>Lastly</em>). Câu kết là <strong>a</strong> (<em>In short</em>).</p><p>Thứ tự: <strong>d – c – b – e – a</strong> → <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "3. Reorder the words to make correct sentences.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "3",
+          "html": "<p>3. around/ rush hours./ to/ get/ the city/ It’s/ quickly/ during/ difficult</p><p>→ ____________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "It’s difficult to get around the city quickly during rush hours.",
+            "It's difficult to get around the city quickly during rush hours."
+          ],
+          "explanation": "<p>Cấu trúc: <strong>It’s + tính từ + to V</strong> (Thật … khi làm gì). Ghép: <em>It’s difficult</em> + <em>to get around the city</em> (đi lại quanh thành phố) + trạng từ <em>quickly</em> + <em>during rush hours</em> (vào giờ cao điểm).</p><p>Đáp án: <strong>It’s difficult to get around the city quickly during rush hours.</strong></p>",
+          "referenceHtml": "<p>→ <strong>It’s difficult to get around the city quickly during rush hours.</strong></p>"
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "title": "Rewrite the sentences so that it has the same meaning as the first one.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s16-q1",
+          "number": "4",
+          "html": "<p>4. They last talked to each other two months ago.</p><p>They haven’t __________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "talked to each other for two months",
+            "They haven’t talked to each other for two months.",
+            "They haven't talked to each other for two months.",
+            "talked to each other for two months.",
+            "spoken to each other for two months"
+          ],
+          "explanation": "<p>Chuyển <strong>S + last + V2 + (khoảng thời gian) + ago</strong> sang hiện tại hoàn thành phủ định: <strong>S + haven’t / hasn’t + V3 + for + khoảng thời gian</strong>.</p><p><em>They last talked … two months ago</em> = <em>They haven’t talked to each other for two months</em> (Họ đã hai tháng không nói chuyện với nhau).</p>",
+          "referenceHtml": "<p>They haven’t <strong>talked to each other for two months</strong>.</p>"
+        },
+        {
+          "id": "s16-q2",
+          "number": "5",
+          "html": "<p>5. I'm sorry that I don't know what to do about the problem.</p><p>I wish ________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "I knew what to do about the problem",
+            "I wish I knew what to do about the problem.",
+            "I knew what to do about the problem.",
+            "I wish I knew what to do about the problem"
+          ],
+          "explanation": "<p><strong>wish + S + V quá khứ đơn</strong> diễn tả mong ước trái với thực tế hiện tại. Câu gốc: tiếc vì không biết phải làm gì (<em>don't know</em>) → <em>I wish I <strong>knew</strong> what to do about the problem.</em></p>",
+          "referenceHtml": "<p>I wish <strong>I knew what to do about the problem.</strong></p>"
+        },
+        {
+          "id": "s16-q3",
+          "number": "6",
+          "html": "<p>6. If students study hard, they will get good grades.</p><p>The harder ________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "students study, the better grades they will get",
+            "The harder students study, the better grades they will get.",
+            "students study, the better grades they get",
+            "students study, the better grades they will get."
+          ],
+          "explanation": "<p>So sánh kép: <strong>The + so sánh hơn + S + V, the + so sánh hơn + S + V</strong> (càng … càng …). <em>study hard</em> → <em>The harder students study</em>; <em>good grades</em> → <em>the better grades they will get</em>.</p><p>Dịch: Học sinh càng học chăm, càng đạt điểm tốt.</p>",
+          "referenceHtml": "<p>The harder <strong>students study, the better grades they will get</strong></p>"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "title": "WRITING RUBRIC (1.0 point): Traffic congestion is a serious problem in many city centres. Write a paragraph (100–120 words) suggesting ways to reduce traffic congestion in city centre areas.",
+      "part": "WRITING",
+      "introHtml": "<p><strong>You can use these suggestions:</strong></p><ul><li>Using public transport instead of private vehicles</li><li>Building more roads and improving traffic systems</li><li>Encouraging walking and cycling for short distances</li></ul>",
+      "questions": [
+        {
+          "id": "s17-q1",
+          "number": "Viết",
+          "html": "<p>Traffic congestion is a serious problem in many city centres. Write a paragraph (100–120 words) suggesting ways to reduce traffic congestion in city centre areas.</p>",
+          "kind": "manual",
+          "answers": [],
+          "referenceHtml": "<p>Tiêu chí chấm (1.0 điểm): Format 0.1 – một đoạn duy nhất có mở, thân, kết; Content 0.4 – đủ ý chính và chi tiết phù hợp; Language 0.3 – từ vựng, cấu trúc đa dạng, phù hợp trình độ THCS; Presentation 0.2 – mạch lạc, liên kết, văn phong phù hợp.</p>",
+          "explanation": "<p><strong>Dàn ý gợi ý (100–120 từ, một đoạn):</strong></p><ul><li><em>Mở đoạn:</em> nêu vấn đề – tắc đường ở trung tâm thành phố ngày càng nghiêm trọng, cần những giải pháp cụ thể.</li><li><em>Thân đoạn:</em> (1) dùng phương tiện công cộng thay xe cá nhân; (2) xây thêm đường và cải thiện hệ thống giao thông; (3) khuyến khích đi bộ, đi xe đạp quãng ngắn.</li><li><em>Kết đoạn:</em> tóm tắt – nếu mọi người cùng hợp tác, giao thông sẽ thông thoáng hơn.</li></ul><p><strong>Cấu trúc nên dùng:</strong> <em>should / could + V</em>, <em>instead of + V-ing</em>, <em>It is important to…</em>, từ nối <em>First, Second, Finally, In conclusion</em>. Ví dụ câu mở: <em>Traffic congestion is a serious problem, so we should find ways to reduce it.</em></p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "task 1.mp3",
+      "src": "/data/grade9-cki-ninhbinh/audio/nb-g9-33-1.mp3",
+      "duration": 113.53,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Thanh: Grandma, you say that you had three months for summer holiday when you were a pupil?\nGrandma: Right. And we did lots of things during the summer.\nThanh: Wow, I wish we had a three-month summer holiday! Did you stay at school all day during the school year?\nGrandma: No, we had lessons in the morning only.\nThanh: Did you have a lot of homework?\nGrandma: Not a lot. And we never had extra lessons.\nThanh: Really? Did you study the same subjects as we do now?\nGrandma: Yes and no. We didn’t have music and arts, or computer science.\nThanh: How did you go to school then?\nGrandma: Well, we walked all the time. And we didn’t have shoes or sandals. We were walking barefoot.\nThanh: Poor you! But what did you do during break time? Did you chat with your friends or …?\nGrandma: Yes, but … face-to-face. And we played traditional games such as hide-and-seek, tug of war, skipping, etc. There were no mobile phones or iPads then.\nThanh: Well, those were the days …"
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "task 2.mp3",
+      "src": "/data/grade9-cki-ninhbinh/audio/nb-g9-33-2.mp3",
+      "duration": 54.65,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Nowadays delivery people are commonly seen in our city. Of all the delivery people who deliver us parcels, our family likes Mr Nam the most. Mr Nam is about 40 years old and usually wears a yellow uniform. He is a kind, friendly, and responsible person. Before he brings a parcel to our house, he always calls to check if we are at home.\nI still remember one day when we were in Ho Chi Minh City, Mr Nam called my father several times until my father answered his call. He told us that we had a parcel. As we were not at home, my father asked him to leave the parcel with our neighbour. Mr Nam found our neighbour and called us before giving the parcel to her. He also allowed us to transfer money to him by online banking. My father sometimes talks to him and he happily shares about his life and work."
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): chọn A–D về cuộc trò chuyện giữa bà và cháu về thời đi học ngày xưa; chọn True/False về chú giao hàng.</li><li>Ngôn ngữ (2,5 điểm): điều kiện loại 1, wish, thì hiện tại hoàn thành / quá khứ tiếp diễn, từ loại, cụm động từ, tìm lỗi sai, hội thoại.</li><li>Đọc (2,5 điểm): biển báo và thông báo; điền từ về cuộc sống thành phố; đọc hiểu về tục thờ cúng tổ tiên ở Việt Nam.</li><li>Viết (2,5 điểm): sắp xếp email / đoạn văn, sắp xếp từ, viết lại câu (hiện tại hoàn thành, wish, so sánh kép); viết đoạn văn 100–120 từ về giảm tắc đường.</li></ul>",
+  "reviewed": true
+}

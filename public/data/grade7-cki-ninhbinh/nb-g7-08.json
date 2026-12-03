@@ -1,0 +1,713 @@
+{
+  "id": "nb-g7-08",
+  "number": 8,
+  "title": "Đề 08",
+  "subtitle": "Tiếng Anh 7 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E7-08",
+  "sourceHash": "f6413dde3f70591b9c91fe63c3d4a55cf92934a31b702f0812864228461061c7",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A: LISTENING (2.5 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen and tick true (T) or false (F) to the statement.",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Bun bo Hue is like pho.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe nói bún bò Huế cũng là món bún nước <em>“like pho”</em> (giống phở về dạng món), <strong>nhưng</strong> <em>“it has distinctive taste and ingredients”</em> (có hương vị và nguyên liệu riêng biệt). Đáp án của cô coi hai món là khác nhau nên chọn <strong>F</strong>.</p>",
+          "note": "Câu này dễ gây tranh cãi: bài nghe có câu «like pho» nhưng nhấn mạnh bún bò Huế có hương vị và nguyên liệu khác biệt. Giữ đáp án gốc F."
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> To cook bun bo Hue, we use different kinds of sauces.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>“Fish sauce and shrimp sauce are added to the broth.”</em> (nước mắm và mắm tôm được cho vào nước dùng). Có nhiều loại nước chấm/gia vị → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> You can choose either pork or beef types of bun bo Hue.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe nói một tô bún có <em>cả</em> giò heo, chả, bò thái lát lẫn nhau (<em>pork leg, pork meatballs, slices of beef</em>), không nói chọn loại thịt heo hoặc bò → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> People in Hue eat more spicy food.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>“It’s quite spicy, especially if you have it in the local taste.”</em> (khá cay, nhất là theo khẩu vị địa phương). Người Huế ăn cay hơn → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Hue offers the best bun bo Hue.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe kết thúc: <em>“it’s better to taste it in Hue.”</em> (ăn ở Huế là ngon nhất). Nghĩa là Huế có bún bò Huế ngon nhất → <strong>T</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen to a man talking about street painting and choose the best answer A, B, C or D.",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Street painting began ______.</p><p><strong>A.</strong> in the 16thcentury</p><p><strong>B.</strong> in 1994</p><p><strong>C.</strong> in the 6thcentury</p><p><strong>D.</strong> in 1995</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài nghe: <em>“In the 16th century artists began to draw on the pavement using chalk.”</em> (Thế kỷ 16 các nghệ sĩ bắt đầu vẽ lên vỉa hè bằng phấn). Chọn <strong>A</strong>. (1994 là năm lễ hội Lake Worth bắt đầu.)</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> At a street painting event, you can ______.</p><p><strong>A.</strong> buy a painting</p><p><strong>B.</strong> talk to artists</p><p><strong>C.</strong> become an artist</p><p><strong>D.</strong> see artists</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài nghe: <em>“So join in and become an artist yourself!”</em> (Hãy tham gia và tự mình trở thành nghệ sĩ). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> The Lake Worth Street Painting Festival happens ______.</p><p><strong>A.</strong> every month</p><p><strong>B.</strong> every year</p><p><strong>C.</strong> only sometimes</p><p><strong>D.</strong> every week</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài nghe: lễ hội <em>“now occurs every February”</em> (diễn ra vào mỗi tháng Hai) → hằng năm: <strong>every year</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> About 100,000____________ come to enjoy it.</p><p><strong>A.</strong> visitors</p><p><strong>B.</strong> players</p><p><strong>C.</strong> artists</p><p><strong>D.</strong> makers</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài nghe: <em>“About 100,000 visitors come to enjoy it.”</em> (khoảng 100.000 du khách đến thưởng thức). Chọn <strong>A. visitors</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> About ______ artists take part in the Lake Worth Street Painting Festival.</p><p><strong>A.</strong> 100,000</p><p><strong>B.</strong> 1600</p><p><strong>C.</strong> 60</p><p><strong>D.</strong> 600</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>“About 600 artists work on the pavement.”</em> (khoảng 600 nghệ sĩ vẽ trên vỉa hè). Chọn <strong>D. 600</strong>. (100.000 là số khách tham quan.)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B: LANGUAGE FOCUS (2.5 POINTS)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "I. Choose the word whose underlined part is pronounced differently from that of the others.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> </p><p><strong>A.</strong> donat<u>ed</u></p><p><strong>B.</strong> cook<u>ed</u></p><p><strong>C.</strong> pass<u>ed</u></p><p><strong>D.</strong> help<u>ed</u></p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Đuôi <em>-ed</em> đọc <strong>/ɪd/</strong> sau âm /t/, /d/: <em>donated</em> /ˈdəʊneɪtɪd/. Các từ còn lại (<em>cooked, passed, helped</em>) tận cùng âm vô thanh nên -ed đọc /t/. Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "II. Choose the best answer A, B, C or D to complete each sentence.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "12",
+          "html": "<p><strong>12.</strong> Green School __________ vegetables for an orphanage last spring.</p><p><strong>A.</strong> grow</p><p><strong>B.</strong> grow</p><p><strong>C.</strong> is growing</p><p><strong>D.</strong> grew</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>last spring</em> là dấu hiệu thì quá khứ đơn: <strong>grew</strong> (đã trồng). (Đề in hai phương án A và B giống nhau là <em>grow</em>.)</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "13",
+          "html": "<p><strong>13.</strong> Doing volunteer work is very ________ because it helps needy people.</p><p><strong>A.</strong> boring</p><p><strong>B.</strong> useless</p><p><strong>C.</strong> harmful</p><p><strong>D.</strong> useful</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Làm tình nguyện giúp người khó khăn nên rất <strong>useful</strong> (có ích). <em>boring</em>: chán; <em>useless</em>: vô ích; <em>harmful</em>: có hại.</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "14",
+          "html": "<p><strong>14.</strong> People say that Lan is _________ beautiful as her mother.</p><p><strong>A.</strong> as</p><p><strong>B.</strong> more</p><p><strong>C.</strong> like</p><p><strong>D.</strong> same</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>So sánh bằng: <strong>as + tính từ + as</strong>. → <em>Lan is as beautiful as her mother.</em> (Lan đẹp như mẹ.)</p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "15",
+          "html": "<p><strong>15.</strong> We need four __________ for our omelette.</p><p><strong>A.</strong> teaspoons</p><p><strong>B.</strong> eggs</p><p><strong>C.</strong> bananas</p><p><strong>D.</strong> tablespoons</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Món trứng ốp-lết (<em>omelette</em>) cần trứng: <strong>four eggs</strong> (bốn quả trứng). Muỗng hoặc chuối không hợp nghĩa.</p>"
+        },
+        {
+          "id": "s6-q5",
+          "number": "16",
+          "html": "<p><strong>16.</strong> “Do you want to __________ this new dish of noodles I have just cooked?”</p><p><strong>A.</strong> watch</p><p><strong>B.</strong> drink</p><p><strong>C.</strong> try</p><p><strong>D.</strong> make</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><strong>try</strong> a dish = nếm thử món ăn. Người nói vừa nấu xong món mì và mời nếm thử.</p>"
+        },
+        {
+          "id": "s6-q6",
+          "number": "17",
+          "html": "<p><strong>17.</strong> I’d like __________ apple juice.</p><p><strong>A.</strong> lots</p><p><strong>B.</strong> a lot</p><p><strong>C.</strong> some</p><p><strong>D.</strong> little</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>I’d like some + danh từ</em> dùng khi đề nghị/yêu cầu lịch sự: <strong>some</strong> apple juice (một ít nước ép táo). <em>lots</em> và <em>a lot</em> cần <em>of</em>.</p>"
+        },
+        {
+          "id": "s6-q7",
+          "number": "18",
+          "html": "<p><strong>18.</strong> Mozart was one of the most famous __________ of classical music.</p><p><strong>A.</strong> actors</p><p><strong>B.</strong> composers</p><p><strong>C.</strong> artists</p><p><strong>D.</strong> makers</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Mozart là nhà soạn nhạc cổ điển: <strong>composers</strong> (nhà soạn nhạc).</p>"
+        },
+        {
+          "id": "s6-q8",
+          "number": "19",
+          "html": "<p><strong>19.</strong> Mark: __________ is a bottle of mineral water?<br>Linda: It’s 10.000 dong.</p><p><strong>A.</strong> How many</p><p><strong>B.</strong> How often</p><p><strong>C.</strong> How long</p><p><strong>D.</strong> How much</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Linda trả lời bằng giá tiền nên Mark hỏi giá: <strong>How much</strong> is a bottle of mineral water? (Một chai nước khoáng giá bao nhiêu?)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "III. Find ONE underlined part (A, B, C or D) that needs correction.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "20",
+          "html": "<p><strong>20.</strong> My sister enjoys <u>to cook</u> (A) healthy meals <u>for</u> (B) our family <u>at</u> (C) weekends <u>with</u> (D) her friends.</p><p><strong>A.</strong> to cook</p><p><strong>B.</strong> for</p><p><strong>C.</strong> at</p><p><strong>D.</strong> with</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Sau <em>enjoy</em> dùng <strong>V-ing</strong>: <em>enjoys cooking</em> (thích nấu ăn). Sửa <strong>to cook → cooking</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "PART C: READING (2.5 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s9",
+      "title": "I. Choose the best answer (A, B, C or D) for the following picture or sign.",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong> What does a sign showing 'NO RIGHT TURN' mean?</p><p><img src=\"/data/grade7-cki-ninhbinh/images/8df05a0cad2175bd.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> You must turn right.</p><p><strong>B.</strong> You cannot turn right.</p><p><strong>C.</strong> You must stop here</p><p><strong>D.</strong> No pedestrians allowed..</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Biển có mũi tên rẽ phải bị gạch chéo đỏ: <strong>cấm rẽ phải</strong> = <em>You cannot turn right.</em></p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> What does a notice saying 'KEEP OFF THE GRASS' mean?</p><p><img src=\"/data/grade7-cki-ninhbinh/images/5f9cdcb336d80829.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> You should walk on the grass</p><p><strong>B.</strong> Cut the grass now.</p><p><strong>C.</strong> You can plant flowers here.</p><p><strong>D.</strong> Do not walk on the grass</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>Keep off the grass</em> = tránh xa bãi cỏ, tức là <strong>Do not walk on the grass</strong> (không đi lên cỏ). Biển có hình giày bị gạch chéo.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "II. Read the passage and choose the best word A, B, C or D to fill in each blank.",
+      "part": "READING",
+      "introHtml": "<p>Having a healthy lifestyle is very important for teenagers. First, you should eat a balanced diet with plenty of fresh fruit and <strong>(23)</strong> ________. Fruit and vegetables provide essential vitamins and minerals <strong>(24)</strong> ________ your body. Second, doing physical exercise regularly helps you stay fit and <strong>(25)</strong> ________ common health problems like obesity or flu. Moreover, getting enough sleep (about 8 to 9 hours a night) gives you enough energy for a long school day. Finally, stay away from too much screen time on smartphones or computers to protect your eyes and have a <strong>(26)</strong> ________ life.</p>",
+      "questions": [
+        {
+          "id": "s10-q1",
+          "number": "23",
+          "html": "<p><strong>23.</strong> Blank (23)</p><p><strong>A.</strong> vegetables</p><p><strong>B.</strong> sweets</p><p><strong>C.</strong> fast food</p><p><strong>D.</strong> soft drinks</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Chế độ ăn cân bằng gồm nhiều trái cây tươi và <strong>vegetables</strong> (rau). Câu sau cũng nói <em>fruit and vegetables</em> cung cấp vitamin. Kẹo, đồ ăn nhanh, nước ngọt không lành mạnh.</p>"
+        },
+        {
+          "id": "s10-q2",
+          "number": "24",
+          "html": "<p><strong>24.</strong> Blank (24)</p><p><strong>A.</strong> about</p><p><strong>B.</strong> with</p><p><strong>C.</strong> for</p><p><strong>D.</strong> at</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>provide ... for ...</em> = cung cấp cho: <strong>provide vitamins and minerals for your body</strong> (cung cấp vitamin và khoáng chất cho cơ thể).</p>"
+        },
+        {
+          "id": "s10-q3",
+          "number": "25",
+          "html": "<p><strong>25.</strong> Blank (25)</p><p><strong>A.</strong> cause</p><p><strong>B.</strong> prevent</p><p><strong>C.</strong> create</p><p><strong>D.</strong> make</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Tập thể dục giúp giữ dáng và <strong>prevent</strong> (phòng tránh) các vấn đề sức khỏe như béo phì hay cúm. <em>cause</em> (gây ra) sai nghĩa.</p>"
+        },
+        {
+          "id": "s10-q4",
+          "number": "26",
+          "html": "<p><strong>26.</strong> Blank (26)</p><p><strong>A.</strong> health</p><p><strong>B.</strong> unhealthy</p><p><strong>C.</strong> healthily</p><p><strong>D.</strong> healthier</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Trước danh từ <em>life</em> cần tính từ; nghĩa tích cực: <strong>a healthier life</strong> (cuộc sống lành mạnh hơn). <em>unhealthy</em> (không lành mạnh) trái nghĩa; <em>health</em> là danh từ, <em>healthily</em> là trạng từ nên không đứng trước <em>life</em>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "III. Read the passage and choose the best answer A, B, C or D for each question.",
+      "part": "READING",
+      "introHtml": "<p>Green School Club was set up two years ago by a group of grade 7 students in Hanoi. The club members want to make their school cleaner and inspire other students to live green. Every Friday afternoon, after school hours, members gather to clean up the schoolyard, pick up rubbish, and water the flower beds. Last month, the club organized a special event called 'Exchange Paper for Plants'. Students brought old notebooks, cardboard boxes, and used newspapers to exchange for small potted succulents. They collected over 200 kilograms of paper and donated all the money raised to buy warm winter clothes for poor children in mountainous areas. In the future, the club plans to build a small organic vegetable garden behind the school library.</p>",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "27",
+          "html": "<p><strong>27.</strong> What is the main idea of the passage?</p><p><strong>A.</strong> How to plant succulent trees</p><p><strong>B.</strong> The activities and meaningful work of Green School Club</p><p><strong>C.</strong> How to recycle old paper</p><p><strong>D.</strong> Building a new school library</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài giới thiệu câu lạc bộ Green School: hoạt động hằng tuần, sự kiện đổi giấy lấy cây, quyên góp và kế hoạch tương lai. Ý chính: <strong>The activities and meaningful work of Green School Club</strong>.</p>"
+        },
+        {
+          "id": "s11-q2",
+          "number": "28",
+          "html": "<p><strong>28.</strong> When was Green School Club established?</p><p><strong>A.</strong> One year ago</p><p><strong>B.</strong> Last Friday.</p><p><strong>C.</strong> Three years ago</p><p><strong>D.</strong> Two years ago</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Câu đầu: <em>“Green School Club was set up two years ago.”</em> (thành lập cách đây hai năm). Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s11-q3",
+          "number": "29",
+          "html": "<p><strong>29.</strong> What did students bring to exchange for potted plants last month?</p><p><strong>A.</strong> Old clothes</p><p><strong>B.</strong> Plastic bottles</p><p><strong>C.</strong> Old paper and notebooks</p><p><strong>D.</strong> Fresh vegetables</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài đọc: <em>“Students brought old notebooks, cardboard boxes, and used newspapers.”</em> (sổ cũ, hộp các-tông, báo cũ) → giấy cũ và vở: <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s11-q4",
+          "number": "30",
+          "html": "<p><strong>30.</strong> Which of the following is NOT true according to the passage?</p><p><strong>A.</strong> All the raised money was used to buy books.</p><p><strong>B.</strong> They collected over 200 kg of old paper.</p><p><strong>C.</strong> Members gather every Friday afternoon.</p><p><strong>D.</strong> They plan to build a vegetable garden in the future.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài đọc nói số tiền quyên được dùng để mua <em>warm winter clothes</em> (quần áo ấm) cho trẻ em vùng núi, không phải mua sách. Vậy A <strong>sai</strong> và là đáp án của câu hỏi “NOT true”. Các câu B, C, D đều đúng theo bài.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "PART D: WRITING (2.5 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s13",
+      "title": "I. Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful dialogue.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong> </p><p>A. I'm going to the bookstore. I want to buy a new comic.</p><p>B. Hi, Nam. Where are you going?</p><p>C. Sounds great! Let's go.</p><p><strong>A.</strong> A – B – C</p><p><strong>B.</strong> B – A – C</p><p><strong>C.</strong> B – C – A</p><p><strong>D.</strong> A – C – B</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Hội thoại bắt đầu bằng lời chào và câu hỏi: <em>B</em> (Hi, Nam. Where are you going?). Nam trả lời: <em>A</em> (đi hiệu sách mua truyện tranh). Cuối cùng là lời đáp đồng ý: <em>C</em> (Sounds great! Let's go.). Thứ tự: <strong>B – A – C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "II. Rearrange the words/phrases to make meaningful sentences.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "32",
+          "html": "<p><strong>32.</strong> collected / We / litter / around / lake / the / last / Sunday. /</p><p>--> ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "We collected litter around the lake last Sunday."
+          ],
+          "explanation": "<p>Chủ ngữ + động từ quá khứ + tân ngữ + nơi chốn + thời gian: <strong>We collected litter around the lake last Sunday.</strong> (Chủ nhật tuần trước chúng tôi nhặt rác quanh hồ.)</p>"
+        },
+        {
+          "id": "s14-q2",
+          "number": "33",
+          "html": "<p><strong>33.</strong> My/ is/ yours./ dress/ from/ different/</p><p>--> ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "My dress is different from yours."
+          ],
+          "explanation": "<p>Cấu trúc <strong>be different from</strong> (khác với): <strong>My dress is different from yours.</strong> (Váy của tôi khác váy của bạn.)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "II. Rewrite the following sentences so that the meaning stays the same as the given ones.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "34",
+          "html": "<p><strong>34.</strong> Jane’s taste of music is different from John’s.</p><p>=> Jane’s taste of music is not ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "the same as John’s",
+            "the same as John's",
+            "the same as John’s.",
+            "Jane’s taste of music is not the same as John’s."
+          ],
+          "explanation": "<p><em>different from</em> (khác) = <strong>not the same as</strong> (không giống). → <em>Jane’s taste of music is not the same as John’s.</em></p>"
+        },
+        {
+          "id": "s15-q2",
+          "number": "35",
+          "html": "<p><strong>35.</strong> What is the price of 5 kilos of beef?</p><p>=> How ……………………………………………?</p>",
+          "kind": "text",
+          "answers": [
+            "much are 5 kilos of beef",
+            "much is 5 kilos of beef",
+            "How much are 5 kilos of beef?",
+            "How much is 5 kilos of beef?",
+            "much are 5 kilos of beef?",
+            "much is 5 kilos of beef?"
+          ],
+          "explanation": "<p><em>What is the price of ...?</em> = <strong>How much + be + ...?</strong> (hỏi giá). → <em>How much are 5 kilos of beef?</em> (5 ký thịt bò giá bao nhiêu?)</p>"
+        },
+        {
+          "id": "s15-q3",
+          "number": "36",
+          "html": "<p><strong>36.</strong> It's a good idea to spend time outdoors regularly.</p><p>=> You should ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "spend time outdoors regularly",
+            "spend time outdoors regularly.",
+            "You should spend time outdoors regularly."
+          ],
+          "explanation": "<p><em>It’s a good idea to + V</em> = <strong>You should + V</strong> (bạn nên). → <em>You should spend time outdoors regularly.</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "title": "III. Paragraph Writing (1.0 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s16-q1",
+          "number": "37",
+          "html": "<p><strong>37.</strong> Write a paragraph of 70–80 words about eating habits in your area. You can use the following questions as cues.</p><ul><li>What do people eat for breakfast/lunch/dinner?</li><li>What time do they have breakfast/ lunch/ dinner?</li><li>Do people prefer eating at home or eating out?</li><li>Which meal is the most important?</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Bài viết tự luận (1 điểm), cô chấm tay. Dàn ý theo 4 gợi ý:</p><ul><li><strong>Mở đoạn:</strong> số bữa ăn mỗi ngày – <em>People in my area usually have three meals a day.</em></li><li><strong>Thân đoạn:</strong> món ăn từng bữa (<em>For breakfast, they often eat...</em>); giờ ăn (<em>Lunch is at around...</em>); thích ăn ở nhà hay ăn ngoài (<em>Most people prefer eating at home because...</em>).</li><li><strong>Kết đoạn:</strong> bữa quan trọng nhất (<em>I think dinner is the most important meal because...</em>).</li></ul><p>Dùng hiện tại đơn, trạng từ tần suất; viết 70–80 từ. Cô chấm: hình thức (0,1); nội dung (0,4); ngôn ngữ (0,3); trình bày mạch lạc.</p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "TASK 1.mp3",
+      "src": "/data/grade7-cki-ninhbinh/audio/nb-g7-08-1.mp3",
+      "duration": 102.88,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "If you go to the central Vietnamese city of Hue, you must try bun bo Hue. Basically, it is also a kind of soup with noodles, like pho. But it has distinctive taste and ingredients. Fish sauce and shrimp sauce are added to the broth to bring its flavour. There are pork leg, pork meatballs, slices of beef, and lots of fresh herbs. It’s also served with some pig blood cubes. It’s quite spicy, especially if you have it in the local taste. There are many variations of bun bo Hue, but it’s better to taste it in Hue."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "TASK 2.mp3",
+      "src": "/data/grade7-cki-ninhbinh/audio/nb-g7-08-2.mp3",
+      "duration": 78.34,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Street painting - or street art - is an old type of art. In the 16th century artists began to draw on the pavement using chalk. Today, you can see street painting events everywhere. They attract many people who come to enjoy and take part in them. Many of them are free too. So join in and become an artist yourself!\nOne of the largest events in the United States is the Lake Worth Street Painting Festival. It began in 1994 and now occurs every February with the support of artists and volunteers. It is free for everyone. About 100,000 visitors come to enjoy it. About 600 artists work on the pavement to make the street a huge art gallery!"
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): 5 câu Đúng/Sai về món bún bò Huế; 5 câu chọn A/B/C/D về nghệ thuật vẽ tranh đường phố và lễ hội Lake Worth.</li><li>Ngôn ngữ (2,5 điểm): phát âm đuôi -ed, quá khứ đơn, từ vựng (useful, try, composers), so sánh bằng, some, How much, tìm lỗi sai enjoy + V-ing.</li><li>Đọc (2,5 điểm): biển cấm rẽ phải và «Keep off the grass», điền từ bài về lối sống lành mạnh, đọc hiểu về câu lạc bộ Green School.</li><li>Viết (2,5 điểm): sắp xếp hội thoại, sắp xếp từ, viết lại câu (not the same as, How much, should) và đoạn văn 70–80 từ về thói quen ăn uống ở địa phương.</li></ul>",
+  "reviewed": true
+}

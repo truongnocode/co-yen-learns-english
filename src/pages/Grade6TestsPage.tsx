@@ -51,8 +51,8 @@ function ExamCatalog({ grade, collection }: { grade: ExamGrade; collection: Exam
     <header className="my-6 rounded-3xl bg-primary p-6 text-primary-foreground sm:p-9">
       <span className="text-sm font-bold opacity-85">{config.badge}</span>
       <h1 className="mt-2 font-display text-3xl font-extrabold sm:text-4xl">{config.heading}</h1>
-      <p className="mt-3 max-w-2xl leading-relaxed opacity-90">{count} đề Tiếng Anh lớp {grade}, có bài nghe và đáp án{collection === 'nov2026' ? ' giải thích chi tiết từng câu' : ''}. Chọn cách học, chọn một đề và bắt đầu nhé!</p>
-      <div className="mt-5 flex flex-wrap gap-3 text-sm font-bold"><span className="rounded-full bg-white/15 px-3 py-1.5">{count} đề tham khảo</span><span className="flex items-center gap-2 rounded-full bg-white/15 px-3 py-1.5"><Headphones className="h-4 w-4" /> Có file nghe gốc</span>{collection === 'nov2026' && <span className="rounded-full bg-white/15 px-3 py-1.5">Có giải thích đáp án</span>}</div>
+      <p className="mt-3 max-w-2xl leading-relaxed opacity-90">{count} đề Tiếng Anh lớp {grade}, có bài nghe và đáp án{collection !== 'midterm' ? ' giải thích chi tiết từng câu' : ''}. Chọn cách học, chọn một đề và bắt đầu nhé!</p>
+      <div className="mt-5 flex flex-wrap gap-3 text-sm font-bold"><span className="rounded-full bg-white/15 px-3 py-1.5">{count} đề tham khảo</span><span className="flex items-center gap-2 rounded-full bg-white/15 px-3 py-1.5"><Headphones className="h-4 w-4" /> Có file nghe gốc</span>{collection !== 'midterm' && <span className="rounded-full bg-white/15 px-3 py-1.5">Có giải thích đáp án</span>}</div>
     </header>
     <ModePicker mode={mode} onChange={setMode} />
     <p className="my-5 text-sm leading-relaxed text-muted-foreground">Phần viết đoạn văn và nói để em tự luyện, đối chiếu hướng dẫn hoặc nhờ cô chấm. Bài làm được lưu trên trình duyệt của thiết bị này.</p>

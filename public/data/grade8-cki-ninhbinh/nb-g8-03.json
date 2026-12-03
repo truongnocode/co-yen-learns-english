@@ -1,0 +1,692 @@
+{
+  "id": "nb-g8-03",
+  "number": 3,
+  "title": "Đề 03",
+  "subtitle": "Tiếng Anh 8 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E8-03",
+  "sourceHash": "a42bdf25066f888892c5b2c18d773a81a3c7adeda39de1cb3fcaad090074e7b5",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A. LISTENING (2.5 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen to a man talking about the Kinh ethnic group in Vietnam. Decide if the statements below are true (T) or false (F). You will listen TWICE. (1.25 pts)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> The Kinh's population accounts for 86.2% of Vietnam's population.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"The Kinh is the main ethnic group in the country, accounting for <strong>86.2%</strong> of Vietnam population.\"</em> Khớp với câu đề → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> The Kinh people only live within Vietnam.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"Kinh people allocate along whole Vietnam <strong>and some other countries</strong>.\"</em> – Người Kinh sống khắp Việt Nam và cả ở một số nước khác, không chỉ trong Việt Nam → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> People living in different villages may follow the similar rules.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"Rules among the villages are <strong>not always similar</strong>.\"</em> – Quy tắc giữa các làng không phải lúc nào cũng giống nhau. Câu đề nói ngược lại → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> The communal house is a place for meetings and conducting common ritual ceremonies.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"the communal house is a place for <strong>meetings and conducting common ritual ceremonies</strong>.\"</em> – Đình làng là nơi họp bàn và cử hành các nghi lễ chung. Khớp → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Ancient Kinh people just smoked water pipes and didn't smoke cigarettes.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"chewing betel, smoking <strong>water pipes and cigarettes</strong>, drinking tea...\"</em> – Người Kinh xưa hút cả điếu cày lẫn thuốc lá, không phải chỉ hút điếu cày → <strong>F</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen to a passage about the Ok Om Bok Festival and choose the correct answer A, B, C or D. You will listen TWICE. (1.25 pts)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Why do the Khmer people celebrate the Ok Om Bok Festival?<br><strong>A.</strong> To welcome a new farming season.<br><strong>B.</strong> To thank the Moon God for a good harvest.<br><strong>C.</strong> To celebrate the beginning of the Khmer year.<br><strong>D.</strong> To pray for good weather.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"the Khmers use the festival to <strong>thank the Moon God for giving them a good harvest</strong>.\"</em> – Người Khmer tổ chức lễ để cảm ơn Thần Mặt Trăng ban mùa màng bội thu. Lễ đánh dấu <em>kết thúc</em> năm lịch Khmer nên C sai. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> When does the Ok Om Bok Festival take place?<br><strong>A.</strong> In mid-October according to the lunar calendar.<br><strong>B.</strong> At the beginning of October every year.<br><strong>C.</strong> In mid-November according to the solar calendar.<br><strong>D.</strong> At the end of the Khmer calendar year in December.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"Ok Om Bok occurs in <strong>mid-October according to the lunar calendar</strong>.\"</em> – Lễ diễn ra vào giữa tháng Mười âm lịch. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> What do the monks and elders offer to the Moon God?<br><strong>A.</strong> Rice cakes and flowers.\t\t<strong>B.</strong> Young rice and fruits.\t\t<strong>C.</strong> Fruit and traditional food.\t\t<strong>D.</strong> Young rice and vegetables.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"the monks and the elders offer <strong>young rice and fruits</strong> to the Moon God.\"</em> – Các sư và người lớn tuổi dâng cốm (lúa non) và trái cây cho Thần Mặt Trăng. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> What activity takes place on the next day?<br><strong>A.</strong> A traditional fashion show.\t\t<strong>B.</strong> A flying lantern contest.\t\t<strong>C.</strong> The Ngo Boat Race.\t\t<strong>D.</strong> A moonlight dance.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"<strong>The next day</strong>, villagers organise the <strong>Ngo Boat Race</strong>.\"</em> – Hôm sau dân làng tổ chức đua ghe Ngo. Trình diễn thời trang, thả đèn hoa đăng và múa dưới trăng diễn ra trong đêm đầu. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> What should tourists NOT do when attending the religious ceremony?<br><strong>A.</strong> Wear traditional clothes.\t\t<strong>B.</strong> Take part in games.\t\t<strong>C.</strong> Wear shorts or sleeveless shirts.\t\t<strong>D.</strong> Watch the boat race.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài nghe khuyên du khách: <em>\"They <strong>should not wear shorts or sleeveless shirts</strong> when attending the religious ceremony.\"</em> – Không nên mặc quần short hoặc áo không tay khi dự lễ. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B. LANGUAGE FOCUS (2.5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "I. Choose the best answer A, B, C or D to complete the sentences.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> It's a tradition for shops to have a lion dance performance at their opening ……………….<br><strong>A.</strong> ceremony\t\t<strong>B.</strong> celebration\t\t<strong>C.</strong> worship\t\t<strong>D.</strong> custom</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Cụm danh từ: <strong>opening ceremony</strong> = lễ khai trương. Dịch: Các cửa hàng có truyền thống tổ chức biểu diễn múa lân tại lễ khai trương. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>12.</strong> …………………… flour do you need to make your cake? - 600 grams is enough.<br><strong>A.</strong> What\t\t<strong>B.</strong> How many\t\t<strong>C.</strong> How\t\t<strong>D.</strong> How much</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>flour</em> (bột) là danh từ <strong>không đếm được</strong>, hỏi số lượng dùng <strong>How much</strong>. Câu trả lời <em>600 grams</em> cũng là lượng. <em>How many</em> chỉ dùng với danh từ đếm được số nhiều. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "13",
+          "html": "<p><strong>13.</strong> ……………….Thai have a population of about 1.500.000 people.<br><strong>A.</strong> A\t\t<strong>B.</strong> An\t\t<strong>C.</strong> The\t\t<strong>D.</strong> x</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Trước tên một dân tộc dùng mạo từ <strong>the</strong>: <em>The Thai</em> (người Thái). Dịch: Dân tộc Thái có dân số khoảng 1,5 triệu người. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "14",
+          "html": "<p><strong>14.</strong> We should buy some ……………items for the house before Tet.<br><strong>A.</strong> decoratively\t\t<strong>B.</strong> decorate\t\t<strong>C.</strong> decoration\t\t<strong>D.</strong> decorative</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Trước danh từ <em>items</em> cần <strong>tính từ</strong>: <strong>decorative</strong> (để trang trí). <em>decorate</em> là động từ, <em>decoration</em> là danh từ, <em>decoratively</em> là trạng từ. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "15",
+          "html": "<p><strong>15.</strong> ……………Phong doesn't study hard, he may fail the exam.<br><strong>A.</strong> If\t\t<strong>B.</strong> Unless\t\t<strong>C.</strong> Because\t\t<strong>D.</strong> Otherwise</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu điều kiện loại 1: <strong>If + hiện tại đơn (phủ định), S + may/will + V</strong>. <em>If Phong doesn't study hard, he may fail the exam</em> – Nếu Phong không học chăm thì có thể trượt. <em>Unless</em> đã mang nghĩa phủ định nên không đi với <em>doesn't</em>. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "16",
+          "html": "<p><strong>16.</strong> Tom: \"What do you think about life in the mountainous regions?\" Mary: \"……………, life there is more difficult than life in the plains.\"<br><strong>A.</strong> To my way of thinking<br><strong>B.</strong> To my thinking<br><strong>C.</strong> From my way of thinking<br><strong>D.</strong> On second thought</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Cụm diễn đạt ý kiến: <strong>To my way of thinking</strong> = theo suy nghĩ của tôi. <em>To my thinking</em> và <em>From my way of thinking</em> không phải cụm chuẩn; <em>On second thought</em> nghĩa là \"nghĩ lại thì\". Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "17",
+          "html": "<p><strong>17.</strong> Five-color sticky rice is a ……………in Ha Giang, so you must try it when you travel there.<br><strong>A.</strong> cuisine\t\t<strong>B.</strong> food\t\t<strong>C.</strong> destination\t\t<strong>D.</strong> speciality</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><strong>speciality</strong> = đặc sản. Xôi ngũ sắc là đặc sản của Hà Giang. <em>cuisine</em> (ẩm thực nói chung) và <em>food</em> không đi với mạo từ <em>a</em> theo nghĩa này; <em>destination</em> là điểm đến. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "18",
+          "html": "<p><strong>18.</strong> We have to ……………our shoes when we go inside a pagoda.<br><strong>A.</strong> take off\t\t<strong>B.</strong> give off\t\t<strong>C.</strong> turn off\t\t<strong>D.</strong> put on</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>take off</strong> = cởi (giày, áo). Vào chùa phải cởi giày. <em>give off</em> (tỏa ra), <em>turn off</em> (tắt), <em>put on</em> (mang vào) không hợp nghĩa. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q9",
+          "number": "19",
+          "html": "<p><strong>19.</strong> Nam studies ……………than his brother so he always gets better marks.<br><strong>A.</strong> more hardly\t\t<strong>B.</strong> harder\t\t<strong>C.</strong> hardlier\t\t<strong>D.</strong> more hard</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Có <em>than</em> → so sánh hơn. Trạng từ <em>hard</em> có dạng so sánh hơn là <strong>harder</strong> (không dùng <em>more hardly</em>). Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q10",
+          "number": "20",
+          "html": "<p><strong>20.</strong> Last weekend, we ……………a traditional festival in our village.<br><strong>A.</strong> attend\t\t<strong>B.</strong> attended\t\t<strong>C.</strong> are attending\t\t<strong>D.</strong> will attend</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Có <em>Last weekend</em> (cuối tuần trước) → thì <strong>quá khứ đơn</strong>: <em>attended</em>. Đáp án <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "PART C. READING (2.5 points)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s7",
+      "title": "I. Choose the best answer (A, B, C or D) for the following picture or sign.",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong> What does the sign mean?<br><img src=\"/data/grade8-cki-ninhbinh/images/7ca1b8aef9f993a5.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"><br><strong>A.</strong> You can smoke anywhere.<br><strong>B.</strong> Smoking is only allowed in specific areas.<br><strong>C.</strong> Smoking is not allowed at all in this area.<br><strong>D.</strong> Smoking is encouraged and welcome in this area.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Biển ghi <strong>NO SMOKING</strong> và có hình điếu thuốc bị gạch chéo → cấm hút thuốc hoàn toàn ở khu vực này: <em>Smoking is not allowed at all in this area.</em> Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> What does the sign mean?<br><img src=\"/data/grade8-cki-ninhbinh/images/cae13e87d523e987.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"><br><strong>A.</strong> Visitors should speak loudly.<br><strong>B.</strong> People should keep quiet in this area.<br><strong>C.</strong> Visitors can disturb others.<br><strong>D.</strong> This area is for group discussions.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Biển ghi <strong>QUIET ZONE – DO NOT DISTURB</strong> (Khu vực yên tĩnh – Không làm phiền) kèm hình người đặt ngón tay lên môi. Nghĩa là mọi người nên giữ yên lặng: <em>People should keep quiet in this area.</em> Đáp án <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "II. Read the following announcement and mark the letter A, B, C or D on your answer sheet to indicate the correct option that best fits each of the numbered blanks.",
+      "part": "READING",
+      "introHtml": "<p><strong>TRAVEL CAMP FOR STUDENTS</strong></p><p>We're happy to announce that there will be a travel camp for students <strong>(23)</strong> ______ July. This camp is perfect for those who enjoy <strong>(24)</strong> _____ new places and meeting new friends. Participants will visit amazing landmarks that they <strong>(25)</strong> _____ see on TV.</p><p>For further details, please contact Ms. Hoa.</p><p>We guarantee this will be the most <strong>(26)</strong> _____ camp you've ever joined.</p>",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "23",
+          "html": "<p><strong>23.</strong> <strong>A.</strong> at\t\t<strong>B.</strong> in\t\t<strong>C.</strong> for\t\t<strong>D.</strong> on</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Trước <strong>tháng</strong> dùng giới từ <strong>in</strong>: <em>in July</em> – vào tháng Bảy. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "24",
+          "html": "<p><strong>24.</strong> <strong>A.</strong> exploring\t\t<strong>B.</strong> explore\t\t<strong>C.</strong> to explore\t\t<strong>D.</strong> explored</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Sau động từ chỉ sở thích <strong>enjoy</strong> dùng <strong>V-ing</strong>: <em>enjoy exploring new places</em> – thích khám phá những nơi mới. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s8-q3",
+          "number": "25",
+          "html": "<p><strong>25.</strong> <strong>A.</strong> always\t\t<strong>B.</strong> often\t\t<strong>C.</strong> rarely\t\t<strong>D.</strong> usually</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Trại giúp học sinh đến thăm những danh lam mà các em <strong>hiếm khi</strong> (<em>rarely</em>) được thấy ngoài đời, chỉ xem trên TV. Các từ <em>always, often, usually</em> (luôn luôn, thường) không hợp ý \"mới là cơ hội đặc biệt\". Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s8-q4",
+          "number": "26",
+          "html": "<p><strong>26.</strong> <strong>A.</strong> exciting\t\t<strong>B.</strong> excited\t\t<strong>C.</strong> excitement\t\t<strong>D.</strong> excite</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Sau <em>the most</em> và trước danh từ <em>camp</em> cần tính từ chỉ tính chất của sự vật: <strong>exciting</strong> (thú vị, gây hứng thú). <em>excited</em> chỉ cảm giác của người. Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "III. Read the following passage and circle the letter A, B, C, or D to indicate the correct answer to each of the questions.",
+      "part": "READING",
+      "introHtml": "<p>With approximately 2.96 billion users as of 2022, Facebook is undoubtedly one of the favoured social networking sites in the world. As for students, they use Facebook for different purposes including entertainment or academic learning. First, it is a relaxing channel where students comfortably tend to vent their negative thoughts on their school life via a status, share unforgettable memories, or watch multiple funny clips to relieve stress. Additionally, they can easily connect with those who have the same interests through various Facebook pages where they enjoy reading top comments or discussing hot topics with each other. Second, Facebook, regarded as the biggest knowledge platform, enables learners to get access to an array of free learning materials and even ask for specialized knowledge from other friendly users. Besides, it's very convenient for students to create a Facebook group chat on Facebook Messenger to upload and share lectures prepare for class presentations as well as do assignments together.</p><p>In short, Facebook can contribute to students' academic achievements if they take full advantage of it in an appropriate way.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "27",
+          "html": "<p><strong>27.</strong> What is the main idea of the reading passage?<br><strong>A.</strong> The drawbacks of Facebook in students' learning.<br><strong>B.</strong> The benefits of Facebook in students' learning.<br><strong>C.</strong> The development of Facebook in students' learning.<br><strong>D.</strong> Facebook helps students connect with their friends.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài nêu các <strong>lợi ích</strong> của Facebook với học sinh (giải trí, kết nối, tài liệu, nhóm chat học tập) và kết luận Facebook góp phần vào thành tích học tập. Đáp án <strong>B</strong>. D chỉ là một ý nhỏ.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "28",
+          "html": "<p><strong>28.</strong> The word multiple is CLOSEST in meaning to _____.<br><strong>A.</strong> well\t\t<strong>B.</strong> unique\t\t<strong>C.</strong> amazing\t\t<strong>D.</strong> various</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><strong>multiple</strong> = nhiều, đa dạng, gần nghĩa nhất với <strong>various</strong> (nhiều loại khác nhau). <em>watch multiple funny clips</em> = xem nhiều clip hài. <em>unique</em> là độc nhất. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "29",
+          "html": "<p><strong>29.</strong> According to the passage, where can students find like-minded ones?<br><strong>A.</strong> Facebook Messenger\t\t<strong>B.</strong> Facebook comments\t\t<strong>C.</strong> Facebook pages\t\t<strong>D.</strong> Facebook story</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài đọc: <em>\"they can easily connect with those who have the same interests through various <strong>Facebook pages</strong>\"</em> – kết nối với người cùng sở thích qua các trang Facebook. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "30",
+          "html": "<p><strong>30.</strong> Which is NOT TRUE about the passage?<br><strong>A.</strong> It's quite challenging for students to create a group chat on Facebook.<br><strong>B.</strong> Facebook is regarded as the biggest knowledge platform.<br><strong>C.</strong> Students can relax through Facebook platform.<br><strong>D.</strong> Facebook pages allow students to enjoy discussing hot topics.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài đọc nói tạo nhóm chat trên Messenger là <em>\"very <strong>convenient</strong>\"</em> (rất tiện), không hề khó. Vậy A <strong>không đúng</strong>. B, C, D đều khớp với bài. Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "PART D. WRITING (2.5 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "I. Choose the correct arrangement of the sentences to make a meaningful email.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong> Choose the correct arrangement of the sentences to make a meaningful email<br>Dear Club Members,<br>a. Finally, we'll play some fun games in the park.<br>b. We hope you can join us and have a great time!<br>c. First, we'll visit the science museum. Then, we'll have lunch at a nearby café.<br>d. We'd like to invite you to our club outing next Sunday.<br>Best wishes, Alex<br><strong>A.</strong> d – a – c – b\t\t<strong>B.</strong> c – d – a – b\t\t<strong>C.</strong> d – c – a – b\t\t<strong>D.</strong> d – b – c – a</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Mở đầu bằng lời mời: <strong>d</strong> (<em>We'd like to invite you to our club outing next Sunday.</em>). Sau đó kể chương trình theo trình tự: <strong>c</strong> (<em>First... Then...</em>), rồi <strong>a</strong> (<em>Finally...</em>), cuối cùng là lời kết <strong>b</strong> (<em>We hope you can join us...</em>). Thứ tự <strong>d – c – a – b</strong>, đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "II. Put the following words and phrases in correct order to make sentences:",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "32",
+          "html": "<p><strong>32.</strong> The Tay/ live / simply,/ families/but/ life./ of/ way/ their/ enjoy/ they/</p><p>-> ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "The Tay families live simply, but they enjoy their way of life."
+          ],
+          "explanation": "<p>Câu ghép với <strong>but</strong>: vế 1 <em>The Tay families live simply</em> (các gia đình người Tày sống giản dị), vế 2 <em>they enjoy their way of life</em> (nhưng họ yêu thích lối sống của mình). Cụm <em>way of life</em> = lối sống. Câu hoàn chỉnh: <strong>The Tay families live simply, but they enjoy their way of life.</strong></p>"
+        },
+        {
+          "id": "s12-q2",
+          "number": "33",
+          "html": "<p><strong>33.</strong> festival/ The/ helps/ traditions/ our/ maintain /and/ customs.</p><p>-> ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "The festival helps maintain our customs and traditions.",
+            "The festival helps maintain our traditions and customs."
+          ],
+          "explanation": "<p>Cấu trúc <strong>help + (to) V</strong>: <em>The festival helps maintain our customs and traditions.</em> (Lễ hội giúp gìn giữ phong tục và truyền thống của chúng ta.) Hai danh từ nối bằng <em>and</em> có thể đổi chỗ cho nhau.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "III. Rewrite each sentence so that it has the same meaning as the original one.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "34",
+          "html": "<p><strong>34.</strong> If it doesn't rain, we will go fishing.</p><p>→ Unless ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "it rains, we will go fishing",
+            "Unless it rains, we will go fishing."
+          ],
+          "explanation": "<p><strong>Unless = If ... not</strong>. <em>If it doesn't rain</em> = <em>Unless it rains</em> (động từ ở dạng khẳng định vì <em>unless</em> đã mang nghĩa phủ định). Câu viết lại: <strong>Unless it rains, we will go fishing.</strong> (Nếu trời không mưa thì chúng tôi sẽ đi câu cá.)</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "35",
+          "html": "<p><strong>35.</strong> It is a good idea to participate in outdoor activities.</p><p>→ We should ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "participate in outdoor activities",
+            "We should participate in outdoor activities."
+          ],
+          "explanation": "<p><em>It is a good idea to + V</em> = lời khuyên, có thể viết lại bằng <strong>should + V</strong>: <strong>We should participate in outdoor activities.</strong> (Chúng ta nên tham gia các hoạt động ngoài trời.)</p>"
+        },
+        {
+          "id": "s13-q3",
+          "number": "36",
+          "html": "<p><strong>36.</strong> My father drives more carefully than my mother.</p><p>→ My mother drives ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "less carefully than my father",
+            "more carelessly than my father",
+            "My mother drives less carefully than my father.",
+            "My mother drives more carelessly than my father."
+          ],
+          "explanation": "<p>Đổi chủ ngữ và dùng nghĩa ngược lại: <em>more carefully</em> (cẩn thận hơn) → <strong>less carefully</strong> (kém cẩn thận hơn) hoặc <strong>more carelessly</strong>. Câu viết lại: <strong>My mother drives less carefully than my father.</strong></p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "IV. Write a short paragraph (about 80 - 100 words) about the things you do to help your family. (1.0 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "37",
+          "html": "<p>You can use suggestions below:</p><ul><li>Tidy up the room</li><li>Prepare food</li><li>Plant flowers</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Bài viết tự luận (1 điểm), cô chấm tay. Dàn ý theo gợi ý:</p><ul><li><strong>Mở đoạn:</strong> nêu ý chung – <em>I always try to help my family with housework.</em></li><li><strong>Thân đoạn:</strong> kể 3 việc em làm – dọn phòng (<em>I tidy up my room every morning</em>), chuẩn bị bữa ăn (<em>I help my mother prepare food / wash vegetables</em>), trồng hoa (<em>I plant flowers in the garden with my father</em>).</li><li><strong>Kết đoạn:</strong> cảm nghĩ – <em>I feel happy because I can share the work with my family.</em></li></ul><p>Dùng thì hiện tại đơn và trạng từ tần suất (<em>always, usually, often</em>); viết 80–100 từ.</p>"
+        }
+      ]
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): 5 câu Đúng/Sai về dân tộc Kinh và 5 câu chọn A/B/C/D về lễ hội Ok Om Bok của người Khmer.</li><li>Kiến thức ngôn ngữ (2,5 điểm): 10 câu trắc nghiệm – từ vựng lễ hội, How much, mạo từ, từ loại, câu điều kiện, cách nêu ý kiến, cụm động từ, so sánh trạng từ, quá khứ đơn.</li><li>Đọc (2,5 điểm): hai biển báo (cấm hút thuốc, khu yên tĩnh), điền từ vào thông báo trại du lịch và đọc hiểu về lợi ích của Facebook với học sinh.</li><li>Viết (2,5 điểm): sắp xếp email, sắp xếp từ, viết lại câu (unless, should, so sánh trạng từ) và đoạn văn 80–100 từ về việc em giúp đỡ gia đình.</li></ul>",
+  "reviewed": true,
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "task 1.mp3",
+      "src": "/data/grade8-cki-ninhbinh/audio/nb-g8-03-1.mp3",
+      "duration": 154.8,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "The Kinh is the main ethnic group in the country, accounting for 86.2% of Vietnam population. Kinh people allocate along whole Vietnam and some other countries. However, the majority is in Deltas and urban areas through the country. Its main language belongs to Viet - Muong language group.\nTraditionally, Kinh people through thousands of generations lived together in harmony under the village. There exist some their own rules in the villages and communes that everyone must strictly follow. Rules among the villages are not always similar.\nVillages of the ancient Vietnamese people are usually surrounded by bamboo groves. In which, the communal house is a place for meetings and conducting common ritual ceremonies.\nAncient Kinh people enjoy the habits of chewing betel, smoking water pipes and cigarettes, drinking tea, and eating ordinary rice."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "task 2.mp3",
+      "src": "/data/grade8-cki-ninhbinh/audio/nb-g8-03-2.mp3",
+      "duration": 189.45,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "The Ok Om Bok Festival\nLet's go to the Mekong Delta and join the Ok Om Bok Festival of the Khmer people. It is also called the Moon Worshipping Festival. Traditionally, the Khmers use the festival to thank the Moon God for giving them a good harvest. It also marks the end of the year of the Khmer calendar. Ok Om Bok occurs in mid-October according to the lunar calendar.\nWhen the moon is at its highest position, the monks and the elders offer young rice and fruits to the Moon God. Then, they take some young rice to feed children and ask them about their wishes. People sing and dance in the moonlight. Visitors can participate in games, watch traditional fashion shows and see flying lantern contests.\nThe next day, villagers organise the Ngo Boat Race. This is a boat race that attracts many tourists.\nHere is some advice to tourists at the Ok Om Bok Festival. They should not wear shorts or sleeveless shirts when attending the religious ceremony. And don't litter the temple grounds."
+    }
+  ]
+}

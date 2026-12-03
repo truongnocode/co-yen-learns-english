@@ -1,0 +1,713 @@
+{
+  "id": "nb-g6-08",
+  "number": 8,
+  "title": "Đề 08",
+  "subtitle": "Tiếng Anh 6 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E6-09",
+  "sourceHash": "0f5380e0c7060b0e50c25c62b00e488439698a5fc13d93dfc40a782c457efebc",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A – LISTENING (2.5 pts)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen to the conversation between Vy and Khang. Circle the best answer A, B, C or D. You will listen TWICE. (1.25 pts)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Vy lives ________ of Ho Chi Minh City.</p><p><strong>A.</strong> in the suburbs</p><p><strong>B.</strong> in the center</p><p><strong>C.</strong> in the rural</p><p><strong>D.</strong> in the town</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Vy nói: <em>“I live in the suburbs of Ho Chi Minh City.”</em> (Mình sống ở ngoại ô Thành phố Hồ Chí Minh). Chọn <strong>A. in the suburbs</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> There is ________ near her house.</p><p><strong>A.</strong> a big supermarket</p><p><strong>B.</strong> a big market</p><p><strong>C.</strong> a big mall</p><p><strong>D.</strong> a big store</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Vy nói: <em>“There’s a big market near my house.”</em> (Gần nhà có một khu chợ lớn). Chọn <strong>B. a big market</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> The streets in her neighbourhood are ________.</p><p><strong>A.</strong> long</p><p><strong>B.</strong> narrow</p><p><strong>C.</strong> wide</p><p><strong>D.</strong> short</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Vy nói: <em>“The streets are wide.”</em> (Đường phố rộng). Chọn <strong>C. wide</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> The people in her neighbourhood are ________.</p><p><strong>A.</strong> creative and friendly</p><p><strong>B.</strong> helpful and friendly</p><p><strong>C.</strong> helpful and funny</p><p><strong>D.</strong> creative and funny</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Vy nói: <em>“The people here are helpful and friendly.”</em> (Người dân ở đây hay giúp đỡ và thân thiện). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> The schools are too ________.</p><p><strong>A.</strong> near</p><p><strong>B.</strong> small</p><p><strong>C.</strong> big</p><p><strong>D.</strong> faraway</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Theo đáp án của cô, trường học ở khu phố của Vy là <strong>faraway</strong> (quá xa). Chọn <strong>D</strong>. Các từ <em>near</em> (gần), <em>small</em> (nhỏ), <em>big</em> (to) không phù hợp với “too” mang nghĩa phàn nàn.</p>",
+          "note": "Câu này đáp án theo bản đáp án của cô; tapescript đi kèm không nhắc ý này nên cần nghe lại file để chắc chắn."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen to a short talk about a natural wonder in Viet Nam and decide whether the following statements are True (T) or False (F). (1.25 pts)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Phu Quoc Island is in the north of Viet Nam.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>“Phu Quoc is a beautiful island in the south of Viet Nam.”</em> Đảo nằm ở miền <strong>Nam</strong>, không phải miền Bắc (<em>north</em>) → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Visitors can enjoy white sand beaches and clear blue water there.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>“It is famous for its long white sand beaches and clear blue water.”</em> (Nổi tiếng với bãi cát trắng dài và làn nước xanh trong). Đúng như đề → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> The best time to visit Phu Quoc is from November to April.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>“the best time to visit Phu Quoc is from November to April.”</em> (Thời điểm tốt nhất để đến Phú Quốc là từ tháng 11 đến tháng 4). Đúng → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Tourists can only travel to the island by boat.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>“Tourists can travel there easily by plane or by boat.”</em> (Có thể đi bằng máy bay hoặc tàu thuyền). Đề nói <em>only by boat</em> (chỉ bằng thuyền) là sai → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> People should bring suncream and a hat when visiting the beaches.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>“remember to bring suncream and a hat to protect your skin.”</em> (nhớ mang kem chống nắng và mũ để bảo vệ da). Đúng → <strong>T</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B – LANGUAGE FOCUS (2.5 pts)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "I. Choose the word whose underlined part is pronounced differently from the rest. Circle A, B, C, or D to indicate your answer. (0.25 pt)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> Choose the word whose underlined part is pronounced differently from the rest.</p><p><strong>A.</strong> c<u>o</u>mpass</p><p><strong>B.</strong> br<u>o</u>ther</p><p><strong>C.</strong> m<u>o</u>nth</p><p><strong>D.</strong> p<u>o</u>ster</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Ba từ <em>compass /ˈkʌmpəs/, brother /ˈbrʌðə/, month /mʌnθ/</em> đều đọc “o” là <strong>/ʌ/</strong>. Từ <em>poster /ˈpəʊstə/</em> đọc “o” là <strong>/əʊ/</strong>, khác ba từ còn lại. Chọn <strong>D</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "II. Choose the best answer A, B, C, or D to complete the sentences. (2.0 pts)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "12",
+          "html": "<p><strong>12.</strong> Look! The students ______ football in the schoolyard now.</p><p><strong>A.</strong> play</p><p><strong>B.</strong> plays</p><p><strong>C.</strong> are playing</p><p><strong>D.</strong> is playing</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Có <em>Look!</em> và <em>now</em> → hiện tại tiếp diễn <strong>S + am/is/are + V-ing</strong>. <em>The students</em> số nhiều nên dùng <em>are playing</em>. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "13",
+          "html": "<p><strong>13.</strong> You ______ make noise in the library because everyone is reading.</p><p><strong>A.</strong> must</p><p><strong>B.</strong> mustn't</p><p><strong>C.</strong> should</p><p><strong>D.</strong> can</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Mọi người đang đọc sách nên trong thư viện <strong>không được</strong> gây ồn: <em>mustn’t</em> (cấm). <em>must</em> (phải) và <em>should</em> (nên) làm câu vô lý. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "14",
+          "html": "<p><strong>14.</strong> How about ______ to the cinema this Sunday afternoon?</p><p><strong>A.</strong> go</p><p><strong>B.</strong> to go</p><p><strong>C.</strong> goes</p><p><strong>D.</strong> going</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Cấu trúc gợi ý: <strong>How about + V-ing</strong> → <em>How about going to the cinema…?</em> (Chiều Chủ nhật này đi xem phim nhé?). Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "15",
+          "html": "<p><strong>15.</strong> My father ______ goes to work late. He is always on time.</p><p><strong>A.</strong> never</p><p><strong>B.</strong> usually</p><p><strong>C.</strong> often</p><p><strong>D.</strong> sometimes</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu sau nói <em>He is always on time</em> (luôn đúng giờ) nên bố <strong>không bao giờ</strong> đi làm muộn: <em>never</em>. Các trạng từ còn lại chỉ có lúc đi muộn nên mâu thuẫn. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s6-q5",
+          "number": "16",
+          "html": "<p><strong>16.</strong> That is ______ new bicycle. She rides it to school every day.</p><p><strong>A.</strong> Mai</p><p><strong>B.</strong> Mais'</p><p><strong>C.</strong> Mai's</p><p><strong>D.</strong> Mai is</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Cần sở hữu cách trước danh từ <em>bicycle</em>: tên riêng + <strong>’s</strong> → <em>Mai’s new bicycle</em> (xe đạp mới của Mai). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s6-q6",
+          "number": "17",
+          "html": "<p><strong>17.</strong> Living in the city is ______ than living in the countryside.</p><p><strong>A.</strong> noisy</p><p><strong>B.</strong> noisier</p><p><strong>C.</strong> more noisy</p><p><strong>D.</strong> noisiest</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Có <em>than</em> → so sánh hơn. <em>noisy</em> là tính từ ngắn tận cùng <em>-y</em>: đổi y → i rồi thêm <strong>-er</strong> → <em>noisier</em>. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s6-q7",
+          "number": "18",
+          "html": "<p><strong>18.</strong> How ______ sugar do you need for your cup of coffee?</p><p><strong>A.</strong> many</p><p><strong>B.</strong> some</p><p><strong>C.</strong> any</p><p><strong>D.</strong> much</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>sugar</em> (đường) là danh từ <strong>không đếm được</strong> nên hỏi số lượng bằng <strong>How much</strong>. <em>How many</em> dùng với danh từ đếm được số nhiều. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s6-q8",
+          "number": "19",
+          "html": "<p><strong>19.</strong> Lan: “Excuse me, could you tell me the way to the post office?” – Stranger: “______”</p><p><strong>A.</strong> Yes, I'd love to.</p><p><strong>B.</strong> Go straight ahead and turn left at the traffic lights.</p><p><strong>C.</strong> It's very modern and big.</p><p><strong>D.</strong> You're welcome.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Lan hỏi đường đến bưu điện nên người lạ chỉ đường: <em>Go straight ahead and turn left at the traffic lights.</em> (Đi thẳng rồi rẽ trái ở đèn giao thông). Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "III. Circle the letter A, B, C, or D to indicate the underlined part that needs correction in the following question. (0.25 pt)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "20",
+          "html": "<p><strong>20.</strong> There aren't <u>some</u> <u>tall</u> trees <u>in</u> my <u>neighbourhood</u>.</p><p><strong>A.</strong> some</p><p><strong>B.</strong> tall</p><p><strong>C.</strong> in</p><p><strong>D.</strong> neighbourhood</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu phủ định (<em>aren’t</em>) với danh từ đếm được số nhiều (<em>trees</em>) dùng <strong>any</strong>, không dùng <em>some</em>. Sửa <u>some</u> → <strong>any</strong>. Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "PART C – READING (2.5 pts)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s9",
+      "title": "I. Choose the best answer (A, B, C, or D) for the following picture or sign. (0.5 pt)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong> What is the meaning of the sign below?</p><p><img src=\"/data/grade6-cki-ninhbinh/images/30c6f0ffa3bd9d0e.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> Please wear your shoes in the house.</p><p><strong>B.</strong> Take off your shoes before entering.</p><p><strong>C.</strong> New sandals are allowed in this house.</p><p><strong>D.</strong> Do not leave your shoes outside.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Biển ghi <strong>NO SHOES PLEASE</strong> (Xin đừng đi giày) với hình giày bị gạch chéo. Nghĩa là phải cởi giày trước khi vào: <em>Take off your shoes before entering.</em> Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> What does the sender need?</p><p>Hi Jim,<br>Can you meet me at 2 pm today? I’ll be in Classroom C at that time.<br>Thanks,<br>Sara</p><p><strong>A.</strong> Sara’s class starts at 2 pm.</p><p><strong>B.</strong> Sara wants to meet Jim this afternoon.</p><p><strong>C.</strong> Jim’s teaching in Classroom C today.</p><p><strong>D.</strong> Classroom C is closed today.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sara viết: <em>“Can you meet me at 2 pm today? I’ll be in Classroom C…”</em> (Bạn gặp mình lúc 2 giờ chiều nay được không?). Vậy Sara muốn gặp Jim chiều nay. Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "II. Read the following passage and circle the letter A, B, C, or D to indicate the correct word or phrase that best fits each of the numbered blanks. (1.0 pt)",
+      "part": "READING",
+      "introHtml": "<p>My new school is in a quiet place not far from the city centre. It has three buildings (23) ______ a large playground. This year, there are twenty-six classes with more than one thousand students in my school. Most students are hard-working and friendly. The school has about forty teachers. They are all helpful and (24) ______. My school has different clubs: Dance, English, Arts, Football and Basketball. I like English, so I am in (25) ______ English club. I love my school (26) ______ it is a good school.</p>",
+      "questions": [
+        {
+          "id": "s10-q1",
+          "number": "23",
+          "html": "<p><strong>23.</strong> Blank (23)</p><p><strong>A.</strong> but</p><p><strong>B.</strong> and</p><p><strong>C.</strong> or</p><p><strong>D.</strong> so</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Trường có ba toà nhà <strong>và</strong> một sân chơi lớn: nối hai thứ cùng loại bằng <strong>and</strong>. <em>but</em> (nhưng), <em>or</em> (hoặc), <em>so</em> (vì vậy) không hợp nghĩa. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s10-q2",
+          "number": "24",
+          "html": "<p><strong>24.</strong> Blank (24)</p><p><strong>A.</strong> kind</p><p><strong>B.</strong> shy</p><p><strong>C.</strong> boring</p><p><strong>D.</strong> lazy</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Giáo viên <em>helpful and kind</em> (hay giúp đỡ và tốt bụng) hợp ý khen. <em>shy</em> nhút nhát, <em>boring</em> chán, <em>lazy</em> lười đều mang nghĩa không tốt, không đi với <em>helpful</em>. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s10-q3",
+          "number": "25",
+          "html": "<p><strong>25.</strong> Blank (25)</p><p><strong>A.</strong> a</p><p><strong>B.</strong> an</p><p><strong>C.</strong> the</p><p><strong>D.</strong> Ø</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Nói về câu lạc bộ cụ thể đã nêu ở câu trước (<em>English</em> trong danh sách các câu lạc bộ của trường) nên dùng <strong>the</strong>: <em>in the English club</em>. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s10-q4",
+          "number": "26",
+          "html": "<p><strong>26.</strong> Blank (26)</p><p><strong>A.</strong> because</p><p><strong>B.</strong> after</p><p><strong>C.</strong> before</p><p><strong>D.</strong> but</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Vế sau là lý do em yêu trường: <em>it is a good school</em> → dùng <strong>because</strong> (bởi vì). Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "III. Read the following passage and circle the letter A, B, C, or D to indicate the correct answer to each of the questions. (1.0 pt)",
+      "part": "READING",
+      "introHtml": "<p>My best friend is Minh. He is twelve years old and he is in class 6A with me. Minh is tall and sporty. He has short black hair and bright brown eyes. He is very active and funny. Every afternoon, we often play badminton together after school. At weekends, Minh likes reading comic books or helping his parents clean the house. He is also a clever student. Whenever I have difficult English homework, he always explains it to me patiently. I am very happy to have such a wonderful friend like Minh.</p>",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "27",
+          "html": "<p><strong>27.</strong> What is the passage mainly about?</p><p><strong>A.</strong> Minh's favorite sports</p><p><strong>B.</strong> The writer's best friend, Minh</p><p><strong>C.</strong> Minh's daily routine at school</p><p><strong>D.</strong> The writer's family members</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài mở đầu <em>“My best friend is Minh.”</em> rồi tả tuổi, ngoại hình, tính cách và việc cậu ấy làm. Ý chính là <strong>người bạn thân Minh</strong>. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s11-q2",
+          "number": "28",
+          "html": "<p><strong>28.</strong> What does Minh look like?</p><p><strong>A.</strong> He is short with long hair.</p><p><strong>B.</strong> He has brown hair and black eyes.</p><p><strong>C.</strong> He is tall with short black hair.</p><p><strong>D.</strong> He is fat and sporty.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài viết: <em>“Minh is tall and sporty. He has short black hair and bright brown eyes.”</em> (Cao, tóc đen ngắn, mắt nâu sáng). Chọn <strong>C</strong>. Đáp án B nhầm màu tóc và màu mắt.</p>"
+        },
+        {
+          "id": "s11-q3",
+          "number": "29",
+          "html": "<p><strong>29.</strong> What do Minh and the writer often do after school?</p><p><strong>A.</strong> They read comic books.</p><p><strong>B.</strong> They clean the house.</p><p><strong>C.</strong> They do English homework.</p><p><strong>D.</strong> They play badminton.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài viết: <em>“Every afternoon, we often play badminton together after school.”</em> (Chiều nào chúng tôi cũng chơi cầu lông sau giờ học). Chọn <strong>D</strong>. Đọc truyện và dọn nhà là việc cuối tuần.</p>"
+        },
+        {
+          "id": "s11-q4",
+          "number": "30",
+          "html": "<p><strong>30.</strong> The word \"he\" in line 5 refers to ______.</p><p><strong>A.</strong> the writer</p><p><strong>B.</strong> Minh</p><p><strong>C.</strong> Minh's father</p><p><strong>D.</strong> a teacher</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu: <em>“Whenever I have difficult English homework, he always explains it to me patiently.”</em> Người luôn giảng bài cho tôi là bạn thân <strong>Minh</strong>. Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "PART D – WRITING (2.5 pts)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s13",
+      "title": "I. Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful email. (0.25 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong></p><p>a. First, there is a big park near my house where I often walk my dog.</p><p>b. Dear Tom, I'm writing to tell you about my neighbourhood.</p><p>c. Write to me soon and tell me about your place! Best, Nam.</p><p>d. Second, the streets are wide and clean, and the people here are very friendly.</p><p><strong>A.</strong> b - a - d - c</p><p><strong>B.</strong> b - d - a - c</p><p><strong>C.</strong> a - b - d - c</p><p><strong>D.</strong> d - a - b - c</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Thư bắt đầu bằng lời chào và lý do viết (<em>b. Dear Tom…</em>), rồi nêu ý <em>First</em> (a), ý <em>Second</em> (d), cuối cùng là lời kết (<em>c. Write to me soon… Best, Nam</em>). Thứ tự <strong>b - a - d - c</strong>. Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "II. Reorder the words and phrases to make correct sentences. (0.5 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "32",
+          "html": "<p><strong>32.</strong> are / many / There / modern / in / buildings / my city. /</p>",
+          "kind": "text",
+          "answers": [
+            "There are many modern buildings in my city."
+          ],
+          "referenceHtml": "<p>There are many modern buildings in my city.</p>",
+          "explanation": "<p>Cấu trúc: <strong>There are + many + (tính từ) + danh từ số nhiều + nơi chốn</strong>. Ghép: <em>There are many modern buildings in my city.</em> (Thành phố tôi có nhiều toà nhà hiện đại).</p>"
+        },
+        {
+          "id": "s14-q2",
+          "number": "33",
+          "html": "<p><strong>33.</strong> should / You / your house / before / clean / Tet. /</p>",
+          "kind": "text",
+          "answers": [
+            "You should clean your house before Tet."
+          ],
+          "referenceHtml": "<p>You should clean your house before Tet.</p>",
+          "explanation": "<p>Lời khuyên: <strong>S + should + V</strong>, rồi tân ngữ và trạng ngữ thời gian <em>before Tet</em>. Ghép: <em>You should clean your house before Tet.</em> (Bạn nên dọn nhà trước Tết).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "III. Rewrite the sentences so that it has the same meaning as the first one. (0.75 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "34",
+          "html": "<p><strong>34.</strong> The red car is cheaper than the black car.<br>→ The black car is ____.</p>",
+          "kind": "text",
+          "answers": [
+            "more expensive than the red car",
+            "The black car is more expensive than the red car",
+            "more expensive than the red one"
+          ],
+          "referenceHtml": "<p>The black car is more expensive than the red car.</p>",
+          "explanation": "<p>Xe đỏ <strong>rẻ hơn</strong> xe đen → xe đen <strong>đắt hơn</strong> xe đỏ. <em>expensive</em> là tính từ dài nên dùng <strong>more expensive than</strong>.</p>"
+        },
+        {
+          "id": "s15-q2",
+          "number": "35",
+          "html": "<p><strong>35.</strong> My school has thirty classrooms.<br>→ There are ____.</p>",
+          "kind": "text",
+          "answers": [
+            "thirty classrooms in my school",
+            "There are thirty classrooms in my school"
+          ],
+          "referenceHtml": "<p>There are thirty classrooms in my school.</p>",
+          "explanation": "<p><em>S + has + danh từ</em> đổi sang <strong>There are + số lượng + danh từ + in + nơi chốn</strong>: <em>There are thirty classrooms in my school.</em> (Trường tôi có ba mươi phòng học).</p>"
+        },
+        {
+          "id": "s15-q3",
+          "number": "36",
+          "html": "<p><strong>36.</strong> Let's visit Ha Long Bay this summer.<br>→ How about ____?</p>",
+          "kind": "text",
+          "answers": [
+            "visiting Ha Long Bay this summer",
+            "How about visiting Ha Long Bay this summer"
+          ],
+          "referenceHtml": "<p>How about visiting Ha Long Bay this summer?</p>",
+          "explanation": "<p><em>Let’s + V</em> và <em>How about + V-ing</em> đều là lời rủ rê, gợi ý. Đổi <em>visit</em> thành <strong>visiting</strong>: <em>How about visiting Ha Long Bay this summer?</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "title": "IV. Write a short paragraph (40 - 60 words) about Tet holiday in Viet Nam. Use the cues below to help you. (1.0 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s16-q1",
+          "number": "IV",
+          "html": "<p>- When is Tet? (in January or February)</p><p>- What do people do before Tet? (clean/decorate houses, buy peach blossoms/new clothes)</p><p>- What do people do during Tet? (visit relatives, give/get lucky money, eat banh chung)</p><p>- How do you feel about Tet?</p>",
+          "kind": "manual",
+          "answers": [],
+          "referenceHtml": "<p>Tet is the biggest traditional holiday in Viet Nam. It usually takes place in January or February. Before Tet, people clean and decorate their houses with peach blossoms and buy new clothes. During Tet, we visit our relatives, eat delicious banh chung, and children get lucky money. I love Tet very much because it is a happy time.</p>",
+          "explanation": "<p><strong>Dàn ý:</strong> (1) Mở đầu: Tết là lễ gì, vào tháng nào (<em>Tet is… It is in January or February</em>). (2) Trước Tết: dọn nhà, trang trí, mua hoa đào, quần áo mới. (3) Trong Tết: thăm họ hàng, lì xì, ăn bánh chưng. (4) Kết: cảm xúc của em về Tết. Viết khoảng 40–60 từ.</p><p><strong>Cô chấm:</strong> đúng nội dung gợi ý (0,4); ngữ pháp và từ vựng (0,3); mạch lạc, đủ 40–60 từ (0,3).</p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "task 1.mp3",
+      "src": "/data/grade6-cki-ninhbinh/audio/nb-g6-08-1.mp3",
+      "duration": 51.16,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Khang: Where do you live, Vy?\nVy: I live in the suburbs of Ho Chi Minh City.\nKhang: What do you like about it?\nVy: There are many things I like about it. There’s a big market near my house. There are also many shops, restaurants and art galleries here. The streets are wide. The people here are helpful and friendly."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "task 2.wav",
+      "src": "/data/grade6-cki-ninhbinh/audio/nb-g6-08-2.mp3",
+      "duration": 63.65,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Phu Quoc is a beautiful island in the south of Viet Nam. It is famous for its long white sand beaches and clear blue water. The weather is warm and sunny, so the best time to visit Phu Quoc is from November to April. Tourists can travel there easily by plane or by boat. When you visit the beaches, remember to bring suncream and a hat to protect your skin. It is a wonderful place for a family holiday."
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): chọn đáp án về khu phố của Vy; Đúng/Sai về đảo Phú Quốc.</li><li>Ngôn ngữ (2,5 điểm): phát âm, hiện tại tiếp diễn, mustn’t, How about + V-ing, trạng từ tần suất, sở hữu cách, so sánh hơn, How much, chỉ đường, some/any.</li><li>Đọc (2,5 điểm): biển báo và tin nhắn, điền từ bài về trường học, đọc hiểu “My best friend”.</li><li>Viết (2,5 điểm): sắp xếp email, sắp xếp từ, viết lại câu, viết đoạn văn 40–60 từ về Tết.</li></ul>",
+  "reviewed": true
+}

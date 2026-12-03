@@ -9,7 +9,9 @@ export function isValidMidtermExamId(grade: ExamGrade, id: string) {
 
 // November 2026 = the teacher's end-of-term I (cuối kỳ I) papers, kept as their own collection.
 export const NOV2026_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 6: 14, 8: 15, 9: 14 };
-export type ExamCollectionId = 'midterm' | 'nov2026';
+// «CKI - Ninh Bình» = end-of-term I papers shared by Ninh Bình teachers (group 1, 2026-2027).
+export const NINHBINH_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 6: 31, 7: 30, 8: 20, 9: 35 };
+export type ExamCollectionId = 'midterm' | 'nov2026' | 'ninhbinh';
 export interface ExamCollection {
   id: ExamCollectionId;
   counts: Partial<Record<ExamGrade, number>>;
@@ -28,6 +30,7 @@ export interface ExamCollection {
 export const EXAM_COLLECTIONS: Record<ExamCollectionId, ExamCollection> = {
   midterm: { id: 'midterm', counts: MIDTERM_EXAM_COUNTS, segment: 'tests', folder: g => `grade${g}-midterm`, idPrefix: g => g === 6 ? 'vedec-2026-' : `vedec-g${g}-2026-`, term: 'Giữa kỳ I', titlePrefix: '', badge: 'GLOBAL SUCCESS · VEDEC 2026', heading: 'Cùng ôn thi giữa kỳ I' },
   nov2026: { id: 'nov2026', counts: NOV2026_EXAM_COUNTS, segment: 'de-thang-11-2026', folder: g => `grade${g}-ck1-2026`, idPrefix: g => `ck1-g${g}-2026-`, term: 'Cuối kỳ I', titlePrefix: 'Tháng 11/2026 · ', badge: 'ĐỀ THÁNG 11/2026 · CUỐI KỲ I', heading: 'Đề tháng 11/2026 · Ôn thi cuối kỳ I' },
+  ninhbinh: { id: 'ninhbinh', counts: NINHBINH_EXAM_COUNTS, segment: 'cki-ninh-binh', folder: g => `grade${g}-cki-ninhbinh`, idPrefix: g => `nb-g${g}-`, term: 'CKI - Ninh Bình', titlePrefix: 'CKI Ninh Bình · ', badge: 'CKI - NINH BÌNH · NĂM HỌC 2026-2027', heading: 'CKI - Ninh Bình' },
 };
 export const hasCollectionGrade = (collection: ExamCollectionId, grade: number): grade is ExamGrade => !!EXAM_COLLECTIONS[collection].counts[grade as ExamGrade];
 export function isValidCollectionExamId(collection: ExamCollectionId, grade: ExamGrade, id: string) {
@@ -90,7 +93,7 @@ export interface ExamAttempt {
   startedAt: number;
 }
 export const newAttempt = (): ExamAttempt => ({ submissionId: crypto.randomUUID(), revision: Date.now(), answers: {}, checked: [], submitted: false, startedAt: Date.now() });
-export const attemptKey = (id: string, mode: ExamMode) => `coyen:grade${id.match(/^(?:vedec|ck1)-g([6-9])-/)?.[1] ?? 6}:v1:${id}:${mode}`;
+export const attemptKey = (id: string, mode: ExamMode) => `coyen:grade${id.match(/^(?:vedec|ck1|nb)-g([6-9])-/)?.[1] ?? 6}:v1:${id}:${mode}`;
 
 // Short answers accept case, punctuation, apostrophe and contraction variants.
 // They deliberately do not use fuzzy matching, which could accept wrong grammar.

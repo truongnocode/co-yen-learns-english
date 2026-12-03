@@ -1,0 +1,701 @@
+{
+  "id": "nb-g8-02",
+  "number": 2,
+  "title": "Đề 02",
+  "subtitle": "Tiếng Anh 8 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E8-02",
+  "sourceHash": "93e74adf4e3a7ebab6f4ce11db1d1dcad4b54527dad64badb5cc804bb618f502",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A – LISTENING (2.5 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen to a talk about life in the countryside and decide whether the following statements are True (T) or False (F). You will listen TWICE. (1.25 pts)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> The speaker's hometown is a noisy town in the countryside.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"my hometown, a <strong>peaceful village</strong> in the countryside\"</em> và cuối bài <em>\"it is quiet and safe\"</em>. Quê của người nói là một làng <strong>yên bình</strong>, không phải thị trấn ồn ào → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> There is little air pollution in the village because of few factories and vehicles.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"the air is fresh and clean because there are <strong>not many factories or vehicles</strong>.\"</em> – Không khí trong lành vì ít nhà máy và xe cộ, tức là ít ô nhiễm → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Local people in the village are friendly and willing to help others.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"people here are very friendly and hospitable. They always smile and <strong>help each other</strong> when someone is in need.\"</em> Khớp với câu đề → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Farmers only work in the fields in the afternoon during harvest time.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"farmers work hard in the paddy fields <strong>from early morning until late afternoon</strong>.\"</em> – Họ làm việc từ sáng sớm đến chiều muộn, không chỉ buổi chiều → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> The speaker loves the village despite the lack of modern entertainment facilities.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"Although there aren't many modern shopping malls or cinemas, I really love living here.\"</em> – Dù thiếu trung tâm mua sắm, rạp chiếu phim hiện đại, người nói vẫn yêu ngôi làng → <strong>T</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen to a conversation between Minh and Lan about festivals and choose the best answer (A, B, C or D) for each question. You will listen TWICE. (1.25 pts)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Which festival is Lan's family preparing for?<br><strong>A.</strong> Tet Holiday\t\t<strong>B.</strong> Mid-Autumn Festival\t\t<strong>C.</strong> Lim Festival\t\t<strong>D.</strong> Hung Kings' Temple Festival</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Lan nói: <em>\"My family is getting ready for the <strong>Mid-Autumn Festival</strong> this weekend.\"</em> – Gia đình Lan đang chuẩn bị cho Tết Trung thu. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> What do children do in the evening during the festival?<br><strong>A.</strong> They make mooncakes.\t\t<strong>B.</strong> They buy fruit at the market.\t\t<strong>C.</strong> They carry lanterns and walk around.\t\t<strong>D.</strong> They clean the community hall.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Lan nói: <em>\"In the evening, children <strong>carry lanterns and walk around</strong> the neighbourhood.\"</em> – Buổi tối, trẻ em rước đèn đi quanh xóm. Làm bánh trung thu là việc của gia đình, không phải của trẻ em buổi tối. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> What is Lan's favourite activity at the festival?<br><strong>A.</strong> Watching the lion dance\t\t<strong>B.</strong> Making colourful lanterns\t\t<strong>C.</strong> Preparing the fruit tray\t\t<strong>D.</strong> Singing folk songs</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Lan nói: <em>\"Of course! The <strong>lion dance</strong> is my favourite part.\"</em> – Múa lân là phần Lan thích nhất. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> When does the lion dance start?<br><strong>A.</strong> At 7 p.m.\t\t<strong>B.</strong> At 7:30 p.m.\t\t<strong>C.</strong> At 8 p.m.\t\t<strong>D.</strong> At 8:30 p.m.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Lan nói: <em>\"It usually starts <strong>at 8 p.m.</strong> at the community hall.\"</em> – Múa lân thường bắt đầu lúc 8 giờ tối. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Who does Lan celebrate the festival with?<br><strong>A.</strong> Her classmates\t\t<strong>B.</strong> Her neighbours\t\t<strong>C.</strong> Her extended family\t\t<strong>D.</strong> Her close friends</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Lan nói: <em>\"I always celebrate it with my <strong>grandparents, parents, and younger brother</strong>.\"</em> – Đó là cả đại gia đình (<em>extended family</em>). Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B – LANGUAGE (2.5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "I. Choose the best answer (A, B, C or D) to complete each of the following sentences. (2.25 pts)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> My sister adores _______ handmade crafts and DIY gifts for her friends in her free time.<br><strong>A.</strong> make\t\t<strong>B.</strong> making\t\t<strong>C.</strong> to making\t\t<strong>D.</strong> made</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sau động từ chỉ sở thích <strong>adore / love / enjoy</strong> dùng <strong>V-ing</strong>: <em>adores making</em>. Dịch: Em gái mình rất thích làm đồ thủ công và quà tự làm tặng bạn lúc rảnh. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>12.</strong> If we _______ more trees in our neighbourhood, the air will become fresher.<br><strong>A.</strong> plant\t\t<strong>B.</strong> will plant\t\t<strong>C.</strong> planted\t\t<strong>D.</strong> planting</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu điều kiện loại 1: <strong>If + hiện tại đơn, S + will + V</strong>. Mệnh đề <em>if</em> dùng <em>plant</em>. Dịch: Nếu chúng ta trồng thêm cây trong khu phố thì không khí sẽ trong lành hơn. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "13",
+          "html": "<p><strong>13.</strong> Farmers in the countryside often work _______ during harvest time than in other seasons.<br><strong>A.</strong> hard\t\t<strong>B.</strong> harder\t\t<strong>C.</strong> more hardly\t\t<strong>D.</strong> hardest</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Có <em>than</em> → so sánh hơn. <em>hard</em> vừa là tính từ vừa là trạng từ, so sánh hơn là <strong>harder</strong> (không dùng <em>more hardly</em>, vì <em>hardly</em> nghĩa là \"hầu như không\"). Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "14",
+          "html": "<p><strong>14.</strong> Many teenagers feel stressed about their schoolwork, _______ they still try to balance study and leisure.<br><strong>A.</strong> so\t\t<strong>B.</strong> or\t\t<strong>C.</strong> but\t\t<strong>D.</strong> for</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Hai vế đối lập: <em>căng thẳng vì bài vở</em> – <em>vẫn cố cân bằng học và chơi</em>. Liên từ chỉ sự đối lập là <strong>but</strong> (nhưng). Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "15",
+          "html": "<p><strong>15.</strong> In Viet Nam, people usually worship their ancestors at _______ Tet.<br><strong>A.</strong> a\t\t<strong>B.</strong> an\t\t<strong>C.</strong> the\t\t<strong>D.</strong> Ø (no article)</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>Tet</em> là tên một ngày lễ nên <strong>không dùng mạo từ</strong>: <em>at Tet</em>. Đáp án <strong>D</strong> (Ø).</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "16",
+          "html": "<p><strong>16.</strong> The terraced fields in Sa Pa are among the most _______ landscapes in northern Viet Nam.<br><strong>A.</strong> picturesque\t\t<strong>B.</strong> crowded\t\t<strong>C.</strong> stressful\t\t<strong>D.</strong> industrial</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>picturesque</strong> = đẹp như tranh. Ruộng bậc thang Sa Pa thuộc những cảnh quan đẹp như tranh nhất miền Bắc. <em>crowded</em> (đông đúc), <em>stressful</em> (căng thẳng), <em>industrial</em> (công nghiệp) không hợp nghĩa. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "17",
+          "html": "<p><strong>17.</strong> Ethnic minority people often _______ livestock and grow crops on terraced fields.<br><strong>A.</strong> raise\t\t<strong>B.</strong> build\t\t<strong>C.</strong> weave\t\t<strong>D.</strong> celebrate</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Kết hợp từ: <strong>raise livestock</strong> (chăn nuôi gia súc) và <em>grow crops</em> (trồng trọt). <em>build</em> (xây), <em>weave</em> (dệt), <em>celebrate</em> (ăn mừng) không đi với <em>livestock</em>. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "18",
+          "html": "<p><strong>18.</strong> Sharing housework helps strengthen family _______ and teaches children responsibility.<br><strong>A.</strong> customs\t\t<strong>B.</strong> bonds\t\t<strong>C.</strong> costumes\t\t<strong>D.</strong> festivals</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><strong>family bonds</strong> = sự gắn kết gia đình. <em>strengthen family bonds</em>: thắt chặt tình cảm gia đình. Các từ còn lại (phong tục, trang phục, lễ hội) không hợp nghĩa. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q9",
+          "number": "19",
+          "html": "<p><strong>19.</strong> Nam: \"Could you show me how to make this origami crane?\" – Mai: \"_______\"<br><strong>A.</strong> Yes, I'd love to.<br><strong>B.</strong> Sure. Watch me closely.<br><strong>C.</strong> Thank you very much.<br><strong>D.</strong> You're welcome.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Nam nhờ Mai chỉ cách gấp hạc giấy, Mai đồng ý: <em>Sure. Watch me closely.</em> (Được thôi. Xem mình làm kỹ nhé.) <em>Yes, I'd love to</em> dùng để nhận lời mời; <em>Thank you</em> và <em>You're welcome</em> là lời cảm ơn – không hợp. Đáp án <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "II. Circle the letter A, B, C or D to indicate the underlined part that needs correction in the following sentence. (0.25 pt)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "20",
+          "html": "<p><strong>20.</strong> <strong><u>Look at</u></strong> those <strong><u>dark clouds</u></strong>! I think it <strong><u>is raining</u></strong> <strong><u>heavily</u></strong> in a few minutes.<br><strong>A.</strong> Look at\t\t<strong>B.</strong> dark clouds\t\t<strong>C.</strong> is raining\t\t<strong>D.</strong> heavily</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>in a few minutes</em> (trong vài phút nữa) chỉ <strong>tương lai</strong>, đi với <em>I think</em> → dùng <strong>will rain</strong>. Sửa: <em>is raining</em> → <em>will rain</em>. Các phần khác đúng: <em>Look at those dark clouds</em>, <em>heavily</em> là trạng từ bổ nghĩa cho động từ. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "PART C – READING (2.5 points)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s8",
+      "title": "I. Choose the best answer (A, B, C or D) for each sign or notice. (0.5 pt)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong> What does this notice say?<br><strong>COMMUNITY CULTURE FESTIVAL</strong> – Experience traditional folk dances &amp; ethnic cuisine! – Sunday, Nov 22nd | 9:00 a.m. – 5:00 p.m. – City Central Park – Free entry for students<br><strong>A.</strong> Students must buy tickets to enter the festival.<br><strong>B.</strong> The festival takes place on Sunday morning only.<br><strong>C.</strong> Visitors can enjoy traditional dances and food at the park.<br><strong>D.</strong> The festival is held indoors at the local school.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Thông báo: <em>Experience traditional folk dances &amp; ethnic cuisine! ... City Central Park – Free entry for students.</em> → Khách có thể xem múa dân gian và thưởng thức ẩm thực ở công viên. A sai (học sinh vào cổng miễn phí), B sai (9 giờ sáng đến 5 giờ chiều), D sai (ở công viên). Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> What must visitors do according to this sign?<br><img src=\"/data/grade8-cki-ninhbinh/images/11a8ef9d882f6cfb.jpeg\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"><br><strong>A.</strong> Clean their shoes outside the temple.<br><strong>B.</strong> Remove their footwear before going inside.<br><strong>C.</strong> Buy new shoes at the temple entrance.<br><strong>D.</strong> Walk carefully inside the temple.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Biển ghi <strong>PLEASE REMOVE YOUR SHOES BEFORE ENTER</strong> (Vui lòng cởi giày trước khi vào). Vậy khách phải cởi giày dép trước khi vào trong: <em>Remove their footwear before going inside.</em> Đáp án <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "II. Read the following passage and circle the letter A, B, C or D to indicate the correct word or phrase that best fits each of the numbered blanks. (1.0 pt)",
+      "part": "READING",
+      "introHtml": "<p>Viet Nam is a multi-ethnic country with 54 ethnic groups living together in harmony. The Kinh people account <strong>(23)</strong> _______ about 85% of the population and mainly inhabit the deltas and coastal areas. Meanwhile, most ethnic minority groups live in the mountainous regions in the north and the Central Highlands. Each group has its own unique language, traditional <strong>(24)</strong> _______, and customs. For instance, the Thai and Muong people are famous for their stilt houses, which are built on wooden posts to protect families from wild animals and floods. During traditional festivals, villagers often gather at the communal house to play gongs, perform folk dances, <strong>(25)</strong> _______ enjoy traditional dishes. Visiting these regions gives tourists a great opportunity to experience the rich cultural <strong>(26)</strong> _______ of Viet Nam.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "23",
+          "html": "<p><strong>23.</strong> <strong>A.</strong> to\t\t<strong>B.</strong> for\t\t<strong>C.</strong> with\t\t<strong>D.</strong> of</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Cụm cố định: <strong>account for</strong> = chiếm (bao nhiêu phần trăm). <em>The Kinh people account for about 85% of the population</em> – người Kinh chiếm khoảng 85% dân số. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "24",
+          "html": "<p><strong>24.</strong> <strong>A.</strong> costumes\t\t<strong>B.</strong> habits\t\t<strong>C.</strong> hobbies\t\t<strong>D.</strong> appliances</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Mỗi dân tộc có ngôn ngữ riêng, <strong>trang phục truyền thống</strong> (<em>traditional costumes</em>) và phong tục. <em>habits</em> (thói quen), <em>hobbies</em> (sở thích), <em>appliances</em> (đồ gia dụng) không đi với <em>traditional</em> trong ngữ cảnh này. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "25",
+          "html": "<p><strong>25.</strong> <strong>A.</strong> but\t\t<strong>B.</strong> so\t\t<strong>C.</strong> and\t\t<strong>D.</strong> or</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Liệt kê các hoạt động cùng loại: <em>play gongs, perform folk dances, <strong>and</strong> enjoy traditional dishes</em> – chơi cồng chiêng, biểu diễn múa dân gian <strong>và</strong> thưởng thức món ăn truyền thống. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "26",
+          "html": "<p><strong>26.</strong> <strong>A.</strong> diverse\t\t<strong>B.</strong> diversify\t\t<strong>C.</strong> diversity\t\t<strong>D.</strong> diversely</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Sau tính từ <em>rich cultural</em> cần một <strong>danh từ</strong>: <strong>diversity</strong> (sự đa dạng). <em>diverse</em> là tính từ, <em>diversify</em> là động từ, <em>diversely</em> là trạng từ. <em>the rich cultural diversity of Viet Nam</em> – sự đa dạng văn hóa phong phú của Việt Nam. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "III. Read the following passage and circle the letter A, B, C, or D to indicate the correct answer to each of the questions. (1.0 pt)",
+      "part": "READING",
+      "introHtml": "<p>In recent years, online learning has become increasingly popular among secondary school students. Instead of going to traditional classrooms every day, students can attend virtual lessons from home using a computer or smartphone connected to the Internet. One major advantage of online learning is convenience. Students can save travel time and access study materials anytime they want. Moreover, many educational platforms offer interactive videos and quizzes that make lessons more engaging.</p><p>However, online learning also brings several challenges. Spending too many hours in front of a screen can cause eye strain and tiredness. In addition, students may easily get distracted by social media or online games if they lack self-discipline. Some learners also miss face-to-face interaction with teachers and classmates. Therefore, to learn effectively online, teenagers need to manage their time wisely and create a quiet study space at home.</p>",
+      "questions": [
+        {
+          "id": "s10-q1",
+          "number": "27",
+          "html": "<p><strong>27.</strong> What is the main topic of the passage?<br><strong>A.</strong> The history of computers in schools<br><strong>B.</strong> Benefits and drawbacks of online learning<br><strong>C.</strong> How to avoid playing online games<br><strong>D.</strong> Ways to improve eyesight for teenagers</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Đoạn 1 nói về <strong>lợi ích</strong> (tiện lợi, video, câu đố), đoạn 2 nói về <strong>khó khăn</strong> (mỏi mắt, xao nhãng, thiếu tương tác). Chủ đề chung: lợi ích và bất lợi của học trực tuyến. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s10-q2",
+          "number": "28",
+          "html": "<p><strong>28.</strong> According to the passage, why is online learning convenient?<br><strong>A.</strong> Students do not have to do any homework.<br><strong>B.</strong> Free computers are provided to all learners.<br><strong>C.</strong> Students save commuting time and access materials anytime.<br><strong>D.</strong> Lessons are always shorter than in traditional classes.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài đọc: <em>\"Students can <strong>save travel time</strong> and <strong>access study materials anytime</strong> they want.\"</em> – Học sinh tiết kiệm thời gian đi lại và truy cập tài liệu bất cứ lúc nào. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s10-q3",
+          "number": "29",
+          "html": "<p><strong>29.</strong> The word \"engaging\" in paragraph 1 is closest in meaning to _______.<br><strong>A.</strong> boring\t\t<strong>B.</strong> difficult\t\t<strong>C.</strong> interesting\t\t<strong>D.</strong> expensive</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><strong>engaging</strong> = hấp dẫn, lôi cuốn, gần nghĩa nhất với <strong>interesting</strong> (thú vị). Video và câu đố tương tác làm bài học hấp dẫn hơn. <em>boring</em> (chán) trái nghĩa. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s10-q4",
+          "number": "30",
+          "html": "<p><strong>30.</strong> Which of the following is NOT mentioned as a problem of online learning?<br><strong>A.</strong> Eye strain from looking at screens too long<br><strong>B.</strong> Distractions from social media or games<br><strong>C.</strong> High cost of Internet connection<br><strong>D.</strong> Lack of face-to-face communication</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Đoạn 2 nêu: mỏi mắt do nhìn màn hình lâu (A), dễ xao nhãng vì mạng xã hội, trò chơi (B), thiếu tương tác trực tiếp (D). <strong>Chi phí kết nối Internet cao</strong> không được nhắc đến. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "PART D – WRITING (2.5 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s12",
+      "title": "I. Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful email. (0.25 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong> Choose the correct arrangement of the sentences to make a meaningful email.<br>a. Besides, we will join exciting folk games like bamboo dancing and tug of war.<br>b. Dear Tom, I am writing to invite you to the Ok Om Bok Festival in my hometown next month.<br>c. Please let me know if you can come so I can arrange everything. Best wishes, Nam.<br>d. It is one of the most important traditional festivals of the Khmer people to thank the Moon God.<br><strong>A.</strong> b – d – a – c\t\t<strong>B.</strong> b – a – d – c\t\t<strong>C.</strong> d – b – a – c\t\t<strong>D.</strong> a – b – d – c</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Mở đầu: <strong>b</strong> (<em>Dear Tom, I am writing to invite you...</em>). Tiếp theo <strong>d</strong> giới thiệu lễ hội (<em>It is one of the most important traditional festivals...</em>), rồi <strong>a</strong> thêm hoạt động (<em>Besides, we will join...</em> – <em>Besides</em> nối tiếp ý trước), cuối cùng <strong>c</strong> là lời kết (<em>Please let me know... Best wishes, Nam</em>). Thứ tự <strong>b – d – a – c</strong>, đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "II. Put the following words and phrases in the correct order to make meaningful sentences. (0.5 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "32",
+          "html": "<p><strong>32.</strong> detests / noisy / Mai / spending / in / places. / her / free time</p><p>-> ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "Mai detests spending her free time in noisy places."
+          ],
+          "explanation": "<p><strong>detest + V-ing</strong> (ghét làm gì). Chủ ngữ <em>Mai</em> + <em>detests spending her free time</em> + <em>in noisy places</em>. Câu hoàn chỉnh: <strong>Mai detests spending her free time in noisy places.</strong> (Mai ghét dành thời gian rảnh ở những nơi ồn ào.)</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "33",
+          "html": "<p><strong>33.</strong> you / festival / Which / do / ethnic / like / most? / the</p><p>-> ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "Which ethnic festival do you like the most?"
+          ],
+          "explanation": "<p>Câu hỏi với <strong>Which + danh từ + trợ động từ + S + V?</strong> Danh từ <em>festival</em> có tính từ <em>ethnic</em> đứng trước: <strong>Which ethnic festival do you like the most?</strong> (Bạn thích lễ hội dân tộc nào nhất?)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "III. Rewrite each sentence so that it has the same meaning as the first one, using the word given in brackets. (0.75 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "34",
+          "html": "<p><strong>34.</strong> A horse can run faster than a buffalo. (SLOWLY)</p><p>-> A buffalo ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "can run more slowly than a horse",
+            "runs more slowly than a horse",
+            "A buffalo can run more slowly than a horse.",
+            "A buffalo runs more slowly than a horse."
+          ],
+          "explanation": "<p>Đổi so sánh hơn sang nghĩa ngược lại: <em>faster</em> → <em>more slowly</em>, đổi chỗ chủ ngữ: <strong>A buffalo can run more slowly than a horse.</strong> (Con trâu chạy chậm hơn con ngựa.) Trạng từ dài <em>slowly</em> so sánh hơn bằng <strong>more + trạng từ</strong>.</p>"
+        },
+        {
+          "id": "s14-q2",
+          "number": "35",
+          "html": "<p><strong>35.</strong> Study hard for the final exam, or you won't get good marks. (IF)</p><p>-> If ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "you don't study hard for the final exam, you won't get good marks",
+            "you do not study hard for the final exam, you won't get good marks",
+            "If you don't study hard for the final exam, you won't get good marks.",
+            "If you do not study hard for the final exam, you won't get good marks."
+          ],
+          "explanation": "<p>Câu mệnh lệnh + <em>or</em> = câu điều kiện loại 1 vế phủ định: <strong>If you don't study hard for the final exam, you won't get good marks.</strong> (Nếu em không học chăm cho kỳ thi cuối kỳ thì sẽ không được điểm cao.)</p>"
+        },
+        {
+          "id": "s14-q3",
+          "number": "36",
+          "html": "<p><strong>36.</strong> Nam was very tired after a long trip, so he went to bed early. (BECAUSE)</p><p>-> Because ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "Nam was very tired after a long trip, he went to bed early",
+            "Because Nam was very tired after a long trip, he went to bed early."
+          ],
+          "explanation": "<p><em>so</em> chỉ kết quả, <em>because</em> chỉ nguyên nhân. Đưa nguyên nhân sau <em>because</em> và kết quả ở vế sau, ngăn bằng dấu phẩy: <strong>Because Nam was very tired after a long trip, he went to bed early.</strong> (Vì rất mệt sau chuyến đi dài nên Nam đi ngủ sớm.)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "IV. Write a short paragraph (80 – 100 words) about what you like OR dislike about life in the countryside. (1.0 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "37",
+          "html": "<ul><li>State clearly what you like or dislike about life in the countryside;</li><li>Give 2 – 3 specific reasons with brief explanations or examples (environment, local people, facilities, etc.);</li><li>Conclude with your overall feeling about living in or visiting the countryside</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Bài viết tự luận (1 điểm), cô chấm tay. Dàn ý theo gợi ý:</p><ul><li><strong>Mở đoạn:</strong> nêu điều em thích hoặc không thích – <em>I really love / don't like living in the countryside because...</em></li><li><strong>Thân đoạn:</strong> 2–3 lý do kèm ví dụ – môi trường (<em>fresh air, green paddy fields</em>), con người (<em>friendly, hospitable</em>), tiện nghi (<em>few modern entertainment centres</em>).</li><li><strong>Kết đoạn:</strong> cảm nhận chung – <em>Overall, the countryside is a wonderful place to live / visit.</em></li></ul><p>Dùng thì hiện tại đơn, từ nối <em>First, Second, Besides, Although</em>; viết 80–100 từ. Bài mẫu: <em>I really love living in the countryside because it is peaceful and healthy. First, the environment is very clean with fresh air... Second, the local villagers are friendly and hospitable... Although there are few modern entertainment centres, the countryside is still a wonderful place to live.</em></p>"
+        }
+      ]
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): 5 câu Đúng/Sai về cuộc sống ở làng quê và 5 câu chọn A/B/C/D về cuộc trò chuyện giữa Minh và Lan về Tết Trung thu.</li><li>Kiến thức ngôn ngữ (2,5 điểm): 9 câu trắc nghiệm (V-ing, điều kiện loại 1, so sánh trạng từ, liên từ, mạo từ, từ vựng, giao tiếp) và 1 câu tìm lỗi sai.</li><li>Đọc (2,5 điểm): hai thông báo/biển báo, điền từ vào đoạn văn về các dân tộc Việt Nam và đọc hiểu về học trực tuyến.</li><li>Viết (2,5 điểm): sắp xếp email, sắp xếp từ, viết lại câu (so sánh trạng từ, điều kiện loại 1, because) và đoạn văn 80–100 từ về cuộc sống ở nông thôn.</li></ul>",
+  "reviewed": true,
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "task 1.mp3",
+      "src": "/data/grade8-cki-ninhbinh/audio/nb-g8-02-1.mp3",
+      "duration": 48.62,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Hello everyone. Today I want to tell you about my hometown, a peaceful village in the countryside. Life here is very different from life in big cities.\nFirst, the air is fresh and clean because there are not many factories or vehicles.\nSecond, people here are very friendly and hospitable. They always smile and help each other when someone is in need.\nDuring harvest time, farmers work hard in the paddy fields from early morning until late afternoon. Children often help their parents herd buffaloes or pick fruit in the orchards.\nAlthough there aren't many modern shopping malls or cinemas, I really love living here because it is quiet and safe."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "task 2.mp3",
+      "src": "/data/grade8-cki-ninhbinh/audio/nb-g8-02-2.mp3",
+      "duration": 55.74,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Minh: Hi Lan! You look excited. Are you preparing for something?\nLan: Yes, Minh. My family is getting ready for the Mid-Autumn Festival this weekend.\nMinh: That sounds great! What do you usually do during this festival?\nLan: Well, we make mooncakes, buy colourful lanterns, and prepare a tray of five fruits. In the evening, children carry lanterns and walk around the neighbourhood.\nMinh: Do you watch lion dances too?\nLan: Of course! The lion dance is my favourite part. It usually starts at 8 p.m. at the community hall.\nMinh: Who do you celebrate it with?\nLan: I always celebrate it with my grandparents, parents, and younger brother. It's a wonderful time for family reunion."
+    }
+  ]
+}

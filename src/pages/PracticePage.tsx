@@ -1,4 +1,4 @@
-import { MIDTERM_EXAM_COUNTS, NOV2026_EXAM_COUNTS, hasCollectionGrade, isExamGrade } from '@/lib/grade6Exam';
+import { MIDTERM_EXAM_COUNTS, NINHBINH_EXAM_COUNTS, NOV2026_EXAM_COUNTS, hasCollectionGrade, isExamGrade } from '@/lib/grade6Exam';
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import {
@@ -53,6 +53,9 @@ const PracticePage = () => {
       items: [
         { label: "Xếp câu", desc: "Sắp xếp từ thành câu hoàn chỉnh", icon: PuzzleIcon, to: `/practice/sentence-puzzle/${grade}`, tone: "bg-primary text-primary-foreground" },
         { label: "Tạo đề kiểm tra", desc: `Tự chọn nội dung lớp ${grade}, làm bài chấm điểm`, icon: FilePlus2, to: "/test/custom", tone: "bg-primary text-primary-foreground" },
+        ...(hasCollectionGrade('ninhbinh', grade)
+          ? [{ label: `CKI - Ninh Bình lớp ${grade}`, desc: `${NINHBINH_EXAM_COUNTS[grade]} đề cuối kỳ I có bài nghe và giải thích từng câu`, icon: GraduationCap, to: `/grade/${grade}/cki-ninh-binh`, tone: "bg-success text-success-foreground" }]
+          : []),
         ...(hasCollectionGrade('nov2026', grade)
           ? [{ label: `Đề tháng 11/2026 lớp ${grade}`, desc: `${NOV2026_EXAM_COUNTS[grade]} đề cuối kỳ I có bài nghe và giải thích từng câu`, icon: GraduationCap, to: `/grade/${grade}/de-thang-11-2026`, tone: "bg-primary text-primary-foreground" }]
           : []),

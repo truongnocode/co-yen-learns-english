@@ -1,0 +1,677 @@
+{
+  "id": "nb-g8-04",
+  "number": 4,
+  "title": "Đề 04",
+  "subtitle": "Tiếng Anh 8 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E8-04",
+  "sourceHash": "9d4efebc5dd724bfe6228a4a29e9100e09c05ffd57a5282c5523865252b4c785",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "I. LISTENING (2.5 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen and complete the table.",
+      "part": "LISTENING",
+      "introHtml": "<p><strong>HANGING OUT WITH YOUR BEST FRIENDS</strong></p><table><thead><tr><th>What to do</th><th>Why</th></tr></thead><tbody><tr><td>Watching a _______ (1) at home, eating popcorn</td><td>comfortable feeling, better than a _____ (2)</td></tr><tr><td>Making crafts</td><td>creative, feeling satisfied</td></tr><tr><td>Playing _______ (3)</td><td>good for your physical _______ (4)</td></tr><tr><td>Watching people downtown</td><td>Fun</td></tr><tr><td>Going to _______ (5)</td><td>educating yourself</td></tr></tbody></table>",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p>Chỗ trống (1)</p>",
+          "kind": "text",
+          "answers": [
+            "movie",
+            "film",
+            "movie / film",
+            "movies",
+            "films"
+          ],
+          "explanation": "Cột “What to do”: <em>“Watch a movie!”</em> trong bài nghe, nên chỗ trống (1) là <strong>movie</strong> (hoặc film): xem phim ở nhà, vừa ăn bỏng ngô."
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p>Chỗ trống (2)</p>",
+          "kind": "text",
+          "answers": [
+            "cinema",
+            "movie theater",
+            "movie theatre",
+            "cinema / movie theater",
+            "the cinema",
+            "a cinema"
+          ],
+          "explanation": "Bài nghe: <em>“It's more comfortable than going to the cinema.”</em> (thoải mái hơn đi xem ở rạp). Chỗ trống (2) là <strong>cinema</strong> (movie theater)."
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p>Chỗ trống (3)</p>",
+          "kind": "text",
+          "answers": [
+            "sports",
+            "games",
+            "sport",
+            "sports / games",
+            "sports/games"
+          ],
+          "explanation": "Bài nghe: <em>“If you fancy being outdoors, play some sports together.”</em> Chỗ trống (3) là <strong>sports</strong> (chơi thể thao cùng nhau)."
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p>Chỗ trống (4)</p>",
+          "kind": "text",
+          "answers": [
+            "health"
+          ],
+          "explanation": "Bài nghe: <em>“All these activities are good for your physical health.”</em> (Những hoạt động này tốt cho sức khỏe thể chất). Chỗ trống (4) là <strong>health</strong>."
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p>Chỗ trống (5)</p>",
+          "kind": "text",
+          "answers": [
+            "museums",
+            "art galleries",
+            "museums / art galleries",
+            "museum",
+            "art gallery",
+            "museums/art galleries"
+          ],
+          "explanation": "Bài nghe: <em>“go to cultural centres, libraries, and museums. Educate yourself while having fun!”</em> Chỗ trống (5) là <strong>museums</strong> (bảo tàng), lý do ghi educating yourself."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Part 2. Listen to a conversation and decide if the following statements are true (T) or false (F). You will listen TWICE. Now listen and circle T or F. (1.0pt)",
+      "part": "LISTENING",
+      "introHtml": "<p><em>Đề gốc không kèm đúng file nghe của bài hội thoại này. Lời bài nghe theo bản đáp án của cô:</em></p><p>Mi: Ms Hoa said we can discuss the stress we have in our lives on the class forum. So, what stress do you have?</p><p>Minh: I&#x27;m tired of trying to meet my parents&#x27; expectations. They want me to study well and be good at many things, so they send me to many classes like maths, English, piano, and karate.</p><p>Ann: Why don&#x27;t you tell them your interests and abilities, Minh? I talked to my parents about this so they no longer send me to classes I don&#x27;t like. Now I just focus on my health and try to lose some weight.</p><p>Mi: You look fit, Ann. You should feel good about your body.</p><p>Ann: Are you kidding, Mi? I still need to lose a few more kilos. How about you, Mi?</p><p>Mi: Actually, I don&#x27;t get on with my sister. She is jealous of anything I have and always starts arguments. So I had to talk to my mum.</p>",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Minh, Ann and Mi are discussing their community activities.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Theo đáp án của cô: <strong>F</strong>. Ba bạn không bàn về hoạt động cộng đồng mà nói về những chuyện riêng của tuổi mới lớn: áp lực từ bố mẹ, cân nặng, chuyện cãi nhau với chị em (xem các câu 7–10).</p>",
+          "unscored": true,
+          "note": "Đề gốc không kèm đúng file nghe của bài hội thoại này (file gửi kèm là bài khác) nên câu này không tính điểm; đáp án theo bản đáp án của cô, lời bài nghe in ở đầu phần."
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Minh has pressure from his parents because they send him to many classes like maths, English, piano and karate.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Theo đáp án của cô: <strong>T</strong>. Minh bị bố mẹ tạo áp lực vì cho đi học nhiều lớp (toán, tiếng Anh, đàn piano, karate). Câu đề khớp với lời Minh trong cuộc trò chuyện.</p>",
+          "unscored": true,
+          "note": "Đề gốc không kèm đúng file nghe của bài hội thoại này (file gửi kèm là bài khác) nên câu này không tính điểm; đáp án theo bản đáp án của cô, lời bài nghe in ở đầu phần."
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Now Ann's parents no longer send her to classes she doesn't like.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Theo đáp án của cô: <strong>T</strong>. Hiện nay bố mẹ Ann không còn bắt bạn học những lớp bạn không thích nữa (<em>no longer</em> = không còn nữa).</p>",
+          "unscored": true,
+          "note": "Đề gốc không kèm đúng file nghe của bài hội thoại này (file gửi kèm là bài khác) nên câu này không tính điểm; đáp án theo bản đáp án của cô, lời bài nghe in ở đầu phần."
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Ann is happy about her body and she doesn't want to lose weight.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Theo đáp án của cô: <strong>F</strong>. Ann không hài lòng với vóc dáng của mình và muốn giảm cân, nên câu đề (hài lòng, không muốn giảm cân) là sai.</p>",
+          "unscored": true,
+          "note": "Đề gốc không kèm đúng file nghe của bài hội thoại này (file gửi kèm là bài khác) nên câu này không tính điểm; đáp án theo bản đáp án của cô, lời bài nghe in ở đầu phần."
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Mi doesn't get on with her sister because her sister always starts arguments.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Theo đáp án của cô: <strong>T</strong>. Mi không hòa thuận với chị/em gái vì người này luôn gây ra các cuộc cãi vã (<em>get on with</em> = hòa thuận với, <em>start arguments</em> = gây cãi nhau).</p>",
+          "unscored": true,
+          "note": "Đề gốc không kèm đúng file nghe của bài hội thoại này (file gửi kèm là bài khác) nên câu này không tính điểm; đáp án theo bản đáp án của cô, lời bài nghe in ở đầu phần."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "II. LANGUAGE (2.5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "Choose the best answer A, B, C or D to complete each sentence. (2.5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> My sister enjoys ________ photos of flowers in the countryside.<br><strong>A.</strong> take\t\t<strong>B.</strong> taking\t\t<strong>C.</strong> to taking\t\t<strong>D.</strong> took</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sau <strong>enjoy</strong> dùng <strong>V-ing</strong>: <em>enjoys taking photos</em> – thích chụp ảnh hoa ở vùng quê. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>12.</strong> If it ________ tomorrow, we will have the picnic indoors.<br><strong>A.</strong> rains\t\t<strong>B.</strong> will rain\t\t<strong>C.</strong> rained\t\t<strong>D.</strong> is raining</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu điều kiện loại 1: <strong>If + hiện tại đơn, S + will + V</strong>. Mệnh đề <em>if</em> dùng <em>rains</em>. Dịch: Nếu ngày mai trời mưa, chúng mình sẽ đi picnic trong nhà. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "13",
+          "html": "<p><strong>13.</strong> You should speak ________ than that if you want everyone to hear you.<br><strong>A.</strong> loud\t\t<strong>B.</strong> loudly\t\t<strong>C.</strong> more loudly\t\t<strong>D.</strong> most loudly</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Có <em>than</em> → so sánh hơn của trạng từ dài <em>loudly</em>: <strong>more loudly</strong> (to hơn). Dịch: Bạn nên nói to hơn thế nếu muốn mọi người nghe thấy. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "14",
+          "html": "<p><strong>14.</strong> ________ you usually help your parents with the housework?<br><strong>A.</strong> Are\t\t<strong>B.</strong> Do\t\t<strong>C.</strong> Does\t\t<strong>D.</strong> Did</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Có <em>usually</em> (thường xuyên) → thì hiện tại đơn; chủ ngữ <em>you</em> nên mượn trợ động từ <strong>Do</strong>: <em>Do you usually help...?</em> Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "15",
+          "html": "<p><strong>15.</strong> In Viet Nam, many people visit ________ pagodas during festivals.<br><strong>A.</strong> a\t\t<strong>B.</strong> an\t\t<strong>C.</strong> the\t\t<strong>D.</strong> no article</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>pagodas</em> là danh từ số nhiều, nói chung (không xác định) nên <strong>không dùng mạo từ</strong>. <em>a/an</em> chỉ đi với danh từ số ít; <em>the</em> dùng khi đã xác định. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "16",
+          "html": "<p><strong>16.</strong> A: \"Your presentation was excellent!\" B: \"________\"<br><strong>A.</strong> I'm glad you like it.<br><strong>B.</strong> Never mind.<br><strong>C.</strong> That's too bad.<br><strong>D.</strong> I don't think so.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Đáp lại lời khen: <em>I'm glad you like it.</em> (Mình vui vì bạn thích.) <em>Never mind</em> dùng để bảo \"không sao\"; <em>That's too bad</em> chia buồn; <em>I don't think so</em> là không đồng ý. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "17",
+          "html": "<p><strong>17.</strong> The local people are very ________ to visitors and always welcome them warmly.<br><strong>A.</strong> hospitable\t\t<strong>B.</strong> harmful\t\t<strong>C.</strong> boring\t\t<strong>D.</strong> noisy</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>hospitable</strong> = hiếu khách. Người dân địa phương hiếu khách và luôn chào đón du khách nồng nhiệt. <em>harmful</em> (có hại), <em>boring</em> (chán), <em>noisy</em> (ồn ào) không hợp nghĩa. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "18",
+          "html": "<p><strong>18.</strong> We need to ________ the rubbish before we leave the picnic site.<br><strong>A.</strong> look after\t\t<strong>B.</strong> pick up\t\t<strong>C.</strong> give up\t\t<strong>D.</strong> turn off</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><strong>pick up</strong> = nhặt lên. <em>pick up the rubbish</em>: nhặt rác trước khi rời nơi picnic. <em>look after</em> (chăm sóc), <em>give up</em> (từ bỏ), <em>turn off</em> (tắt) không hợp. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q9",
+          "number": "19",
+          "html": "<p><strong>19.</strong> The traditional ________ of making banh chung is passed down through generations.<br><strong>A.</strong> custom\t\t<strong>B.</strong> costume\t\t<strong>C.</strong> traffic\t\t<strong>D.</strong> appliance</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>custom</strong> = phong tục. Phong tục truyền thống gói bánh chưng được truyền qua nhiều thế hệ. <em>costume</em> (trang phục), <em>traffic</em> (giao thông), <em>appliance</em> (đồ gia dụng) không hợp. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q10",
+          "number": "20",
+          "html": "<p><strong>20.</strong> The village has changed ________ over the last few years.<br><strong>A.</strong> rapid\t\t<strong>B.</strong> rapidly\t\t<strong>C.</strong> rapidity\t\t<strong>D.</strong> more rapid</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Cần <strong>trạng từ</strong> bổ nghĩa cho động từ <em>has changed</em>: <strong>rapidly</strong> (nhanh chóng). <em>rapid</em> là tính từ, <em>rapidity</em> là danh từ. Đáp án <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "III. READING (2.5 points)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s7",
+      "title": "Part 1. Read the signs/notices and choose the best answer A, B, C or D. (0.5 point)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong> What does the sign say?<br><img src=\"/data/grade8-cki-ninhbinh/images/52b75c793012779c.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"><br><strong>A.</strong> You must keep quiet when other people are around.<br><strong>B.</strong> You are not allowed to talk here<br><strong>C.</strong> You should talk loudly in this area<br><strong>D.</strong> You should not talk loudly in this area.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Biển ghi <strong>NO LOUD TALKING</strong> (không nói chuyện to). Nghĩa là không nên nói chuyện lớn tiếng: <em>You should not talk loudly in this area.</em> A và B nói quá (phải im lặng / cấm nói), C ngược nghĩa. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> What does the sign say?<br><img src=\"/data/grade8-cki-ninhbinh/images/5e40dde89ccff1ab.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"><br><strong>A.</strong> The event will start at 3 PM.<br><strong>B.</strong> The event will take place in the school gym.<br><strong>C.</strong> Students will have a break to attend a \"Green Week\" tomorrow.<br><strong>D.</strong> The event will start at 4 PM.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Thông báo ghi <em>Time: <strong>3 PM</strong></em> và <em>Location: the vacant area in the local community</em>. Vậy sự kiện bắt đầu lúc 3 giờ chiều: <em>The event will start at 3 PM.</em> B sai (địa điểm), C sai (nghỉ <em>today</em>, không phải tomorrow), D sai (4 PM). Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Part 2. Read the passage and choose the best answer A, B, C or D for each blank. (1.0 point)",
+      "part": "READING",
+      "introHtml": "<p>Many students in my town are interested in protecting the environment. Every Saturday, a group of teenagers meets in the park to clean the paths and plant trees. Each member <strong>(23)</strong> ________ at least one task. They work together <strong>(24)</strong> ________ they want to make their neighbourhood greener. Before starting, a leader explains how to use tools <strong>(25)</strong> ________. The group also puts up posters asking people not to drop litter. Last month, they organised a recycling day at school. More than one hundred students brought old paper and plastic bottles. The club hopes more young people will <strong>(26)</strong> ________ its activities in the future.</p>",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "23",
+          "html": "<p><strong>23.</strong> <strong>A.</strong> spend\t\t<strong>B.</strong> spends\t\t<strong>C.</strong> spending\t\t<strong>D.</strong> spent</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Chủ ngữ <strong>Each member</strong> là số ít (<em>each</em> + danh từ số ít), thì hiện tại đơn (hoạt động mỗi thứ Bảy) nên động từ thêm <strong>-s</strong>: <em>spends</em>. Dịch: Mỗi thành viên dành ít nhất một việc để làm (một nhiệm vụ). Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "24",
+          "html": "<p><strong>24.</strong> <strong>A.</strong> because\t\t<strong>B.</strong> but\t\t<strong>C.</strong> so\t\t<strong>D.</strong> although</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Vế sau nêu lý do cho việc làm cùng nhau: <em>They work together <strong>because</strong> they want to make their neighbourhood greener.</em> (Họ làm việc cùng nhau vì muốn khu phố xanh hơn.) Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s8-q3",
+          "number": "25",
+          "html": "<p><strong>25.</strong> <strong>A.</strong> carefully\t\t<strong>B.</strong> careful\t\t<strong>C.</strong> care\t\t<strong>D.</strong> careless</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Cần <strong>trạng từ</strong> bổ nghĩa cho động từ <em>use</em>: <em>use tools <strong>carefully</strong></em> – dùng dụng cụ cẩn thận. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s8-q4",
+          "number": "26",
+          "html": "<p><strong>26.</strong> <strong>A.</strong> take part in\t\t<strong>B.</strong> look after\t\t<strong>C.</strong> turn off\t\t<strong>D.</strong> give up</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>take part in</strong> = tham gia. <em>The club hopes more young people will take part in its activities</em> – câu lạc bộ hy vọng nhiều bạn trẻ hơn tham gia hoạt động. Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "Part 3. Read the passage and choose the best answer A, B, C or D. (1.0 point)",
+      "part": "READING",
+      "introHtml": "<p>If you want to experience a nomadic life, come and visit Mongolia where there are many nomadic tribes that still maintain their traditional lifestyle. A nomad family lives in a circular tent called ger. It's a convenient and cosy home equipped with necessary furniture and even modem electrical appliances like a TV or a fridge. In winter, Mongolian nomads usually take it down and move to a warmer place for shelter. Because they raise free-range herds of cattle in large quantities, they are in the habit of moving at least four times a year to find grasslands for their animals to eat. For daily meals, the main food there is dairy products, so it is their practice to serve a fermented milk drink for breakfast. Having a nomadic life requires people there to have good health to suffer from frigid air or scorching heat in dramatic weather changes. They are good at riding horses and using eagles to hunt for food. There are still many other unique nomadic customs and traditions for you to discover, so don't hesitate to travel to this marvelous land.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "27",
+          "html": "<p><strong>27.</strong> What is the passage mainly about?<br><strong>A.</strong> Raising cattle in nomadic tribes.<br><strong>B.</strong> The traditional way of eating food in Mongolia.<br><strong>C.</strong> The nomadic life in Mongolia.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài mở đầu bằng lời mời trải nghiệm cuộc sống du mục ở Mông Cổ, rồi nói về nhà (ger), việc di chuyển, ăn uống, sức khỏe, kỹ năng cưỡi ngựa và phong tục. Ý chính: <strong>cuộc sống du mục ở Mông Cổ</strong>. A và B chỉ là chi tiết nhỏ. Đáp án <strong>C</strong>.</p>",
+          "note": "Đáp án gốc ghi B (The traditional way of eating food in Mongolia). Việc ăn uống chỉ là một chi tiết; cả bài nói về cuộc sống du mục ở Mông Cổ nên sửa thành C."
+        },
+        {
+          "id": "s9-q2",
+          "number": "28",
+          "html": "<p><strong>28.</strong> What does the underlined word \"their\" mean?<br><strong>A.</strong> Animals'\t\t<strong>B.</strong> Tourists'\t\t<strong>C.</strong> Mongolian nomads'</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Từ <em>their</em> trong câu <em>\"...they are in the habit of moving at least four times a year to find grasslands for <strong>their</strong> animals to eat\"</em> chỉ <strong>người du mục Mông Cổ</strong> (chủ ngữ <em>they</em>) – animals là vật họ nuôi. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "29",
+          "html": "<p><strong>29.</strong> How often do nomadic people move to live in another place?<br><strong>A.</strong> Four times a year.\t\t<strong>B.</strong> Four times a month.\t\t<strong>C.</strong> Once or twice a year.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài đọc: <em>\"they are in the habit of moving <strong>at least four times a year</strong>\"</em> – họ có thói quen di chuyển ít nhất bốn lần mỗi năm. Đáp án <strong>A</strong>.</p>",
+          "note": "Đáp án gốc ghi C (Once or twice a year). Bài đọc viết \"at least four times a year\" nên sửa thành A (Four times a year)."
+        },
+        {
+          "id": "s9-q4",
+          "number": "30",
+          "html": "<p><strong>30.</strong> Which of the following is true about nomadic people in Mongolia?<br><strong>A.</strong> They usually move to a colder place for shelter.<br><strong>B.</strong> They hunt eagles for food.<br><strong>C.</strong> They are good at riding horses.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài đọc: <em>\"They are good at <strong>riding horses</strong> and using eagles to hunt for food.\"</em> A sai (họ chuyển đến nơi <em>ấm hơn</em>), B sai (họ dùng đại bàng để săn mồi chứ không săn đại bàng). Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "IV. WRITING (1.5 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "Part 1. Choose the best arrangement of the sentences to make a meaningful email. (0.25 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong> Put the sentences (a–d) in the correct order.<br>a. I'm writing to tell you about my favourite leisure activity.<br>b. Hi Alex,<br>c. Write back and tell me what you enjoy doing.<br>d. I often go cycling with my friends at weekends because it helps me relax.<br><strong>A.</strong> a – b – d – c\t\t<strong>B.</strong> b – a – d – c\t\t<strong>C.</strong> b – d – c – a\t\t<strong>D.</strong> d – b – a – c</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Email bắt đầu bằng lời chào <strong>b</strong> (<em>Hi Alex,</em>), rồi nêu mục đích viết thư <strong>a</strong> (<em>I'm writing to tell you about my favourite leisure activity.</em>), kể hoạt động <strong>d</strong> (<em>I often go cycling...</em>), và kết bằng lời mời hồi âm <strong>c</strong> (<em>Write back...</em>). Thứ tự <strong>b – a – d – c</strong>, đáp án <strong>B</strong>.</p>",
+          "note": "Hai bản đáp án không thống nhất: bản bôi vàng ghi A (a – b – d – c), bản rút gọn ghi B (b – a – d – c). Lời chào \"Hi Alex,\" phải đứng đầu thư nên chọn B (b – a – d – c)."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "Part 2. Reorder the words to make correct sentences. (0.5 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "32",
+          "html": "<p><strong>32.</strong> more / My brother / than me / carefully / drives</p><p>…………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "My brother drives more carefully than me.",
+            "My brother drives more carefully than I do."
+          ],
+          "explanation": "<p>So sánh hơn của trạng từ dài: <strong>S + V + more + trạng từ + than + ...</strong> → <em>My brother drives <strong>more carefully than me</strong>.</em> (Anh trai mình lái xe cẩn thận hơn mình.)</p>"
+        },
+        {
+          "id": "s12-q2",
+          "number": "33",
+          "html": "<p><strong>33.</strong> enjoy / We / traditional games / playing / at the festival</p><p>…………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "We enjoy playing traditional games at the festival."
+          ],
+          "explanation": "<p><strong>enjoy + V-ing</strong>: <em>We enjoy playing traditional games at the festival.</em> (Chúng mình thích chơi các trò chơi truyền thống ở lễ hội.) Địa điểm <em>at the festival</em> đặt cuối câu.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "Part 3. Rewrite the sentences so that they have the same meaning. (0.75 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "34",
+          "html": "<p><strong>34.</strong> I like making models in my free time. (enjoy)</p><p>…………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "I enjoy making models in my free time."
+          ],
+          "explanation": "<p>Thay <em>like</em> bằng từ gợi ý <strong>enjoy</strong>; sau <em>enjoy</em> vẫn dùng V-ing: <strong>I enjoy making models in my free time.</strong> (Mình thích làm mô hình lúc rảnh.)</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "35",
+          "html": "<p><strong>35.</strong> Study hard or you won't pass the exam. (If)</p><p>…………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "If you don't study hard, you won't pass the exam.",
+            "If you do not study hard, you won't pass the exam."
+          ],
+          "explanation": "<p>Câu mệnh lệnh + <em>or</em> = câu điều kiện loại 1 vế phủ định: <strong>If you don't study hard, you won't pass the exam.</strong> (Nếu không học chăm, bạn sẽ không đỗ kỳ thi.)</p>"
+        },
+        {
+          "id": "s13-q3",
+          "number": "36",
+          "html": "<p><strong>36.</strong> These students do their test faster than those ones. (slowly)</p><p>…………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "Those students do their test more slowly than these students.",
+            "Those students do their test more slowly than these ones.",
+            "Those students do their test more slowly than these students/ones."
+          ],
+          "explanation": "<p>Dùng từ trái nghĩa <em>slowly</em>: <em>faster</em> → <strong>more slowly</strong> và đổi chỗ hai chủ ngữ: <strong>Those students do their test more slowly than these students.</strong> (Những học sinh kia làm bài chậm hơn những học sinh này.)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "V. PARAGRAPH WRITING (1.0 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "37",
+          "html": "<p>Write a paragraph of 80–100 words about the advantages or disadvantages of online learning. You may use the following ideas:</p><ul><li>where and when students can learn</li><li>useful learning materials and review</li><li>possible distractions or health problems</li><li>your opinion / advice</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Bài viết tự luận (1 điểm), cô chấm tay. Dàn ý theo gợi ý:</p><ul><li><strong>Mở đoạn:</strong> nêu ý chung – <em>Online learning has both advantages and disadvantages.</em></li><li><strong>Thân đoạn:</strong> học ở đâu, lúc nào (<em>students can learn anywhere, at any time</em>); tài liệu hữu ích và xem lại bài (<em>useful materials, review lessons again</em>); mặt hạn chế – dễ xao nhãng, mỏi mắt (<em>distractions, eye strain</em>).</li><li><strong>Kết đoạn:</strong> ý kiến, lời khuyên – <em>In my opinion, students should manage their time wisely.</em></li></ul><p>Dùng thì hiện tại đơn, từ nối <em>First, Second, However, In conclusion</em>; viết 80–100 từ.</p>"
+        }
+      ]
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): điền bảng về cách đi chơi cùng bạn thân (5 chỗ trống) và 5 câu Đúng/Sai về cuộc trò chuyện của Minh, Ann và Mi (áp lực học, cân nặng, quan hệ anh chị em).</li><li>Kiến thức ngôn ngữ (2,5 điểm): 10 câu trắc nghiệm – V-ing, câu điều kiện loại 1, so sánh trạng từ, thì hiện tại đơn, mạo từ, giao tiếp, từ vựng, cụm động từ, từ loại.</li><li>Đọc (2,5 điểm): hai biển báo/thông báo, điền từ vào đoạn văn về nhóm bảo vệ môi trường và đọc hiểu về cuộc sống du mục ở Mông Cổ.</li><li>Viết (2,5 điểm): sắp xếp email, sắp xếp từ, viết lại câu (enjoy, câu điều kiện, so sánh trạng từ) và đoạn văn 80–100 từ về học trực tuyến.</li></ul>",
+  "reviewed": true,
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "Bài Nghe 1.mp3",
+      "src": "/data/grade8-cki-ninhbinh/audio/nb-g8-04-1.mp3",
+      "duration": 103.31,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "In this week's programme, we'll share with you some cool ways to hang out with your best friends after a busy week at school.\nBasically, you can hang out indoors or outdoors.\nIf you like staying indoors, ask your parents if you can invite one or two friends over. Make some popcorn! Watch a movie! It's more comfortable than going to the cinema.\nOr, if you're feeling creative, you can make crafts together. You'll feel satisfied once you finish something.\nIf you fancy being outdoors, play some sports together. Football, badminton, biking, you name it! Or, it can simply be a relaxing walk in the park. All these activities are good for your physical health.\nDo you prefer something more exciting? Go downtown and do some people watching. It's fun!\nIf you like something more organised, go to cultural centres, libraries, and museums. Educate yourself while having fun!"
+    }
+  ]
+}

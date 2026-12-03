@@ -1,0 +1,687 @@
+{
+  "id": "nb-g7-29",
+  "number": 29,
+  "title": "Đề 29",
+  "subtitle": "Tiếng Anh 7 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E7-32",
+  "sourceHash": "b5b9ceef2e57fd93e15ea1c18c4445c3e338c2c2156366908e4e138342cdd7fe",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A: LISTENING (2.5 pts)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen to a talk about living in the countryside TWICE. Decide if the statements are True (T) or False (F).",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "1",
+          "html": "<p><strong>1.</strong> For breakfast they sometimes have pho or eel soup with bread.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>“They usually have a lot of food for breakfast, like pho, com tam, or eel soup with bread.”</em> (Họ <strong>thường</strong> ăn sáng nhiều món như phở, cơm tấm, cháo lươn ăn kèm bánh mì). Chỉ có mì gói hoặc xôi mới là “sometimes”. Đề nói <em>sometimes</em> là không khớp nên theo đáp án của cô chọn <strong>F</strong>.</p>",
+          "id": "s2-q1"
+        },
+        {
+          "number": "2",
+          "html": "<p><strong>2.</strong> Most of them have lunch at work.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>“Most of them have lunch at home, not at work.”</em> (Phần lớn ăn trưa ở nhà, không phải ở chỗ làm). Đề ngược lại → <strong>F</strong>.</p>",
+          "id": "s2-q2"
+        },
+        {
+          "number": "3",
+          "html": "<p><strong>3.</strong> Dinner often starts at around 7:30 p.m.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>“It often starts at around 7:30 p.m.”</em> (Bữa tối thường bắt đầu khoảng 7:30 tối). Đúng như đề → <strong>T</strong>.</p>",
+          "id": "s2-q3"
+        },
+        {
+          "number": "4",
+          "html": "<p><strong>4.</strong> They never talk about everyday activities during dinner.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>“All family members gather around the table and talk about their everyday activities while eating.”</em> (Cả nhà quây quần và trò chuyện về các hoạt động hằng ngày). Đề nói <em>never</em> (không bao giờ) là sai → <strong>F</strong>.</p>",
+          "id": "s2-q4"
+        },
+        {
+          "number": "5",
+          "html": "<p><strong>5.</strong> After dinner, they have some fruit and green tea.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>“After dinner, they often have some fruit and green tea.”</em> (Sau bữa tối họ thường ăn trái cây và uống trà xanh). Đúng → <strong>T</strong>.</p>",
+          "id": "s2-q5"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen to the conversation. Circle A, B or C to complete the sentences. You will listen TWICE.",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "6",
+          "html": "<p><strong>6.</strong> Paul talks to the __________.</p><p><strong>A.</strong> nurse</p><p><strong>B.</strong> doctor</p><p><strong>C.</strong> receptionist</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Người đối thoại với Paul mở đầu bằng <em>“Good morning. Can I help you?”</em>, hỏi lịch hẹn và bảo điền biểu mẫu: đó là <strong>receptionist</strong> (nhân viên lễ tân), nên chọn <strong>C</strong>. Paul chỉ “muốn gặp bác sĩ”, chưa nói chuyện với bác sĩ.</p>",
+          "id": "s3-q1"
+        },
+        {
+          "number": "7",
+          "html": "<p><strong>7.</strong> Paul has __________.</p><p><strong>A.</strong> chills</p><p><strong>B.</strong> ache</p><p><strong>C.</strong> flu</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Paul nói: <em>“I think I have the flu.”</em> (Tôi nghĩ mình bị cúm). Chọn <strong>C. flu</strong>.</p>",
+          "id": "s3-q2"
+        },
+        {
+          "number": "8",
+          "html": "<p><strong>8.</strong> His body hurts and he __________.</p><p><strong>A.</strong> coughs and has a temperature.</p><p><strong>B.</strong> coughs, and has a temperature and a headache.</p><p><strong>C.</strong> coughs, and has a headache and stomach ache.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Paul nói: <em>“my whole body hurts. I’m coughing a lot, and I have a high temperature and a terrible headache.”</em> (đau khắp người, ho nhiều, sốt cao và đau đầu dữ dội). Đủ ba triệu chứng ho, sốt, đau đầu → chọn <strong>B</strong>.</p>",
+          "id": "s3-q3"
+        },
+        {
+          "number": "9",
+          "html": "<p><strong>9.</strong> He has to fill out some __________.</p><p><strong>A.</strong> forms</p><p><strong>B.</strong> reports</p><p><strong>C.</strong> tests</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Lễ tân nói: <em>“Please fill out these forms first.”</em> (Trước hết hãy điền các biểu mẫu này). Chọn <strong>A. forms</strong>.</p>",
+          "id": "s3-q4"
+        },
+        {
+          "number": "10",
+          "html": "<p><strong>10.</strong> He will sit in the __________ before a nurse calls his name.</p><p><strong>A.</strong> corner</p><p><strong>B.</strong> desk</p><p><strong>C.</strong> waiting room</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Lễ tân dặn: <em>“take a seat in the waiting room. A nurse will call your name shortly.”</em> (ngồi ở phòng chờ, y tá sẽ gọi tên). Chọn <strong>C. waiting room</strong>.</p>",
+          "id": "s3-q5"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B: LANGUAGE FOCUS (2.5 pts)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "Circle the best answer A, B, C or D",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "11",
+          "html": "<p><strong>11.</strong> My younger sister enjoys ________ traditional crafts in her free time because it helps her relax.</p><p><strong>A.</strong> make</p><p><strong>B.</strong> making</p><p><strong>C.</strong> to make</p><p><strong>D.</strong> made</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><strong>enjoy + V-ing</strong>: <em>enjoys making traditional crafts</em> (thích làm đồ thủ công truyền thống). Chọn <strong>B</strong>.</p>",
+          "id": "s5-q1"
+        },
+        {
+          "number": "12",
+          "html": "<p><strong>12.</strong> Which of the following is a simple sentence about healthy living?</p><p><strong>A.</strong> Nam eats lots of vegetables, and he exercises every morning.</p><p><strong>B.</strong> Because she stayed up late, she felt tired this morning.</p><p><strong>C.</strong> Lan drinks plenty of water and eats fresh fruit every day.</p><p><strong>D.</strong> Although fast food is delicious, it is not good for our health.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><strong>Câu đơn</strong> chỉ có một mệnh đề (một chủ ngữ, có thể hai động từ chung chủ ngữ). C: <em>Lan drinks … and eats …</em> chỉ có chủ ngữ <em>Lan</em>. A có hai mệnh đề nối bằng <em>and</em> (câu ghép); B và D có <em>Because/Although</em> (câu phức). Chọn <strong>C</strong>.</p>",
+          "id": "s5-q2"
+        },
+        {
+          "number": "13",
+          "html": "<p><strong>13.</strong> Last weekend, our school volunteer club ________ a lot of warm clothes to children in mountainous areas.</p><p><strong>A.</strong> donate</p><p><strong>B.</strong> donates</p><p><strong>C.</strong> donated</p><p><strong>D.</strong> donating</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Có <em>Last weekend</em> (thời gian đã qua) → quá khứ đơn: <strong>donated</strong> (đã quyên góp). Chọn <strong>C</strong>.</p>",
+          "id": "s5-q3"
+        },
+        {
+          "number": "14",
+          "html": "<p><strong>14.</strong> Traditional folk paintings are quite ________ modern art works in style and materials.</p><p><strong>A.</strong> as beautiful as</p><p><strong>B.</strong> different from</p><p><strong>C.</strong> like</p><p><strong>D.</strong> more popular than</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu so sánh về <em>style and materials</em> (phong cách và chất liệu): tranh dân gian truyền thống <strong>khác với</strong> tác phẩm nghệ thuật hiện đại → <em>different from</em>. Chọn <strong>B</strong>.</p>",
+          "id": "s5-q4"
+        },
+        {
+          "number": "15",
+          "html": "<p><strong>15.</strong> Trịnh Công Sơn was one of the most famous ________ in Viet Nam with hundreds of popular songs.</p><p><strong>A.</strong> composers</p><p><strong>B.</strong> painters</p><p><strong>C.</strong> actors</p><p><strong>D.</strong> dancers</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Người có hàng trăm ca khúc nổi tiếng là <strong>composer</strong> (nhạc sĩ). Chọn <strong>A</strong>.</p>",
+          "id": "s5-q5"
+        },
+        {
+          "number": "16",
+          "html": "<p><strong>16.</strong> There isn’t ________ milk left in the fridge, so we need to buy some more.</p><p><strong>A.</strong> some</p><p><strong>B.</strong> a few</p><p><strong>C.</strong> many</p><p><strong>D.</strong> any</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Câu phủ định với danh từ không đếm được <em>milk</em> → dùng <strong>any</strong>. <em>a few</em> và <em>many</em> dùng với danh từ đếm được. Chọn <strong>D</strong>.</p>",
+          "id": "s5-q6"
+        },
+        {
+          "number": "17",
+          "html": "<p><strong>17.</strong> ________ bottles of mineral water do you need for the class picnic tomorrow?</p><p><strong>A.</strong> How much</p><p><strong>B.</strong> How many</p><p><strong>C.</strong> How long</p><p><strong>D.</strong> How often</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>bottles</em> là danh từ đếm được số nhiều → hỏi số lượng bằng <strong>How many</strong>. Chọn <strong>B</strong>.</p>",
+          "id": "s5-q7"
+        },
+        {
+          "number": "18",
+          "html": "<p><strong>18.</strong> To make a traditional omelette, you need to beat two eggs with a ________ of salt and pepper.</p><p><strong>A.</strong> teaspoon</p><p><strong>B.</strong> glass</p><p><strong>C.</strong> carton</p><p><strong>D.</strong> loaf</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Lượng muối và tiêu rất nhỏ nên đo bằng <strong>teaspoon</strong> (thìa cà phê). <em>glass</em> (cốc), <em>carton</em> (hộp giấy), <em>loaf</em> (ổ bánh mì) không hợp.</p>",
+          "note": "Đáp án trong bản ngắn gọn ghi C (carton), nhưng bản bôi vàng tô A (teaspoon) và chỉ teaspoon hợp nghĩa (một thìa cà phê muối) nên sửa thành A.",
+          "id": "s5-q8"
+        },
+        {
+          "number": "19",
+          "html": "<p><strong>19.</strong> English classes at our school usually start ________ 7:30 a.m. every day.</p><p><strong>A.</strong> in</p><p><strong>B.</strong> on</p><p><strong>C.</strong> at</p><p><strong>D.</strong> for</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Giờ cụ thể dùng giới từ <strong>at</strong>: <em>at 7:30 a.m.</em> Chọn <strong>C</strong>.</p>",
+          "id": "s5-q9"
+        },
+        {
+          "number": "20",
+          "html": "<p><strong>20.</strong> Minh: “I have a cold and a slight fever today.” Lan: “________”</p><p><strong>A.</strong> That sounds great! Let's go swimming.</p><p><strong>B.</strong> You should drink warm water and take a rest.</p><p><strong>C.</strong> Congratulations! You did a good job.</p><p><strong>D.</strong> Why don't we eat some ice cream?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Minh bị cảm và hơi sốt, nên lời đáp hợp lý là lời khuyên: <strong>You should drink warm water and take a rest.</strong> (Bạn nên uống nước ấm và nghỉ ngơi). Các câu còn lại không hợp tình huống. Chọn <strong>B</strong>.</p>",
+          "id": "s5-q10"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "PART C: READING (2.5 pts)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s7",
+      "title": "I. Choose the best answer (A, B, C or D) for the following picture or sign. (0.5p)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "21",
+          "html": "<p><strong>21.</strong> What is the meaning of the sign below?</p><p><img src=\"/data/grade7-cki-ninhbinh/images/793b90859cfbf1d1.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> Only students need to wear face masks.</p><p><strong>B.</strong> You should only wear face masks during lunchtime.</p><p><strong>C.</strong> You must wear a face mask in this area.</p><p><strong>D.</strong> Face masks are optional if you feel healthy</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Biển báo khẩu trang bắt buộc: <strong>You must wear a face mask in this area.</strong> (Bạn phải đeo khẩu trang trong khu vực này). Chọn <strong>C</strong>.</p>",
+          "id": "s7-q1"
+        },
+        {
+          "number": "22",
+          "html": "<p><strong>22.</strong> Look at the notice below. What does it mean?</p><p><img src=\"/data/grade7-cki-ninhbinh/images/4c505ce71be8b614.jpeg\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> You must make a lot of noise.</p><p><strong>B.</strong> You are allowed to talk loudly here.</p><p><strong>C.</strong> You must keep quiet in this area.</p><p><strong>D.</strong> You can turn on loud music here.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Biển yêu cầu giữ im lặng: <strong>You must keep quiet in this area.</strong> (Bạn phải giữ yên lặng ở khu vực này). Chọn <strong>C</strong>.</p>",
+          "id": "s7-q2"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "II. Read the following passage and circle the letter A, B, C or D to indicate the correct word or phrase that best fits each of the numbered blanks. (1.0p)",
+      "part": "READING",
+      "introHtml": "<p>Vietnamese food is very famous for its fresh ingredients and great taste. One of the most popular street foods is bánh mì. It is <strong>(23)</strong> ________ loaf of bread with meat, vegetables, and special sauce inside. You can easily buy it on many streets in Viet Nam. People often eat bánh mì for breakfast <strong>(24)</strong> ________ it is quick, cheap, and very delicious. Besides bánh mì, phở is also a very famous dish. A bowl of phở has soft rice noodles, beef or chicken, and <strong>(25)</strong> ________ sweet soup. Foreign visitors always love trying these <strong>(26)</strong> ________ dishes when they visit Viet Nam.</p>",
+      "questions": [
+        {
+          "number": "23",
+          "html": "<p><strong>23.</strong> Chỗ trống (23)</p><p><strong>A.</strong> a</p><p><strong>B.</strong> an</p><p><strong>C.</strong> the</p><p><strong>D.</strong> Ø (no article)</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>loaf</em> bắt đầu bằng phụ âm /l/, nhắc tới lần đầu, số ít đếm được → mạo từ <strong>a</strong>: <em>a loaf of bread</em> (một ổ bánh mì). Chọn <strong>A</strong>.</p>",
+          "id": "s8-q1"
+        },
+        {
+          "number": "24",
+          "html": "<p><strong>24.</strong> Chỗ trống (24)</p><p><strong>A.</strong> but</p><p><strong>B.</strong> so</p><p><strong>C.</strong> or</p><p><strong>D.</strong> because</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Vế sau nêu lý do mọi người ăn bánh mì vào bữa sáng (nhanh, rẻ, rất ngon) → <strong>because</strong> (vì). Chọn <strong>D</strong>.</p>",
+          "id": "s8-q2"
+        },
+        {
+          "number": "25",
+          "html": "<p><strong>25.</strong> Chỗ trống (25)</p><p><strong>A.</strong> hot</p><p><strong>B.</strong> cold</p><p><strong>C.</strong> sour</p><p><strong>D.</strong> salty</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Phở là món nước nóng, nên nói <strong>hot sweet soup</strong> (nước dùng nóng, ngọt vị xương). <em>cold</em> (lạnh) không hợp. Chọn <strong>A</strong>.</p>",
+          "id": "s8-q3"
+        },
+        {
+          "number": "26",
+          "html": "<p><strong>26.</strong> Chỗ trống (26)</p><p><strong>A.</strong> health</p><p><strong>B.</strong> healthy</p><p><strong>C.</strong> healthily</p><p><strong>D.</strong> unhealthy</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Cần một tính từ đứng trước danh từ <em>dishes</em>: <strong>healthy</strong> (tốt cho sức khỏe) hợp với ý khen món ăn Việt. <em>health</em> là danh từ, <em>healthily</em> là trạng từ, <em>unhealthy</em> trái nghĩa. Chọn <strong>B</strong>.</p>",
+          "id": "s8-q4"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "III. Read the following passage and circle the letter A, B, C, or D to indicate the correct answer to each of the questions. (1.0p)",
+      "part": "READING",
+      "introHtml": "<p><strong>THE TEMPLE OF LITERATURE</strong></p><p>The Temple of Literature is one of the most famous historical and cultural sites in Ha Noi, Viet Nam. It was built in 1070 under Emperor Ly Thanh Tong to honor Confucius and great scholars. Six years later, in 1076, the Imperial Academy—Viet Nam’s first national university—was established inside the temple grounds. For hundreds of years, <strong><u>it</u></strong> was the center of education where talented students studied to become royal officials.</p><p>Today, the Temple of Literature is a popular destination for both local people and foreign tourists. Visitors can walk through five beautiful courtyards, admire the ancient architecture, and see the famous stone turtles carrying steles with the names of past doctoral graduates. Before important exams, many Vietnamese students come here to pray for good luck and success in their studies. Visiting this historic landmark helps people understand more about Viet Nam’s long tradition of valuing education and respect for teachers.</p>",
+      "questions": [
+        {
+          "number": "27",
+          "html": "<p><strong>27.</strong> What is the best title for the passage?</p><p><strong>A.</strong> How to Become a Doctor in Ancient Viet Nam</p><p><strong>B.</strong> The Temple of Literature: A Historic Educational Landmark</p><p><strong>C.</strong> Modern Universities in Ha Noi Today</p><p><strong>D.</strong> Famous Tourist Attractions in Central Viet Nam</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Cả bài nói về Văn Miếu: lịch sử xây dựng, vai trò trung tâm giáo dục, và là điểm đến ngày nay. Tiêu đề phù hợp nhất là <strong>B</strong>.</p>",
+          "id": "s9-q1"
+        },
+        {
+          "number": "28",
+          "html": "<p><strong>28.</strong> When was the Imperial Academy established?</p><p><strong>A.</strong> In 1076</p><p><strong>B.</strong> In 1070</p><p><strong>C.</strong> Six years before 1070</p><p><strong>D.</strong> In the 20th century</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài viết: <em>“Six years later, in 1076, the Imperial Academy … was established”</em>. Văn Miếu xây năm 1070, sáu năm sau (1076) thành lập Quốc Tử Giám. Chọn <strong>A</strong>.</p>",
+          "id": "s9-q2"
+        },
+        {
+          "number": "29",
+          "html": "<p><strong>29.</strong> The word \"<strong><u>it</u></strong>\" in paragraph 1 refers to ________.</p><p><strong>A.</strong> Ha Noi</p><p><strong>B.</strong> Emperor Ly Thanh Tong</p><p><strong>C.</strong> the Imperial Academy</p><p><strong>D.</strong> a stone turtle</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Câu liền trước nhắc <em>the Imperial Academy</em> (Quốc Tử Giám – trường đại học quốc gia đầu tiên); <em>it</em> chỉ nơi từng là trung tâm giáo dục đào tạo quan lại. Theo đáp án của cô chọn <strong>C</strong>.</p>",
+          "id": "s9-q3"
+        },
+        {
+          "number": "30",
+          "html": "<p><strong>30.</strong> Which of the following statements is NOT true according to the passage?</p><p><strong>A.</strong> The Temple of Literature was built to honor Confucius and great scholars.</p><p><strong>B.</strong> The temple grounds include five beautiful courtyards.</p><p><strong>C.</strong> Many students visit this place to pray for good luck before important exams.</p><p><strong>D.</strong> Only foreign tourists are allowed to visit the Temple of Literature today.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài viết: Văn Miếu là điểm đến của <em>“both local people and foreign tourists”</em> (cả người trong nước lẫn khách nước ngoài), nên <em>Only foreign tourists</em> là sai. Ba ý A, B, C đều có trong bài. Chọn <strong>D</strong> (tìm ý KHÔNG đúng).</p>",
+          "id": "s9-q4"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "PART D: WRITING (2.5 pts)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "I. Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful paragraph/email in each of the following questions. (0.25p)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "31",
+          "html": "<p><strong>31.</strong></p><p>a. Our school library is a quiet place where students can read books and study after classes.</p><p>b. Dear Nam, I want to tell you about my favorite place at school.</p><p>c. There are thousands of interesting books on shelves and comfortable desks for everyone.</p><p>d. I usually spend thirty minutes there reading science magazines every afternoon.</p><p>e. Best wishes, Minh.</p><p><strong>A.</strong> b - a - c - d - e</p><p><strong>B.</strong> b - d - a - c - e</p><p><strong>C.</strong> a - b - d - c - e</p><p><strong>D.</strong> b - a - d - c - e</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Email bắt đầu bằng lời chào <em>b</em> (Dear Nam, I want to tell you about my favorite place…), kết bằng <em>e</em> (Best wishes, Minh). Ở giữa: <em>a</em> giới thiệu thư viện, <em>c</em> nói thư viện có nhiều sách và bàn ghế, <em>d</em> kể mình thường đọc ở đó mỗi chiều. Theo đáp án của cô thứ tự là <strong>b - a - c - d - e</strong>. Chọn <strong>A</strong>.</p>",
+          "id": "s11-q1"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "II. Reorder the words to make correct sentences. (0.5p)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "32",
+          "html": "<p><strong>32.</strong> are / books / reading / The / in / students / library / the / .</p><p>-> ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "The students are reading books in the library."
+          ],
+          "explanation": "<p>Thì hiện tại tiếp diễn: <strong>S + are + V-ing</strong>. <em>The students are reading books in the library.</em> (Các học sinh đang đọc sách trong thư viện.)</p>",
+          "id": "s12-q1"
+        },
+        {
+          "number": "33",
+          "html": "<p><strong>33.</strong> should / You / more / eat / vegetables / and / enough water / drink.</p><p>-> ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "You should eat more vegetables and drink enough water."
+          ],
+          "explanation": "<p>Lời khuyên: <strong>should + V</strong>, hai động từ nối bằng <em>and</em>: <em>You should eat more vegetables and drink enough water.</em> (Bạn nên ăn nhiều rau hơn và uống đủ nước.)</p>",
+          "id": "s12-q2"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "III. Rewrite the sentences so that it has the same meaning as the first one. (0.75p)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "34",
+          "html": "<p><strong>34.</strong> Pop music is more exciting than classical music.</p><p>-> Classical music is not as ……………………………</p>",
+          "kind": "text",
+          "answers": [
+            "exciting as pop music",
+            "exciting as pop music.",
+            "Classical music is not as exciting as pop music."
+          ],
+          "explanation": "<p>So sánh hơn chuyển sang so sánh bằng phủ định, đảo hai danh từ: <strong>not as + adj + as</strong> → <em>Classical music is not as exciting as pop music.</em> (Nhạc cổ điển không sôi động bằng nhạc pop.)</p>",
+          "referenceHtml": "<p>Classical music is not as exciting as pop music.</p>",
+          "id": "s13-q1"
+        },
+        {
+          "number": "35",
+          "html": "<p><strong>35.</strong> I like drinking orange juice best.</p><p>-> My favorite ……………………………</p>",
+          "kind": "text",
+          "answers": [
+            "drink is orange juice",
+            "drink is orange juice.",
+            "My favorite drink is orange juice."
+          ],
+          "explanation": "<p><em>like drinking … best</em> (thích uống … nhất) = <em>My favorite drink is …</em> (đồ uống yêu thích của mình là …). Câu hoàn chỉnh: <em>My favorite drink is orange juice.</em></p>",
+          "referenceHtml": "<p>My favorite drink is orange juice.</p>",
+          "id": "s13-q2"
+        },
+        {
+          "number": "36",
+          "html": "<p><strong>36.</strong> Study harder, or you won’t pass the coming English exam.</p><p>-> If you ……………………………</p>",
+          "kind": "text",
+          "answers": [
+            "don't study harder, you won't pass the coming English exam",
+            "don’t study harder, you won’t pass the coming English exam",
+            "do not study harder, you won't pass the coming English exam",
+            "If you don't study harder, you won't pass the coming English exam.",
+            "If you don’t study harder, you won’t pass the coming English exam.",
+            "study harder, you will pass the coming English exam",
+            "If you study harder, you will pass the coming English exam."
+          ],
+          "explanation": "<p>Câu mệnh lệnh + <em>or</em> (nếu không thì…) viết bằng câu điều kiện loại 1: <strong>If + S + don’t/doesn’t + V, S + won’t + V</strong> → <em>If you don’t study harder, you won’t pass the coming English exam.</em> Cũng có thể viết dạng khẳng định: <em>If you study harder, you will pass the coming English exam.</em></p>",
+          "referenceHtml": "<p>If you don't study harder, you won't pass the coming English exam.</p><p>If you study harder, you will pass the coming English exam.</p>",
+          "id": "s13-q3"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "IV. Write a short paragraph (about 60 - 70 words) about community activities you did last summer (1p)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "37",
+          "html": "<p>Write a short paragraph (about 60 - 70 words) about community activities you did last summer.</p><ul><li>What community activity did you join last summer?</li><li>When and where did you do this activity?</li><li>Who did you join the activity with?</li><li>What did you do there?</li><li>How did you feel after doing the activity, and why was it meaningful?</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "referenceHtml": "<p>Last summer, I joined a green clean-up activity with my classmates. On a Sunday morning in July, we went to the local park near our school. First, we picked up plastic rubbish and swept the dry leaves. Then, we watered the young trees and planted some colorful flowers. Although we felt a bit tired, we were very happy because we helped make our neighborhood cleaner and greener.</p>",
+          "explanation": "<p>Bài viết tự luận (1 điểm), cô chấm tay. Trả lời đủ 5 câu gợi ý bằng <strong>thì quá khứ đơn</strong>, khoảng 60–70 từ:</p><ul><li><strong>Câu chủ đề:</strong> hoạt động đã tham gia – <em>Last summer, I joined …</em></li><li><strong>Ý bổ trợ:</strong> khi nào, ở đâu, đi cùng ai, đã làm gì (<em>picked up rubbish, planted trees…</em>), dùng từ nối <em>First, Then</em>.</li><li><strong>Câu kết:</strong> cảm xúc và ý nghĩa – <em>I felt happy because …</em></li></ul><p>Thang điểm của cô: hình thức 0,1; nội dung 0,4; ngôn ngữ 0,3; trình bày 0,2.</p>",
+          "id": "s14-q1"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe đầy đủ",
+      "sourceName": "NGHE ANH 7 HKI LISTENING.mp3",
+      "src": "/data/grade7-cki-ninhbinh/audio/nb-g7-29-1.mp3",
+      "duration": 367.88,
+      "sectionIds": [
+        "s2",
+        "s3"
+      ],
+      "transcript": "Part 1\nPeople in my area often have three meals a day: breakfast, lunch and dinner. For people in the countryside, breakfast is the most important meal of the day. They usually have a lot of food for breakfast, like pho, com tam, or eel soup with bread. Sometimes they just have a bowl of instant noodles or some sticky rice before going to work.\nFor lunch, they often have rice, meat, fish, and vegetables. Most of them have lunch at home, not at work.\nDinner is the main meal of the day for many families. It often starts at around 7:30 p.m. All family members gather around the table and talk about their everyday activities while eating. They usually have rice with a lot of fresh vegetables and some seafood or meat. After dinner, they often have some fruit and green tea.\n\nPart 2\nReceptionist: Good morning. Can I help you?\nPaul: Yes, good morning. I’d like to see a doctor, please.\nReceptionist: Do you have an appointment?\nPaul: No, I don’t. I’m sorry, I just feel really ill today. I think I have the flu.\nReceptionist: What are your symptoms?\nPaul: Well, my whole body hurts. I’m coughing a lot, and I have a high temperature and a terrible headache.\nReceptionist: Okay, I see. Are you registered with us?\nPaul: No, this is my first time here.\nReceptionist: All right. Please fill out these forms first, and then take a seat in the waiting room. A nurse will call your name shortly.\nPaul: Thank you very much."
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): 5 câu Đúng/Sai về bữa ăn ở nông thôn và 5 câu chọn A/B/C về cuộc hội thoại của Paul với lễ tân phòng khám.</li><li>Ngôn ngữ (2,5 điểm): 10 câu trắc nghiệm – enjoy + V-ing, câu đơn, quá khứ đơn, so sánh, từ vựng, any, How many, đơn vị đo, giới từ, đưa lời khuyên.</li><li>Đọc (2,5 điểm): hai biển báo, điền từ vào đoạn văn về bánh mì và phở, đọc hiểu về Văn Miếu – Quốc Tử Giám.</li><li>Viết (2,5 điểm): sắp xếp email, sắp xếp từ, viết lại câu (so sánh, điều kiện loại 1) và đoạn văn 60–70 từ về hoạt động cộng đồng.</li></ul>",
+  "reviewed": true
+}

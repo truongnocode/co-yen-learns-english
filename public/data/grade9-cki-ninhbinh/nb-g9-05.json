@@ -1,0 +1,688 @@
+{
+  "id": "nb-g9-05",
+  "number": 5,
+  "title": "Đề 05",
+  "subtitle": "Tiếng Anh 9 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E9-06",
+  "sourceHash": "2c41ed5cd8506eb997cd8e003031f812062e0a7b817653dfb7152235fe050717",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "A. LISTENING (2.5 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen to the conversation between Thanh and her grandma and decide whether the following statements are True (T) or False (F). (1.25 points) (Unit 4 - Skills 2)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "1",
+          "html": "<p><strong>Question 1.</strong> Grandma had a three-month summer holiday when she was a student.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: Thanh hỏi <em>\"you had <strong>three months for summer holiday</strong> when you were a pupil?\"</em> và bà đáp <em>\"Right.\"</em></p><p>Dịch: Bà có kỳ nghỉ hè ba tháng khi còn đi học → khớp với câu đề → <strong>T</strong>.</p>",
+          "id": "s2-q1"
+        },
+        {
+          "number": "2",
+          "html": "<p><strong>Question 2.</strong> Grandma stayed at school all day during the school year.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"Did you stay at school all day…?\" – \"No, we had <strong>lessons in the morning only</strong>.\"</em></p><p>Dịch: Bà chỉ học buổi sáng, không ở trường cả ngày → câu đề sai → <strong>F</strong>.</p>",
+          "id": "s2-q2"
+        },
+        {
+          "number": "3",
+          "html": "<p><strong>Question 3.</strong> She didn't have much homework and never had extra lessons.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"<strong>Not a lot</strong>. And we <strong>never had extra lessons</strong>.\"</em></p><p>Dịch: Không có nhiều bài tập về nhà và không bao giờ học thêm → khớp câu đề → <strong>T</strong>.</p>",
+          "id": "s2-q3"
+        },
+        {
+          "number": "4",
+          "html": "<p><strong>Question 4.</strong> Students in Grandma's time studied computer science and arts.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"We <strong>didn't have</strong> music and arts, or computer science.\"</em></p><p>Dịch: Thời bà không có môn âm nhạc, mỹ thuật hay tin học → câu đề nói có học → <strong>F</strong>.</p>",
+          "id": "s2-q4"
+        },
+        {
+          "number": "5",
+          "html": "<p><strong>Question 5.</strong> Grandma and her friends played traditional games during break time instead of using mobile phones or iPads.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"we played <strong>traditional games</strong> such as hide-and-seek, tug of war, skipping… There were <strong>no mobile phones or iPads</strong> then.\"</em></p><p>Dịch: Giờ ra chơi bà và bạn chơi trò chơi dân gian, chưa có điện thoại hay iPad → <strong>T</strong>.</p>",
+          "id": "s2-q5"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen to the speaker talking about a trip to Singapore and choose the correct answer A, B, C, or D.",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "6",
+          "html": "<p><strong>Question 6.</strong> What was the main purpose of the speaker's trip to Singapore?</p><p><strong>A.</strong> To visit their relatives</p><p><strong>B.</strong> To attend a ten-day summer course</p><p><strong>C.</strong> To travel with their family</p><p><strong>D.</strong> To work in Chinatown</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"I went to Singapore on my own for <strong>a ten-day summer course</strong>.\"</em></p><p>Dịch: Tôi đến Singapore một mình để tham gia khóa học hè mười ngày. Người nói đi một mình nên loại A, C; Chinatown chỉ là nơi tham quan, không phải đi làm (D). → Chọn <strong>B</strong>.</p>",
+          "id": "s3-q1"
+        },
+        {
+          "number": "7",
+          "html": "<p><strong>Question 7.</strong> What surprised the students most about the country?</p><p><strong>A.</strong> The modern transport system</p><p><strong>B.</strong> The beautiful Botanic Gardens</p><p><strong>C.</strong> The cleanliness and discipline</p><p><strong>D.</strong> The number of international students</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"We were all so <strong>surprised</strong> about <strong>the cleanliness and discipline</strong> of the country.\"</em></p><p>Dịch: Tất cả chúng tôi đều ngạc nhiên về sự sạch sẽ và kỷ luật của đất nước này. Các phương án khác không được nói là điều gây ngạc nhiên. → Chọn <strong>C</strong>.</p>",
+          "id": "s3-q2"
+        },
+        {
+          "number": "8",
+          "html": "<p><strong>Question 8.</strong> How long did it take the group to find the location during the team-building activity?</p><p><strong>A.</strong> Two hours</p><p><strong>B.</strong> Three hours</p><p><strong>C.</strong> Four hours</p><p><strong>D.</strong> Five hours</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"After <strong>four hours</strong> of walking, taking the bus and metro as well as getting lost, we arrived at the destination.\"</em></p><p>Dịch: Sau bốn tiếng đi bộ, đi xe buýt, tàu điện và cả đi lạc, chúng tôi mới đến đích. → Chọn <strong>C</strong>.</p>",
+          "id": "s3-q3"
+        },
+        {
+          "number": "9",
+          "html": "<p><strong>Question 9.</strong> Where did the speaker buy souvenirs for their parents and friends?</p><p><strong>A.</strong> At the Botanic Gardens</p><p><strong>B.</strong> At the orchard garden</p><p><strong>C.</strong> At the Discovery Centre</p><p><strong>D.</strong> In Chinatown</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"…explored <strong>Chinatown</strong> where we <strong>bought souvenirs</strong> for our parents and friends.\"</em></p><p>Dịch: Chúng tôi khám phá Khu phố Tàu, nơi mua quà lưu niệm cho bố mẹ và bạn bè. Vườn Bách thảo và vườn cây ăn quả chỉ để tham quan, chụp ảnh. → Chọn <strong>D</strong>.</p>",
+          "id": "s3-q4"
+        },
+        {
+          "number": "10",
+          "html": "<p><strong>Question 10.</strong> How did the speaker feel after the trip?</p><p><strong>A.</strong> Proud of themselves for going without parents</p><p><strong>B.</strong> Disappointed because they got lost in the city</p><p><strong>C.</strong> Tired after walking for four hours</p><p><strong>D.</strong> Bored because of the English lessons</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu cuối bài nghe: <em>\"After the trip, I felt <strong>proud of myself</strong> for being able to go <strong>without my parents</strong>…\"</em></p><p>Dịch: Sau chuyến đi, tôi tự hào vì đã có thể đi mà không có bố mẹ. B, C, D chỉ nhắc đến chi tiết khác (đi lạc, đi bộ, bài học), không phải cảm xúc sau cùng. → Chọn <strong>A</strong>.</p>",
+          "id": "s3-q5"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B: LANGUAGE FOCUS (2.5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "11",
+          "html": "<p><strong>Question 11.</strong> While they ________ the street, it suddenly rained heavily.</p><p><strong>A.</strong> crossed</p><p><strong>B.</strong> were crossing</p><p><strong>C.</strong> cross</p><p><strong>D.</strong> have crossed</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Cấu trúc: <strong>While + QKTD (was/were + V-ing), S + QKĐ</strong>. Hành động đang diễn ra (băng qua đường) thì có hành động khác xen vào (trời đổ mưa).</p><p>→ <em>While they <strong>were crossing</strong> the street, it suddenly rained heavily.</em> (Khi họ đang băng qua đường thì trời đột ngột đổ mưa to.) Chọn <strong>B</strong>.</p>",
+          "id": "s5-q1"
+        },
+        {
+          "number": "12",
+          "html": "<p><strong>Question 12.</strong> She decided ________ a local charity group to help the homeless in her community.</p><p><strong>A.</strong> joining</p><p><strong>B.</strong> join</p><p><strong>C.</strong> to join</p><p><strong>D.</strong> joins</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><strong>decide + to V</strong>: quyết định làm gì.</p><p>→ <em>She decided <strong>to join</strong> a local charity group…</em> (Cô ấy quyết định tham gia một nhóm từ thiện địa phương để giúp người vô gia cư.) Chọn <strong>C</strong>.</p>",
+          "id": "s5-q2"
+        },
+        {
+          "number": "13",
+          "html": "<p><strong>Question 13.</strong> \"I think life in the countryside is more peaceful than in the city.\" - \"________. The air is fresher and people are friendlier.\"</p><p><strong>A.</strong> I don't think so</p><p><strong>B.</strong> I completely agree</p><p><strong>C.</strong> No problem</p><p><strong>D.</strong> Thanks</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu sau dẫn thêm lý do ủng hộ ý kiến (<em>không khí trong lành hơn, người thân thiện hơn</em>) → người nói <strong>đồng ý</strong>: <em>I completely agree</em> (Tôi hoàn toàn đồng ý).</p><p>Loại A (không đồng ý – mâu thuẫn với lý do phía sau), C <em>No problem</em> (đáp lời cảm ơn/xin lỗi), D <em>Thanks</em> (cảm ơn). Chọn <strong>B</strong>.</p>",
+          "id": "s5-q3"
+        },
+        {
+          "number": "14",
+          "html": "<p><strong>Question 14.</strong> They didn't know ________ to operate this new smart washing machine.</p><p><strong>A.</strong> what</p><p><strong>B.</strong> when</p><p><strong>C.</strong> how</p><p><strong>D.</strong> who</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><strong>how + to V</strong> = cách làm gì. <em>know how to operate</em> = biết cách vận hành.</p><p>→ <em>They didn't know <strong>how</strong> to operate this new smart washing machine.</em> (Họ không biết cách vận hành chiếc máy giặt thông minh mới này.) Chọn <strong>C</strong>.</p>",
+          "id": "s5-q4"
+        },
+        {
+          "number": "15",
+          "html": "<p><strong>Question 15.</strong> We ________ each other since we were in primary school.</p><p><strong>A.</strong> have known</p><p><strong>B.</strong> knew</p><p><strong>C.</strong> know</p><p><strong>D.</strong> are knowing</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Dấu hiệu <strong>since + mệnh đề quá khứ (we were…)</strong> → mệnh đề chính dùng <strong>hiện tại hoàn thành</strong>: <em>have/has + V3</em>. Động từ <em>know</em> là động từ chỉ trạng thái, không dùng tiếp diễn (loại D).</p><p>→ <em>We <strong>have known</strong> each other since we were in primary school.</em> Chọn <strong>A</strong>.</p>",
+          "id": "s5-q5"
+        },
+        {
+          "number": "16",
+          "html": "<p><strong>Question 16.</strong> The village is famous for its _____ crafts, which have been made for hundreds of years.</p><p><strong>A.</strong> modern</p><p><strong>B.</strong> digital</p><p><strong>C.</strong> technological</p><p><strong>D.</strong> traditional</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Nghề thủ công đã được làm hàng trăm năm (<em>for hundreds of years</em>) → là nghề <strong>truyền thống</strong> (<em>traditional crafts</em>).</p><p>Loại A <em>modern</em> (hiện đại), B <em>digital</em> (kỹ thuật số), C <em>technological</em> (thuộc công nghệ) – không hợp với nghề làm tay lâu đời. Chọn <strong>D</strong>.</p>",
+          "id": "s5-q6"
+        },
+        {
+          "number": "17",
+          "html": "<p><strong>Question 17.</strong> You should learn how to _____ your time effectively to avoid feeling stressed before exams.</p><p><strong>A.</strong> manage</p><p><strong>B.</strong> delay</p><p><strong>C.</strong> waste</p><p><strong>D.</strong> ignore</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Collocation: <strong>manage your time</strong> = quản lý thời gian. Học cách quản lý thời gian hiệu quả sẽ tránh bị căng thẳng trước kỳ thi.</p><p>Loại B <em>delay</em> (trì hoãn), C <em>waste</em> (lãng phí), D <em>ignore</em> (phớt lờ) – nghĩa không hợp vì không ai \"học cách\" làm những việc đó để bớt căng thẳng. Chọn <strong>A</strong>.</p>",
+          "id": "s5-q7"
+        },
+        {
+          "number": "18",
+          "html": "<p><strong>Question 18.</strong> Children in the past were taught to behave _____ towards their elders and teachers.</p><p><strong>A.</strong> respect</p><p><strong>B.</strong> respectful</p><p><strong>C.</strong> respectfully</p><p><strong>D.</strong> respectably</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Sau động từ <em>behave</em> cần một <strong>trạng từ</strong> bổ nghĩa cho hành vi: <em>behave <strong>respectfully</strong> towards…</em> (cư xử một cách kính trọng với…).</p><p>Loại A (danh từ/động từ), B <em>respectful</em> (tính từ), D <em>respectably</em> (đáng kính trọng, về địa vị – không hợp nghĩa). Chọn <strong>C</strong>.</p>",
+          "id": "s5-q8"
+        },
+        {
+          "number": "19",
+          "html": "<p><strong>Question 19.</strong> You should _____ on fast food and sugary drinks if you want to stay in shape.</p><p><strong>A.</strong> deal with</p><p><strong>B.</strong> cut down</p><p><strong>C.</strong> carry out</p><p><strong>D.</strong> hand in</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sau chỗ trống có sẵn <em>on</em> → cụm động từ <strong>cut down on</strong> = cắt giảm (ăn/uống ít đi).</p><p><em>You should cut down on fast food and sugary drinks if you want to stay in shape.</em> (Bạn nên ăn ít đồ ăn nhanh và đồ uống có đường nếu muốn giữ dáng.) Loại <em>deal with</em> (giải quyết), <em>carry out</em> (thực hiện), <em>hand in</em> (nộp). Chọn <strong>B</strong>.</p>",
+          "id": "s5-q9"
+        },
+        {
+          "number": "20",
+          "html": "<p><strong>Question 20.</strong> We were stuck in a terrible traffic _____ for two hours yesterday morning.</p><p><strong>A.</strong> hour</p><p><strong>B.</strong> light</p><p><strong>C.</strong> rule</p><p><strong>D.</strong> jam</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Cụm cố định: <strong>traffic jam</strong> = tắc đường. <em>be stuck in a traffic jam</em> = bị kẹt trong cảnh tắc đường.</p><p>Các cụm khác cũng tồn tại nhưng sai nghĩa: <em>traffic light</em> (đèn giao thông), <em>traffic rule</em> (luật giao thông), <em>rush hour</em> (giờ cao điểm). Chọn <strong>D</strong>.</p>",
+          "id": "s5-q10"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "PART C: READING (2.5 points)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s7",
+      "title": "I. Choose the best answer (A, B, C or D) for the following picture or sign.",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "21",
+          "html": "<p><strong>Question 21.</strong> Look at the sign in a museum or craft village. What does it mean?</p><p><img src=\"/data/grade9-cki-ninhbinh/images/80603c8f7e648349.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> You can buy the artifacts here.</p><p><strong>B.</strong> You are not allowed to touch the objects on display.</p><p><strong>C.</strong> You should take pictures of the artifacts.</p><p><strong>D.</strong> You must hold the artifacts carefully.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Biển báo ghi: <em>\"Please <strong>DO NOT TOUCH</strong> historic artifacts\"</em> kèm hình bàn tay bị gạch chéo.</p><p>Dịch: Xin đừng chạm vào các hiện vật lịch sử → không được chạm vào đồ trưng bày. Chọn <strong>B</strong>.</p>",
+          "id": "s7-q1"
+        },
+        {
+          "number": "22",
+          "html": "<p><strong>Question 22.</strong> Read the library rule notice. What is NOT allowed?</p><p><img src=\"/data/grade9-cki-ninhbinh/images/abd3a4e79b1010dc.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> Reading historical books.</p><p><strong>B.</strong> Speaking softly to others.</p><p><strong>C.</strong> Eating and drinking.</p><p><strong>D.</strong> Borrowing materials.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Nội quy thư viện: <em>\"Please respect others and keep quiet. <strong>No food or drinks allowed inside</strong>.\"</em></p><p>Dịch: Không được mang đồ ăn, thức uống vào trong → điều bị cấm là <strong>ăn và uống</strong>. Nói nhỏ (B) lại là điều được khuyến khích (giữ yên lặng). Chọn <strong>C</strong>.</p>",
+          "id": "s7-q2"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "II. Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the correct word that best fits each of the numbered blanks.",
+      "part": "READING",
+      "introHtml": "<p>Traditional craft villages are very (23) _____ to our country. For generations, artisans in places like Bat Trang or Van Phuc have passed down their skills to make unique products. However, these communities face (24) _____ challenges today. Young people often move to big cities in search of modern jobs. (25) _____, some traditional crafts are now in danger of disappearing.</p><p>To solve this, local authorities are trying to promote tourism. They want to connect these villages with schools so teenagers can visit them. Tourists also enjoy buying handmade souvenirs directly (26) _____ the craftsmen. This does not only generate income for the locals but also encourages them to keep their ancestors' traditions alive. Through these efforts, our historic communities can still survive and remain a proud part of our cultural identity.</p>",
+      "questions": [
+        {
+          "number": "23",
+          "html": "<p><strong>Question 23.</strong></p><p><strong>A.</strong> value</p><p><strong>B.</strong> valuable</p><p><strong>C.</strong> valuably</p><p><strong>D.</strong> valuation</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sau <em>very</em> và sau động từ <em>be (are)</em> cần một <strong>tính từ</strong>: <em>very <strong>valuable</strong> to our country</em> (rất có giá trị đối với đất nước).</p><p>Loại A <em>value</em> (danh từ/động từ), C <em>valuably</em> (trạng từ), D <em>valuation</em> (sự định giá). Chọn <strong>B</strong>.</p>",
+          "id": "s8-q1"
+        },
+        {
+          "number": "24",
+          "html": "<p><strong>Question 24.</strong></p><p><strong>A.</strong> many</p><p><strong>B.</strong> much</p><p><strong>C.</strong> any</p><p><strong>D.</strong> another</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Sau chỗ trống là danh từ đếm được số nhiều <em>challenges</em> → dùng <strong>many</strong> (nhiều).</p><p>Loại B <em>much</em> (đi với danh từ không đếm được), C <em>any</em> (thường dùng trong câu phủ định/nghi vấn), D <em>another</em> (đi với danh từ số ít). Chọn <strong>A</strong>.</p>",
+          "id": "s8-q2"
+        },
+        {
+          "number": "25",
+          "html": "<p><strong>Question 25.</strong></p><p><strong>A.</strong> However</p><p><strong>B.</strong> Although</p><p><strong>C.</strong> Therefore</p><p><strong>D.</strong> Because</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Câu trước: giới trẻ chuyển lên thành phố tìm việc; câu sau: một số nghề thủ công có nguy cơ biến mất. Đây là quan hệ <strong>kết quả</strong> → <strong>Therefore</strong> (Vì vậy), đứng đầu câu và có dấu phẩy.</p><p>Loại A <em>However</em> (tuy nhiên – đối lập), B <em>Although</em> và D <em>Because</em> (liên từ, cần một mệnh đề đi sau chứ không đứng độc lập trước dấu phẩy). Chọn <strong>C</strong>.</p>",
+          "id": "s8-q3"
+        },
+        {
+          "number": "26",
+          "html": "<p><strong>Question 26.</strong></p><p><strong>A.</strong> from</p><p><strong>B.</strong> at</p><p><strong>C.</strong> to</p><p><strong>D.</strong> on</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>buy something from somebody</strong> = mua thứ gì từ ai. <em>buying handmade souvenirs directly <strong>from</strong> the craftsmen</em> (mua đồ lưu niệm thủ công trực tiếp từ các nghệ nhân).</p><p>Các giới từ <em>at, to, on</em> không đi với <em>buy</em> theo nghĩa này. Chọn <strong>A</strong>.</p>",
+          "id": "s8-q4"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "III. Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the questions.",
+      "part": "READING",
+      "introHtml": "<p>In the past, most Vietnamese people lived in rural areas, where they had a strong sense of community. Neighbors knew each other well and often helped one another with farming or local events. However, the rapid development of cities has greatly changed this traditional lifestyle.</p><p>Today, more and more people, especially young generations, are moving to urban areas for better education and jobs. While city life offers numerous opportunities, it also comes with various challenges like traffic jams and a fast-paced environment. Unlike in the past when extended families lived together under one roof, nuclear families are now becoming more common. Moreover, technology has transformed how people interact; many now prefer online communication to face-to-face gatherings.</p><p>Despite these dramatic changes, Vietnamese people still try to preserve their cultural values. Many families still gather for traditional festivals like Tet, which helps them stay connected to their heritage. This balance between the old and the new is what makes modern Vietnamese life unique.</p>",
+      "questions": [
+        {
+          "number": "27",
+          "html": "<p><strong>Question 27.</strong> What is the main idea of the passage?</p><p><strong>A.</strong> The challenges of living in urban areas in Vietnam.</p><p><strong>B.</strong> How technology has changed the way Vietnamese people communicate.</p><p><strong>C.</strong> The changes in Vietnamese lifestyle from the past to the present.</p><p><strong>D.</strong> The importance of traditional festivals in modern Vietnam.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài so sánh cuộc sống của người Việt <strong>ngày xưa</strong> (nông thôn, cộng đồng gắn bó, gia đình nhiều thế hệ) với <strong>ngày nay</strong> (đô thị, gia đình hạt nhân, công nghệ) → ý chính là <strong>sự thay đổi lối sống</strong> từ quá khứ đến hiện tại.</p><p>A, B, D chỉ là các ý nhỏ được nhắc đến trong bài. Chọn <strong>C</strong>.</p>",
+          "id": "s9-q1"
+        },
+        {
+          "number": "28",
+          "html": "<p><strong>Question 28.</strong> According to the passage, why do many young people move to cities?</p><p><strong>A.</strong> To help their neighbors with farming.</p><p><strong>B.</strong> For better educational and job opportunities.</p><p><strong>C.</strong> To escape from their extended families.</p><p><strong>D.</strong> To organize local festivals and events.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bằng chứng ở đoạn 2: <em>\"more and more people, especially young generations, are moving to urban areas <strong>for better education and jobs</strong>.\"</em></p><p>Dịch: Ngày càng nhiều người, nhất là giới trẻ, chuyển lên đô thị để có giáo dục và việc làm tốt hơn. Chọn <strong>B</strong>.</p>",
+          "id": "s9-q2"
+        },
+        {
+          "number": "29",
+          "html": "<p><strong>Question 29.</strong> The word \"dramatic\" in the third paragraph is closest in meaning to ________.</p><p><strong>A.</strong> significant</p><p><strong>B.</strong> slight</p><p><strong>C.</strong> gradual</p><p><strong>D.</strong> slow</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>dramatic</em> = lớn, đột ngột, rõ rệt. Gần nghĩa nhất là <strong>significant</strong> (đáng kể, quan trọng).</p><p>Loại B <em>slight</em> (nhỏ, không đáng kể), C <em>gradual</em> (từ từ), D <em>slow</em> (chậm) – đều trái nghĩa với <em>dramatic</em>. Chọn <strong>A</strong>.</p>",
+          "id": "s9-q3"
+        },
+        {
+          "number": "30",
+          "html": "<p><strong>Question 30.</strong> The word \"them\" in the third paragraph refers to __________.</p><p><strong>A.</strong> traditional festivals</p><p><strong>B.</strong> generations</p><p><strong>C.</strong> neighbors</p><p><strong>D.</strong> families</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Câu: <em>Many <strong>families</strong> still gather for traditional festivals like Tet, which helps <strong>them</strong> stay connected to their heritage.</em></p><p>Những người được giúp gắn kết với di sản là các gia đình (<em>families</em>) → <em>them</em> = families. Chọn <strong>D</strong>.</p>",
+          "id": "s9-q4"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "PART D: WRITING (2.5 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "I. Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful email in each of the following questions.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "31",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "html": "<p><strong>Question 31.</strong></p><p>a. We spent the whole morning watching the artisans making pottery and even tried making some bowls ourselves.</p><p>b. Dear Nick,</p><p>c. Write back soon and tell me about your weekend.</p><p>d. How are you doing? I hope you are having a great week.</p><p>e. Last Sunday, my parents took me to Bat Trang craft village, which is about 15 kilometers from our house.</p><p>f. Best wishes,</p><p><strong>A.</strong> b - d - e - a - c - f</p><p><strong>B.</strong> b - e - d - a - c - f</p><p><strong>C.</strong> b - d - a - e - c - f</p><p><strong>D.</strong> b - a - e - d - c - f</p>",
+          "explanation": "<p>Thứ tự một email thân mật:</p><ul><li><strong>b</strong>: <em>Dear Nick,</em> (lời chào đầu thư)</li><li><strong>d</strong>: <em>How are you doing? I hope you are having a great week.</em> (hỏi thăm)</li><li><strong>e</strong>: <em>Last Sunday, my parents took me to Bat Trang…</em> (nêu chuyến đi)</li><li><strong>a</strong>: <em>We spent the whole morning watching the artisans…</em> (kể chi tiết, nối tiếp e)</li><li><strong>c</strong>: <em>Write back soon…</em> (lời đề nghị cuối thư)</li><li><strong>f</strong>: <em>Best wishes,</em> (lời chào kết thư)</li></ul><p>→ b - d - e - a - c - f, chọn <strong>A</strong>.</p>",
+          "id": "s11-q1"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "II. Rearrange the order of the given words to make complete sentences.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "32",
+          "html": "<p><strong>Question 32.</strong> is, / the higher / the city / becomes. / the cost of living / The larger/</p><p>→</p>",
+          "kind": "text",
+          "answers": [
+            "The larger the city is, the higher the cost of living becomes."
+          ],
+          "explanation": "<p>Đây là <strong>so sánh kép</strong>: <em>The + so sánh hơn + S + V, the + so sánh hơn + S + V</em> (càng… càng…).</p><p>Vế 1: <em>The larger the city is</em>; vế 2: <em>the higher the cost of living becomes</em>.</p><p>Câu đúng: <strong>The larger the city is, the higher the cost of living becomes.</strong> (Thành phố càng lớn thì chi phí sinh hoạt càng cao.)</p>",
+          "referenceHtml": "<p><strong>Question 32.</strong> The larger the city is, the higher the cost of living becomes.</p>",
+          "id": "s12-q1"
+        },
+        {
+          "number": "33",
+          "html": "<p><strong>Question 33.</strong> my family / in Hoi An. / visited / Last summer, / an ancient village/</p><p>→</p>",
+          "kind": "text",
+          "answers": [
+            "Last summer, my family visited an ancient village in Hoi An."
+          ],
+          "explanation": "<p>Trạng từ thời gian <em>Last summer,</em> đứng đầu câu; sau đó là cấu trúc <strong>S + V (quá khứ đơn) + O + nơi chốn</strong>: <em>my family visited an ancient village in Hoi An</em>.</p><p>Câu đúng: <strong>Last summer, my family visited an ancient village in Hoi An.</strong> (Mùa hè năm ngoái, gia đình tôi đã thăm một ngôi làng cổ ở Hội An.)</p>",
+          "referenceHtml": "<p><strong>Question 33.</strong> Last summer, my family visited an ancient village in Hoi An.</p>",
+          "id": "s12-q2"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "III. Complete the second sentence so that it means the same as the first one.",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "34",
+          "html": "<p><strong>Question 34.</strong> The artisan transferred the secret of making this kind of traditional pottery to his son.</p><p>→ The artisan passed ________</p>",
+          "kind": "text",
+          "answers": [
+            "down the secret of making this kind of traditional pottery to his son.",
+            "down the secret of making this kind of traditional pottery to his son",
+            "The artisan passed down the secret of making this kind of traditional pottery to his son."
+          ],
+          "explanation": "<p>Cụm động từ <strong>pass down</strong> = truyền lại (cho thế hệ sau), đồng nghĩa với <em>transfer</em> trong ngữ cảnh này.</p><p>Câu đúng: <em>The artisan passed <strong>down the secret of making this kind of traditional pottery to his son</strong>.</em> (Người nghệ nhân truyền lại bí quyết làm loại gốm truyền thống này cho con trai.)</p>",
+          "referenceHtml": "<p><strong>Question 34.</strong> The artisan passed <strong>down the secret of making this kind of traditional pottery to his son.</strong></p>",
+          "id": "s13-q1"
+        },
+        {
+          "number": "35",
+          "html": "<p><strong>Question 35.</strong> Don't spend too much time in front of the screen, or you will have problems with your eyes.</p><p>→ If you ________</p>",
+          "kind": "text",
+          "answers": [
+            "spend too much time in front of the screen, you will have problems with your eyes.",
+            "spend too much time in front of the screen, you will have problems with your eyes",
+            "If you spend too much time in front of the screen, you will have problems with your eyes."
+          ],
+          "explanation": "<p>Câu mệnh lệnh phủ định + <em>or</em> + S + will + V → viết lại bằng <strong>câu điều kiện loại 1</strong>: <em>If + S + V (hiện tại đơn), S + will + V</em>.</p><p>Câu đúng: <em>If you <strong>spend too much time in front of the screen, you will have problems with your eyes</strong>.</em> (Nếu bạn dành quá nhiều thời gian trước màn hình, bạn sẽ gặp vấn đề về mắt.)</p>",
+          "referenceHtml": "<p><strong>Question 35.</strong> If you <strong>spend too much time in front of the screen, you will have problems with your eyes.</strong></p>",
+          "id": "s13-q2"
+        },
+        {
+          "number": "36",
+          "html": "<p><strong>Question 36.</strong> What a pity! I don't live in a big city to enjoy modern facilities.</p><p>→ I wish ________</p>",
+          "kind": "text",
+          "answers": [
+            "I lived in a big city to enjoy modern facilities.",
+            "I lived in a big city to enjoy modern facilities",
+            "I wish I lived in a big city to enjoy modern facilities."
+          ],
+          "explanation": "<p>Điều ước không có thật ở hiện tại: <strong>S + wish + S + V quá khứ đơn</strong> (hiện tại <em>don't live</em> → <em>lived</em>).</p><p>Câu đúng: <em>I wish <strong>I lived in a big city to enjoy modern facilities</strong>.</em> (Ước gì tôi sống ở thành phố lớn để được hưởng các tiện nghi hiện đại.)</p>",
+          "referenceHtml": "<p><strong>Question 36.</strong> I wish <strong>I lived in a big city to enjoy modern facilities.</strong></p>",
+          "id": "s13-q3"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "IV. Write a short paragraph (about 100 - 120 words) about your daily habits for maintaining good physical and mental health. (1.0 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "37",
+          "html": "<p><strong>Question 37.</strong> Write a short paragraph (about 100 - 120 words) about your daily habits for maintaining good physical and mental health. (1.0 pt)</p><p>You can use the following questions as cues:</p><p>- What do you usually do to keep fit physically?</p><p>- What are your habits to maintain a good mood and reduce stress?</p><p>- How often do you practice these habits?</p><p>- Why are these habits important to you?</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p><strong>Dàn ý gợi ý:</strong></p><ul><li><em>Mở đoạn:</em> giới thiệu em có những thói quen hằng ngày để giữ sức khỏe thể chất và tinh thần.</li><li><em>Thân đoạn:</em> (1) giữ dáng: chạy bộ, đạp xe, ăn uống cân bằng, uống đủ nước; (2) giữ tinh thần thoải mái: nghe nhạc, trò chuyện với bạn, ngủ đủ giấc; (3) tần suất: <em>every morning, three times a week</em>.</li><li><em>Kết đoạn:</em> vì sao các thói quen này quan trọng với em.</li></ul><p><strong>Tiêu chí chấm (1,0 điểm):</strong> đúng chủ đề, đủ ý và độ dài (0,25); bố cục và từ nối (0,25); từ vựng (0,25); ngữ pháp, chính tả – chủ yếu thì hiện tại đơn (0,25).</p><p><strong>Đoạn mẫu:</strong> <em>I try to keep a healthy lifestyle every day. To stay fit, I go jogging for thirty minutes every morning and play badminton with my friends twice a week. I also eat a well-balanced diet with lots of vegetables and drink enough water. Besides, I look after my mental health. When I feel stressed, I listen to music or talk to my family. I also go to bed before ten o'clock to sleep well. I practise these habits almost every day. They are important to me because they make me feel energetic and happy, and help me study better.</em></p>",
+          "id": "s14-q1"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe đầy đủ",
+      "sourceName": "NGHE ĐỀ KHẢO SÁT CUỐI HK I ANH 9 NĂM HỌC 2026-2027_Mr.Trung.mp3",
+      "src": "/data/grade9-cki-ninhbinh/audio/nb-g9-05-1.mp3",
+      "duration": 398.08,
+      "sectionIds": [
+        "s2",
+        "s3"
+      ],
+      "transcript": "Thanh: Grandma, you say that you had three months for summer holiday when you were a pupil?\nGrandma: Right. And we did lots of things during the summer.\nThanh: Wow, I wish we had a three-month summer holiday! Did you stay at school all day during the school year?\nGrandma: No, we had lessons in the morning only.\nThanh: Did you have a lot of homework?\nGrandma: Not a lot. And we never had extra lessons.\nThanh: Really? Did you study the same subjects as we do now?\nGrandma: Yes and no. We didn't have music and arts, or computer science.\nThanh: How did you go to school then?\nGrandma: Well, we walked all the time. And we didn't have shoes or sandals. We were walking barefoot.\nThanh: Poor you! But what did you do during break time? Did you chat with your friends or ...?\nGrandma: Yes, but ... face-to-face. And we played traditional games such as hide-and-seek, tug of war, skipping, etc. There were no mobile phones or iPads then.\nThanh: Well, those were the days ...\n\nA Trip to Singapore\nI went to Singapore on my own for a ten-day summer course. There were about 15 students from China, Malaysia, Cambodia, India, and Iran in the course. We were all so surprised about the cleanliness and discipline of the country. On the second day of the course, we had special team-building activities. We worked in groups of five from different countries to search for a location on a map that the school staff gave us. The time we spent doing the activity together was really memorable. We discussed how to find the place. After four hours of walking, taking the bus and metro as well as getting lost, we arrived at the destination. Over the remaining days, we attended English lessons. We worked on projects and culture workshops. We discussed and shared our own traditions and customs. During the time here, we also visited the Botanic Gardens, took photos in the orchard garden and explored Chinatown where we bought souvenirs for our parents and friends. At the weekend, we went to the Discovery Centre. We were impressed by the attraction and interactive gallery as well as the brilliant learning experiences we had. After the trip, I felt proud of myself for being able to go without my parents and leaving my comfort zone."
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): chọn Đúng/Sai về cuộc trò chuyện giữa Thanh và bà về trường học ngày xưa (Unit 4); chọn A, B, C, D về chuyến đi Singapore.</li><li>Kiến thức ngôn ngữ (2,5 điểm): thì quá khứ tiến diễn, hiện tại hoàn thành, to V, từ loại, cụm động từ (<em>cut down</em>), từ vựng về làng nghề và lối sống.</li><li>Đọc (2,5 điểm): đọc biển báo; điền từ về làng nghề truyền thống; đọc hiểu về sự thay đổi lối sống của người Việt.</li><li>Viết (2,5 điểm): sắp xếp email; sắp xếp từ thành câu; viết lại câu (pass down, câu điều kiện loại 1, câu ước); viết đoạn văn 100–120 từ về thói quen giữ gìn sức khỏe.</li></ul>",
+  "reviewed": true
+}

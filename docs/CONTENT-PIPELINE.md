@@ -291,6 +291,7 @@ Pipeline này KHÔNG cần Gemini.
 
 ### Thêm một bộ đề giữa kỳ / cuối kỳ lớp 6–9 (VEDEC, file Word của cô)
 - Giữa kỳ I: `scripts/import-grade6-vedec.py` — xem `GRADE6-VEDEC-IMPORT.md` … `grade9-vedec-import.md`.
+- CKI - Ninh Bình (cuối kỳ I, lớp 6–9): `scripts/import-ninhbinh.py prepare` dựng khung + MP3 từ gói tải về, rà từng đề theo brief, kiểm bằng `scripts/validate-ck1-2026.py --collection ninhbinh` — xem `NINHBINH-CKI-IMPORT.md`.
 - Đề tháng 11/2026 (cuối kỳ I, lớp 6, 8, 9): cùng script với `--collection ck1`, rồi rà từng đề, viết giải thích, chạy `scripts/validate-ck1-2026.py` — xem `NOV2026-CK1-IMPORT.md`. Bộ đề mới khác thì thêm một mục vào `EXAM_COLLECTIONS` (`src/lib/grade6Exam.ts`) và route trong `src/App.tsx`.
 
 ### Thêm một unit SGK lớp 3–9 (thủ công + skill)

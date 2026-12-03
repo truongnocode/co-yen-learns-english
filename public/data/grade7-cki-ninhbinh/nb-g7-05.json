@@ -1,0 +1,694 @@
+{
+  "id": "nb-g7-05",
+  "number": 5,
+  "title": "Đề 05",
+  "subtitle": "Tiếng Anh 7 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E7-05",
+  "sourceHash": "3fe88e3fd4e55ef5cd87bd012d515fb9063dff0ecf8e42c778a0ae0e4fb4c292",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A – LISTENING (2.5 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "Task 1. Listen to the conversation between Tom and Linda about their club activities last year. Decide whether the following statements are True (T) or False (F). You will listen twice. (1.25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Linda's club tutored third-grade children and helped elderly people last year.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Linda nói: <em>“We tutored 3rd grade children and helped old people.”</em> (Chúng mình kèm học sinh lớp 3 và giúp người già). Đúng như đề → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Linda and her club members taught English and science to the children.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Linda nói: <em>“We taught English and maths.”</em> (dạy tiếng Anh và toán). Đề ghi <em>science</em> (khoa học) là sai → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> To help the elderly, Linda's club cooked meals and did some cleaning for them.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Linda nói: <em>“We cooked for them and did some cleaning, too.”</em> (nấu ăn và dọn dẹp giúp họ). Khớp với đề → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Tom's club picked up paper and bottles in a nearby park.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Tom nói: <em>“We picked up paper and bottles in a nearby park.”</em> (nhặt giấy và chai ở công viên gần đó). Đúng → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Tom's club only watered the planted trees once a month.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Tom nói: <em>“We watered them very often the first few weeks.”</em> (tưới rất thường xuyên trong vài tuần đầu). Đề nói chỉ tưới <em>once a month</em> (mỗi tháng một lần) là sai → <strong>F</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Task 2. Listen to a talk about how to make traditional Spring Rolls (Nem Ran). Choose the correct option A, B, C, or D to complete each sentence. You will listen twice. Now listen and circle. (1.25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> The speaker is introducing how to make __________.</p><p><strong>A.</strong> Pho beef noodles</p><p><strong>B.</strong> traditional Spring Rolls (Nem Ran)</p><p><strong>C.</strong> Banh Xeo (crispy pancake)</p><p><strong>D.</strong> fried rice</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Người nói mở đầu: <em>“I am going to show you how to make Nem Ran, or traditional Vietnamese Spring Rolls.”</em> (Hôm nay tôi sẽ chỉ cách làm nem rán). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> People do NOT use __________ in the filling of Nem Ran.</p><p><strong>A.</strong> pork</p><p><strong>B.</strong> mushrooms</p><p><strong>C.</strong> butter</p><p><strong>D.</strong> glass noodles</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Nhân nem gồm thịt heo, nấm, cà rốt, hành, miến, trứng; người nói nhấn mạnh: <em>“we do not use butter in this traditional dish!”</em> (món truyền thống này không dùng bơ). Chọn <strong>C. butter</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> We use __________ to wrap the filling into roll shapes.</p><p><strong>A.</strong> rice paper sheets</p><p><strong>B.</strong> banana leaves</p><p><strong>C.</strong> wheat bread</p><p><strong>D.</strong> cabbage leaves</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài nghe: <em>“put a spoon of the mixture onto soft rice paper sheets and wrap the filling”</em> (cho nhân lên bánh đa nem mềm rồi cuốn lại). Chọn <strong>A. rice paper sheets</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> The spring rolls should be cooked by __________ in hot oil until golden brown.</p><p><strong>A.</strong> boiling them</p><p><strong>B.</strong> steaming them</p><p><strong>C.</strong> baking them</p><p><strong>D.</strong> frying them</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>“fry them in hot oil until they turn golden brown and crispy”</em> (rán trong dầu nóng đến khi vàng giòn). <em>Fry</em> = chiên/rán → <strong>D. frying them</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> People usually serve Nem Ran hot with__________.</p><p><strong>A.</strong> sweet and sour dipping sauce and fresh herbs</p><p><strong>B.</strong> hot milk</p><p><strong>C.</strong> tomato ketchup only</p><p><strong>D.</strong> ice cream</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài nghe kết thúc: <em>“Serve Nem Ran hot with sweet-and-sour dipping sauce and fresh herbs.”</em> (Dùng nóng với nước chấm chua ngọt và rau thơm). Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B – LANGUAGE FOCUS (2.5 POINTS)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "Choose the best answer A, B, C, or D to complete each of the following sentences. (2.5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> The school concert will officially start __________ 7:30 p.m. on Saturday evening in the main hall.</p><p><strong>A.</strong> at</p><p><strong>B.</strong> in</p><p><strong>C.</strong> on</p><p><strong>D.</strong> for</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Giờ cụ thể (7:30 p.m.) dùng giới từ <strong>at</strong>: <em>at 7:30 p.m.</em>. (<em>on</em> dùng với ngày, <em>in</em> với tháng/năm/buổi.)</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>12.</strong> My younger sister hates ________ up early on Sundays because she wants to sleep longer.</p><p><strong>A.</strong> get</p><p><strong>B.</strong> getting</p><p><strong>C.</strong> gets</p><p><strong>D.</strong> got</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sau động từ chỉ sở thích/ghét như <em>hate, love, like, enjoy</em> ta dùng <strong>V-ing</strong>: <em>hates getting up</em> (ghét dậy sớm).</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "13",
+          "html": "<p><strong>13.</strong> Last weekend, our volunteer club __________ hundreds of warm coats to homeless people in our town.</p><p><strong>A.</strong> donate</p><p><strong>B.</strong> donates</p><p><strong>C.</strong> donated</p><p><strong>D.</strong> is donating</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>Last weekend</em> (cuối tuần trước) là dấu hiệu thì quá khứ đơn → động từ thêm -ed: <strong>donated</strong> (đã quyên tặng).</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "14",
+          "html": "<p><strong>14.</strong> There are many different ______ in the school library, so students can easily find books about their favourite subjects.</p><p><strong>A.</strong> book</p><p><strong>B.</strong> bookes</p><p><strong>C.</strong> a book</p><p><strong>D.</strong> books</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Sau <em>many different</em> cần danh từ đếm được số nhiều: <strong>books</strong>. (<em>book</em> thêm -s, không phải <em>bookes</em>.)</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "15",
+          "html": "<p><strong>15.</strong> __________ cartons of fresh milk do you drink every day to stay healthy?</p><p><strong>A.</strong> How much</p><p><strong>B.</strong> How many</p><p><strong>C.</strong> How long</p><p><strong>D.</strong> How far</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>cartons</em> là danh từ đếm được số nhiều nên hỏi số lượng bằng <strong>How many</strong> (bao nhiêu hộp sữa). <em>How much</em> dùng với danh từ không đếm được.</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "16",
+          "html": "<p><strong>16.</strong> Before frying the eggs in the pan, you should __________ a little cooking oil over medium heat.</p><p><strong>A.</strong> stew</p><p><strong>B.</strong> fold</p><p><strong>C.</strong> heat</p><p><strong>D.</strong> slice</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Trước khi rán trứng ta phải <strong>heat</strong> (làm nóng) chút dầu ăn. <em>stew</em>: hầm; <em>fold</em>: gấp; <em>slice</em>: thái lát — không hợp nghĩa.</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "17",
+          "html": "<p><strong>17.</strong> Trinh Cong Son is one of the most famous Vietnamese __________ with many timeless love songs.</p><p><strong>A.</strong> music</p><p><strong>B.</strong> musicians</p><p><strong>C.</strong> musical</p><p><strong>D.</strong> musically</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sau <em>one of the most famous Vietnamese</em> cần danh từ số nhiều chỉ người: <strong>musicians</strong> (nhạc sĩ). Trịnh Công Sơn là một trong những nhạc sĩ nổi tiếng nhất.</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "18",
+          "html": "<p><strong>18.</strong> In cold winter weather, you should apply lip balm regularly to prevent __________ lips and dry skin.</p><p><strong>A.</strong> dim</p><p><strong>B.</strong> healthy</p><p><strong>C.</strong> chapped</p><p><strong>D.</strong> fit</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><strong>chapped lips</strong> = môi nứt nẻ. Thời tiết lạnh nên thoa son dưỡng để tránh nứt nẻ môi và khô da. Các từ còn lại (mờ, khỏe mạnh, cân đối) không hợp.</p>"
+        },
+        {
+          "id": "s5-q9",
+          "number": "19",
+          "html": "<p><strong>19.</strong> My brother exercises every morning and eats lots of vegetables to __________ in shape.</p><p><strong>A.</strong> make</p><p><strong>B.</strong> do</p><p><strong>C.</strong> take</p><p><strong>D.</strong> stay</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Cụm cố định: <strong>stay in shape</strong> = giữ dáng, giữ thân hình cân đối. (<em>keep fit / stay in shape</em>).</p>"
+        },
+        {
+          "id": "s5-q10",
+          "number": "20",
+          "html": "<p><strong>20.</strong> Communication: Nam: \"Why don't we join the clean-up activity at school this Saturday?\" — Ba: \"__________\"</p><p><strong>A.</strong> That sounds like a great idea!</p><p><strong>B.</strong> No, I don't like eating fast food.</p><p><strong>C.</strong> You're welcome.</p><p><strong>D.</strong> It takes 20 minutes.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>Why don't we...?</em> là lời rủ rê/đề nghị. Đáp đồng ý tự nhiên nhất: <strong>That sounds like a great idea!</strong> (Nghe hay đấy!). Các câu còn lại lạc đề.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "PART C – READING (2.5 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s7",
+      "title": "I. Choose the best answer A, B, C, or D for each of the following signs/notices. (0.5 point)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong> What does this sign mean?</p><p><img src=\"/data/grade7-cki-ninhbinh/images/29f0f2a906461fee.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> You can touch the paintings.</p><p><strong>B.</strong> You must not touch the exhibits.</p><p><strong>C.</strong> You can take photos of the paintings.</p><p><strong>D.</strong> You can eat in the art gallery.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Biển có hình bàn tay chạm vào bức tranh và gạch chéo đỏ: cấm sờ vào tranh. Nghĩa là <strong>You must not touch the exhibits.</strong> (Không được chạm vào hiện vật trưng bày).</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> What does this notice mean?<br><strong>VOLUNTEER CLUB</strong><br><strong>PLEASE DROP OFF YOUR USED BOOKS HERE FOR POOR CHILDREN</strong></p><p><strong>A.</strong> Students can sell their old books here.</p><p><strong>B.</strong> Students can donate their used books to help children in need.</p><p><strong>C.</strong> Students can buy books for poor children.</p><p><strong>D.</strong> Students should throw old books away.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Thông báo: <em>Please drop off your used books here for poor children</em> (Hãy để sách cũ ở đây cho trẻ em nghèo). Nghĩa là học sinh có thể <strong>donate</strong> (quyên góp) sách cũ giúp trẻ em khó khăn → <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "II. Read the passage and choose the best word A, B, C, or D for each numbered blank. (1.0 point)",
+      "part": "READING",
+      "introHtml": "<p>Having a hobby is very beneficial for teenagers. First of all, hobbies help us relax after stressful school hours. For example, many students choose <strong>(23)</strong> ________ because it brings them closer to nature. They love planting small flowers and taking care of vegetables in their home garden. Secondly, collecting things like stamps, coins, or postcards can build patience and organizational skills. When you collect items from different countries, you also learn <strong>(24)</strong> ________ about world geography and history. Moreover, sharing a hobby with friends makes us more social. <strong>(25)</strong> ________ you spend your free time doing something you love, you will feel happier and more energetic. In conclusion, everyone should have at least an active hobby to <strong>(26)</strong> ________ their daily life.</p>",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "23",
+          "html": "<p><strong>23.</strong> Blank (23)</p><p><strong>A.</strong> gardening</p><p><strong>B.</strong> garden</p><p><strong>C.</strong> gardener</p><p><strong>D.</strong> gardened</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Sau động từ <em>choose</em> cần danh từ/V-ing chỉ hoạt động. Câu sau nói về trồng hoa, chăm rau trong vườn nhà → <strong>gardening</strong> (làm vườn).</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "24",
+          "html": "<p><strong>24.</strong> Blank (24)</p><p><strong>A.</strong> a lot</p><p><strong>B.</strong> many</p><p><strong>C.</strong> few</p><p><strong>D.</strong> little</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>learn ... about world geography and history</em>: sau động từ <em>learn</em> không có danh từ nên dùng <strong>a lot</strong> (nhiều). <em>many/few</em> cần danh từ đếm được theo sau; <em>little</em> mang nghĩa ít, không hợp ý.</p>"
+        },
+        {
+          "id": "s8-q3",
+          "number": "25",
+          "html": "<p><strong>25.</strong> Blank (25)</p><p><strong>A.</strong> But</p><p><strong>B.</strong> Although</p><p><strong>C.</strong> When</p><p><strong>D.</strong> So</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Câu: <em>___ you spend your free time doing something you love, you will feel happier</em> (Khi bạn dành thời gian rảnh làm điều mình thích, bạn sẽ vui hơn). Liên từ chỉ thời gian: <strong>When</strong>.</p>"
+        },
+        {
+          "id": "s8-q4",
+          "number": "26",
+          "html": "<p><strong>26.</strong> Blank (26)</p><p><strong>A.</strong> waste</p><p><strong>B.</strong> break</p><p><strong>C.</strong> forget</p><p><strong>D.</strong> enrich</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Mọi người nên có sở thích để <strong>enrich</strong> (làm phong phú) cuộc sống hằng ngày. <em>waste</em>: lãng phí; <em>break</em>: làm vỡ; <em>forget</em>: quên — không hợp nghĩa.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "III. Read the passage about Water Puppetry and choose the best answer A, B, C, or D. (1.0 point)",
+      "part": "READING",
+      "introHtml": "<p><strong>WATER PUPPETRY</strong></p><p>Water puppetry is a unique traditional art form of Viet Nam. It <strong><u>originated</u></strong> in the 11th century in the villages of the Red River Delta in northern Viet Nam. In the past, when the rice fields flooded during heavy rains, villagers created this entertainment by standing in waist-deep water and controlling wooden puppets over the water surface.</p><p>The puppets are carved out of light wood and painted with waterproof colors to prevent water damage. The puppeteers stay behind a dark bamboo screen and use long bamboo rods and hidden string mechanisms under the water to control the puppets. The shows are accompanied by live traditional music played on drums, wooden bells, bamboo flutes, and the Dan Bau (monochord). The stories usually tell traditional Vietnamese folktales, daily rural life, or historic legends. Today, water puppetry is popular with both local audiences and international tourists.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "27",
+          "html": "<p><strong>27.</strong> What is the passage mainly about?</p><p><strong>A.</strong> Different kinds of traditional music in Viet Nam</p><p><strong>B.</strong> The history and features of water puppetry</p><p><strong>C.</strong> The daily life of people in the Red River Delta</p><p><strong>D.</strong> Popular tourist attractions in northern Viet Nam</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài kể nguồn gốc (thế kỷ 11, đồng bằng sông Hồng), cách làm rối, cách điều khiển, âm nhạc và nội dung của múa rối nước. Ý chính: <strong>The history and features of water puppetry</strong> (lịch sử và đặc điểm múa rối nước).</p>",
+          "note": "Đáp án gốc (bản ngắn gọn) ghi A; bản tô vàng và nội dung bài đọc cho thấy đáp án đúng là B nên sửa thành B."
+        },
+        {
+          "id": "s9-q2",
+          "number": "28",
+          "html": "<p><strong>28.</strong> How do puppeteers control the puppets during the shows?</p><p><strong>A.</strong> By using computers and electronic devices</p><p><strong>B.</strong> By moving them with their hands above the water</p><p><strong>C.</strong> By using modern machines behind the screen</p><p><strong>D.</strong> By using bamboo rods and hidden strings under the water</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài đọc: <em>“use long bamboo rods and hidden string mechanisms under the water to control the puppets”</em> (dùng sào tre dài và dây giấu dưới nước). Chọn <strong>D</strong>.</p>",
+          "note": "Đáp án gốc (bản ngắn gọn) ghi C; bài đọc nói dùng sào tre và dây giấu dưới nước nên sửa thành D."
+        },
+        {
+          "id": "s9-q3",
+          "number": "29",
+          "html": "<p><strong>29.</strong> Which of the following is TRUE according to the passage?</p><p><strong>A.</strong> Water puppetry began in southern Viet Nam.</p><p><strong>B.</strong> The puppets are made from heavy metal.</p><p><strong>C.</strong> The shows use traditional musical instruments.</p><p><strong>D.</strong> Water puppetry is only popular with Vietnamese people.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài đọc: <em>“accompanied by live traditional music played on drums, wooden bells, bamboo flutes, and the Dan Bau”</em> → buổi diễn dùng nhạc cụ truyền thống. Chọn <strong>C</strong>. Các câu khác sai: bắt nguồn từ miền Bắc; rối làm bằng gỗ nhẹ; được cả khách quốc tế yêu thích.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "30",
+          "html": "<p><strong>30.</strong> The word “originated” in the first paragraph is closest in meaning to ______.</p><p><strong>A.</strong> began</p><p><strong>B.</strong> changed</p><p><strong>C.</strong> stopped</p><p><strong>D.</strong> disappeared</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>originate</em> = bắt nguồn, bắt đầu. Từ đồng nghĩa gần nhất: <strong>began</strong> (bắt đầu).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "PART D – WRITING (2.5 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "I. Choose the correct arrangement of the sentences to make a meaningful paragraph. (0.25 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong> </p><p>a. Members also learn to play musical instruments and sing together.</p><p>b. Our school has a music club that meets every Friday afternoon.</p><p>c. At the end of each term, they perform songs for other students.</p><p>d. It is a great way to make friends and enjoy music.</p><p><strong>A.</strong> b – a – c – d</p><p><strong>B.</strong> a – b – d – c</p><p><strong>C.</strong> b – c – a – d</p><p><strong>D.</strong> c – b – a – d</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu mở đầu giới thiệu câu lạc bộ: <em>b</em>. Tiếp theo là hoạt động của thành viên: <em>a</em> (học chơi nhạc cụ, hát), rồi <em>c</em> (cuối học kỳ biểu diễn), cuối cùng câu kết <em>d</em> (cách hay để kết bạn). Thứ tự: <strong>b – a – c – d</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "II. Reorder the words/phrases to make complete sentences. (0.5 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "32",
+          "html": "<p><strong>32.</strong> collected / Last week, / trash / and / our club / planted / along the beach. / young trees /</p><p>→ ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "Last week, our club collected trash and planted young trees along the beach."
+          ],
+          "explanation": "<p>Trạng ngữ thời gian đứng đầu, sau là chủ ngữ + hai động từ quá khứ nối bằng <em>and</em>: <strong>Last week, our club collected trash and planted young trees along the beach.</strong> (Tuần trước, câu lạc bộ chúng tôi nhặt rác và trồng cây non dọc bãi biển.)</p>"
+        },
+        {
+          "id": "s12-q2",
+          "number": "33",
+          "html": "<p><strong>33.</strong> lemonade / How much / do / for the party / need / we / ? /</p><p>→ ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "How much lemonade do we need for the party?"
+          ],
+          "explanation": "<p>Câu hỏi số lượng danh từ không đếm được: <strong>How much + N + do + S + V?</strong> → <em>How much lemonade do we need for the party?</em> (Chúng ta cần bao nhiêu nước chanh cho bữa tiệc?)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "III. Rewrite the following sentences so that their meanings stay the same as the first ones. (0.75 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "34",
+          "html": "<p><strong>34.</strong> Pop music is more popular than classical music. (Use \"NOT AS ... AS\")</p><p>→ Classical music is ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "not as popular as pop music",
+            "Classical music is not as popular as pop music.",
+            "not as popular as pop music."
+          ],
+          "explanation": "<p>So sánh hơn chuyển sang so sánh không bằng: <em>A is more adj than B</em> = <strong>B is not as adj as A</strong>. → <em>Classical music is not as popular as pop music.</em></p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "35",
+          "html": "<p><strong>35.</strong> Nam didn't go to school yesterday because he had a high fever. (Use \"SO\")</p><p>→ Nam had a high fever, ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "so he didn't go to school yesterday",
+            "so he did not go to school yesterday",
+            "Nam had a high fever, so he didn't go to school yesterday."
+          ],
+          "explanation": "<p><em>because + nguyên nhân</em> chuyển sang <em>nguyên nhân, so + kết quả</em>: <strong>Nam had a high fever, so he didn't go to school yesterday.</strong> (Nam bị sốt cao nên hôm qua không đi học.)</p>"
+        },
+        {
+          "id": "s13-q3",
+          "number": "36",
+          "html": "<p><strong>36.</strong> My brother enjoys playing basketball in his free time. (Use \"INTERESTED\")</p><p>→ My brother is ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "interested in playing basketball in his free time",
+            "interested in playing basketball in his free time.",
+            "My brother is interested in playing basketball in his free time."
+          ],
+          "explanation": "<p><em>enjoy + V-ing</em> = <strong>be interested in + V-ing</strong> (thích/quan tâm đến). → <em>My brother is interested in playing basketball in his free time.</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "IV. Paragraph Writing (1.0 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "37",
+          "html": "<p><strong>37.</strong> Write a short paragraph (about 70 – 80 words) giving advice on how to have a healthy lifestyle.</p><ul><li>Healthy food: fruit, vegetables, water, less fast food.</li><li>Exercise: play sports, do morning exercises, walk.</li><li>Good habits: get enough sleep, avoid staying up late, relax.</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Bài viết tự luận (1 điểm), cô chấm tay. Dàn ý:</p><ul><li><strong>Mở đoạn:</strong> nêu ý chung – <em>To have a healthy lifestyle, you should follow some simple tips.</em></li><li><strong>Thân đoạn:</strong> ăn uống (<em>You should eat more fruit and vegetables, drink a lot of water and eat less fast food</em>); vận động (<em>You should play sports, do morning exercises or walk every day</em>); thói quen tốt (<em>You should get enough sleep, avoid staying up late and relax</em>).</li><li><strong>Kết đoạn:</strong> <em>If you do these things, you will feel healthier and happier.</em></li></ul><p>Dùng <em>should / shouldn't</em>, từ nối <em>First, Second, Finally</em>; viết khoảng 70–80 từ. Cô chấm: hình thức (0,1); nội dung (0,4); ngôn ngữ (0,3); trình bày (0,2).</p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "4. TASK 1-v2.mp3",
+      "src": "/data/grade7-cki-ninhbinh/audio/nb-g7-05-1.mp3",
+      "duration": 150.75,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Tom: So, what did your club do last year?\nLinda: We tutored 3rd grade children and helped old people.\nTom: Fantastic! What did you tutor?\nLinda: We taught English and maths.\nTom: Awesome! Was it difficult?\nLinda: Yes. But we had a lot of fun.\nTom: I see! How did you help the elderly?\nLinda: We cooked for them and did some cleaning, too.\nTom: Great! I'm sure they benefited from it.\nLinda: Thanks! It made us feel useful. How about you?\nTom: We picked up paper and bottles in a nearby park. We also planted some trees.\nLinda: Fabulous! Did you water them too?\nTom: Sure. We watered them very often the first few weeks and enjoyed watching them grow.\nLinda: Glad to hear it, Tom.\nTom: Yes. It was a really good time. We worked and played together, and we learnt some skills, too."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "5. TASK 2-v2.mp3",
+      "src": "/data/grade7-cki-ninhbinh/audio/nb-g7-05-2.mp3",
+      "duration": 166.17,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Welcome to 'Vietnamese Cooking Today'! Today, I am going to show you how to make Nem Ran, or traditional Vietnamese Spring Rolls, a popular dish loved by people of all ages in Viet Nam.\nTo prepare the filling, you need some pork, mushrooms, carrots, onions, glass noodles, and an egg. First, cut the vegetables into small pieces, then mix all these fresh ingredients together in a large bowl with a little salt and pepper. Note that we do not use butter in this traditional dish!\nNext, put a spoon of the mixture onto soft rice paper sheets and wrap the filling carefully into neat roll shapes. Finally, place the rolls into a large pan and fry them in hot oil until they turn golden brown and crispy.\nServe Nem Ran hot with sweet-and-sour dipping sauce and fresh herbs. Enjoy your meal!"
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): 5 câu Đúng/Sai về hoạt động câu lạc bộ tình nguyện của Tom và Linda; 5 câu chọn A/B/C/D về cách làm nem rán.</li><li>Ngôn ngữ (2,5 điểm): 10 câu trắc nghiệm – giới từ chỉ giờ, hate + V-ing, quá khứ đơn, số nhiều, How many, từ vựng nấu ăn/sức khỏe, từ loại, cụm từ cố định, lời mời.</li><li>Đọc (2,5 điểm): biển báo và thông báo, điền từ bài về sở thích, đọc hiểu về múa rối nước.</li><li>Viết (2,5 điểm): sắp xếp đoạn văn, sắp xếp từ, viết lại câu (not as ... as, so, interested in) và đoạn văn 70–80 từ về lối sống lành mạnh.</li></ul>",
+  "reviewed": true
+}

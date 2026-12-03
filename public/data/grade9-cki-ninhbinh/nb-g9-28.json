@@ -1,0 +1,679 @@
+{
+  "id": "nb-g9-28",
+  "number": 28,
+  "title": "Đề 28",
+  "subtitle": "Tiếng Anh 9 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E9-32",
+  "sourceHash": "646ec5916b61374609c3635cb17bb6cded456fce8fb9f9265f7b82309bf43ba8",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A. LISTENING (2.5 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen to the conversation and decide whether the following statements are True (T) or False (F). (1.25 pts)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "1",
+          "html": "<p><strong>1.</strong> Dad was bullied by a classmate when he was at school.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"What was your worst experience at school?\" – \"<strong>A classmate bullied me</strong>.\"</em> (Một bạn cùng lớp đã bắt nạt bố.) Khớp câu đề → <strong>T</strong>.</p>",
+          "id": "s2-q1"
+        },
+        {
+          "number": "2",
+          "html": "<p><strong>2.</strong> The big boy often took Dad's school things.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"A big boy in my class was <strong>always taking my things</strong>.\"</em> (Cậu bạn to con luôn lấy đồ của bố.) Khớp câu đề → <strong>T</strong>.</p>",
+          "id": "s2-q2"
+        },
+        {
+          "number": "3",
+          "html": "<p><strong>3.</strong> The big boy and his friends took Dad's bicycle outside the school.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"he and his friends waited for me outside the school and snatched my <strong>backpack</strong>.\"</em> Bọn họ giật <em>ba lô</em> (backpack), không phải xe đạp (bicycle) → <strong>F</strong>.</p>",
+          "id": "s2-q3"
+        },
+        {
+          "number": "4",
+          "html": "<p><strong>4.</strong> Minh got a zero because he couldn't answer the teacher's questions.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"My mind suddenly went blank. I stood there and <strong>couldn't say anything</strong>… I got a zero.\"</em> Minh không trả lời được câu hỏi của thầy nên bị điểm không → <strong>T</strong>.</p>",
+          "id": "s2-q4"
+        },
+        {
+          "number": "5",
+          "html": "<p><strong>5.</strong> Minh learnt the previous lesson by understanding it very carefully.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"I actually learnt it <strong>by rote without really understanding</strong> the lesson.\"</em> (Em học vẹt mà không hiểu bài.) Câu đề nói em hiểu bài rất kỹ → trái với bài → <strong>F</strong>.</p>",
+          "id": "s2-q5"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen and fill in the blank. (1.25 pts)",
+      "part": "LISTENING",
+      "introHtml": "<p><strong>MY AUNT'S JOB</strong></p><p>Kind of job: cook</p>",
+      "questions": [
+        {
+          "number": "1",
+          "html": "<p><strong>1.</strong> Where she works: ____</p>",
+          "kind": "text",
+          "answers": [
+            "factory",
+            "a factory",
+            "in a factory",
+            "at a factory"
+          ],
+          "explanation": "Cô Lucy nói: <em>“I work at a factory.”</em> Điền <strong>factory</strong> (nhà máy).",
+          "id": "s3-q1"
+        },
+        {
+          "number": "2",
+          "html": "<p><strong>2.</strong> How she gets there: by ____</p>",
+          "kind": "text",
+          "answers": [
+            "train"
+          ],
+          "explanation": "Cô nói: <em>“It takes too long, so I go on the train.”</em> (đi xe buýt mất quá lâu nên đi tàu). Sau by điền <strong>train</strong>.",
+          "id": "s3-q2"
+        },
+        {
+          "number": "3",
+          "html": "<p><strong>3.</strong> Time she starts work: ____ A.M</p>",
+          "kind": "text",
+          "answers": [
+            "7.30",
+            "7:30",
+            "7.30 a.m",
+            "7:30 a.m",
+            "7h30"
+          ],
+          "explanation": "Cô nói: <em>“I start at half past seven.”</em> (bắt đầu lúc bảy giờ rưỡi). Điền <strong>7.30</strong>.",
+          "id": "s3-q3"
+        },
+        {
+          "number": "4",
+          "html": "<p><strong>4.</strong> What she makes: ____</p>",
+          "kind": "text",
+          "answers": [
+            "cakes",
+            "cake",
+            "the cakes"
+          ],
+          "explanation": "Cô Lucy nói: <em>“We make cakes.”</em> (Chúng tôi làm bánh.) Chỗ trống hỏi sản phẩm cô làm ra nên điền danh từ số nhiều <strong>cakes</strong>.",
+          "id": "s3-q4"
+        },
+        {
+          "number": "5",
+          "html": "<p><strong>5.</strong> What she wears at work: ____</p>",
+          "kind": "text",
+          "answers": [
+            "uniform",
+            "a uniform",
+            "her uniform"
+          ],
+          "explanation": "Cô nói: <em>“We all have to wear a uniform.”</em> Điền <strong>uniform</strong>.",
+          "id": "s3-q5"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B – LANGUAGE FOCUS (2.5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "Choose the letter A, B, C, or D to indicate the correct answer to complete each of the following sentences.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "1",
+          "html": "<p><strong>1.</strong> Minh didn't know ______ to register for the volunteer club activities online.</p><p>A. what</p><p>B. where</p><p>C. how</p><p>D. when</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>know how to + V</em> = biết cách làm gì. → <em>Minh didn't know <strong>how</strong> to register…</em> (Minh không biết cách đăng ký hoạt động của câu lạc bộ tình nguyện trực tuyến.)</p>",
+          "id": "s5-q1"
+        },
+        {
+          "number": "2",
+          "html": "<p><strong>2.</strong> While the students ______ old photographs in the museum exhibition, the tour guide explained their historical background.</p><p>A. are examining</p><p>B. were examining</p><p>C. examined</p><p>D. have examined</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Hai hành động cùng diễn ra trong quá khứ (<em>explained</em>), với <em>while</em> nói về hành động đang diễn ra nên dùng quá khứ tiếp diễn: <strong>were examining</strong>. (Trong lúc học sinh xem ảnh cũ, hướng dẫn viên giải thích bối cảnh lịch sử.)</p>",
+          "id": "s5-q2"
+        },
+        {
+          "number": "3",
+          "html": "<p><strong>3.</strong> This is the third time, she__________ to class too late.</p><p>A. went</p><p>B. has go</p><p>C. have gone</p><p>D. has gone</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Cấu trúc <strong>This is the first/second/third time + S + has/have + V3</strong>. Chủ ngữ <em>she</em> số ít → <em>has gone</em>. A sai thì, B sai dạng động từ (<em>go</em>), C sai trợ động từ (<em>have</em>).</p>",
+          "id": "s5-q3"
+        },
+        {
+          "number": "4",
+          "html": "<p><strong>4.</strong> Hoa decided ______ part in the school contest about Vietnamese history and cultural heritage.</p><p>A. taking</p><p>B. take</p><p>C. to take</p><p>D. taken</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>decide + to V</em> = quyết định làm gì → <em>decided <strong>to take</strong> part in</em> (quyết định tham gia cuộc thi về lịch sử và di sản văn hóa).</p>",
+          "id": "s5-q4"
+        },
+        {
+          "number": "5",
+          "html": "<p><strong>5.</strong> Jane: \"Hurry up Mary! We just have a very little time left.\"<br>Mary: \"__________ I couldn't quite hear you.\"</p><p>A. I beg your pardon</p><p>B. Right. I'm ready to go</p><p>C. Wait a minute</p><p>D. Never mind.</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Mary nói \"I couldn't quite hear you\" (mình không nghe rõ) nên cần lời xin nhắc lại: <strong>I beg your pardon</strong> (Xin lỗi, bạn nói gì cơ?). Các phương án khác không dùng để nhờ nhắc lại.</p>",
+          "id": "s5-q5"
+        },
+        {
+          "number": "6",
+          "html": "<p><strong>6.</strong> Living in a big city offers many job opportunities, but it also has heavy traffic ______ during rush hours.</p><p>A. convenience</p><p>B. congestion</p><p>C. development</p><p>D. entertainment</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>traffic congestion</em> = ùn tắc giao thông. Câu có <em>but</em> chỉ mặt bất lợi: có nhiều việc làm nhưng cũng ùn tắc vào giờ cao điểm. <em>convenience</em> (sự tiện lợi), <em>development</em> (phát triển), <em>entertainment</em> (giải trí) không đi với <em>heavy traffic</em>.</p>",
+          "id": "s5-q6"
+        },
+        {
+          "number": "7",
+          "html": "<p><strong>7.</strong> Many traditional customs are ______ from generation to generation through oral storytelling and family practices.</p><p>A. passed down</p><p>B. turned off</p><p>C. looked after</p><p>D. carried out</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>pass down</em> = truyền lại từ đời này sang đời khác; bị động <em>are passed down from generation to generation</em>. <em>turned off</em> = tắt, <em>looked after</em> = chăm sóc, <em>carried out</em> = thực hiện.</p>",
+          "id": "s5-q7"
+        },
+        {
+          "number": "8",
+          "html": "<p><strong>8.</strong> We'd like to make a small _____ to the fund for preserving our heritage site.</p><p>A. contributed</p><p>B. contribution</p><p>C. contributing</p><p>D. contributive</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Sau <em>a small</em> (mạo từ + tính từ) cần danh từ: <strong>contribution</strong>. <em>make a contribution to</em> = đóng góp cho. (Chúng tôi muốn đóng góp một khoản nhỏ vào quỹ bảo tồn di tích.)</p>",
+          "id": "s5-q8"
+        },
+        {
+          "number": "9",
+          "html": "<p><strong>9.</strong> I couldn't answer her questions because I just learned it by__________.</p><p>A. path</p><p>B. way</p><p>C. road</p><p>D. rote</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>learn by rote</em> = học vẹt (học thuộc mà không hiểu). Vì học vẹt nên không trả lời được các câu hỏi. <em>path, way, road</em> không tạo cụm cố định với <em>by</em> theo nghĩa này.</p>",
+          "id": "s5-q9"
+        },
+        {
+          "number": "10",
+          "html": "<p><strong>10.</strong> I made a(n) _______ mistake by calling my new teacher by the wrong name.</p><p>A. brilliant</p><p>B. helpless</p><p>C. embarrassing</p><p>D. thrilling</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Gọi nhầm tên giáo viên mới là một lỗi gây <strong>embarrassing</strong> (xấu hổ, ngượng ngùng). <em>brilliant</em> = xuất sắc, <em>helpless</em> = bất lực, <em>thrilling</em> = gay cấn, thú vị; đều không hợp nghĩa.</p>",
+          "id": "s5-q10"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "PART C – READING (2.5 points)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s7",
+      "title": "I. Choose the best answer (A, B, C, or D) for each sign or notice. (0.5 pt)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "1",
+          "html": "<p><strong>1.</strong> What does this sign mean ?<br><img src=\"/data/grade9-cki-ninhbinh/images/a9d1fc8f8a0744f3.jpeg\" alt=\"Biển NO FOOD OR DRINK IN THIS AREA\" loading=\"lazy\"></p><p>A. You must not take food or drinks out of this room.</p><p>B. You cannot have snacks in this room.</p><p>C. You can buy cheaper food here.</p><p>D. You must eat in this room.</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Biển ghi <em>NO FOOD OR DRINK IN THIS AREA</em> kèm hình thức ăn đồ uống bị gạch chéo: cấm ăn uống trong khu vực này. Vì vậy <strong>B</strong> (không được ăn đồ ăn vặt trong phòng) đúng. A sai vì biển cấm mang vào, không cấm mang ra.</p>",
+          "id": "s7-q1"
+        },
+        {
+          "number": "2",
+          "html": "<p><strong>2.</strong> What does this notice mean?<br><strong>SILENCE PLEASE – EXAM IN PROGRESS</strong></p><p>A. Students must discuss questions loudly.</p><p>B. People must keep quiet because an exam is taking place.</p><p>C. Exams are postponed until tomorrow.</p><p>D. Anyone can enter the room freely.</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>SILENCE PLEASE – EXAM IN PROGRESS</em> = Xin giữ im lặng – đang có kỳ thi. Nghĩa là mọi người phải giữ yên lặng vì đang thi → <strong>B</strong>.</p>",
+          "id": "s7-q2"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "II. Read the following passage and circle the letter A, B, C, or D to indicate the correct word or phrase that best fits each of the numbered blanks. (1.0 pt)",
+      "part": "READING",
+      "introHtml": "<p><strong>CITY DISCOVERY TOUR - FOR TEENS</strong></p><p>Want to explore the city in a fun way? Join our City Discovery Tour for students aged 13-16! You'll visit the Old Quarter, try local food, and join a mini quiz. During the tour, you can learn more about famous places, local traditions, and the history of the city. You will also have a chance to take beautiful photos and make new friends. This tour is great for those who enjoy learning about (1) ______ life. The bus leaves (2) ______ 8:30 a.m. on Saturday from the Youth Centre. Please arrive 15 minutes early and bring a bottle of water, a notebook, and a camera. Our friendly tour guide will help you and answer your questions. (3) ______ you want to join, please sign up before Friday.</p><p>There are only (4) ______ few seats left. Don't miss out!</p>",
+      "questions": [
+        {
+          "number": "1",
+          "html": "<p><strong>1.</strong> Blank (1): enjoy learning about ______ life</p><p>A. rural</p><p>B. urban</p><p>C. remote</p><p>D. simple</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Chuyến đi khám phá thành phố (phố cổ, ẩm thực, địa điểm nổi tiếng) nên hợp với <strong>urban life</strong> (cuộc sống đô thị). <em>rural</em> = nông thôn, <em>remote</em> = xa xôi hẻo lánh.</p>",
+          "id": "s8-q1"
+        },
+        {
+          "number": "2",
+          "html": "<p><strong>2.</strong> Blank (2): The bus leaves ______ 8:30 a.m. on Saturday</p><p>A. from</p><p>B. on</p><p>C. at</p><p>D. in</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Giới từ chỉ giờ giấc cụ thể dùng <strong>at</strong>: <em>at 8:30 a.m.</em> (<em>on</em> dùng cho ngày như <em>on Saturday</em>).</p>",
+          "id": "s8-q2"
+        },
+        {
+          "number": "3",
+          "html": "<p><strong>3.</strong> Blank (3): ______ you want to join, please sign up before Friday.</p><p>A. If</p><p>B. So</p><p>C. Because</p><p>D. When</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Mệnh đề chỉ điều kiện: <strong>If you want to join, please sign up…</strong> (Nếu bạn muốn tham gia, hãy đăng ký trước thứ Sáu.) <em>So, Because</em> không hợp ngữ nghĩa.</p>",
+          "id": "s8-q3"
+        },
+        {
+          "number": "4",
+          "html": "<p><strong>4.</strong> Blank (4): There are only ______ few seats left.</p><p>A. much</p><p>B. most</p><p>C. some</p><p>D. a</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>a few + danh từ đếm được số nhiều</em> = một vài. <em>There are only <strong>a</strong> few seats left</em> (Chỉ còn lại vài chỗ). <em>much</em> chỉ dùng với danh từ không đếm được.</p>",
+          "id": "s8-q4"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "III. Read the following passage and circle the letter A, B, C, or D to indicate the correct answer to each of the questions. (1.0 pt)",
+      "part": "READING",
+      "introHtml": "<p>Our life nowadays is different from that in the past. The phrase \"healthy lifestyle\" is a definition of how you should live if you want to get the healthiest body you can- one that both looks good and feels good. You know the obvious behaviors that describe someone who is healthy and takes care of themselves. A healthy person who doesn't smoke, eats healthy foods with plenty of fruits, vegetables and fiber and, of course, exercises regularly. A healthy person also knows how to manage stress, gets good quality sleep each night, doesn't drink too much, doesn't sit too much, does everything in moderation all the time. When you look at everything that could possibly make a healthy lifestyle, you can see just how hard all of those things are in our current world.</p><p>There is no such thing as a \"bad\" food, but there are some foods you should try not to have on a regular basis. Fast food refers to food that can be prepared and served quickly. It is popular as the food is inexpensive, convenient, and tastes good. Because fast food is high in sodium, trans-fat, and cholesterol, it isn't something you should eat often.</p><p>The good news is that you don't have to change everything at the same time. In fact, the trick to healthy living is making small changes-taking more steps each day, adding fruit to your cereal, having an extra glass of water, or saying no to that second helping of buttery mashed potatoes. One thing you can do right now to make your lifestyle healthier is to move more.</p>",
+      "questions": [
+        {
+          "number": "1",
+          "html": "<p><strong>1.</strong> What is the main idea of the passage?</p><p>A. How to manage stress</p><p>B. Benefits of a healthy lifestyle</p><p>C. Some healthy foods to eat</p><p>D. Ways to live a healthy life</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài nói về thế nào là lối sống lành mạnh (ăn uống, tập thể dục, ngủ, quản lý căng thẳng), đồ ăn nên hạn chế và những thay đổi nhỏ để sống khỏe hơn. Ý chính là các cách sống lành mạnh → <strong>D</strong>. A, C chỉ là chi tiết; B không được bàn tới (bài không liệt kê lợi ích).</p>",
+          "id": "s9-q1"
+        },
+        {
+          "number": "2",
+          "html": "<p><strong>2.</strong> According to the passage, which of the following statements is NOT true?</p><p>A. A healthy person avoids eating fiber.</p><p>B. A healthy person should eat healthy foods.</p><p>C. A healthy person exercises regularly.</p><p>D. Fast food has a lot of sodium, trans-fat and cholesterol.</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài viết: người khỏe mạnh <em>\"eats healthy foods with <strong>plenty of fruits, vegetables and fiber</strong>\"</em> (ăn nhiều chất xơ), không tránh chất xơ. Vậy A <strong>không đúng</strong> → chọn <strong>A</strong>. B, C, D đều khớp nội dung bài.</p>",
+          "id": "s9-q2"
+        },
+        {
+          "number": "3",
+          "html": "<p><strong>3.</strong> The word \"trick\" in paragraph 3 is CLOSEST in meaning to ____________.</p><p>A. knowledge</p><p>B. stress</p><p>C. method</p><p>D. cheating</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>the trick to healthy living</em> = bí quyết/cách để sống khỏe, nghĩa gần với <strong>method</strong> (phương pháp). <em>cheating</em> = gian lận (nghĩa khác của <em>trick</em> nhưng không hợp ngữ cảnh).</p>",
+          "id": "s9-q3"
+        },
+        {
+          "number": "4",
+          "html": "<p><strong>4.</strong> According to the passage, what can we do right now to have healthier lifestyle?</p><p>A. moving more</p><p>B. drinking more</p><p>C. sleeping more</p><p>D. sitting more</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Câu cuối: <em>\"One thing you can do right now to make your lifestyle healthier is <strong>to move more</strong>.\"</em> (Điều có thể làm ngay là vận động nhiều hơn.) → <strong>A</strong>.</p>",
+          "id": "s9-q4"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "PART D – WRITING (2.5 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "I. Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful paragraph. (0.25 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "1",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "html": "<p><strong>1.</strong></p><p>a. Secondly, living in a close-knit community gives people a strong sense of security and belonging.</p><p>b. Finally, neighbors often help each other in times of difficulty, creating a warm and friendly atmosphere.</p><p>c. Living in a close-knit community offers several remarkable benefits for rural residents.</p><p>d. First of all, people have more opportunities to build close relationships with neighbors who share common interests.</p><p>A. c – d – a – b</p><p>B. c – a – d – b</p><p>C. d – c – a – b</p><p>D. a – c – b – d</p>",
+          "explanation": "<p>Câu <strong>c</strong> là câu chủ đề nên đứng đầu. Các lợi ích được nêu theo từ nối thứ tự: <strong>d</strong> (<em>First of all</em>), <strong>a</strong> (<em>Secondly</em>), <strong>b</strong> (<em>Finally</em>). Thứ tự c – d – a – b → <strong>A</strong>.</p>",
+          "id": "s11-q1"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "II. Reorder the words and phrases to make complete sentences. (0.5 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "1",
+          "html": "<p><strong>1.</strong> The more / practice, / you / more confident / the / become. / you / will /</p>",
+          "kind": "text",
+          "answers": [
+            "The more you practice, the more confident you will become."
+          ],
+          "explanation": "<p>So sánh kép: <strong>The + so sánh hơn + S + V, the + so sánh hơn + S + V</strong>. → <em>The more you practice, the more confident you will become.</em> (Càng luyện tập nhiều, bạn càng tự tin hơn.)</p>",
+          "id": "s12-q1"
+        },
+        {
+          "number": "2",
+          "html": "<p><strong>2.</strong> foreign / experience / language. / Ba / has / wonderful / a / learning / had /</p>",
+          "kind": "text",
+          "answers": [
+            "Ba has had a wonderful experience learning a foreign language."
+          ],
+          "explanation": "<p>Hiện tại hoàn thành <em>has had</em> + cụm danh từ <em>a wonderful experience</em> + V-ing <em>learning</em> + tân ngữ <em>a foreign language</em>. → <em>Ba has had a wonderful experience learning a foreign language.</em> (Ba đã có trải nghiệm tuyệt vời khi học ngoại ngữ.)</p>",
+          "id": "s12-q2"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "III. Rewrite the sentences so that they have the same meaning as the printed ones. (0.75 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "1",
+          "html": "<p><strong>1.</strong> The last time we met our old friends was two years ago.<br>→ We ____</p>",
+          "kind": "text",
+          "answers": [
+            "haven't met our old friends for two years",
+            "have not met our old friends for two years",
+            "haven’t met our old friends for two years",
+            "We haven't met our old friends for two years",
+            "We have not met our old friends for two years",
+            "We haven’t met our old friends for two years"
+          ],
+          "explanation": "<p><strong>The last time + S + V2 + khoảng thời gian + ago = S + have/has (not) + V3 + for + khoảng thời gian</strong>. → <em>We haven't met our old friends <strong>for two years</strong>.</em> (Chúng tôi đã hai năm không gặp những người bạn cũ.)</p>",
+          "id": "s13-q1"
+        },
+        {
+          "number": "2",
+          "html": "<p><strong>2.</strong> If you don't practice speaking English every day, you won't improve your fluency.<br>→ Unless ____</p>",
+          "kind": "text",
+          "answers": [
+            "you practice speaking English every day, you won't improve your fluency",
+            "you practice speaking English every day, you will not improve your fluency",
+            "you practice speaking English every day, you won’t improve your fluency",
+            "Unless you practice speaking English every day, you won't improve your fluency",
+            "Unless you practice speaking English every day, you will not improve your fluency",
+            "Unless you practice speaking English every day, you won’t improve your fluency"
+          ],
+          "explanation": "<p><strong>Unless = If … not</strong>, nên mệnh đề sau <em>unless</em> ở dạng khẳng định, mệnh đề chính giữ nguyên: <em>Unless you practice speaking English every day, you won't improve your fluency.</em> (Trừ khi bạn luyện nói tiếng Anh mỗi ngày, bạn sẽ không cải thiện được độ trôi chảy.)</p>",
+          "id": "s13-q2"
+        },
+        {
+          "number": "3",
+          "html": "<p><strong>3.</strong> I am sorry I cannot visit my grandparents in the countryside this weekend.<br>→ I wish ____</p>",
+          "kind": "text",
+          "answers": [
+            "I could visit my grandparents in the countryside this weekend",
+            "I wish I could visit my grandparents in the countryside this weekend"
+          ],
+          "explanation": "<p>Câu ước ở hiện tại: <strong>wish + S + could / V (quá khứ)</strong>. <em>I cannot visit</em> (không thể thăm) → <em>I wish I <strong>could</strong> visit my grandparents…</em> (Tôi ước mình có thể về thăm ông bà ở quê cuối tuần này.)</p>",
+          "id": "s13-q3"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "IV. Write a short paragraph (about 100 – 120 words) on how to manage stress and pressure before exams. (1.0 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "number": "IV",
+          "html": "<p>Write a short paragraph (about 100 – 120 words) on how to manage stress and pressure before exams. (1.0 pt)</p><p>Suggested ideas:</p><ul><li>Making a realistic study plan and avoiding staying up too late;</li><li>Eating a balanced diet with fresh fruits and vegetables;</li><li>Taking short breaks to relax or do light exercise (e.g., walking, listening to music);</li><li>Sharing worries with parents, teachers, or close friends.</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p><strong>Tiêu chí chấm (1 điểm):</strong> đúng chủ đề, đủ ý 0,4; ngữ pháp và từ vựng chính xác, đa dạng 0,3; mạch lạc, liên kết tốt, đúng số lượng từ 0,3.</p><ul><li><em>Mở đoạn:</em> kỳ thi thường gây căng thẳng, cần biết cách kiểm soát.</li><li><em>Thân đoạn:</em> lập kế hoạch học thực tế, không thức khuya; ăn uống cân bằng với trái cây, rau củ; nghỉ giải lao ngắn, vận động nhẹ hoặc nghe nhạc; chia sẻ lo lắng với bố mẹ, thầy cô, bạn bè.</li><li><em>Kết đoạn:</em> thói quen đơn giản giúp bình tĩnh và làm bài tốt.</li></ul><p><strong>Cấu trúc nên dùng:</strong> <em>should + V, it is helpful to + V, First / Second / Third / Finally, avoid + V-ing</em>.</p>",
+          "referenceHtml": "<p>Đoạn văn tham khảo: Exam periods often bring a lot of stress and pressure to students, so knowing how to manage them effectively is very important. First, students should make a realistic study plan to organize their revision and avoid staying up too late, because getting enough sleep keeps the brain sharp. Second, eating a balanced diet with plenty of fresh fruits and vegetables helps maintain good physical energy. Third, it is helpful to take short breaks to relax or do light exercise, such as going for a walk or listening to music. Finally, students should share their worries with parents, teachers, or close friends to receive support and encouragement. These simple habits will help students stay calm and perform well in their exams.</p>",
+          "id": "s14-q1"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "file nghe task 1 CK L9.mp3",
+      "src": "/data/grade9-cki-ninhbinh/audio/nb-g9-28-1.mp3",
+      "duration": 99.16,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Minh: Dad, what was your worst experience at school?\nDad: A classmate bullied me.\nMinh: Really? What happened, Dad?\nDad: A big boy in my class was always taking my things. I could never get anything back. Once he and his friends waited for me outside the school and snatched my backpack. They got all my money.\nMinh: What did you do then?\nDad: I was so angry that I fought back.\nMinh: Wow. What happened next?\nDad: He was totally surprised. But then he returned my money and went away... What about you?\nMinh: Well, it was just last week. My biology teacher checked our understanding of the previous lesson. My mind suddenly went blank. I stood there and couldn't say anything. I felt so embarrassed!\nDad: So what happened then?\nMinh: I got a zero.\nDad: Sorry about that.\nMinh: It was such a terrible experience.\nDad: Didn't you revise the lesson?\nMinh: I did. But I actually learnt it by rote without really understanding the lesson."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "file nghe task 2 CK L9.mp3",
+      "src": "/data/grade9-cki-ninhbinh/audio/nb-g9-28-2.mp3",
+      "duration": 220.34,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Part two. Listen and look. There is one example.\nChild: Aunt Lucy, I have to do some homework about different jobs.\nAunt Lucy: Do you? Well, you can write about my job.\nChild: OK. You're a cook, aren't you?\nAunt Lucy: That's right. I love my job.\nChild: I have to ask you five questions about your job.\nAunt Lucy: OK. What's the first one?\nChild: Where do you work, Aunt Lucy?\nAunt Lucy: I work at a factory.\nChild: OK. I have to write down the answers.\nAunt Lucy: That's OK.\nChild: And how do you go to work? Do you go on the bus?\nAunt Lucy: I can't do that. It takes too long, so I go on the train.\nChild: OK. And what time do you have to start work every day?\nAunt Lucy: Oh, very early. I start at half past seven, but I have to leave home at seven o'clock.\nChild: That is early. And what do you make at the place where you work?\nAunt Lucy: We make cakes.\nChild: Wow! What a great job! Do you eat some of them?\nAunt Lucy: No. If you make them all day, you don't want to eat them.\nChild: And my last question. What do you have to wear there?\nAunt Lucy: We all have to wear a uniform.\nChild: I like it. It looks nice too. Good. Well, thanks for answering my questions. Can I come and visit you at work one day?\nAunt Lucy: I don't know. Perhaps."
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): True/False về cuộc trò chuyện bố con kể trải nghiệm tệ nhất ở trường (Unit 5); điền thông tin về công việc của người dì.</li><li>Ngôn ngữ (2,5 điểm): 10 câu trắc nghiệm về know how to + V, quá khứ tiếp diễn, hiện tại hoàn thành, decide + to V, lời xin nhắc lại và từ vựng truyền thống, giao thông.</li><li>Đọc (2,5 điểm): biển báo, điền từ về tour khám phá thành phố cho thanh thiếu niên, đọc hiểu về lối sống lành mạnh.</li><li>Viết (2,5 điểm): sắp xếp đoạn văn về cộng đồng gắn bó, sắp xếp từ, viết lại câu (the last time, unless, wish), viết đoạn về cách giảm căng thẳng trước kỳ thi.</li></ul>",
+  "reviewed": true
+}

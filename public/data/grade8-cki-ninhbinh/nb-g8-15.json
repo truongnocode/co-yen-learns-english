@@ -1,0 +1,719 @@
+{
+  "id": "nb-g8-15",
+  "number": 15,
+  "title": "Đề 15",
+  "subtitle": "Tiếng Anh 8 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E8-20",
+  "sourceHash": "26122a98d5a6544fb561951ff58a8b7edd3d57e0445312cf15743c34fcb72e1f",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A. LISTENING (2.0 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "<p>General instruction: The listening section consists of two parts. You will listen to each part twice.</p>",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "Part 1. You will hear Andrea talking to Rob about a trip to the beach. Choose the correct answer. (1.0 point)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Who is going to the beach with them?<br> <strong>A.</strong> Rob’s brother<br> <strong>B.</strong> Rob’s sister<br> <strong>C.</strong> Rob’s cousin</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "Đáp án: <strong>B</strong>. Rob nói: <em>“No, my brother can't come… But my sister wants to go.”</em> (anh trai không đi được, nhưng em/chị gái muốn đi)."
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> What does Rob think is the best transport for their day trip?<br> <strong>A.</strong> train<br> <strong>B.</strong> bus<br> <strong>C.</strong> car</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "Đáp án: <strong>A</strong>. Rob nói: <em>“There's a bus, but it's very slow. I think the train's the best idea.”</em>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> What will Andrea bring?<br> <strong>A.</strong> sandwiches<br> <strong>B.</strong> drinks<br> <strong>C.</strong> cakes</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "Đáp án: <strong>C</strong>. Rob nói: <em>“I'll take them (sandwiches). I'll bring the drinks too. You can bring cakes if you like.”</em> Andrea đồng ý (OK), nên Andrea mang bánh ngọt."
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> How much will Andrea have to pay for her train ticket?<br> <strong>A.</strong> £8<br> <strong>B.</strong> £10<br> <strong>C.</strong> £12</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "Đáp án: <strong>A</strong>. Rob nói: <em>“for my sister, it'll be twelve pounds… But it's eight pounds for us with our student card.”</em> Andrea có thẻ sinh viên nên trả £8."
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Where will they meet?<br> <strong>A.</strong> at Andrea’s house<br> <strong>B.</strong> at Rob’s house<br> <strong>C.</strong> at the station</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "Đáp án: <strong>C</strong>. Hai bạn hỏi gặp ở nhà ai, rồi chốt: <em>“There's no point. I can meet you at the station.”</em>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Part 2. You will hear a radio presenter giving some information about a music festival. Complete each blank with NO MORE THAN TWO WORDS AND/OR A NUMBER. (1.0 point)",
+      "part": "LISTENING",
+      "introHtml": "<p><strong>REDLANDS MUSIC FESTIVAL</strong></p><p>Starts on: (6) …………… August<br>Place: Prospect Park, (7) …………… Redlands<br>Tickets: phone 730498 or buy from the festival (8) ……………<br>Price of tickets: (9) …………… pounds<br>You can also buy food, T-shirts, hats and (10) …………… at the festival.</p>",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Blank (6)</p>",
+          "kind": "text",
+          "answers": [
+            "23rd",
+            "23",
+            "twenty-third",
+            "the 23rd"
+          ],
+          "explanation": "Bài nghe: <em>“The three days of fun start on the 23rd and finish on the 25th.”</em> Điền <strong>23rd</strong> (23rd August)."
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Blank (7)</p>",
+          "kind": "text",
+          "answers": [
+            "West",
+            "west"
+          ],
+          "explanation": "Bài nghe: <em>“it will be in Prospect Park. That's in West Redlands.”</em> Điền <strong>West</strong>."
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Blank (8)</p>",
+          "kind": "text",
+          "answers": [
+            "website",
+            "Website"
+          ],
+          "explanation": "Bài nghe: <em>“Or you can get them from the festival website.”</em> Điền <strong>website</strong>."
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Blank (9)</p>",
+          "kind": "text",
+          "answers": [
+            "52",
+            "fifty-two",
+            "fifty two"
+          ],
+          "explanation": "Bài nghe: <em>“Last year they were £50 for a day ticket, and this year they're £2 more.”</em> 50 + 2 = <strong>52</strong> bảng."
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Blank (10)</p>",
+          "kind": "text",
+          "answers": [
+            "posters",
+            "poster"
+          ],
+          "explanation": "Bài nghe: <em>“You can also buy t-shirts, hats, and of course a lot of posters…”</em> Điền <strong>posters</strong>."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B. LANGUAGE (2.0 POINTS)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "Choose the best answer A, B, C, or D to complete each sentence.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> My younger sister loves __________ handmade items from bamboo in her free time.<br> <strong>A.</strong> craft\t\t<strong>B.</strong> crafting\t\t<strong>C.</strong> to crafting\t\t<strong>D.</strong> crafted</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><strong>love + V-ing</strong> (thích làm gì). <em>craft</em> ở đây dùng như động từ “làm thủ công”, nên dạng đúng là <strong>crafting</strong>. <em>to crafting</em> sai cấu trúc. Nghĩa: Em gái mình thích làm đồ thủ công từ tre lúc rảnh. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> On Tet holiday, all family members usually return home for a warm __________.<br> <strong>A.</strong> wedding ceremony\t\t<strong>B.</strong> family reunion\t\t<strong>C.</strong> food offering\t\t<strong>D.</strong> tribal dance</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Dịp Tết, mọi thành viên trong nhà thường về nhà để có một buổi <strong>sum họp gia đình</strong> (<em>family reunion</em>) ấm cúng. Các đáp án còn lại (lễ cưới, đồ cúng, điệu múa bộ lạc) không hợp nghĩa. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> __________ ethnic minority groups are living in the northern mountainous regions of Viet Nam?<br> <strong>A.</strong> How much\t\t<strong>B.</strong> How many\t\t<strong>C.</strong> How long\t\t<strong>D.</strong> How far</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>groups</em> là danh từ đếm được số nhiều nên hỏi số lượng bằng <strong>How many</strong>. <em>How much</em> dùng với danh từ không đếm được; <em>How long</em> hỏi độ dài/thời gian; <em>How far</em> hỏi khoảng cách. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> My grandmother is __________ the habit of drinking warm green tea every morning.<br> <strong>A.</strong> on\t\t<strong>B.</strong> at\t\t<strong>C.</strong> in\t\t<strong>D.</strong> with</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Cụm cố định <strong>be in the habit of + V-ing</strong> = có thói quen làm gì. Nghĩa: Bà mình có thói quen uống trà xanh nóng mỗi sáng. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> In the Central Highlands of Viet Nam, the __________ is used for village meetings and traditional festivals.<br> <strong>A.</strong> Rong house\t\t<strong>B.</strong> terraced field\t\t<strong>C.</strong> wooden statue\t\t<strong>D.</strong> bamboo flute</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><strong>Nhà rông</strong> (<em>Rong house</em>) là ngôi nhà chung của buôn làng Tây Nguyên, dùng để họp bản và tổ chức lễ hội. <em>terraced field</em> = ruộng bậc thang, <em>wooden statue</em> = tượng gỗ, <em>bamboo flute</em> = sáo trúc. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> With the help of modern farm machines, villagers can harvest their crops much __________ than in the past.<br> <strong>A.</strong> conveniently\t\t<strong>B.</strong> more conveniently\t\t<strong>C.</strong> most conveniently\t\t<strong>D.</strong> as conveniently</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Có <em>than in the past</em> → so sánh hơn. Trạng từ dài <em>conveniently</em> dùng <strong>more conveniently than</strong>. <em>much</em> đứng trước để nhấn mạnh. Nghĩa: Nhờ máy móc hiện đại, dân làng thu hoạch thuận tiện hơn nhiều so với trước. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Eating a balanced diet and doing regular exercise are essential for maintaining a healthy __________.<br> <strong>A.</strong> practice\t\t<strong>B.</strong> lifestyle\t\t<strong>C.</strong> dogsled\t\t<strong>D.</strong> native art</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Ăn uống cân bằng và tập thể dục đều đặn là điều cần thiết để duy trì một <strong>lối sống</strong> lành mạnh (<em>healthy lifestyle</em>). <em>practice</em> = thực hành, <em>dogsled</em> = xe chó kéo, <em>native art</em> = nghệ thuật bản địa. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> In Vietnamese culture, children are taught to show deep respect to __________ elderly people.<br> <strong>A.</strong> a\t\t<strong>B.</strong> an\t\t<strong>C.</strong> the\t\t<strong>D.</strong> Ø (zero article)</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>elderly people</em> được nói chung (người cao tuổi nói chung), danh từ số nhiều nên <strong>không dùng mạo từ</strong>. <em>a/an</em> chỉ đi với danh từ số ít; <em>the</em> dùng khi nói về một nhóm xác định. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> If young generations __________ traditional crafts, those valuable cultural skills will disappear.<br> <strong>A.</strong> don't preserve\t\t<strong>B.</strong> won't preserve\t\t<strong>C.</strong> didn't preserve\t\t<strong>D.</strong> aren't preserving</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Câu điều kiện loại 1: <strong>If + hiện tại đơn, S + will + V</strong>. Mệnh đề If dùng <em>don’t preserve</em> (không giữ gìn), vế sau <em>will disappear</em>. Không dùng <em>will/won’t</em> trong mệnh đề If. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Mai studied very hard for the midterm exam, __________ she got the highest score in her class.<br> <strong>A.</strong> so\t\t<strong>B.</strong> but\t\t<strong>C.</strong> or\t\t<strong>D.</strong> although</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Vế sau là <strong>kết quả</strong> của vế trước (học rất chăm nên đạt điểm cao nhất lớp) → dùng <strong>so</strong> (vì vậy). <em>but</em> chỉ đối lập, <em>or</em> chỉ sự lựa chọn, <em>although</em> = mặc dù. Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "PART C. READING (2.0 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s7",
+      "title": "I. Choose the best answer (A, B, C or D) for the following picture or sign. (0,4pt)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What does this sign mean?</p><p><img src=\"/data/grade8-cki-ninhbinh/images/e49c0f99326b98f3.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> Do not wear sunglasses here.<br> <strong>B.</strong> Sunglasses are not good for you.<br> <strong>C.</strong> Keep calm and wear cute glasses.<br> <strong>D.</strong> Sunglasses are permitted here</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Biển có hình kính râm bị gạch chéo trong vòng tròn đỏ, nghĩa là <strong>cấm đeo kính râm ở đây</strong>. B, C không phải ý của biển cấm; D (được phép) ngược lại với biển. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> What does this sign mean?</p><p><img src=\"/data/grade8-cki-ninhbinh/images/62a95679de95bb4a.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> People who are under eighteen have to be admitted.<br> <strong>B.</strong> People who are under eighteen must be admitted<br> <strong>C.</strong> People who are under eighteen mustn’t be admitted.<br> <strong>D.</strong> People who are under eighteen should be admitted</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Biển ghi <strong>NO ONE UNDER 18 PERMITTED</strong> (Không ai dưới 18 tuổi được vào). Nghĩa là người dưới 18 tuổi <strong>không được phép vào</strong> – dùng <em>mustn’t</em> (cấm). Các đáp án A, B, D đều ngụ ý được vào. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "II. Read the passage and choose the best answer A, B, C, or D for each blank. (0.8pt)",
+      "part": "READING",
+      "introHtml": "<p>Living in the northern mountains of Viet Nam, many ethnic minority groups still maintain their traditional lifestyles. During local festivals, festival goers gather at the <strong>(1)</strong> __________ house to participate in community activities. People love playing traditional musical instruments like the gong or the bamboo flute. According to custom, it is important to show respect to <strong>(2)</strong> __________ elderly people during these events. In addition, villagers often prepare traditional food offerings to worship their ancestors. If young generations keep learning these ancient customs, they <strong>(3)</strong> __________ their unique cultural identity in the future. Today, many teens also share photos of their local festivals on social media to promote their village's <strong>(4)</strong> __________ lifestyle to friends around the world.</p>",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> <strong>A.</strong> Rong\t\t<strong>B.</strong> modern\t\t<strong>C.</strong> crowded\t\t<strong>D.</strong> private</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Dân làng tụ họp ở <strong>nhà rông</strong> (<em>Rong house</em>) để tham gia hoạt động cộng đồng trong lễ hội của các dân tộc miền núi. <em>modern/crowded/private house</em> không hợp ngữ cảnh. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> <strong>A.</strong> a\t\t<strong>B.</strong> an\t\t<strong>C.</strong> the\t\t<strong>D.</strong> Ø</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><em>elderly people</em> được nói chung, danh từ số nhiều nên <strong>không dùng mạo từ</strong> (Ø): <em>show respect to elderly people</em> – tôn trọng người cao tuổi. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s8-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> <strong>A.</strong> preserve\t\t<strong>B.</strong> preserved\t\t<strong>C.</strong> will preserve\t\t<strong>D.</strong> would preserve</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Câu điều kiện loại 1: <em>If young generations keep learning…, they <strong>will preserve</strong> their unique cultural identity in the future</em> – nếu thế hệ trẻ tiếp tục học các phong tục này, họ sẽ giữ gìn được bản sắc văn hóa độc đáo. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s8-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> <strong>A.</strong> picturesque\t\t<strong>B.</strong> traditional\t\t<strong>C.</strong> convenient\t\t<strong>D.</strong> complicated</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Em teen chia sẻ ảnh lễ hội để quảng bá lối sống <strong>truyền thống</strong> (<em>traditional</em>) của làng, hợp với cả đoạn văn nói về phong tục dân tộc. <em>picturesque</em> = đẹp như tranh, <em>convenient</em> = tiện lợi, <em>complicated</em> = phức tạp. Đáp án <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "III. Read the following passage and choose the correct answer for each question. (0.8pt)",
+      "part": "READING",
+      "introHtml": "<p>The Tay people are a big ethnic group in Viet Nam. Most of them live in the northern mountains. They usually build their traditional stilt houses near rivers or streams. These houses are made of wood and bamboo. They help keep the family safe from wild animals and heavy rain.</p><p>Family reunions and traditional customs play a special role in Tay culture. On special occasions, family members gather to cook sticky rice, prepare food offerings, and worship their ancestors. During village festivals, people wear colorful traditional clothes, play the bamboo flute, and perform folk dances.</p><p>Today, many young Tay people go to big cities to study. They start to live a modern life. To save their traditional culture, old people in the village teach teenagers traditional crafts like weaving cloth and playing musical instruments. If young people learn these traditions, their rich culture will stay alive for a long time.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What is the main idea of the passage?<br> <strong>A.</strong> Life of Tay teenagers in big cities<br> <strong>B.</strong> How Tay people build stilt houses<br> <strong>C.</strong> The culture of Tay people and saving their traditions<br> <strong>D.</strong> Traditional foods and festivals in Viet Nam</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài nói về người Tày: nhà sàn, sum họp gia đình, phong tục, lễ hội (đoạn 1–2) và việc người già dạy thanh thiếu niên nghề thủ công để <strong>giữ gìn văn hóa</strong> (đoạn 3). Vậy ý chính là <strong>văn hóa của người Tày và việc bảo tồn truyền thống</strong>. A, B, D chỉ là chi tiết hoặc chủ đề khác. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Where do the Tay people usually build their traditional stilt houses?<br> <strong>A.</strong> On high mountain tops<br> <strong>B.</strong> Near rivers or streams<br> <strong>C.</strong> In big city centers<br> <strong>D.</strong> Inside dark forests</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài đọc: <em>\"They usually build their traditional stilt houses <strong>near rivers or streams</strong>.\"</em> – Họ thường dựng nhà sàn gần sông hoặc suối. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> The word \"They\" in paragraph 1 refers to __________.<br> <strong>A.</strong> wild animals<br> <strong>B.</strong> stilt houses<br> <strong>C.</strong> northern mountains<br> <strong>D.</strong> the Tay people</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Câu trước: <em>\"These houses are made of wood and bamboo.\"</em>; câu sau: <em>\"<strong>They</strong> help keep the family safe from wild animals and heavy rain.\"</em> Chủ ngữ <em>They</em> thay cho <strong>stilt houses</strong> (những ngôi nhà sàn) – nhà sàn giúp gia đình an toàn trước thú dữ và mưa lớn. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> What do old people teach young Tay people to save their culture?<br> <strong>A.</strong> How to build modern houses<br> <strong>B.</strong> Crafts like weaving cloth and playing musical instruments<br> <strong>C.</strong> How to use modern technology<br> <strong>D.</strong> Ways to catch wild animals</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài đọc: <em>\"…old people in the village teach teenagers traditional crafts like <strong>weaving cloth and playing musical instruments</strong>.\"</em> – Người già dạy thanh thiếu niên nghề dệt vải và chơi nhạc cụ truyền thống. Đáp án <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "PART D. WRITING (2.0 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "Part I. Choose the correct arrangement of the sentences to make a meaningful paragraph/email. (0.2 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> <strong>Arranging a paragraph about preserving a traditional craft</strong><br>[a] As a result, this traditional craft is preserved and brings the villagers closer together.<br>[b] In my hometown, people have a long-standing tradition of weaving colorful brocade fabric.<br>[c] First, elders show the young girls how to dye the thread using natural plants from the forest.<br>[d] Then, everyone sits together to weave beautiful patterns while talking and singing folk songs.<br>[e] Finally, they sell these handmade products at the local open-air market to visitors.<br><br> <strong>A.</strong> b–c–d–e–a<br> <strong>B.</strong> b–d–c–a–e<br> <strong>C.</strong> c–b–d–e–a<br> <strong>D.</strong> b–c–e–a–d</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Đoạn văn bắt đầu bằng câu giới thiệu <strong>b</strong> (truyền thống dệt thổ cẩm ở quê). Các bước theo trình tự: <strong>c</strong> (<em>First</em> – nhuộm chỉ) → <strong>d</strong> (<em>Then</em> – cùng ngồi dệt hoa văn) → <strong>e</strong> (<em>Finally</em> – bán sản phẩm ở chợ). Câu kết <strong>a</strong> (<em>As a result</em> – nghề được giữ gìn) đứng cuối. Thứ tự <strong>b – c – d – e – a</strong>. Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "Part II. Rearrange the words and phrases to make a complete sentence. (0.4 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> ethnic minority groups / stilt houses / to keep safe / build / Many / from wild animals.</p>\n<p><strong>→</strong> ____________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "Many ethnic minority groups build stilt houses to keep safe from wild animals."
+          ],
+          "explanation": "<p>Chủ ngữ <em>Many ethnic minority groups</em>, động từ <em>build</em>, tân ngữ <em>stilt houses</em>, rồi mục đích <strong>to keep safe from wild animals</strong> (để tránh thú dữ). Đáp án: <strong>Many ethnic minority groups build stilt houses to keep safe from wild animals.</strong> – Nhiều dân tộc thiểu số dựng nhà sàn để tránh thú dữ.</p>"
+        },
+        {
+          "id": "s12-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Vietnamese families / It is / sticky rice / a tradition for / to cook / during Tet festival.</p>\n<p><strong>→</strong> ____________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "It is a tradition for Vietnamese families to cook sticky rice during Tet festival."
+          ],
+          "explanation": "<p>Cấu trúc <strong>It is a tradition for + người + to + V</strong> (đó là truyền thống để ai làm gì). Ghép: <em>It is a tradition for Vietnamese families to cook sticky rice during Tet festival.</em> – Nấu xôi trong dịp Tết là truyền thống của các gia đình Việt Nam.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "Part III. Complete each second sentence with NO MORE THAN FIVE WORDS so that it has a similar meaning to the first. (0.6 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> If young people don't learn traditional crafts, these ancient skills will disappear.</p>\n<p>→ Unless young people ______________________________ traditional crafts, these ancient skills will disappear.</p>",
+          "kind": "text",
+          "answers": [
+            "learn"
+          ],
+          "explanation": "<p><strong>Unless = If … not</strong>. Vì <em>unless</em> đã mang nghĩa phủ định, động từ sau nó để ở dạng khẳng định: <em>If young people don’t learn</em> → <em>Unless young people <strong>learn</strong></em>. Nghĩa: Nếu giới trẻ không học nghề thủ công truyền thống thì những kỹ năng cổ xưa này sẽ mất đi.</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Flying a kite in the countryside is very exciting to many teenagers.</p>\n<p>→ It is very ______________________________ a kite in the countryside.</p>",
+          "kind": "text",
+          "answers": [
+            "exciting to fly",
+            "exciting to fly,"
+          ],
+          "explanation": "<p>Chuyển câu có chủ ngữ là V-ing sang chủ ngữ giả <strong>It is + tính từ + to V</strong>: <em>Flying a kite … is very exciting</em> → <em>It is very <strong>exciting to fly</strong> a kite in the countryside.</em> – Thả diều ở nông thôn rất thú vị.</p>"
+        },
+        {
+          "id": "s13-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Jenny finds reading poetry boring</p>\n<p>→ Jenny dislikes ____________________</p>",
+          "kind": "text",
+          "answers": [
+            "reading poetry",
+            "reading poetry."
+          ],
+          "explanation": "<p><em>find + V-ing + boring</em> (thấy việc gì chán) tương đương <strong>dislike + V-ing</strong> (không thích làm gì). Đáp án: <strong>Jenny dislikes reading poetry.</strong> – Jenny không thích đọc thơ.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "Part IV. Write a paragraph (100 - 120 words) about the advantages or disadvantages of online learning. Use the following questions as cues for your writing (0.8 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "IV",
+          "html": "<p>1. What is one main advantage or disadvantage of online learning?</p><p>2. How does it affect students' daily studying habits or schedule?</p><p>3. What should students do to make online learning more effective or avoid its problems?</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Bài viết tự luận (0,8 điểm), cô chấm tay. <strong>Dàn ý</strong> (một đoạn văn 100–120 từ):</p><ul><li><strong>Mở đoạn:</strong> nêu ý chính – <em>Online learning has both advantages and disadvantages, but one main advantage is flexibility.</em></li><li><strong>Thân đoạn:</strong> ảnh hưởng đến thói quen và lịch học – <em>Students can study at any time and place, so they can plan their schedule by themselves.</em> Nêu thêm một khó khăn nếu có – <em>However, they may get distracted by social media.</em></li><li><strong>Kết đoạn:</strong> lời khuyên – <em>To learn more effectively, students should make a timetable, turn off notifications and take short breaks.</em></li></ul><p>Dùng từ nối <em>First, Moreover, However, As a result, In conclusion</em>. Tiêu chí cô chấm: hình thức một đoạn có mở, thân, kết (0,1), nội dung (0,4), ngôn ngữ (0,3), mạch lạc (0,2).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "PART E – SPEAKING (ENGLISH SPEAKING TEST FOR GRADE 8 – THE FIRST SEMESTER)",
+      "part": "SPEAKING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "Part 1",
+          "html": "<p><strong>PART 1 – Warm up / Getting started</strong> (giáo viên hỏi 4–8 câu cho mỗi học sinh):</p><ol><li>What's your full name? / When's your birthday?</li><li>What's the name of your school? / What's your favorite subject at school?</li><li>Do you like English? Why or why not?</li><li>Where do you live? / Tell me about your house and your favorite room.</li><li>How far is it from your house to your school? / How do you go to school every day?</li><li>What kind(s) of sports do you like or play? How often do you play them?</li><li>What are your favorite leisure activities in your free time?</li><li>Do you prefer spending your free time indoors or outdoors? Why?</li><li>What do you usually do at the weekend with your family or friends?</li><li>Do you have any pets? / What is your favorite animal?</li><li>How many people are there in your family? / Who is the most important person to you?</li><li>What's your favorite food and drink?</li><li>Do you live in the countryside or in a city? What do you like most about living there?</li><li>What are some differences between life in the countryside and life in the city?</li><li>What farm work or outdoor activities can people do in the countryside?</li><li>Do you use social media? What do you usually use it for?</li><li>What school pressure or stress do teenagers often face nowadays?</li><li>Do you join any school clubs? What activities do you usually do there?</li></ol>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Phần thi nói, cô chấm trực tiếp, không chấm tự động. Tiêu chí: trôi chảy và phản xạ tự nhiên, nội dung đầy đủ và mạch lạc (từ nối, cấu trúc, từ vựng, thì), phát âm đúng, ngữ điệu và trọng âm đúng.</p><p>Mẹo: trả lời bằng câu đầy đủ, nêu thêm một lý do hoặc ví dụ ngắn (ví dụ <em>I like English because it helps me talk with foreign friends.</em>) thay vì chỉ trả lời Yes/No.</p>"
+        },
+        {
+          "id": "s15-q2",
+          "number": "Part 2 – Card 1",
+          "html": "<p><strong>PART 2 – SPEAKING CARD 1: LEISURE TIME</strong> (học sinh bốc thăm, chuẩn bị 1–3 phút, nói 2–3 phút)</p><p>Topic: Talk about your favorite leisure activity.</p><ul><li>What is your favorite leisure activity?</li><li>How often do you do it, and who do you do it with?</li><li>What equipment or preparation do you need for this activity?</li><li>Why do you like doing it? (e.g., relax, make friends, improve health)</li></ul><p>Part 3 (Discussion): giáo viên hỏi thêm ít nhất hai câu liên quan đến bài nói.</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Phần thi nói, cô chấm trực tiếp, không chấm tự động. Tiêu chí: trôi chảy và phản xạ tự nhiên, nội dung đầy đủ và mạch lạc (từ nối, cấu trúc, từ vựng, thì), phát âm đúng, ngữ điệu và trọng âm đúng.</p><p>Mẹo: nói theo đúng thứ tự bốn ý gợi ý, mỗi ý 1–2 câu, dùng từ nối <em>First, Also, Besides, Because, Finally</em>; ở Part 3 trả lời thẳng vào câu hỏi rồi giải thích lý do.</p>"
+        },
+        {
+          "id": "s15-q3",
+          "number": "Part 2 – Card 2",
+          "html": "<p><strong>PART 2 – SPEAKING CARD 2: LIFE IN THE COUNTRYSIDE</strong> (học sinh bốc thăm, chuẩn bị 1–3 phút, nói 2–3 phút)</p><p>Topic: Talk about what you like or dislike about life in the countryside.</p><ul><li>Have you ever lived in or visited the countryside?</li><li>What do you like most about countryside life? (e.g., fresh air, peaceful atmosphere, hospitable people)</li><li>What do you dislike about it? (e.g., lack of entertainment, poor internet connection)</li><li>Do you prefer living in the countryside or in the city? Why?</li></ul><p>Part 3 (Discussion): giáo viên hỏi thêm ít nhất hai câu liên quan đến bài nói.</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Phần thi nói, cô chấm trực tiếp, không chấm tự động. Tiêu chí: trôi chảy và phản xạ tự nhiên, nội dung đầy đủ và mạch lạc (từ nối, cấu trúc, từ vựng, thì), phát âm đúng, ngữ điệu và trọng âm đúng.</p><p>Mẹo: nói theo đúng thứ tự bốn ý gợi ý, mỗi ý 1–2 câu, dùng từ nối <em>First, Also, Besides, Because, Finally</em>; ở Part 3 trả lời thẳng vào câu hỏi rồi giải thích lý do.</p>"
+        },
+        {
+          "id": "s15-q4",
+          "number": "Part 2 – Card 3",
+          "html": "<p><strong>PART 2 – SPEAKING CARD 3: TEENAGERS &amp; SCHOOL CLUBS</strong> (học sinh bốc thăm, chuẩn bị 1–3 phút, nói 2–3 phút)</p><p>Topic: Talk about a school club you join or would like to join.</p><ul><li>What school club do you join (or want to join)? (e.g., arts and crafts club, sports club, chess club)</li><li>What activities do members do in this club?</li><li>How often does the club meet?</li><li>What benefits do you get from joining this club?</li></ul><p>Part 3 (Discussion): giáo viên hỏi thêm ít nhất hai câu liên quan đến bài nói.</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Phần thi nói, cô chấm trực tiếp, không chấm tự động. Tiêu chí: trôi chảy và phản xạ tự nhiên, nội dung đầy đủ và mạch lạc (từ nối, cấu trúc, từ vựng, thì), phát âm đúng, ngữ điệu và trọng âm đúng.</p><p>Mẹo: nói theo đúng thứ tự bốn ý gợi ý, mỗi ý 1–2 câu, dùng từ nối <em>First, Also, Besides, Because, Finally</em>; ở Part 3 trả lời thẳng vào câu hỏi rồi giải thích lý do.</p>"
+        },
+        {
+          "id": "s15-q5",
+          "number": "Part 2 – Card 4",
+          "html": "<p><strong>PART 2 – SPEAKING CARD 4: TEEN STRESS &amp; SOCIAL MEDIA</strong> (học sinh bốc thăm, chuẩn bị 1–3 phút, nói 2–3 phút)</p><p>Topic: Talk about teen pressure and how you deal with it.</p><ul><li>What kind of pressure or stress do teenagers often face today? (e.g., school pressure, peer pressure, exam stress)</li><li>How do you use social media in your daily life?</li><li>Does social media help you relax or cause you more stress?</li><li>What do you do to reduce stress after long study hours?</li></ul><p>Part 3 (Discussion): giáo viên hỏi thêm ít nhất hai câu liên quan đến bài nói.</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Phần thi nói, cô chấm trực tiếp, không chấm tự động. Tiêu chí: trôi chảy và phản xạ tự nhiên, nội dung đầy đủ và mạch lạc (từ nối, cấu trúc, từ vựng, thì), phát âm đúng, ngữ điệu và trọng âm đúng.</p><p>Mẹo: nói theo đúng thứ tự bốn ý gợi ý, mỗi ý 1–2 câu, dùng từ nối <em>First, Also, Besides, Because, Finally</em>; ở Part 3 trả lời thẳng vào câu hỏi rồi giải thích lý do.</p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "CK Task 1.mp3",
+      "src": "/data/grade8-cki-ninhbinh/audio/nb-g8-15-1.mp3",
+      "duration": 87.25,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Rob: Hi, Andrea.\nAndrea: Oh, hi, Rob.\nRob: Do you fancy going on a day trip to the beach this Saturday?\nAndrea: Good idea. Is your brother coming?\nRob: No, my brother can't come. He's going to London this weekend to meet one of our cousins. But my sister wants to go.\nAndrea: OK. So is your sister driving?\nRob: No, she hasn't got a car yet. There's a bus, but it's very slow. I think the train's the best idea.\nAndrea: All right. Shall we take a picnic? I can bring some sandwiches.\nRob: Well, we've got a lot of bread for sandwiches, so I'll take them. I'll bring the drinks too. You can bring cakes if you like.\nAndrea: OK. Good idea. How much is the train fare? Is it more than ten pounds?\nRob: Well, for my sister, it'll be twelve pounds, I think. But it's eight pounds for us with our student card.\nAndrea: That's good. I'll take my student card.\nRob: Great. So shall we meet at your house?\nAndrea: There's no point. I can meet you at the station. My mum will take me there.\nRob: OK. Let's get the 8.30 train."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "CK Task 2.mp3",
+      "src": "/data/grade8-cki-ninhbinh/audio/nb-g8-15-2.mp3",
+      "duration": 108.41,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Presenter: Hi everybody, and a big welcome to all our listeners. Let's start with what's on in August.\nOnce again, it's time for Redlands Music Festival. The three days of fun start on the 23rd and finish on the 25th. That's Friday to Sunday as usual.\nThis year, the festival will not take place at Green Park. Instead, it will be in Prospect Park. That's in West Redlands, if you don't know it.\nThere are only a few tickets left for the festival, so you have to hurry. You need to phone 730 498 to book them. That's 730 498. Or you can get them from the festival website.\nThe tickets are quite expensive. Last year they were £50 for a day ticket, and this year they're £2 more. But it's a great day out. Remember that group bookings get a 10% discount.\nAnd don't forget to bring money for food. There are some fantastic places to eat at the festival. You can also buy T-shirts, hats, and of course a lot of posters of your favourite bands and singers.\nMusic fans will have a great time."
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2 điểm): chọn đáp án về chuyến đi biển của Andrea và Rob; điền từ (tối đa hai từ hoặc số) vào thông tin lễ hội âm nhạc Redlands.</li><li>Ngôn ngữ (2 điểm): love + V-ing, so sánh hơn của trạng từ, How many, be in the habit of, câu điều kiện loại 1, mạo từ, từ nối so, từ vựng phong tục, lối sống và dân tộc.</li><li>Đọc (2 điểm): biển báo, điền từ về lễ hội dân tộc miền núi phía Bắc, đọc hiểu về người Tày.</li><li>Viết (2 điểm): sắp xếp đoạn văn, sắp xếp từ, viết lại câu (unless, It is + adj + to V, dislike) và đoạn văn 100–120 từ về học trực tuyến; có đề thi nói (Part 1–3, 4 thẻ chủ đề).</li></ul>",
+  "reviewed": true
+}

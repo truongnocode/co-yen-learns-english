@@ -1,6 +1,7 @@
-"""Validate the reviewed CK1 (November 2026) exam JSON and rebuild each index.json.
+"""Validate reviewed exam-collection JSON and rebuild each index.json.
 
-Usage: py -X utf8 scripts/validate-ck1-2026.py [--grade 6|8|9] [--exam ck1-g6-2026-01] [--draft-ok]
+Collections: ck1 (Đề tháng 11/2026, lớp 6/8/9) and ninhbinh (CKI - Ninh Bình, lớp 6–9).
+Usage: py -X utf8 scripts/validate-ck1-2026.py [--collection ck1|ninhbinh] [--grade N] [--exam ID] [--draft-ok]
 --draft-ok skips checks that only reviewed papers must pass (explanations, transcripts).
 Exit code 1 when any error is found.
 """
@@ -12,7 +13,10 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[1]
-GRADES = (6, 8, 9)
+COLLECTIONS = {
+    'ck1': {'grades': (6, 8, 9), 'folder': 'grade{g}-ck1-2026', 'glob': 'ck1-g{g}-2026-*.json'},
+    'ninhbinh': {'grades': (6, 7, 8, 9), 'folder': 'grade{g}-cki-ninhbinh', 'glob': 'nb-g{g}-*.json'},
+}
 KINDS = {'choice', 'tf', 'text', 'manual'}
 PARTS = {'LISTENING', 'LANGUAGE FOCUS', 'READING', 'WRITING', 'SPEAKING'}
 EXPLANATION_TAGS = {'p', 'strong', 'em', 'u', 'br', 'ul', 'ol', 'li', 'span', 'b', 'i'}
@@ -38,8 +42,6 @@ def check_exam(path, draft_ok):
     errors, warnings = [], []
     err = errors.append
     exam = json.loads(path.read_text(encoding='utf-8'))
-    grade = int(re.search(r'-g(\d)-', exam['id']).group(1))
-    folder = BASE / f'public/data/grade{grade}-ck1-2026'
     if exam['id'] != path.stem: err('id does not match file name')
     if not draft_ok and exam.get('reviewed') is not True: err('reviewed must be true')
     if not re.fullmatch(r'Đề \d{2}', exam.get('title', '')): err('title must be "Đề NN"')
@@ -50,7 +52,8 @@ def check_exam(path, draft_ok):
         section_ids.add(s['id'])
         if s['part'] not in PARTS: err(f"{s['id']}: part '{s['part']}' must be one of {sorted(PARTS)}")
         if not s.get('title', '').strip(): err(f"{s['id']}: empty title")
-        if s['part'] == 'LISTENING' and s['questions']: listening.append(s['id'])
+        # A listening section whose questions are all unscored (paper came without its recording) needs no audio.
+        if s['part'] == 'LISTENING' and s['questions'] and not all(q.get('unscored') for q in s['questions']): listening.append(s['id'])
         for q in s['questions']:
             qid = q['id']
             if qid in question_ids: err(f'duplicate question id {qid}')
@@ -103,13 +106,15 @@ def check_exam(path, draft_ok):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--grade', type=int, choices=GRADES); ap.add_argument('--exam'); ap.add_argument('--draft-ok', action='store_true')
+    ap = argparse.ArgumentParser(); ap.add_argument('--collection', choices=sorted(COLLECTIONS), default='ck1'); ap.add_argument('--grade', type=int, choices=(6, 7, 8, 9)); ap.add_argument('--exam'); ap.add_argument('--draft-ok', action='store_true')
     args = ap.parse_args()
     failed = False
-    for grade in [args.grade] if args.grade else GRADES:
-        folder = BASE / f'public/data/grade{grade}-ck1-2026'
+    config = COLLECTIONS[args.collection]
+    for grade in [args.grade] if args.grade else config['grades']:
+        folder = BASE / 'public/data' / config['folder'].format(g=grade)
+        if not folder.exists(): continue
         manifest = []
-        for path in sorted(folder.glob(f'ck1-g{grade}-2026-*.json')):
+        for path in sorted(folder.glob(config['glob'].format(g=grade)), key=lambda p: json.loads(p.read_text(encoding='utf-8'))['number']):
             if args.exam and path.stem != args.exam:
                 exam = json.loads(path.read_text(encoding='utf-8'))
             else:

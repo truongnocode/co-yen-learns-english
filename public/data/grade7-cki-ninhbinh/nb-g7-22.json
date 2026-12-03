@@ -1,0 +1,712 @@
+{
+  "id": "nb-g7-22",
+  "number": 22,
+  "title": "Đề 22",
+  "subtitle": "Tiếng Anh 7 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E7-24",
+  "sourceHash": "ef904a882cabc75fbef8460c7a8491216a90862c39bf4c4de7a56d7c38f7aeee",
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): 5 câu chọn A/B/C/D về các bữa ăn trong ngày ở một vùng và 5 câu Đúng/Sai về hoạt động cuối tuần của Sarah và Tom.</li><li>Kiến thức ngôn ngữ (2,5 điểm): 10 câu – phát âm /ʃ/ và /ʒ/, quá khứ đơn, love + V-ing, different from, giới từ on/in, từ vựng, từ loại, câu giao tiếp, chữa lỗi much/many.</li><li>Đọc (2,5 điểm): hai biển báo (cấm ăn uống, đội mũ bảo hiểm), điền từ vào đoạn văn về âm nhạc và nghệ thuật, đọc hiểu về các vấn đề sức khỏe tuổi teen.</li><li>Viết (2,5 điểm): sắp xếp email, sắp xếp từ, viết lại câu (How about, so sánh bằng, so) và đoạn văn 70–80 từ về hoạt động cộng đồng mùa hè.</li></ul>",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A – LISTENING (2.5 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Task 1. Listen to a man talking about the meals in his area and choose the correct answer A, B, C, or D. You will listen TWICE. (1.25 pts)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> How many meals a day do people in the speaker's area often have?</p><p><strong>A.</strong> Two</p><p><strong>B.</strong> Three</p><p><strong>C.</strong> Four</p><p><strong>D.</strong> Five</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Người nói: <em>“People in my area often have three meals a day: breakfast, lunch, and dinner.”</em> (có ba bữa mỗi ngày). Chọn <strong>B. Three</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> What do people sometimes have for breakfast?</p><p><strong>A.</strong> Pho and bread</p><p><strong>B.</strong> Eel soup and bread</p><p><strong>C.</strong> Instant noodles or sticky rice</p><p><strong>D.</strong> Rice and vegetables</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài nghe: <em>“we usually have pho or eel soup with bread. <strong>Sometimes</strong>, we have instant noodles or xoi (sticky rice).”</em> Đề hỏi bữa sáng <em>thỉnh thoảng</em> ăn gì, tức là mì ăn liền hoặc xôi (còn phở/canh lươn với bánh mì là món <em>thường</em> ăn). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> What time does lunch often start?</p><p><strong>A.</strong> At 11:00 a.m.</p><p><strong>B.</strong> At 11:30 a.m.</p><p><strong>C.</strong> At 12:00 p.m.</p><p><strong>D.</strong> At 12:30 p.m.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài nghe: <em>“Lunch often starts at 11:30 a.m.”</em> (Bữa trưa thường bắt đầu lúc 11 giờ 30 sáng). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Why does dinner take a bit longer than the other meals?</p><p><strong>A.</strong> Because they cook many dishes.</p><p><strong>B.</strong> Because they eat at a restaurant.</p><p><strong>C.</strong> Because they watch TV while eating.</p><p><strong>D.</strong> Because family members gather at home.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài nghe: <em>“It’s also the time when family members gather at home, so it takes a bit longer than the other meals.”</em> (Đó là lúc cả nhà sum họp nên bữa tối kéo dài hơn). Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> What do they have after dinner?</p><p><strong>A.</strong> Fruit and green tea</p><p><strong>B.</strong> Coffee and cakes</p><p><strong>C.</strong> Apple juice and fruit</p><p><strong>D.</strong> Milk and biscuits</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài nghe cuối bữa tối: <em>“Then, we have some fruit and green tea.”</em> (Sau đó ăn chút trái cây và uống trà xanh). Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Task 2. Listen to Sarah and Tom talking about their weekend activities. Decide whether the following statements are True (T) or False (F). You will hear the conversation TWICE. (1.25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Tom usually goes cycling on Saturday mornings.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Tom nói: <em>“On Saturday mornings, I usually ride my bike in the park.”</em> (Sáng thứ Bảy mình thường đạp xe trong công viên). Khớp với đề → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Tom spends two hours riding his bike each time.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Tom nói thời gian đạp xe là <em>“About an hour each time.”</em> (khoảng một giờ mỗi lần), không phải hai giờ → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Sarah’s family has a small garden behind their house.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Sarah nói: <em>“We have a small garden behind our house with lots of colourful flowers.”</em> (Nhà mình có một khu vườn nhỏ sau nhà). Đúng → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Sarah takes care of the flowers without any help.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Sarah nói: <em>“No, my mother helps me water the plants and pull out weeds every afternoon.”</em> (mẹ giúp mình tưới cây và nhổ cỏ). Vậy Sarah có người giúp → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Sarah invites Tom to go to the flower market on Sunday.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Sarah nói: <em>“I’m going to the flower market this Sunday… Would you like to come with me?”</em> (Bạn có muốn đi cùng mình không?) – đó là lời mời, Tom nhận lời → <strong>T</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B – LANGUAGE FOCUS (2.5 POINTS)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "I. Choose the word whose underlined part is pronounced differently from the rest. Circle A, B, C, or D. (0.25 point)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> <strong>A.</strong> <u>sh</u>ow <strong>B.</strong> <u>s</u>ugar <strong>C.</strong> <u>s</u>ure <strong>D.</strong> deci<u>s</u>ion</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>show, sugar, sure</em> đều có phần gạch chân đọc là <strong>/ʃ/</strong>, còn <em>decision</em> đọc là <strong>/ʒ/</strong> (/dɪˈsɪʒn/). Vậy từ khác loại là <strong>D</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "II. Choose the best answer A, B, C, or D to complete each of the following sentences. (2.0 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Last month, our school club ________ warm clothes and books to children in mountainous areas.</p><p><strong>A.</strong> donates</p><p><strong>B.</strong> donated</p><p><strong>C.</strong> is donating</p><p><strong>D.</strong> will donate</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>Last month</em> (tháng trước) → thì quá khứ đơn: <em>donated</em> (đã quyên góp). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "3",
+          "html": "<p><strong>3.</strong> My younger sister loves ________ judo after school because it helps her stay strong.</p><p><strong>A.</strong> doing</p><p><strong>B.</strong> do</p><p><strong>C.</strong> does</p><p><strong>D.</strong> did</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>love</em> + <strong>V-ing</strong>; ngoài ra môn <em>judo</em> đi với động từ <em>do</em>: <em>doing judo</em> (tập judo). Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "4",
+          "html": "<p><strong>4.</strong> My new painting is very different ________ my old one. It is more colourful.</p><p><strong>A.</strong> with</p><p><strong>B.</strong> of</p><p><strong>C.</strong> from</p><p><strong>D.</strong> on</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Cấu trúc <strong>be different from</strong> (khác với). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Our school’s annual Music Festival takes place _______November 20th _______the school hall.</p><p><strong>A.</strong> in / at</p><p><strong>B.</strong> on / in</p><p><strong>C.</strong> at / on</p><p><strong>D.</strong> on / on</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Trước <em>ngày</em> cụ thể dùng <strong>on</strong> (on November 20th); trước nơi chốn có không gian bên trong như hội trường dùng <strong>in</strong> (in the school hall). Chọn <strong>B. on / in</strong>.</p>"
+        },
+        {
+          "id": "s6-q5",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Van Cao ________ “Tien Quan Ca”, the national anthem of Viet Nam, in 1944.</p><p><strong>A.</strong> painted</p><p><strong>B.</strong> performed</p><p><strong>C.</strong> composed</p><p><strong>D.</strong> played</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><strong>compose</strong> = sáng tác (nhạc). Văn Cao <em>sáng tác</em> bài Tiến quân ca năm 1944. <em>painted</em> là vẽ, <em>performed</em> là biểu diễn, <em>played</em> là chơi/chơi nhạc. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s6-q6",
+          "number": "7",
+          "html": "<p><strong>7.</strong> To make a glass of lemonade, you need fresh lemons, water, and some ________.</p><p><strong>A.</strong> salt</p><p><strong>B.</strong> pepper</p><p><strong>C.</strong> flour</p><p><strong>D.</strong> sugar</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Nước chanh (lemonade) là đồ uống ngọt, cần thêm <strong>sugar</strong> (đường). Các nguyên liệu <em>salt, pepper, flour</em> không hợp. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s6-q7",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Eating too much fast food and staying up late are ________ habits for teenagers.</p><p><strong>A.</strong> healthy</p><p><strong>B.</strong> unhealthy</p><p><strong>C.</strong> health</p><p><strong>D.</strong> healthily</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Ăn quá nhiều đồ ăn nhanh và thức khuya là thói quen <strong>không lành mạnh</strong> → tính từ <em>unhealthy</em> bổ nghĩa cho danh từ <em>habits</em>. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s6-q8",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Mai: “Let’s go to the art museum this Sunday morning!” – Lan: “________”</p><p><strong>A.</strong> Good idea! I’d love to.</p><p><strong>B.</strong> Yes, I do.</p><p><strong>C.</strong> You’re welcome.</p><p><strong>D.</strong> No, I’m not.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>Let’s…</em> là lời rủ rê; đáp lại tự nhiên là đồng ý: <em>“Good idea! I’d love to.”</em> (Ý hay đấy! Mình rất muốn đi). Các câu còn lại không hợp ngữ cảnh. Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "III. Circle the letter A, B, C, or D to indicate the underlined part that needs correction in the following sentence. (0.25 point)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "10",
+          "html": "<p><strong>10.</strong> How <u>much</u> (A) <u>bottles</u> (B) of mineral water <u>do</u> (C) you drink <u>every day</u> (D)?</p><p><strong>A.</strong> much</p><p><strong>B.</strong> bottles</p><p><strong>C.</strong> do</p><p><strong>D.</strong> every day</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>bottles</em> là danh từ đếm được số nhiều nên phải dùng <strong>How many</strong>, không dùng <em>How much</em>. Câu đúng: <em>How <strong>many</strong> bottles of mineral water do you drink every day?</em> (Mỗi ngày bạn uống bao nhiêu chai nước khoáng?) Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "PART C – READING (2.5 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s9",
+      "title": "I. Read the following sign and notice, then choose the best answer A, B, C, or D. (0.5 point)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What does this sign mean?<br><img src=\"/data/grade7-cki-ninhbinh/images/3f260c263907dd7d.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> You can eat and drink here.</p><p><strong>B.</strong> You must not eat or drink here.</p><p><strong>C.</strong> You can bring drinks but not food here.</p><p><strong>D.</strong> You can eat food but not drink here.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Hình bánh mì kẹp và cốc nước nằm trong vòng tròn đỏ bị gạch chéo: <strong>cấm ăn uống</strong>. Nghĩa là <em>You must not eat or drink here.</em> Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> What does this sign mean?<br><img src=\"/data/grade7-cki-ninhbinh/images/af46976de2853100.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> Make sure children wear a helmet when riding a bicycle.</p><p><strong>B.</strong> Helmets are provided for both boys and girls.</p><p><strong>C.</strong> A mother is riding a bicycle with her child.</p><p><strong>D.</strong> The mother is allowed to ride without a helmet.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Biển vẽ người mẹ đội mũ cho con bên cạnh chiếc xe đạp: nhắc người lớn <strong>bảo đảm trẻ em đội mũ bảo hiểm khi đi xe đạp</strong>. Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "II. Read the following passage and circle the letter A, B, C, or D to indicate the correct word or phrase that best fits each of the numbered blanks (108 words). (1.0 point)",
+      "part": "READING",
+      "introHtml": "<p>Music and art play an important role in our daily lives. Many students enjoy listening to music <strong>(1)</strong> ________ it helps them relax after hard lessons at school. Some students also like drawing or painting in their free time. Art classes at school are exciting, and they help us become more <strong>(2)</strong> ________. In our local community, there are several clubs where young people can learn to play musical <strong>(3)</strong> ________ such as the guitar, the flute, or the piano. Every year, our school organizes a music festival. It is <strong>(4)</strong> ________ wonderful chance for students to show their talents and make new friends. Music and art truly make life more interesting.</p>",
+      "questions": [
+        {
+          "id": "s10-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Chỗ trống (1)</p><p><strong>A.</strong> so</p><p><strong>B.</strong> because</p><p><strong>C.</strong> but</p><p><strong>D.</strong> or</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Vế sau nêu <u>lý do</u> học sinh thích nghe nhạc: <em>…because it helps them relax</em> (vì nó giúp thư giãn). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s10-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Chỗ trống (2)</p><p><strong>A.</strong> create</p><p><strong>B.</strong> creativity</p><p><strong>C.</strong> creative</p><p><strong>D.</strong> creatively</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>become more + tính từ</em>: <em>become more <strong>creative</strong></em> (trở nên sáng tạo hơn). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s10-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Chỗ trống (3)</p><p><strong>A.</strong> instruments</p><p><strong>B.</strong> subjects</p><p><strong>C.</strong> hobbies</p><p><strong>D.</strong> festivals</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Cụm <strong>musical instruments</strong> = nhạc cụ, rồi liệt kê guitar, sáo, piano. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s10-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Chỗ trống (4)</p><p><strong>A.</strong> an</p><p><strong>B.</strong> the</p><p><strong>C.</strong> some</p><p><strong>D.</strong> a</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Sau chỗ trống là <em>wonderful chance</em> (danh từ đếm được số ít, <em>wonderful</em> bắt đầu bằng phụ âm /w/) nên dùng mạo từ <strong>a</strong>. Chọn <strong>D</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "III. Read the following passage and circle the letter A, B, C, or D to indicate the correct answer to each of the questions (176 words). (1.0 point)",
+      "part": "READING",
+      "introHtml": "<p>Many teenagers have small health problems such as acne, sunburn and chapped lips. These problems are not serious, but they can make teenagers feel uncomfortable and less confident. The good news is that we can avoid them with some simple habits. Acne is common among students aged 12 to 18. To prevent it, you should wash your face twice a day with warm water and keep your hands away from your face. You should also eat more fruit and vegetables and drink fewer soft drinks. Sunburn often happens in summer when people stay outdoors for a long time. When you go out, you should wear a sun hat and put on sun cream. Try to stay in the shade from 11 a.m. to 3 p.m. because the sun is very strong at that time. In cold and dry weather, many people get chapped lips. You can use lip balm and drink a lot of water to keep your lips soft. Small changes in your daily routine can help you stay healthy and feel good about yourself.</p>",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What is the passage mainly about?</p><p><strong>A.</strong> Why teenagers should drink fewer soft drinks every day</p><p><strong>B.</strong> Common health problems of teenagers and how to avoid them</p><p><strong>C.</strong> How teenagers can make sun cream and lip balm at home</p><p><strong>D.</strong> The best outdoor activities for teenagers to enjoy during the summer holiday</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài nêu các vấn đề sức khỏe nhỏ thường gặp ở tuổi teen (mụn, cháy nắng, nứt môi) và cách tránh chúng. Ý chính là <strong>B</strong>. Các phương án khác chỉ là chi tiết nhỏ hoặc không được nhắc đến.</p>"
+        },
+        {
+          "id": "s11-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> When should you stay in the shade?</p><p><strong>A.</strong> From 7 a.m. to 9 a.m.</p><p><strong>B.</strong> From 9 a.m. to 11 a.m.</p><p><strong>C.</strong> From 3 p.m. to 5 p.m.</p><p><strong>D.</strong> From 11 a.m. to 3 p.m.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Bài viết: <em>“Try to stay in the shade from 11 a.m. to 3 p.m. because the sun is very strong at that time.”</em> (Nên ở trong bóng râm từ 11 giờ sáng đến 3 giờ chiều vì nắng rất gắt). Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s11-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Which of the following is NOT true according to the passage?</p><p><strong>A.</strong> Acne is a very serious health problem.</p><p><strong>B.</strong> Acne is common among students aged 12 to 18.</p><p><strong>C.</strong> Lip balm can help keep your lips soft.</p><p><strong>D.</strong> Sunburn often happens in summer.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài viết nói các vấn đề này <em>“are not serious”</em> (không nghiêm trọng), nên câu “Acne is a very serious health problem” là <strong>SAI</strong>. Ba câu còn lại đúng với bài. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s11-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> The word “avoid” in the passage is closest in meaning to ________.</p><p><strong>A.</strong> find</p><p><strong>B.</strong> share</p><p><strong>C.</strong> prevent</p><p><strong>D.</strong> cause</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>avoid</em> (tránh) gần nghĩa với <strong>prevent</strong> (ngăn ngừa, phòng tránh). Trong bài: <em>we can avoid them</em> ≈ <em>To prevent it…</em>. Chọn <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "PART D – WRITING (2.5 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s13",
+      "title": "I. Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful email. (0.25 point)",
+      "part": "WRITING",
+      "introHtml": "<p>Hi Nam,</p><p>a. Besides, I also go jogging for thirty minutes every morning to keep fit.<br>b. Thanks for your email! You asked me about how I stay healthy.<br>c. Write back soon and tell me about your daily routine.<br>d. First, I eat a lot of fresh vegetables and drink enough water every day.</p><p>Best,<br>Minh</p>",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Chọn thứ tự đúng của các câu.</p><p><strong>A.</strong> b - d - a - c</p><p><strong>B.</strong> d - b - a - c</p><p><strong>C.</strong> b - a - c - d</p><p><strong>D.</strong> a - b - d - c</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Email mở đầu bằng lời cảm ơn và nhắc câu hỏi (<strong>b</strong>), rồi nêu ý thứ nhất với <em>First</em> (<strong>d</strong>), tiếp ý thứ hai với <em>Besides</em> (<strong>a</strong>), cuối cùng nhờ hồi âm (<strong>c</strong>). Thứ tự <strong>b – d – a – c</strong>. Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "II. Put the following words and phrases in the correct order to make meaningful sentences. (0.5 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> get / Teenagers / to stay / enough sleep / should / healthy / .</p><p>→ ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "Teenagers should get enough sleep to stay healthy."
+          ],
+          "explanation": "<p>Cấu trúc lời khuyên: <strong>S + should + V</strong>, rồi mục đích <strong>to + V</strong>. Câu đúng: <em>Teenagers should get enough sleep to stay healthy.</em> (Thanh thiếu niên nên ngủ đủ giấc để khỏe mạnh.)</p>"
+        },
+        {
+          "id": "s14-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> collected / last / plastic bottles / Students / week / to protect / the environment / .</p><p>→ ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "Students collected plastic bottles last week to protect the environment.",
+            "Last week, students collected plastic bottles to protect the environment.",
+            "Students collected plastic bottles to protect the environment last week."
+          ],
+          "explanation": "<p>Thì quá khứ đơn với <em>last week</em>, mục đích đặt sau bằng <strong>to + V</strong>. Câu đúng: <em>Students collected plastic bottles last week to protect the environment.</em> (Tuần trước học sinh thu gom chai nhựa để bảo vệ môi trường.) Có thể đưa <em>Last week</em> lên đầu câu.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "III. Rewrite the following sentences so that each has the same meaning as the first one. (0.75 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Let’s collect old books for street children.</p><p>→ How about ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "collecting old books for street children",
+            "How about collecting old books for street children?"
+          ],
+          "explanation": "<p><strong>Let’s + V</strong> = <strong>How about + V-ing?</strong> (rủ rê, đề nghị). Đáp án: <em>How about <strong>collecting old books for street children</strong>?</em> (Chúng ta quyên góp sách cũ cho trẻ em đường phố nhé?)</p>"
+        },
+        {
+          "id": "s15-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Pop music is more exciting than classical music.</p><p>→ Classical music isn’t as ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "exciting as pop music",
+            "Classical music isn’t as exciting as pop music.",
+            "Classical music isn't as exciting as pop music.",
+            "Classical music is not as exciting as pop music."
+          ],
+          "explanation": "<p>So sánh hơn đổi sang so sánh bằng phủ định, đảo hai vế: <strong>A is more exciting than B = B isn’t as exciting as A</strong>. Đáp án: <em>Classical music isn’t as <strong>exciting as pop music</strong>.</em> (Nhạc cổ điển không sôi động bằng nhạc pop.)</p>"
+        },
+        {
+          "id": "s15-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Nam didn’t go to school yesterday because he was sick. (so)</p><p>→ Nam was sick yesterday, ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "so he didn’t go to school",
+            "so he didn't go to school",
+            "so he did not go to school",
+            "Nam was sick yesterday, so he didn’t go to school.",
+            "Nam was sick yesterday, so he didn't go to school."
+          ],
+          "explanation": "<p><em>because</em> chỉ nguyên nhân, <strong>so</strong> chỉ kết quả. Chuyển vế nguyên nhân lên trước: <em>Nam was sick yesterday, <strong>so he didn’t go to school</strong>.</em> (Hôm qua Nam bị ốm nên bạn ấy không đến trường.)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "title": "IV. Write a short paragraph (70 – 80 words) about the community activities you and your schoolmates did last summer. (1.0 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s16-q1",
+          "number": "1",
+          "html": "<p>Write a short paragraph (70 – 80 words) about the community activities you and your schoolmates did last summer.</p><p>You may use the following cues:</p><ul><li>What activities did you do? (clean up the streets, plant trees, donate books/clothes, tutor younger children...)</li><li>When and where did you do them? Who did you work with?</li><li>How did you feel about those activities?</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Bài viết tự luận (1 điểm), cô chấm tay, mỗi tiêu chí 0,25: nêu được các hoạt động; nêu thời gian, địa điểm, người cùng làm và cảm xúc; ngữ pháp – từ vựng – chính tả; đoạn văn mạch lạc, có liên kết, 70–80 từ. Dàn ý gợi ý:</p><ul><li><strong>Mở đoạn:</strong> nêu chung – <em>Last summer, my schoolmates and I took part in several community activities.</em></li><li><strong>Thân đoạn:</strong> làm gì, khi nào, ở đâu, cùng ai – <em>Every Saturday morning, we cleaned up the park and planted trees. We also collected old books to donate to poor children.</em></li><li><strong>Kết đoạn:</strong> cảm xúc – <em>We felt tired but very happy because we did something useful.</em></li></ul><p>Dùng thì quá khứ đơn, từ nối <em>Besides, Also, Although</em>.</p><p><strong>Bài mẫu:</strong> <em>Last summer, my schoolmates and I took part in several meaningful community activities in our neighbourhood. Every Saturday morning, we cleaned up the local park and planted trees along the streets. Besides, we collected old books and warm clothes to donate to poor children in a mountainous village. We also helped younger kids in our village review English and Maths. Although we felt a bit tired, we were very happy because we did something useful for our community.</em></p>"
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "Task 1.mp3",
+      "src": "/data/grade7-cki-ninhbinh/audio/nb-g7-22-1.mp3",
+      "duration": 163.07,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "People in my area often have three meals a day: breakfast, lunch, and dinner.\nFor breakfast, we usually have pho or eel soup with bread. Sometimes, we have instant noodles or xoi (sticky rice).\nLunch often starts at 11:30 a.m. Most of us have lunch at home. We often have rice, fish, meat, and vegetables.\nDinner is the main meal of the day. It's also the time when family members gather at home, so it takes a bit longer than the other meals. It often starts at around 7:30 p.m. We usually have rice with a lot of fresh vegetables, and seafood or meat. We normally talk about everyday activities during the meal. Then, we have some fruit and green tea.\nI think the food in my area is fabulous. It's very healthy and delicious."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "Task 2.mp3",
+      "src": "/data/grade7-cki-ninhbinh/audio/nb-g7-22-2.mp3",
+      "duration": 83.79,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Sarah: Hi, Tom! What do you usually do at the weekend?\nTom: Hi, Sarah! On Saturday mornings, I usually ride my bike in the park near my house. It helps me stay healthy and active.\nSarah: That sounds great! How long do you spend cycling?\nTom: About an hour each time. What about you, Sarah? What is your favourite hobby?\nSarah: I love gardening. We have a small garden behind our house with lots of colourful flowers.\nTom: Do you take care of them by yourself?\nSarah: No, my mother helps me water the plants and pull out weeds every afternoon. By the way, I'm going to the flower market this Sunday to buy some flower seeds. Would you like to come with me?\nTom: Sure! I'd love to."
+    }
+  ]
+}

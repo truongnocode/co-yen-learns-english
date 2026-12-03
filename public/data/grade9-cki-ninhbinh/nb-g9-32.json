@@ -1,0 +1,686 @@
+{
+  "id": "nb-g9-32",
+  "number": 32,
+  "title": "Đề 32",
+  "subtitle": "Tiếng Anh 9 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E9-36",
+  "sourceHash": "47073a667897e6e81f325a9319298ee06ef818cf890e7bf9963604806a7bac2a",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A – LISTENING (2.5points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "Part I. Listen to Sarah talking to her friend Jane about the new job. Tick (v) A, B or C. You will hear the conversation twice ( 1.25 points)",
+      "part": "LISTENING",
+      "introHtml": "<p><strong>EXAMPLE</strong> – 0/ Sarah’s boss wants a new ………. A. Manager  B. shop assistant  C. <strong>secretary</strong> (đáp án mẫu: C)</p>",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Sarah usually starts work at ……..</p><p>A. 6:00</p><p>B. 8:30</p><p>C. 9:00</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài nghe: Jane hỏi <em>\"What time do you start in the morning?\"</em> – Sarah: <em>\"<strong>At nine o'clock</strong>. You can catch the eight thirty train with me.\"</em></p><p>8:30 là giờ lên tàu, không phải giờ bắt đầu làm việc. Chọn <strong>C (9:00)</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> In the new job, Jane can earn ……</p><p>A. $ 160 a week</p><p>B. $ 180 a week</p><p>C. $ 210 a week</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"It's six pounds an hour, so that's about… <strong>two hundred and ten pounds a week</strong>.\"</em></p><p>Dịch: Lương 6 bảng một giờ, tức khoảng 210 bảng một tuần. 180 là mức lương công việc cũ của Jane. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Sarah has lunch ………</p><p>A. In a cafe</p><p>B. In a park</p><p>C. At home</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Jane hỏi ăn trưa thế nào, Sarah đáp: <em>\"No, we go to <strong>a little café</strong> near the park.\"</em></p><p>Dịch: Không, chúng tôi đi đến một quán cà phê nhỏ gần công viên. Quán nằm <em>gần</em> công viên chứ không ăn trong công viên. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> In the new job Jane can have ………</p><p>A. 3 weeks’ holiday</p><p>B. 4 weeks’ holiday</p><p>C. 5 weeks’ holiday</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"I have four weeks, some people have five, but when you start, Jane, <strong>you only have three</strong>.\"</em></p><p>Dịch: Tôi có bốn tuần, vài người có năm tuần, nhưng khi mới bắt đầu thì bạn chỉ có ba tuần. Câu hỏi về Jane nên chọn <strong>A (3 tuần)</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> The manager’s name is Mr. ……………</p><p>A. Fawset</p><p>B. Fawcett</p><p>C. Fausett</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"His name's Mr Fawcett. Fawcett. <strong>F-A-W-C-E-T-T</strong>.\"</em></p><p>Sarah đánh vần tên: F-A-W-C-E-T-T → <strong>Fawcett</strong>. Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Part II. Listen to the conversation between Minh and his dad and tick (✔) T (True) or F (False )  ( 1.25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Minh's peers bullied him.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: người bị bắt nạt là <strong>bố</strong>: <em>\"A classmate bullied me.\"</em> (Dad). Còn Minh kể chuyện bị đứng hình trước giáo viên sinh học.</p><p>Vậy không phải bạn của Minh bắt nạt Minh → <strong>F (False)</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Dad could always get things back.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"A big boy in my class was always taking my things. <strong>I could never get anything back</strong>.\"</em></p><p>Dịch: Bố không bao giờ lấy lại được đồ. Câu đề nói <em>always</em> (luôn luôn) → sai → <strong>F (False)</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Dad's peers got his money.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>\"He and his friends waited for me outside the school and snatched my backpack. <strong>They got all my money</strong>.\"</em></p><p>Dịch: Họ lấy hết tiền của bố → <strong>T (True)</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Minh had an embarrassing experience.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: Minh kể <em>\"My mind suddenly went blank. I stood there and couldn't say anything. <strong>I felt so embarrassed</strong>.\"</em></p><p>Dịch: Minh thấy rất xấu hổ → <strong>T (True)</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Minh understood the lesson well.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: Minh nói <em>\"I did [revise], but I actually <strong>learnt it by rote without really understanding the lesson</strong>.\"</em></p><p>Dịch: Em học thuộc lòng mà không thật sự hiểu bài → câu đề sai → <strong>F (False)</strong>.</p>",
+          "note": "Bản đề của thí sinh chỉ in câu 6–9; câu 10 lấy từ bản đáp án bôi vàng của đề."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B – LANGUAGE FOCUS  (2.5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "I. Write the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the questions.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> You should improve your time ______ to keep up with the school deadlines.</p><p>A. manage</p><p>B. management</p><p>C. managed</p><p>D. managing</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><strong>time management</strong> = quản lý thời gian (danh từ ghép: <em>time</em> + danh từ <em>management</em>). Câu: Bạn nên cải thiện kỹ năng quản lý thời gian để kịp các hạn nộp bài ở trường.</p><p><em>manage</em> (động từ), <em>managed</em>, <em>managing</em> không thể đứng sau <em>your time</em> làm danh từ. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>12.</strong> The________ the exam is, the less confident I feel.</p><p>A. more difficulter</p><p>B. difficulter</p><p>C. difficult</p><p>D. more difficult</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>So sánh kép: <strong>The + so sánh hơn …, the + so sánh hơn …</strong>. <em>difficult</em> là tính từ dài (3 âm tiết) nên so sánh hơn là <strong>more difficult</strong> (không thêm -er).</p><p>Dịch: Bài kiểm tra càng khó, tôi càng thấy kém tự tin. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "13",
+          "html": "<p><strong>13.</strong> To reduce waste, our community has decided to ………… on single-use plastics.</p><p>A. cut back</p><p>B. cut up</p><p>C. cut off</p><p>D. cut down</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><strong>cut down on sth</strong> = giảm bớt việc dùng cái gì (đã học trong chương trình lớp 9). Câu: Để giảm rác thải, cộng đồng chúng tôi quyết định giảm đồ nhựa dùng một lần.</p><p><em>cut up</em> (cắt nhỏ), <em>cut off</em> (cắt đứt) sai nghĩa. <em>cut back on</em> cũng gần nghĩa, nhưng đáp án của đề là <em>cut down on</em>. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "14",
+          "html": "<p><strong>14.</strong> Tuan wishes he ____________ English perfectly well.</p><p>A. spoke</p><p>B. speaks</p><p>C. is speaking</p><p>D. has spoken</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu ước ở hiện tại: <strong>wish + S + V (quá khứ đơn)</strong> (ước điều không có thật bây giờ). Do đó dùng <strong>spoke</strong>.</p><p>Dịch: Tuấn ước gì cậu nói tiếng Anh thật giỏi. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "15",
+          "html": "<p><strong>15.</strong> - Lan: “Do you mind carrying this suitcase for me?” - Nam: “______”</p><p>A. Not at all</p><p>B. That’s a good idea.</p><p>C. It’s nice of you to say so.</p><p>D. No, thanks</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>Do you mind + V-ing?</strong> là lời nhờ lịch sự; muốn đồng ý thì đáp <strong>Not at all</strong> (Không phiền chút nào).</p><p>B (đó là ý hay), C (bạn thật tốt khi nói vậy) và D (không, cảm ơn) không hợp với lời nhờ mang vali. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "16",
+          "html": "<p><strong>16.</strong> The company ________ recently _______ its operations to new international markets.</p><p>A. has - expanded</p><p>B. will – expand</p><p>C. expanded</p><p>D. expanding</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Trạng từ <strong>recently</strong> (gần đây) thường đi với <strong>hiện tại hoàn thành</strong>: has + V3 → <strong>has recently expanded</strong>.</p><p>Dịch: Gần đây công ty đã mở rộng hoạt động sang các thị trường quốc tế mới. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "17",
+          "html": "<p><strong>17.</strong> I learnt history by rote and I couldn’t pass the test that required me to think. The underlined phrase “<u>by rote</u>” is closest in meaning to ______.</p><p>A. by heart</p><p>B. mindfully</p><p>C. thinkingly</p><p>D. by accident</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>by rote</strong> = học vẹt, học thuộc lòng máy móc, đồng nghĩa với <strong>by heart</strong> (thuộc lòng).</p><p>Câu: Tôi học thuộc lòng môn lịch sử nên không làm nổi bài kiểm tra đòi hỏi suy nghĩ. <em>mindfully</em> (có ý thức) và <em>thinkingly</em> trái nghĩa; <em>by accident</em> (tình cờ) sai. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "18",
+          "html": "<p><strong>18.</strong> If you ________ too much fast food, you will gain weight.</p><p>A. ate</p><p>B. eat</p><p>C. will eat</p><p>D. eating</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu điều kiện loại 1: <strong>If + S + V (hiện tại đơn), S + will + V</strong>. Mệnh đề chính là <em>you will gain weight</em> nên mệnh đề If dùng hiện tại đơn <strong>eat</strong>.</p><p>Dịch: Nếu bạn ăn quá nhiều đồ ăn nhanh, bạn sẽ tăng cân. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q9",
+          "number": "19",
+          "html": "<p><strong>19.</strong> Does John mind _____________ at home if his patients need his help?</p><p>A. to call</p><p>B. to be called</p><p>C. calling</p><p>D. being asked</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><strong>mind + V-ing</strong> (có phiền khi làm gì không), nên loại A và B (dùng <em>to V</em>).</p><p>Hai phương án V-ing còn lại là C và D; đáp án của đề chọn <strong>calling</strong> (<em>call at</em> = ghé qua, đến nhà bệnh nhân khi họ cần giúp). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q10",
+          "number": "20",
+          "html": "<p><strong>20.</strong> Find the mistake<br>Mary <u>was leaving</u> her house <u>when</u> she <u>was received</u> the message <u>from</u> her father.</p><p>A. was leaving</p><p>B. when</p><p>C. was received</p><p>D. from</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Cấu trúc: <strong>was/were + V-ing when + quá khứ đơn</strong> (đang làm gì thì có việc xen vào). Mệnh đề sau <em>when</em> phải là quá khứ đơn chủ động: <em>she <strong>received</strong> the message</em>, không phải <em>was received</em> (bị động).</p><p>Sửa: <em>was received</em> → <strong>received</strong>. Dịch: Mary đang rời khỏi nhà thì nhận được tin nhắn từ bố. Chọn <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "PART C – READING (2.5 points)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s7",
+      "title": "I. Chose the right sign and notice ( 0,5 points)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong> What does this sign mean?</p><p><img src=\"/data/grade9-cki-ninhbinh/images/f59003b33b072f38.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p>A. Using mobile phones is allowed when pumping gas.</p><p>B. Using mobile phones is prohibited when pumping gas.</p><p>C. Making a phone call is allowed while pumping gas.</p><p>D. Using a mobile phone isn’t dangerous when pumping gas.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Biển ghi <strong>DANGER – DON'T USE CELL PHONE WHILE PUMPING GAS</strong> kèm hình người dùng điện thoại bị gạch chéo → <strong>cấm dùng điện thoại khi đổ xăng</strong> (<em>prohibited</em> = bị cấm).</p><p>A, C, D đều nói được phép hoặc không nguy hiểm, trái với biển. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> Which of the following information is correct?</p><p><img src=\"/data/grade9-cki-ninhbinh/images/f378c4963814ae2d.jpeg\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p>A. The ice cream shop is open for only 2 hours.</p><p>B. Two ice creams will cost the same as one.</p><p>C. You can get free ice cream all afternoon.</p><p>D. You can only buy 2 ice creams at a time.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Biển: <em>\"Dan's Ice Creams – <strong>Buy one, get one free!</strong> (Special offer 12–2 p.m. only)\"</em> = mua một tặng một, chỉ áp dụng từ 12 đến 2 giờ chiều. Vậy trả tiền một kem thì được hai kem → <strong>hai kem giá bằng một kem</strong>.</p><p>A sai (quán không chỉ mở 2 giờ, chỉ khuyến mãi 2 giờ), C sai (không miễn phí cả buổi chiều), D không được nói tới. Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "II. Read the following passage and mark the letter A, B, C, or D to indicate the correct word that best fits each of the numbered blanks. (1.0 point)",
+      "part": "READING",
+      "introHtml": "<p>Tea has been an essential drink and a very unique culture of Vietnamese people for thousands of years. At family (23) ________, meetings, and celebrations, tea and its rituals represent hospitality, (24) ________ for the elderly, and peaceful nature.</p><p>Traditionally drinking tea in Viet Nam is considered a daily habit of the elderly in households and in society. In the morning, people start a new day with (25) _____ cups of tea to refresh their minds. Drinking tea after meals, especially dinner, is also a habit when all family members can gather and talk about what they have done during the day.</p><p>In cities, people usually drink tea from small shops everywhere, (26) ______ in front of the gate of bus terminals, train stations, schools, office buildings, pavements or in quiet alleys. Tea served with ice, lemon and sugar become an interesting modern trend of Vietnamese street culture for youngsters.</p>",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "23",
+          "html": "<p><strong>23.</strong> Chỗ trống (23)</p><p>A. reunions</p><p>B. assemblies</p><p>C. events</p><p>D. shows</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>family reunions</strong> = các buổi họp mặt gia đình (đi cùng <em>meetings, celebrations</em>). <em>assemblies</em> (buổi tập trung đông người, như ở trường) và <em>shows</em> (buổi biểu diễn) không đi với <em>family</em>; <em>family events</em> chung chung và không phải cụm quen thuộc bằng. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "24",
+          "html": "<p><strong>24.</strong> Chỗ trống (24)</p><p>A. notice</p><p>B. recognition</p><p>C. respect</p><p>D. value</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Cụm cố định: <strong>respect for the elderly</strong> = sự kính trọng người cao tuổi. Câu: trà thể hiện lòng hiếu khách, sự kính trọng người lớn tuổi và nét thanh bình.</p><p><em>notice, recognition, value</em> không đi với <em>for the elderly</em> theo nghĩa này. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s8-q3",
+          "number": "25",
+          "html": "<p><strong>25.</strong> Chỗ trống (25)</p><p>A. much</p><p>B. some</p><p>C. a few</p><p>D. few</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>cups</em> là danh từ đếm được số nhiều → loại <em>much</em>. <em>few</em> (rất ít, gần như không có) mang nghĩa tiêu cực, không hợp với thói quen buổi sáng. <strong>a few cups of tea</strong> = vài tách trà là tự nhiên nhất (<em>some cups</em> ít dùng hơn).</p><p>Chọn <strong>C</strong>.</p>",
+          "note": "Hai bản đáp án của đề không thống nhất (bản ngắn gọn ghi C, bản bôi vàng tô B). Chọn C (a few cups of tea) vì là cách nói tự nhiên nhất."
+        },
+        {
+          "id": "s8-q4",
+          "number": "26",
+          "html": "<p><strong>26.</strong> Chỗ trống (26)</p><p>A. such as</p><p>B. so that</p><p>C. such that</p><p>D. so</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><strong>such as</strong> = chẳng hạn như, dùng để nêu ví dụ: quán trà ở khắp nơi, <em>chẳng hạn như</em> trước cổng bến xe, ga tàu, trường học…</p><p><em>so that</em> (để mà), <em>such that</em>, <em>so</em> (vì vậy) không dùng để liệt kê ví dụ. Chọn <strong>A</strong>.</p>",
+          "note": "Bản đáp án ngắn gọn ghi B (so that) nhưng bản bôi vàng ghi A; so that không hợp nghĩa nên chọn A (such as)."
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "II. Read the passage and choose the correct answer A, B, C, or D to each of the questions. (1,0 point)",
+      "part": "READING",
+      "introHtml": "<p>Being a teenager is like navigating a three-ring circus. On one hand, you’re <strong><u>juggling</u></strong> the demands of school, with exams, homework, and projects testing your academic skills. On the other hand, you’re likely involved in extracurricular activities, from sports and clubs to music lessons and volunteering. Add to that the ever-present desire for social interaction with friends and family, and it’s no wonder teenagers often feel stretched thin.</p><p>This constant balancing act can be challenging. Finding enough time to meet all your commitments can be a struggle, leading to feelings of stress and anxiety. Prioritizing tasks and creating a schedule can help, but unexpected events and changes in plans can throw everything out of whack.</p><p>However, navigating this juggling act also offers valuable lessons. It teaches teenagers valuable skills like time management, organization, and prioritization. They learn to be responsible, handle pressure, and adapt to changing situations. Additionally, the diverse experiences gained through academics, activities, and social interactions contribute to personal development and self-discovery.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "27",
+          "html": "<p><strong>27.</strong> What is the main idea of the passage?</p><p>A. Teenagers struggle with balancing school and extracurricular activities.</p><p>B. The challenges of being a teenager resemble a three-ring circus.</p><p>C. Prioritizing tasks is essential for managing stress.</p><p>D. Social interactions contribute to personal development.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu mở đầu: <em>\"Being a teenager is like navigating a <strong>three-ring circus</strong>.\"</em> và cả bài triển khai ý này: tuổi thiếu niên phải xoay xở nhiều việc cùng lúc (học tập, hoạt động ngoại khóa, bạn bè), gây áp lực nhưng cũng cho nhiều bài học.</p><p>Ý chính: <strong>những thách thức của tuổi thiếu niên giống như một rạp xiếc ba vòng</strong>. C và D chỉ là chi tiết, A chỉ nêu một phần. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "28",
+          "html": "<p><strong>28.</strong> The word “juggling” in the passage is closest in meaning to __________.</p><p>A. balancing</p><p>B. dropping</p><p>C. ignoring</p><p>D. performing tricks</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>juggle the demands of school</em> = xoay xở, cân bằng nhiều yêu cầu cùng lúc. Đoạn sau gọi đó là <em>constant <strong>balancing</strong> act</em>. Vậy <strong>balancing</strong> gần nghĩa nhất.</p><p><em>dropping</em> (đánh rơi), <em>ignoring</em> (bỏ qua) sai nghĩa; <em>performing tricks</em> chỉ là nghĩa đen của tung hứng. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "29",
+          "html": "<p><strong>29.</strong> What contributes to the feeling of being \"stretched thin\" for teenagers?</p><p>A. Social interactions with friends and family</p><p>B. Unexpected events and changes in plans</p><p>C. Academic exams and homework</p><p>D. Extracurricular activities</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Đoạn 1: sau việc học và hoạt động ngoại khóa, bài viết nói <em>\"<strong>Add to that</strong> the ever-present desire for social interaction with friends and family, and <strong>it's no wonder</strong> teenagers often feel stretched thin.\"</em></p><p>Dịch: Thêm vào đó là mong muốn giao tiếp với bạn bè và gia đình, nên chẳng lạ gì khi thanh thiếu niên thấy quá tải. Câu trả lời theo đáp án của đề là <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "30",
+          "html": "<p><strong>30.</strong> How do diverse experiences contribute to teenagers' personal development?</p><p>A. By improving time management skills</p><p>B. By enhancing social interactions</p><p>C. By teaching organization</p><p>D. By fostering self-discovery</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Đoạn cuối: <em>\"the diverse experiences gained through academics, activities, and social interactions contribute to <strong>personal development and self-discovery</strong>.\"</em></p><p>Dịch: Những trải nghiệm đa dạng góp phần vào sự phát triển cá nhân và tự khám phá bản thân. Chọn <strong>D</strong> (fostering self-discovery).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "PART D. WRITING (2.5points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "* Arranging the paragraph and the sentences – 31. Arranging the paragraph (0,25Pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong> <br>a. Secondly, sharing housework helps to alleviate stress and prevent burnout. By dividing tasks, everyone can have more time and energy for self-care and leisure activities, thereby improving overall well-being.<br>b. In conclusion, when both men and women go out to work, sharing housework is essential to keep a happy family.<br>c. Firstly, it promotes fairness and equality within relationships by distributing responsibilities and preventing the burden from falling solely on one person.<br>d. Lastly, it promotes a clean and organized living environment, resulting in a more comfortable and harmonious home for all occupants.<br>e. Sharing housework brings numerous benefits to individuals and households alike.</p><p>A. c - a - d - e – b</p><p>B. e - c - a - d – b</p><p>C. b - c - a - d – e</p><p>D. a - d - b - e - c</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu <strong>e</strong> nêu ý chung (chia sẻ việc nhà mang lại nhiều lợi ích) nên mở đoạn; các lợi ích xếp theo từ nối <strong>Firstly (c) – Secondly (a) – Lastly (d)</strong>; câu <strong>b</strong> (<em>In conclusion</em>) kết đoạn.</p><p>Thứ tự đúng: <strong>e – c – a – d – b</strong>. Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "* Arranging the sentences (0,5Pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "32",
+          "html": "<p>32. the vacation destination yet./ made a/ We haven't/ final decision on /</p><p>→ ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "We haven't made a final decision on the vacation destination yet.",
+            "We haven’t made a final decision on the vacation destination yet."
+          ],
+          "explanation": "<p>Thì hiện tại hoàn thành phủ định: <strong>S + haven't + V3</strong> → <em>We haven't made</em>; cụm <em>make a decision on sth</em> (đưa ra quyết định về…) → <em>made a final decision on the vacation destination</em>; <strong>yet</strong> đứng cuối câu phủ định.</p><p>Đáp án: <strong>We haven't made a final decision on the vacation destination yet.</strong> – Chúng tôi vẫn chưa quyết định cuối cùng về nơi đi nghỉ.</p>"
+        },
+        {
+          "id": "s12-q2",
+          "number": "33",
+          "html": "<p>33. have good health. / do regular exercise/, you may / If you /</p><p>→ ……………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "If you do regular exercise, you may have good health.",
+            "If you do regular exercise, you may have good heath."
+          ],
+          "explanation": "<p>Câu điều kiện loại 1: <strong>If + S + V (hiện tại đơn), S + may/will + V</strong>. Mệnh đề If: <em>If you do regular exercise</em>; mệnh đề chính: <em>you may have good health</em>.</p><p>Đáp án: <strong>If you do regular exercise, you may have good health.</strong> – Nếu tập thể dục đều đặn, bạn có thể có sức khỏe tốt.</p>",
+          "note": "Đề gốc in sai chính tả “heath”; đã sửa thành “health” (cả hai cách viết đều được chấm đúng)."
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "* Rewrite the following sentences as directed (using the suggested words) so that the meanings stay the same, with NO MORE THAN THREE WORDS. (0,75 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "34",
+          "html": "<p>34. Taking care of both physical and mental health is important.</p><p>→ It is important to ………………………………. both physical and mental health</p>",
+          "kind": "text",
+          "answers": [
+            "take care of",
+            "to take care of",
+            "It is important to take care of both physical and mental health."
+          ],
+          "explanation": "<p><strong>Taking care of sth is important</strong> = <strong>It is important to take care of sth</strong>: chuyển chủ ngữ V-ing thành chủ ngữ giả <em>It</em> + <em>to V</em>. Vì <em>to</em> đã có sẵn trong câu, chỗ trống điền <strong>take care of</strong> (3 từ).</p><p>Đáp án: <strong>It is important to take care of both physical and mental health.</strong> – Chăm sóc cả sức khỏe thể chất và tinh thần là quan trọng.</p>",
+          "referenceHtml": "<p>34. Taking care of both physical and mental health is important.</p><p>→ It is important <strong>to take care</strong> of both physical and mental health.</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "35",
+          "html": "<p>35. We read many books, we have much knowledge.</p><p>→ The more ...........................……….……., the more knowledge we have.</p>",
+          "kind": "text",
+          "answers": [
+            "books we read",
+            "we read books",
+            "The more books we read, the more knowledge we have."
+          ],
+          "explanation": "<p>So sánh kép: <strong>The more + danh từ + S + V, the more + danh từ + S + V</strong> (càng… càng…). <em>read many books</em> → <em>The more <strong>books we read</strong></em>; <em>have much knowledge</em> → <em>the more knowledge we have</em>.</p><p>Đáp án: <strong>The more books we read, the more knowledge we have.</strong> – Chúng ta đọc càng nhiều sách thì càng có nhiều kiến thức.</p>",
+          "referenceHtml": "<p>35. We read many books, we have much knowledge.</p><p>→ The more <strong>books we read</strong>, the more knowledge we have.</p>"
+        },
+        {
+          "id": "s13-q3",
+          "number": "36",
+          "html": "<p>36. He doesn’t have a new computer.</p><p>→ He wishes ...............................................new computer.</p>",
+          "kind": "text",
+          "answers": [
+            "he had a",
+            "He wishes he had a new computer."
+          ],
+          "explanation": "<p>Câu ước điều không có thật ở hiện tại: <strong>wish + S + V (quá khứ đơn)</strong>. Câu gốc phủ định (<em>doesn't have</em>) → câu ước khẳng định <em>he had a</em> (3 từ).</p><p>Đáp án: <strong>He wishes he had a new computer.</strong> – Anh ấy ước gì có một chiếc máy tính mới.</p>",
+          "referenceHtml": "<p>36. He doesn’t have a new computer.</p><p>→ He wishes <strong>he had a</strong> new computer.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "37. Write a paragraph (100-120 words) about the most pleasant or unpleasant experience you had at school. (1.0 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "37",
+          "html": "<p>Write a paragraph (100-120 words) about the most pleasant or unpleasant experience you had at school.</p><p>+ What experience is that?</p><p>+ When was that?</p><p>+ Where did that happen?</p><p>+ What happened?</p><p>+ What did you do?</p><p>+ How did you feel about that?</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p><strong>Gợi ý dàn ý:</strong></p><ul><li><em>Câu chủ đề:</em> nêu trải nghiệm vui hoặc buồn nhất ở trường (What experience is that?).</li><li><em>Thân đoạn:</em> khi nào, ở đâu, chuyện gì xảy ra, em đã làm gì (dùng quá khứ đơn, từ nối <em>At first, Then, However, After that</em>).</li><li><em>Kết đoạn:</em> cảm xúc và điều em rút ra.</li></ul><p><strong>Biểu điểm của đề (1,0 điểm):</strong> mỗi ý 0,125 điểm – câu chủ đề (chủ đề, ý chính); 3 câu triển khai kèm ví dụ / giải thích; câu kết; từ nối và dấu câu (ít nhất 3 từ nối); ngữ pháp (dưới 3 lỗi); chính tả và từ vựng (dưới 3 lỗi).</p><p><strong>Đoạn mẫu:</strong> <em>One of my most pleasant experiences at school was winning the first prize in an English speaking contest. It happened last semester in my school's main auditorium, which was crowded with teachers and students. At first, I felt extremely nervous when I walked onto the stage because everyone was looking at me. However, I took a deep breath, smiled confidently, and delivered my speech smoothly. When the judges announced my name as the winner, I could hardly believe my ears. I felt overwhelmed with joy and pride as my classmates cheered loudly for me. That memorable day boosted my confidence and motivated me to work even harder in the future.</em></p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe đầy đủ",
+      "sourceName": "audio_extracted (1).m4a",
+      "src": "/data/grade9-cki-ninhbinh/audio/nb-g9-32-1.mp3",
+      "duration": 720.45,
+      "sectionIds": [
+        "s2",
+        "s3"
+      ],
+      "transcript": "Jane: 368879.\nSarah: Jane? It's Sarah. Are you still looking for a job?\nJane: Yes, I am actually.\nSarah: Well, my boss, who's the sales manager, needs a new secretary.\nJane: Oh, well, tell me something about the job.\nSarah: Well, Jane, it's a full-time job, five days a week.\nJane: What time do you start in the morning?\nSarah: At nine o'clock. You can catch the eight thirty train with me.\nJane: OK, and what's the pay like? I got a hundred and eighty pounds a week in my last job.\nSarah: Oh, you can earn more here. It's six pounds an hour, so that's about, um, two hundred and ten pounds a week.\nJane: What do you do for lunch, Sarah? Do you take sandwiches?\nSarah: No, we go to a little café near the park.\nJane: And how many weeks' holiday do you have?\nSarah: Well, I have four weeks, some people have five, but when you start, Jane, you only have three.\nJane: Right, I see … um … shall I phone the sales manager?\nSarah: Yes, why not? His name's Mr Fawcett.\nJane: What?\nSarah: Fawcett. F-A-W-C-E-T-T.\nJane: Well, thanks very much.\nSarah: Good luck. Bye, Jane.\nJane: Bye.\n\nSon: Dad, what was your worst experience at school?\nDad: A classmate bullied me.\nSon: Really? What happened, Dad?\nDad: A big boy in my class was always taking my things. I could never get anything back. Once, he and his friends waited for me outside the school and snatched my backpack. They got all my money.\nSon: What did you do then?\nDad: I was so angry that I fought back.\nSon: Wow! What happened next?\nDad: He was totally surprised, but then he returned my money and went away. What about you?\nSon: Well, it was just last week. My biology teacher checked our understanding of the previous lesson. My mind suddenly went blank. I stood there and couldn't say anything. I felt so embarrassed.\nDad: So what happened then?\nSon: I got a zero.\nDad: Sorry about that.\nSon: It was such a terrible experience.\nDad: Didn't you revise the lesson?\nSon: I did, but I actually learnt it by rote without really understanding the lesson."
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): chọn A, B, C trong cuộc gọi Sarah – Jane về công việc mới (giờ làm, lương, bữa trưa, ngày nghỉ, tên quản lý); chọn True/False trong hội thoại Minh và bố về trải nghiệm đáng nhớ ở trường.</li><li>Kiến thức ngôn ngữ (2,5 điểm): 10 câu trắc nghiệm (time management, so sánh kép, cut down on, câu ước, hiện tại hoàn thành, câu điều kiện loại 1, mind + V-ing, by rote, tìm lỗi sai) và hội thoại.</li><li>Đọc (2,5 điểm): biển cấm dùng điện thoại khi đổ xăng và biển khuyến mãi kem; điền từ về văn hóa uống trà của người Việt; đọc hiểu về cuộc sống nhiều áp lực của thiếu niên.</li><li>Viết (2,5 điểm): sắp xếp đoạn văn về chia sẻ việc nhà; sắp xếp từ; viết lại câu (it is important to, so sánh kép, câu ước); viết đoạn văn 100–120 từ về trải nghiệm vui hoặc buồn nhất ở trường.</li></ul>",
+  "reviewed": true
+}

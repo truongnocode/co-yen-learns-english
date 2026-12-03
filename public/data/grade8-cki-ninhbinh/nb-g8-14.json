@@ -1,0 +1,689 @@
+{
+  "id": "nb-g8-14",
+  "number": 14,
+  "title": "Đề 14",
+  "subtitle": "Tiếng Anh 8 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E8-19",
+  "sourceHash": "1650a0d353d7c781f1e21216ef72069d4aba707e5591d76c4adaad9bf612dd7f",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A. LISTENING (2,5 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. Listen to a talk about an important ceremony in Viet Nam and choose the best answer A, B or C. You will listen twice. (1.25 pt)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> ………… is the most important ceremony before the wedding?<br> <strong>A.</strong> Valentine\t\t<strong>B.</strong> Engagement\t\t<strong>C.</strong> Meeting</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "<p>Bài nghe nói về lễ quan trọng nhất trước đám cưới ở Việt Nam, đó là <strong>lễ ăn hỏi / đính hôn</strong> (<em>engagement</em>). <em>Valentine</em> là ngày lễ tình nhân và <em>meeting</em> là cuộc gặp gỡ, không phải nghi lễ trước hôn lễ. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> The groom’s family brings………… to the bride’s family on engagement day.<br> <strong>A.</strong> lucky money\t\t<strong>B.</strong> rice\t\t<strong>C.</strong> the gifts</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "<p>Trong ngày ăn hỏi, nhà trai mang <strong>các món quà</strong> (<em>the gifts</em>, thường là mâm quả) sang nhà gái. Bài nghe không nói đến tiền mừng hay gạo. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> The young couple prays in front of the bride’s family …………to ask for the approval of the ancestors.<br> <strong>A.</strong> altar\t\t<strong>B.</strong> entrance\t\t<strong>C.</strong> attic</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "<p>Đôi trẻ thắp hương trước <strong>bàn thờ</strong> (<em>altar</em>) của nhà gái để xin phép tổ tiên chấp thuận. <em>entrance</em> = lối vào, <em>attic</em> = gác mái nên không hợp nghĩa. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Following the engagement …………... giving, both representatives introduce the members of both families in an order.<br> <strong>A.</strong> hat\t\t<strong>B.</strong> ring\t\t<strong>C.</strong> sing</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "<p>Sau phần <strong>trao nhẫn</strong> (<em>ring giving</em>), đại diện hai bên giới thiệu các thành viên của hai gia đình. Cụm <em>engagement ring</em> (nhẫn đính hôn) hợp với chủ đề; <em>hat</em> = mũ, <em>sing</em> = hát. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> After the engagement ceremony, the parents of bride’s family bring …………. to their friends, family members and neighbors.<br> <strong>A.</strong> thank-you card\t\t<strong>B.</strong> gifts\t\t<strong>C.</strong> wedding cards with gifts</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "explanation": "<p>Sau lễ ăn hỏi, bố mẹ cô dâu mang <strong>thiệp mời cưới kèm quà</strong> (<em>wedding cards with gifts</em>) đến bạn bè, họ hàng và hàng xóm. Đáp án <strong>C</strong> (theo bản đáp án của cô).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. Listen to a talk about minority children and tick true (T) or false (F) to the statement (1,25 pt)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Ethnic minority children learn to work from an early age, usually at six.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "Đáp án: <strong>T</strong>. Bài nghe: <em>“They learn to work from an early age, usually at six.”</em>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Boys help raise the family’s livestock.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "Đáp án: <strong>T</strong>. Bài nghe: <em>“Boys learn to do what their fathers do. They grow crops, raise the family's livestock, and catch fish.”</em>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Children learn traditions through music.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "Đáp án: <strong>F</strong>. Bài nghe: <em>“They hear stories or legends of heroes from their grandparents… This is how the elders pass on traditions”</em>: truyền thống được truyền qua câu chuyện, không phải qua âm nhạc."
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Nowadays, the number of minority children going to school is staying the same.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "Đáp án: <strong>F</strong>. Bài nghe: <em>“Nowadays, more and more minority children are going to school.”</em> (ngày càng nhiều), nghĩa là số lượng tăng, không giữ nguyên."
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Children from other ethnic groups can play new games and learn new things at school.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "Đáp án: <strong>T</strong>. Bài nghe: <em>“There, they meet children from other ethnic groups. They play new games and learn new things.”</em>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B: LANGUAGE (2.5 POINTS)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "I. Choose the best answer A, B, C or D to complete the sentences (1,75 pt)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> My brother is crazy ________ messaging his friends after school.<br> <strong>A.</strong> in\t\t<strong>B.</strong> at\t\t<strong>C.</strong> of\t\t<strong>D.</strong> about</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Cụm <strong>be crazy about + V-ing/danh từ</strong> = phát cuồng, rất mê điều gì. Nghĩa: Em trai mình rất mê nhắn tin với bạn sau giờ học. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>12.</strong> The farmers must operate the combine harvester ________ than before.<br> <strong>A.</strong> careful\t\t<strong>B.</strong> most carefully\t\t<strong>C.</strong> more carefully\t\t<strong>D.</strong> more careful</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Cần một <strong>trạng từ so sánh hơn</strong> bổ nghĩa cho động từ <em>operate</em>, có <em>than</em> đi sau: <strong>more carefully than</strong> (cẩn thận hơn). <em>careful</em> là tính từ; <em>most carefully</em> là so sánh nhất. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "13",
+          "html": "<p><strong>13.</strong> I’m searching for __________ information about the lifestyle of the Van Kieu in central Viet Nam.<br> <strong>A.</strong> some\t\t<strong>B.</strong> many\t\t<strong>C.</strong> an\t\t<strong>D.</strong> few</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p><strong>information</strong> là danh từ không đếm được. Với danh từ không đếm được dùng <em>some</em>; không dùng <em>many</em>, <em>few</em> (đi với danh từ đếm được số nhiều) hay <em>an</em>. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "14",
+          "html": "<p><strong>14.</strong> <strong>A:</strong> ___________ do you like best about Sa Pa?<br><strong>B:</strong> I like its local markets best.<br> <strong>A.</strong> Why<br><strong>B.</strong> What<br><strong>C.</strong> Where<br><strong>D.</strong> When</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>B trả lời bằng một sự vật (<em>its local markets</em> – các khu chợ địa phương) nên câu hỏi dùng <strong>What</strong> (Bạn thích điều gì nhất ở Sa Pa?). <em>Why/Where/When</em> hỏi lý do, nơi chốn, thời gian. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "15",
+          "html": "<p><strong>15.</strong> Jane is very tired; __________, she has to help her son with his homework.<br> <strong>A.</strong> but\t\t<strong>B.</strong> therefore\t\t<strong>C.</strong> because\t\t<strong>D.</strong> however</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Hai vế đối lập: Jane rất mệt, <strong>tuy nhiên</strong> cô vẫn phải kèm con làm bài tập. Dùng <strong>however</strong> sau dấu chấm phẩy và có dấu phẩy phía sau. <em>therefore</em> chỉ kết quả; <em>but/because</em> không đứng sau dấu chấm phẩy kiểu này. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "16",
+          "html": "<p><strong>16.</strong> Tet is a good time for family ________ especially for those who live far from their home.<br> <strong>A.</strong> meetings\t\t<strong>B.</strong> reunions\t\t<strong>C.</strong> members\t\t<strong>D.</strong> bonding</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Cụm <strong>family reunion</strong> = cuộc sum họp gia đình. Tết là dịp tốt để sum họp, nhất là với người sống xa nhà. Số nhiều <em>reunions</em> khớp với “time for family reunions”. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "17",
+          "html": "<p><strong>17.</strong> <strong>Hoa:</strong> “Can you tell me more about the English club, please?”<br><strong>Lan:</strong> “…………...”<br> <strong>A.</strong> Yes, I’d love to.<br><strong>B.</strong> I like it.<br><strong>C.</strong> Certainly<br><strong>D.</strong> I’m glad you like it</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Hoa nhờ Lan cung cấp thêm thông tin. Lời đáp phù hợp là nhận lời giúp: <strong>Certainly</strong> (Tất nhiên rồi). <em>Yes, I’d love to</em> dùng để nhận lời mời; <em>I like it</em> và <em>I’m glad you like it</em> không trả lời yêu cầu. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "18",
+          "html": "<p><strong>18.</strong> <strong>Circle the letter A, B, C, or D to indicate the underlined part that needs correction. (0,25 pt)</strong><br>In <u>England</u>, you <u>must</u> go to <u>the school</u> until you <u>are</u> 16.<br><br> <strong>A.</strong> England<br> <strong>B.</strong> must<br> <strong>C.</strong> the school<br> <strong>D.</strong> are</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Cụm <strong>go to school</strong> (đi học) không có mạo từ <em>the</em>. Sửa <em>the school</em> → <em>school</em>: <em>In England, you must go to school until you are 16.</em> – Ở Anh, bạn phải đi học đến năm 16 tuổi. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Question 19-20. Put the correct form of the verbs (0,5 pt)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "19",
+          "html": "<p><strong>19.</strong> Young students fancy (use) ______________ tablets when studying online.</p>",
+          "kind": "text",
+          "answers": [
+            "using"
+          ],
+          "explanation": "<p><strong>fancy + V-ing</strong> (thích làm gì). Vì vậy dạng đúng của <em>use</em> là <strong>using</strong>: <em>Young students fancy using tablets when studying online.</em> – Học sinh nhỏ tuổi thích dùng máy tính bảng khi học trực tuyến.</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "20",
+          "html": "<p><strong>20.</strong> Next year we (build) ________________ a house overlooking the lake.</p>",
+          "kind": "text",
+          "answers": [
+            "will build",
+            "'ll build",
+            "are going to build"
+          ],
+          "explanation": "<p>Có <em>Next year</em> (năm sau) nên diễn tả dự định/việc sẽ xảy ra trong tương lai: <strong>will build</strong> (tương lai đơn). Câu: <em>Next year we will build a house overlooking the lake.</em> – Năm sau chúng tôi sẽ xây một ngôi nhà nhìn ra hồ.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "PART C: READING (2.6 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s8",
+      "title": "I. Read the sign / notice and choose the best answer (Questions 21–22)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong> What is the message of this sign?</p><p><img src=\"/data/grade8-cki-ninhbinh/images/0591898b96aa7c98.jpeg\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> You should use more water for gardening.<br> <strong>B.</strong> Turn off the tap to save water.<br> <strong>C.</strong> The water is unsafe for drinking.<br> <strong>D.</strong> You can drink water from this tap.</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Biển có hình vòi nước bị gạch chéo trong vòng tròn đỏ, nghĩa là <strong>hãy khóa vòi nước để tiết kiệm nước</strong>. Các phương án khác (dùng nhiều nước hơn, nước không an toàn, có thể uống) đều không phù hợp với hình. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> What should visitors do before entering the stilt house?</p><p><img src=\"/data/grade8-cki-ninhbinh/images/c811f034770d913b.jpeg\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> Keep their shoes on.<br> <strong>B.</strong> Leave their bags outside.<br> <strong>C.</strong> Take off their shoes when coming in.<br> <strong>D.</strong> Take photos at the entrance.</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Biển ghi <strong>KINDLY REMOVE SHOES BEFORE ENTERING</strong> (Xin vui lòng cởi giày trước khi vào), có hình đôi giày bị gạch bỏ. Vậy du khách phải <strong>cởi giày khi vào nhà sàn</strong>. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "I. Read the passage and mark A, B, C, or D to indicate the correct word or phrase that best fits (1.0 pt)",
+      "part": "READING",
+      "introHtml": "<p>American people like to say ‘Thank you’ and ‘Excuse me’ in different situations. People of many countries do so, too. It’s a very good habit.</p><p>You should say ‘Thank you’ when someone helps you do something, when someone says you do your work well, or your city is very beautiful. ‘Thank you’ is used not <strong>(23)</strong> ________ between friends, but also between parents and children, brothers and sisters, and other family members or relatives.</p><p>‘Excuse me’ is another short <strong>(24)</strong> ________ they use. When you hear someone say so behind you, you know that somebody wants to walk past you and doesn’t want to hit you.</p><p>It’s not polite to interrupt others <strong>(25)</strong> ________ they are talking. If you want to speak to one of them, say ‘Excuse me’ first, and then begin to talk. You should also do so when you want to cough or make any noise before others. Let’s all <strong>(26)</strong> ________ to say ‘Thank you’ and ‘Excuse me’.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "23",
+          "html": "<p><strong>23.</strong> <strong>A.</strong> only\t\t<strong>B.</strong> some\t\t<strong>C.</strong> any\t\t<strong>D.</strong> a few</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Cấu trúc <strong>not only … but also …</strong> (không chỉ … mà còn …): <em>‘Thank you’ is used not <strong>only</strong> between friends, but also between parents and children…</em> Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "24",
+          "html": "<p><strong>24.</strong> <strong>A.</strong> word\t\t<strong>B.</strong> sentence\t\t<strong>C.</strong> communication\t\t<strong>D.</strong> speech</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>‘Excuse me’ chỉ gồm hai từ, nên là một <strong>từ/cụm ngắn</strong> (<em>word</em>) mà người Mỹ hay dùng: <em>another short word they use</em>. <em>sentence</em> = câu hoàn chỉnh, <em>communication</em> = sự giao tiếp, <em>speech</em> = bài phát biểu. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "25",
+          "html": "<p><strong>25.</strong> <strong>A.</strong> what\t\t<strong>B.</strong> which\t\t<strong>C.</strong> where\t\t<strong>D.</strong> when</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Chỗ trống nối với mệnh đề chỉ thời gian: <em>interrupt others <strong>when</strong> they are talking</em> – ngắt lời người khác <strong>khi</strong> họ đang nói. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "26",
+          "html": "<p><strong>26.</strong> <strong>A.</strong> research\t\t<strong>B.</strong> educate\t\t<strong>C.</strong> learn\t\t<strong>D.</strong> teach</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "note": "Bản bôi vàng in sẵn chữ “learn” và đổi câu hỏi thành “one (26) them”; theo đề gốc, chỗ trống 26 là learn, cùng đáp án C.",
+          "explanation": "<p><strong>learn to + V</strong> = học cách làm gì: <em>Let’s all learn to say ‘Thank you’ and ‘Excuse me’</em> – Hãy cùng học cách nói “Cảm ơn” và “Xin lỗi/Xin phép”. <em>teach/educate</em> cần có tân ngữ chỉ người; <em>research</em> không đi với <em>to say</em>. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "II. Read the following passage and do the tasks below (1.0 pt)",
+      "part": "READING",
+      "introHtml": "<p><strong>Bac Ha Sunday Fair</strong></p><p>Bac Ha Sunday Fair in Lao Cai is the largest and most colorful highland market in Viet Nam.</p><p>Every Sunday, the market is crowded with the minority people from villages far and near. The Flower Hmong, Tay, Nung, Dao and other ethnic groups come wearing their colorful traditional costumes. They come on foot or on horseback, bringing with them anything they can exchange. These goods may be vegetables and fruits they grow in their gardens or medicinal plants they gather from the forests and mountains. They also sell other items like the clothing they weave or silver jewelry they make. The market has a large place to sell poultry and animals like chickens, ducks, dogs, buffaloes and horses.</p><p>Bac Ha Sunday Fair is also a place for people to meet and chat. After they finish their market activities, they gather around a big hot pan of thang co, a famous traditional Hmong food from horse meat. Young people come there with the hope of finding a lover.</p>",
+      "questions": [
+        {
+          "id": "s10-q1",
+          "number": "27",
+          "html": "<p><strong>27.</strong> How often does Bac Ha Sunday Fair in Lao Cai take place?<br> <strong>A.</strong> Every day<br> <strong>B.</strong> Every week<br> <strong>C.</strong> Every weekend<br> <strong>D.</strong> Every month</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài đọc: <em>\"<strong>Every Sunday</strong>, the market is crowded…\"</em> – Chợ họp vào mỗi Chủ nhật, tức là <strong>mỗi tuần một lần</strong> (<em>every week</em>). Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s10-q2",
+          "number": "28",
+          "html": "<p><strong>28.</strong> How do the minority people from villages far and near go to the market?<br> <strong>A.</strong> They go by bike.<br> <strong>B.</strong> They ride horses.<br> <strong>C.</strong> They go on foot.<br> <strong>D.</strong> They walk or come on horseback.</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài đọc: <em>\"They come <strong>on foot or on horseback</strong>…\"</em> – Họ đi bộ hoặc đi bằng ngựa. Chỉ phương án D nêu đủ cả hai cách. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s10-q3",
+          "number": "29",
+          "html": "<p><strong>29.</strong> What can people buy or exchange at Bac Ha Sunday Fair?<br> <strong>A.</strong> Only vegetables and fruits from local gardens.<br> <strong>B.</strong> Traditional clothes, silver jewelry, farm products and animals.<br> <strong>C.</strong> Only medicinal plants and traditional food.<br> <strong>D.</strong> Modern clothes, electronic devices and household items.</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài đọc kể các hàng hóa: rau quả, dược liệu, <strong>quần áo tự dệt, trang sức bạc</strong> và <strong>gia cầm, gia súc</strong> (gà, vịt, chó, trâu, ngựa). Phương án B bao quát đúng các loại này. A và C dùng <em>Only</em> nên thiếu; D (đồ hiện đại, điện tử) không được nhắc. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s10-q4",
+          "number": "30",
+          "html": "<p><strong>30.</strong> Why do young people come to Bac Ha Sunday Fair?<br> <strong>A.</strong> To buy horses and other farm animals.<br> <strong>B.</strong> To learn how to cook traditional Hmong food.<br> <strong>C.</strong> To meet new people and hopefully find a lover.<br> <strong>D.</strong> To exchange medicinal plants from the forests.</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Bài đọc: <em>\"Young people come there <strong>with the hope of finding a lover</strong>.\"</em> – Người trẻ đến chợ với hy vọng tìm được người yêu. Chợ cũng là nơi gặp gỡ, trò chuyện. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "PART D: WRITING (2.5 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s12",
+      "title": "I. Arrange the sentences to make a complete dialogue. (0,25 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong> <br>a. Yes, I’m certain it will.<br>b. Do you think online learning will become more popular?<br>c. Why are you so sure?<br>d. Because it gives students more flexible ways to study.<br><br> <strong>A.</strong> b – a – c – d<br> <strong>B.</strong> b – c – a – d<br> <strong>C.</strong> a – b – d – c<br> <strong>D.</strong> c – d – b – a</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "explanation": "<p>Hội thoại mở đầu bằng câu hỏi <strong>b</strong> (Bạn có nghĩ học trực tuyến sẽ phổ biến hơn không?) → trả lời <strong>a</strong> (Có, mình chắc chắn là vậy) → hỏi lý do <strong>c</strong> (Sao bạn chắc thế?) → giải thích <strong>d</strong> (Vì nó cho học sinh cách học linh hoạt hơn). Thứ tự <strong>b – a – c – d</strong>. Đáp án <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "II. Rearrange these words to make a meaningful sentence. (0.5 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "32",
+          "html": "<p><strong>32.</strong> ethnic/ There/ Viet Nam/ in/ groups/ 54/ are/</p>\n<p><strong>→</strong> ___________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "There are 54 ethnic groups in Viet Nam.",
+            "There are 54 ethnic groups in Viet Nam"
+          ],
+          "explanation": "<p>Cấu trúc <strong>There are + số lượng + danh từ số nhiều + nơi chốn</strong>. Ghép: <em>There are 54 ethnic groups in Viet Nam.</em> – Việt Nam có 54 dân tộc.</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "33",
+          "html": "<p><strong>33.</strong> a computer / health problems / Sitting / in front of / all day / can cause /</p>\n<p><strong>→</strong> ___________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "Sitting in front of a computer all day can cause health problems."
+          ],
+          "explanation": "<p>Chủ ngữ là một cụm V-ing: <strong>Sitting in front of a computer all day</strong> (ngồi trước máy tính cả ngày), động từ khuyết thiếu <strong>can cause</strong>, tân ngữ <strong>health problems</strong>. Đáp án: <em>Sitting in front of a computer all day can cause health problems.</em> – Ngồi trước máy tính cả ngày có thể gây ra các vấn đề sức khỏe.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "III. Complete the second sentence so that it means the same as the sentence before. (0.75 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "34",
+          "html": "<p><strong>34.</strong> The Dao families live simply, but they enjoy their way of life.</p>\n<p>Even though ________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "the Dao families live simply, they enjoy their way of life",
+            "Even though the Dao families live simply, they enjoy their way of life",
+            "The Dao families live simply, they enjoy their way of life"
+          ],
+          "explanation": "<p><strong>but</strong> (nhưng) có thể đổi thành <strong>even though + mệnh đề</strong> (mặc dù…), và khi đó <em>không dùng but</em> ở vế sau: <em>Even though the Dao families live simply, they enjoy their way of life.</em> – Mặc dù các gia đình người Dao sống giản dị, họ vẫn yêu thích lối sống của mình.</p>"
+        },
+        {
+          "id": "s14-q2",
+          "number": "35",
+          "html": "<p><strong>35.</strong> Dung learns English better than his brother.</p>\n<p>Dung’s brother doesn’t learn ________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "English as well as Dung",
+            "English as well as Dung does",
+            "English as well as Dung.",
+            "English so well as Dung"
+          ],
+          "note": "Bản đáp án ngắn gọn ghi “…as well as his brother” (lặp lại chủ ngữ, sai nghĩa); dùng theo bản bôi vàng: “doesn’t learn English as well as Dung”.",
+          "explanation": "<p>So sánh hơn <em>better than</em> đổi sang so sánh bằng phủ định: <strong>not … as + trạng từ + as</strong>. <em>better</em> là dạng so sánh của <em>well</em>, nên: <em>Dung’s brother doesn’t learn English <strong>as well as</strong> Dung.</em> – Em/anh của Dũng học tiếng Anh không giỏi bằng Dũng.</p>"
+        },
+        {
+          "id": "s14-q3",
+          "number": "36",
+          "html": "<p><strong>36.</strong> If you are not careful with what you eat, you will get overweight.</p>\n<p>Unless ________________________________________________</p>",
+          "kind": "text",
+          "answers": [
+            "you are careful with what you eat, you will get overweight",
+            "Unless you are careful with what you eat, you will get overweight"
+          ],
+          "note": "Bản đáp án ngắn gọn ghi “If you are careful…” (không dùng unless, sai nghĩa); dùng theo bản bôi vàng.",
+          "explanation": "<p><strong>Unless = If … not</strong>. Vì <em>unless</em> đã có nghĩa phủ định, ta bỏ <em>not</em>: <em>If you are not careful</em> → <em>Unless you are careful</em>. Vế sau giữ nguyên: <em>Unless you are careful with what you eat, you will get overweight.</em> – Nếu bạn không cẩn thận với những gì mình ăn, bạn sẽ bị thừa cân.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "IV. Write a paragraph (80 - 100 words) the things you do to help your family. You can use the cues given below. (1,0 pt)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "37",
+          "html": "<p>You can use the cues given below:</p><ul><li>Take care of the house (clean the house, wash up, empty small trash bins, water plants or garden….)</li><li>Help parents to earn a little bit money (herd the buffaloes, collect crops, make handmade crafts,…)</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Bài viết tự luận (1 điểm), cô chấm tay. <strong>Dàn ý:</strong> (1) Mở đoạn: <em>I do many things to help my family every day.</em> (2) Thân đoạn: việc nhà – <em>I usually clean my room, wash the dishes, empty small trash bins and water the plants</em>; giúp bố mẹ kiếm thêm – <em>I help them collect crops, herd the buffaloes or make handmade crafts</em>. (3) Kết đoạn: cảm xúc – <em>I feel happy and proud because I can help my family.</em></p><p>Dùng thì hiện tại đơn và trạng từ tần suất (<em>usually, sometimes, every day</em>), từ nối <em>First, Besides, Although</em>. Viết 80–100 từ. Cô chấm: hình thức (0,1), nội dung (0,4), ngôn ngữ (0,3), trình bày mạch lạc (0,2).</p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "Listening part 1.mp3",
+      "src": "/data/grade8-cki-ninhbinh/audio/nb-g8-14-1.mp3",
+      "duration": 84.9,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "A Vietnamese engagement ceremony is an important ceremony before the wedding which involves both the bride and the groom's families.\nOn the engagement day, the groom's family brings the gifts to the bride's family with a warm welcome.\nAfter receiving the gifts, the young couple prays in front of the bride's family altar to ask for the approval of their ancestors.\nWhen this ritual finishes, the groom gives the bride the engagement ring.\nFollowing the engagement ring giving, both representatives introduce the members of both families in an order.\nThen both families enjoy the party which is prepared by the bride's family.\nIt is also expected that some of the gifts are returned to the groom's family for luck before they leave.\nIn the days after the engagement ceremony, the parents of the bride's family bring the wedding cards with gifts to their friends, family members, and neighbors to invite them to the wedding party of the young couple."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "Listening part 2.mp3",
+      "src": "/data/grade8-cki-ninhbinh/audio/nb-g8-14-2.mp3",
+      "duration": 89.7,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Ethnic minority children might live a life different from that of most Kinh children.\nThey spend some of their time helping their parents inside and outside the house. They learn to work from an early age, usually at six.\nGirls help look after the house, care for smaller children, weave clothing, and prepare food.\nBoys learn to do what their fathers do. They grow crops, raise the family's livestock, and catch fish.\nIn the evening, the family often gathers round the open fire. Children listen to stories. They hear stories or legends of heroes from their grandparents. They also listen to adults talk about their work. This is how the elders pass on traditions and knowledge to their children.\nNowadays, more and more minority children are going to school. There, they meet children from other ethnic groups. They play new games and learn new things."
+    }
+  ],
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): chọn đáp án về lễ ăn hỏi ở Việt Nam và Đúng/Sai về cuộc sống của trẻ em dân tộc thiểu số.</li><li>Ngôn ngữ (2,5 điểm): be crazy about, so sánh hơn của trạng từ, some với danh từ không đếm được, từ nối however, từ vựng gia đình, giao tiếp, tìm lỗi sai, chia động từ (fancy + V-ing, tương lai đơn).</li><li>Đọc (2,5 điểm): biển báo, điền từ về cách nói “Thank you” và “Excuse me”, đọc hiểu về chợ phiên Bắc Hà.</li><li>Viết (2,5 điểm): sắp xếp hội thoại, sắp xếp từ, viết lại câu (even though, so sánh, unless) và đoạn văn 80–100 từ về việc giúp gia đình.</li></ul>",
+  "reviewed": true
+}

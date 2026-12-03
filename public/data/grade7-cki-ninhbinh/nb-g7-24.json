@@ -1,0 +1,697 @@
+{
+  "id": "nb-g7-24",
+  "number": 24,
+  "title": "Đề 24",
+  "subtitle": "Tiếng Anh 7 · CKI - Ninh Bình · Năm học 2026-2027",
+  "sourceRow": "E7-26",
+  "sourceHash": "4eae4df64a5b89e5de5af9fbe7322706f320b93846c7fdb2540c16d44d60ee23",
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): 5 câu chọn A/B/C về sở thích của Mai và Ben (làm hoa giấy, chụp ảnh) và 5 câu Đúng/Sai về thói quen ăn uống ở địa phương của Minh.</li><li>Kiến thức ngôn ngữ (2,5 điểm): 10 câu – hiện tại đơn, quá khứ đơn, từ vựng (compose, donate, sunburn, a pinch of), giới từ on, từ loại, câu giao tiếp, chữa lỗi much/many.</li><li>Đọc (2,5 điểm): hai biển báo (cấm ăn uống, cấm hút thuốc), điền từ vào đoạn văn về calo và năng lượng, đọc hiểu về dự án sách của lớp 7B (câu hỏi số sách không mang đi, từ đồng nghĩa).</li><li>Viết (2,5 điểm): sắp xếp đoạn văn về chuyến thăm trường, sắp xếp từ, viết lại câu (My hobby is, not like, How about) và đoạn văn 70–80 từ về một buổi biểu diễn âm nhạc.</li></ul>",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A – LISTENING (2.5 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "Task 1. Listen to Mai and Ben talking about their hobbies. Choose the correct answer A, B or C. You will hear the conversation twice. (1.25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What is Mai’s new hobby?</p><p><strong>A.</strong> Taking photos.</p><p><strong>B.</strong> Making paper flowers.</p><p><strong>C.</strong> Drawing pictures.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Mai nói: <em>“I still enjoy drawing, but making paper flowers is my new hobby.”</em> (Mình vẫn thích vẽ, nhưng làm hoa giấy là sở thích mới). Vẽ là sở thích cũ, nên chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Who taught Mai how to do it?</p><p><strong>A.</strong> Her sister.</p><p><strong>B.</strong> Her friend.</p><p><strong>C.</strong> Her cousin.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Ben hỏi <em>“Did your sister teach you?”</em>, Mai đáp: <em>“My cousin did. My sister gave me some coloured paper…”</em> (Anh/chị họ dạy mình; chị gái chỉ cho giấy màu). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> When does Mai usually do her hobby?</p><p><strong>A.</strong> On Friday evenings.</p><p><strong>B.</strong> On Saturday mornings.</p><p><strong>C.</strong> On Sunday afternoons.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Mai nói: <em>“On Sunday afternoons. I have a swimming lesson on Saturday mornings.”</em> Sáng thứ Bảy là giờ học bơi, nên làm hoa giấy vào chiều Chủ nhật. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> What does Ben like taking photos of?</p><p><strong>A.</strong> Animals.</p><p><strong>B.</strong> Flowers.</p><p><strong>C.</strong> Buildings.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Ben nói: <em>“I used to take photos of buildings, but now I like taking pictures of animals, especially birds.”</em> (Trước đây chụp tòa nhà, <u>bây giờ</u> thích chụp động vật, nhất là chim). Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> What are Mai and Ben going to do together this Saturday?</p><p><strong>A.</strong> Buy some coloured paper.</p><p><strong>B.</strong> Visit a flower garden.</p><p><strong>C.</strong> Make a birthday card.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Mai rủ: <em>“There are lots of birds in the flower garden near my house. Shall we go there together this Saturday afternoon?”</em> và Ben đồng ý. Chọn <strong>B. Visit a flower garden</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Task 2. Listen to Minh talking about the eating habits in his area. Tick (✓) True or False. You will hear the talk twice. (1.25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> People in Minh’s area often have four meals a day.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>“People in my area often have <strong>three</strong> meals a day: breakfast, lunch and dinner.”</em> Là ba bữa, không phải bốn → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Most of them have lunch at home.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>“Most of us have lunch at home.”</em> (Phần lớn mọi người ăn trưa ở nhà). Đúng → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> People in his neighbourhood often have rice, fish, seafood and vegetables for lunch.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe về bữa trưa: <em>“We often have rice, fish, meat, and vegetables.”</em> Là <em>meat</em> (thịt), không có <em>seafood</em> (hải sản; hải sản chỉ nhắc ở bữa tối). Đề sai chi tiết → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Dinner isn’t the main meal of the day.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>“Dinner is the main meal of the day.”</em> (Bữa tối là bữa chính trong ngày). Đề nói <em>isn’t</em> là ngược lại → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> After dinner, they often have some fruit and green tea.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài nghe: <em>“Then we have some fruit and green tea.”</em> (Sau đó ăn trái cây và uống trà xanh). Đúng → <strong>T</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B – LANGUAGE (2.5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "I. Choose the best answer A, B, C or D to complete each sentence or exchange. (2.25 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> My brother usually _____ his model planes on Sunday mornings.</p><p><strong>A.</strong> make</p><p><strong>B.</strong> made</p><p><strong>C.</strong> makes</p><p><strong>D.</strong> making</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Có <em>usually</em> → thì hiện tại đơn. Chủ ngữ <em>My brother</em> là ngôi thứ ba số ít nên động từ thêm <strong>-s</strong>: <em>makes</em>. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>12.</strong> Our class _____ the playground after school yesterday.</p><p><strong>A.</strong> cleaned</p><p><strong>B.</strong> cleans</p><p><strong>C.</strong> clean</p><p><strong>D.</strong> cleaning</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>yesterday</em> (hôm qua) → thì quá khứ đơn: <em>cleaned</em> (đã dọn). Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "13",
+          "html": "<p><strong>13.</strong> Our school library is ________ the second floor.</p><p><strong>A.</strong> in</p><p><strong>B.</strong> at</p><p><strong>C.</strong> under</p><p><strong>D.</strong> on</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Với <strong>tầng</strong> của tòa nhà dùng giới từ <strong>on</strong>: <em>on the second floor</em> (ở tầng hai). Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "14",
+          "html": "<p><strong>14.</strong> She’s a creative photographer and she also ______ music for movies.</p><p><strong>A.</strong> sings</p><p><strong>B.</strong> plays</p><p><strong>C.</strong> composes</p><p><strong>D.</strong> draws</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><strong>compose music</strong> = sáng tác nhạc; <em>composes music for movies</em> (sáng tác nhạc cho phim). <em>sings</em> hát, <em>plays</em> chơi, <em>draws</em> vẽ đều không hợp với “music for movies”. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "15",
+          "html": "<p><strong>15.</strong> Lan and Mark are talking about some community activities.<br>Lan: “We collected books and warm clothes for our friends in the mountainous areas.”<br>Mark: “________”</p><p><strong>A.</strong> Yes, I’d love to.</p><p><strong>B.</strong> Sounds like great work!</p><p><strong>C.</strong> I’m sorry, I can’t.</p><p><strong>D.</strong> Sure.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Lan kể việc đã làm; đáp lại tự nhiên là lời khen: <em>“Sounds like great work!”</em> (Nghe là một việc làm rất tuyệt!). Ba câu còn lại là lời nhận/từ chối một lời mời nên không hợp. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "16",
+          "html": "<p><strong>16.</strong> Hoa has a large _____ of stamps from many countries.</p><p><strong>A.</strong> collect</p><p><strong>B.</strong> collector</p><p><strong>C.</strong> collecting</p><p><strong>D.</strong> collection</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Sau <em>a large</em> cần danh từ: <strong>a large collection of stamps</strong> (một bộ sưu tập tem lớn). <em>collector</em> là người sưu tầm, không hợp nghĩa. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "17",
+          "html": "<p><strong>17.</strong> Wear a hat and use sun cream to avoid _____.</p><p><strong>A.</strong> toothache</p><p><strong>B.</strong> sunburn</p><p><strong>C.</strong> coughing</p><p><strong>D.</strong> sore throat</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Đội mũ và bôi kem chống nắng để tránh <strong>sunburn</strong> (cháy nắng). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "18",
+          "html": "<p><strong>18.</strong> The students _____ warm clothes to children in need.</p><p><strong>A.</strong> borrow</p><p><strong>B.</strong> invite</p><p><strong>C.</strong> donate</p><p><strong>D.</strong> build</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><strong>donate … to</strong> = quyên góp, tặng cho: <em>donate warm clothes to children in need</em> (tặng quần áo ấm cho trẻ em khó khăn). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q9",
+          "number": "19",
+          "html": "<p><strong>19.</strong> Please add a _____ of salt to the pot.</p><p><strong>A.</strong> slice</p><p><strong>B.</strong> pinch</p><p><strong>C.</strong> bottle</p><p><strong>D.</strong> loaf</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><strong>a pinch of salt</strong> = một nhúm muối (lượng nhỏ). <em>slice</em> dùng cho lát bánh/thịt, <em>bottle</em> cho chai, <em>loaf</em> cho ổ bánh mì. Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "II. Circle the letter A, B, C or D to indicate the underlined part that needs correction in the following sentence. (0.25 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "20",
+          "html": "<p><strong>20.</strong> There <u>are</u> (A) <u>much</u> (B) volunteers <u>taking part</u> (C) in <u>community service activities</u> (D) at our school.</p><p><strong>A.</strong> are</p><p><strong>B.</strong> much</p><p><strong>C.</strong> taking part</p><p><strong>D.</strong> community service activities</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>volunteers</em> là danh từ đếm được số nhiều nên dùng <strong>many</strong>, không dùng <em>much</em>. Câu đúng: <em>There are <strong>many</strong> volunteers taking part in community service activities at our school.</em> (Có nhiều tình nguyện viên tham gia hoạt động cộng đồng ở trường.) Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "PART C – READING (2.5 points)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s8",
+      "title": "Task 1. Look at the signs and choose the best answer A, B, C or D. (0.5 points)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong> What does the sign mean?<br><img src=\"/data/grade7-cki-ninhbinh/images/7fbd7c5a9b004ada.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> No food or drink.</p><p><strong>B.</strong> No parking.</p><p><strong>C.</strong> No running.</p><p><strong>D.</strong> No swimming.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Hình bánh mì kẹp và cốc nước bị gạch chéo trong vòng tròn đỏ: <strong>cấm ăn uống</strong> (<em>No food or drink</em>). Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> What does this sign mean?<br><img src=\"/data/grade7-cki-ninhbinh/images/01c6a383a27a9826.png\" alt=\"Hình minh họa của câu hỏi\" loading=\"lazy\"></p><p><strong>A.</strong> Don’t talk.</p><p><strong>B.</strong> Talk, please.</p><p><strong>C.</strong> Don’t smoke.</p><p><strong>D.</strong> Don’t play here.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Hình điếu thuốc lá bị gạch chéo trong vòng tròn đỏ: <strong>cấm hút thuốc</strong> → <em>Don’t smoke.</em> Chọn <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "Task 2. Read the passage and choose the correct word A, B, C or D for each gap. (1.0 point)",
+      "part": "READING",
+      "introHtml": "<p>We need <strong>(23)</strong> ________ to do things every day. For example, when we walk or ride a bike to school, we burn a certain amount of calories, and even when we sleep, we also use them. But how many calories should we <strong>(24)</strong> ________ a day to stay in shape? It’s difficult for us to calculate.</p><p>We get energy from the food we eat. If we eat too <strong>(25)</strong> ________ food and don’t take part in any activities, we can get fat quickly. So besides studying, we should do some <strong>(26)</strong> ________, play sports or do the housework, such as cleaning the floor, cooking, etc. If we don’t eat enough, we will be tired and weak.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "23",
+          "html": "<p><strong>23.</strong> Chỗ trống (23)</p><p><strong>A.</strong> energy</p><p><strong>B.</strong> weight</p><p><strong>C.</strong> drink</p><p><strong>D.</strong> health</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>We need <strong>energy</strong> to do things every day</em> (chúng ta cần năng lượng để làm mọi việc mỗi ngày). Câu sau nói về việc đốt calo khi đi bộ, đạp xe, ngủ – đều là dùng năng lượng. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "24",
+          "html": "<p><strong>24.</strong> Chỗ trống (24)</p><p><strong>A.</strong> do</p><p><strong>B.</strong> build</p><p><strong>C.</strong> have</p><p><strong>D.</strong> make</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>How many calories should we <strong>have</strong> a day?</em> (mỗi ngày nên nạp bao nhiêu calo?). <em>have</em> ở đây nghĩa là ăn vào/nạp vào. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "25",
+          "html": "<p><strong>25.</strong> Chỗ trống (25)</p><p><strong>A.</strong> many</p><p><strong>B.</strong> little</p><p><strong>C.</strong> few</p><p><strong>D.</strong> much</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>food</em> (thức ăn) là danh từ không đếm được, đi với <strong>too much</strong> (quá nhiều). <em>many, few</em> dùng với danh từ đếm được; <em>little</em> mang nghĩa “ít”, không hợp với “fat quickly”. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "26",
+          "html": "<p><strong>26.</strong> Chỗ trống (26)</p><p><strong>A.</strong> furniture</p><p><strong>B.</strong> exercise</p><p><strong>C.</strong> healthy</p><p><strong>D.</strong> act</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>do some <strong>exercise</strong>, play sports or do the housework</em> – tập thể dục, chơi thể thao hoặc làm việc nhà. <em>furniture</em> là đồ đạc, <em>healthy</em> là tính từ, <em>act</em> là động từ. Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "Task 3. Read the passage and choose the best answer A, B, C or D. (1.0 point)",
+      "part": "READING",
+      "introHtml": "<p>Last month, Class 7B started a project called Books for Everyone. The students wanted to help children in a nearby village. At first, they planned to collect any books people no longer needed. However, their teacher asked them to find out what the children actually wanted. Two students visited the village and talked to the children there. They learnt that many children wanted simple storybooks with colourful pictures.</p><p>The class put a collection box near the school gate. They also made posters asking for books for young readers. After a week, they had eighty books. Some books had missing pages, so the students did not send these to the village. They checked the other books and put them into boxes. On Saturday, they took sixty good books to the village. The children were excited and began reading immediately. Class 7B decided to return the next month. This time, they would bring stories chosen by the children themselves.</p>",
+      "questions": [
+        {
+          "id": "s10-q1",
+          "number": "27",
+          "html": "<p><strong>27.</strong> What is the best title for the passage?</p><p><strong>A.</strong> Building a New Village School</p><p><strong>B.</strong> A Class Book Project</p><p><strong>C.</strong> How to Write Colourful Stories</p><p><strong>D.</strong> A New School Bookshop</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Cả bài kể về dự án <em>Books for Everyone</em> của lớp 7B: thu gom, kiểm tra và mang sách đến làng. Tiêu đề phù hợp nhất là <strong>A Class Book Project</strong> (Một dự án sách của lớp). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s10-q2",
+          "number": "28",
+          "html": "<p><strong>28.</strong> How many books did Class 7B NOT take to the village?</p><p><strong>A.</strong> Twenty.</p><p><strong>B.</strong> Eighty.</p><p><strong>C.</strong> Sixty.</p><p><strong>D.</strong> One hundred.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Bài viết: <em>“they had eighty books… they took sixty good books to the village.”</em> Số sách <strong>không</strong> mang đi là 80 − 60 = <strong>20</strong> cuốn (những cuốn bị rách trang). Chọn <strong>A. Twenty</strong>.</p>"
+        },
+        {
+          "id": "s10-q3",
+          "number": "29",
+          "html": "<p><strong>29.</strong> The word “immediately” in paragraph 2 is closest in meaning to ________.</p><p><strong>A.</strong> slowly</p><p><strong>B.</strong> at once</p><p><strong>C.</strong> at last</p><p><strong>D.</strong> later</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><strong>immediately</strong> = ngay lập tức, tương đương <strong>at once</strong>. <em>The children were excited and began reading immediately</em> (các em bắt đầu đọc ngay). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s10-q4",
+          "number": "30",
+          "html": "<p><strong>30.</strong> Another class wants to do a similar project. Which plan best follows Class 7B’s experience?</p><p><strong>A.</strong> Send all the books to the village quickly without checking them.</p><p><strong>B.</strong> Choose the books with the most colourful covers and send them.</p><p><strong>C.</strong> Buy new books first and then ask the readers what they like.</p><p><strong>D.</strong> Ask the readers what they need and check the books.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Lớp 7B đã <u>hỏi các em nhỏ muốn gì</u> và <u>kiểm tra sách</u> trước khi gửi. Kế hoạch làm theo kinh nghiệm đó là <strong>D</strong>. Các phương án A, B, C đều trái với những gì lớp đã làm.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "PART D – WRITING (2.5 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s12",
+      "title": "Task 1. Choose the correct arrangement to make a meaningful paragraph. (0.25 points)",
+      "part": "WRITING",
+      "introHtml": "<p>a. The visit began with a tour of the school library.<br>b. Before leaving, we took a group photo in the schoolyard.<br>c. Last Friday, our class visited a school in the city.<br>d. After the football match, we had lunch with the students.<br>e. Next, we went to the playground and played football with some students.</p>",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong> Choose the correct order.</p><p><strong>A.</strong> c – a – d – e – b</p><p><strong>B.</strong> c – e – a – d – b</p><p><strong>C.</strong> c – a – e – d – b</p><p><strong>D.</strong> c – a – e – b – d</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Đoạn văn kể theo trình tự thời gian: mở đầu (<strong>c</strong>: Last Friday… visited a school), đầu tiên tham quan thư viện (<strong>a</strong>), <em>Next</em> ra sân chơi bóng (<strong>e</strong>), <em>After the football match</em> ăn trưa (<strong>d</strong>), <em>Before leaving</em> chụp ảnh chung (<strong>b</strong>). Thứ tự <strong>c – a – e – d – b</strong>. Chọn <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "Task 2. Put the words and phrases in the correct order. Use all of them without changing their forms. You may change capital letters and add punctuation. (0.5 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "32",
+          "html": "<p><strong>32.</strong> in her free time / drawing pictures / enjoys / my sister</p><p>=> ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "My sister enjoys drawing pictures in her free time.",
+            "In her free time, my sister enjoys drawing pictures."
+          ],
+          "explanation": "<p><strong>enjoy + V-ing</strong>, trạng ngữ thời gian đặt cuối (hoặc đầu) câu: <em>My sister enjoys drawing pictures in her free time.</em> (Chị mình thích vẽ tranh lúc rảnh.)</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "33",
+          "html": "<p><strong>33.</strong> last Sunday / the old people / visited / we / in our neighbourhood</p><p>=> ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "We visited the old people in our neighbourhood last Sunday.",
+            "Last Sunday, we visited the old people in our neighbourhood."
+          ],
+          "explanation": "<p>Thì quá khứ đơn với <em>last Sunday</em>: <em>We visited the old people in our neighbourhood last Sunday.</em> (Chủ nhật tuần trước chúng mình đến thăm những người già trong khu phố.) Có thể đưa <em>Last Sunday</em> lên đầu câu.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "Task 3. Complete the second sentence so that it has the same meaning as the first. (0.75 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "34",
+          "html": "<p><strong>34.</strong> I’m interested in collecting coins.</p><p>→ My hobby ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "is collecting coins",
+            "My hobby is collecting coins."
+          ],
+          "explanation": "<p><em>be interested in + V-ing</em> (thích, quan tâm) có thể diễn đạt bằng <strong>My hobby is + V-ing</strong> (sở thích của mình là…). Đáp án: <em>My hobby <strong>is collecting coins</strong>.</em></p>"
+        },
+        {
+          "id": "s14-q2",
+          "number": "35",
+          "html": "<p><strong>35.</strong> This painting is different from that one.</p><p>→ This painting is not ……………………………………………………</p>",
+          "kind": "text",
+          "answers": [
+            "like that one",
+            "the same as that one",
+            "similar to that one",
+            "This painting is not like that one.",
+            "This painting is not the same as that one."
+          ],
+          "explanation": "<p><strong>be different from</strong> (khác với) = <strong>not like</strong> / <strong>not the same as</strong> (không giống). Đáp án: <em>This painting is not <strong>like that one</strong>.</em> (Bức tranh này không giống bức kia.)</p>"
+        },
+        {
+          "id": "s14-q3",
+          "number": "36",
+          "html": "<p><strong>36.</strong> Let’s make some vegetable soup for dinner.</p><p>→ How about ……………………………………………………?</p>",
+          "kind": "text",
+          "answers": [
+            "making some vegetable soup for dinner",
+            "How about making some vegetable soup for dinner?"
+          ],
+          "explanation": "<p><strong>Let’s + V</strong> = <strong>How about + V-ing?</strong> (rủ rê, đề nghị). Đáp án: <em>How about <strong>making some vegetable soup for dinner</strong>?</em> (Tối nay nấu chút canh rau nhé?)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "Task 4. Paragraph writing. (1.0 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "37",
+          "html": "<p><strong>37.</strong> Write a paragraph of 70–80 words about a music show you watched. Use the following ideas:</p><ul><li>When and where did you watch it? Who did you go with?</li><li>What did the performers do?</li><li>What was your favourite part? Why?</li><li>How did you feel about the show?</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Bài viết tự luận (1 điểm), cô chấm tay: nội dung bốn nhóm ý gợi ý (0,4), tổ chức và liên kết (0,2), từ vựng (0,2), ngữ pháp – chính tả – dấu câu (0,2); viết đủ 70–80 từ. Dàn ý gợi ý:</p><ul><li><strong>Mở đoạn:</strong> khi nào, ở đâu, đi cùng ai – <em>Last Saturday, I went to a music show at our local theatre with my sister.</em></li><li><strong>Thân đoạn:</strong> các nghệ sĩ làm gì, phần em thích nhất và lý do – <em>Some young singers sang folk songs… My favourite part was a song about our hometown because its words were easy to understand.</em></li><li><strong>Kết đoạn:</strong> cảm xúc – <em>I really enjoyed the show and would like to watch another one soon.</em></li></ul><p>Dùng thì quá khứ đơn và từ nối <em>and, because</em>.</p><p><strong>Bài mẫu:</strong> <em>Last Saturday, I went to a music show at our local theatre with my sister. The show started at seven in the evening. Some young singers sang folk songs, and a small band played the guitar and the drums. My favourite part was a song about our hometown because its words were easy to understand. The audience clapped after every performance. I really enjoyed the show and would like to watch another one soon.</em></p>"
+        }
+      ]
+    }
+  ],
+  "reviewed": true,
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "Task 1.mp3",
+      "src": "/data/grade7-cki-ninhbinh/audio/nb-g7-24-1.mp3",
+      "duration": 83.6,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Ben: Those paper flowers are lovely, Mai! Did you make them?\nMai: Yes. I still enjoy drawing, but making paper flowers is my new hobby.\nBen: Did your sister teach you?\nMai: My cousin did. My sister gave me some coloured paper to get started.\nBen: When do you usually make them?\nMai: On Sunday afternoons. I have a swimming lesson on Saturday mornings. What about you, Ben? Do you still take photos?\nBen: Yes. I used to take photos of buildings, but now I like taking pictures of animals, especially birds.\nMai: There are lots of birds in the flower garden near my house. Shall we go there together this Saturday afternoon?\nBen: Great idea! I'll bring my camera."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "Task 2.mp3",
+      "src": "/data/grade7-cki-ninhbinh/audio/nb-g7-24-2.mp3",
+      "duration": 108.7,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "People in my area often have three meals a day: breakfast, lunch and dinner. For breakfast, we usually have pho or eel soup with bread. Sometimes we have instant noodles or xoi (sticky rice).\nLunch often starts at 11:30 a.m. Most of us have lunch at home. We often have rice, fish, meat, and vegetables.\nDinner is the main meal of the day. It's also the time when family members gather at home, so it takes a bit longer than the other meals. It often starts at around 7:30 p.m. We usually have rice with a lot of fresh vegetables and seafood or meat. We normally talk about everyday activities during the meal. Then we have some fruit and green tea.\nI think the food in my area is fabulous. It's very healthy and delicious."
+    }
+  ]
+}

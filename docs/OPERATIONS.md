@@ -92,6 +92,14 @@ VITE_API_BASE_URL          # = https://api.tienganhcoyen.online
 ### Lưu ý GitHub Pages + SPA
 `bun run build` copy `dist/index.html` → `dist/404.html`. Đây là cơ chế bắt buộc để deep link (vd `/grade/10/tests`) không bị 404 — đừng bỏ bước này khỏi script `build`.
 
+### Hỗ trợ iPad / Safari cũ (từ Safari 13, iPadOS 13)
+Học sinh còn dùng iPad cũ (iPadOS < 15.4). Giữ các quy tắc sau:
+- `vite.config.ts` dùng `@vitejs/plugin-legacy`: `modernTargets` có `safari >= 13` (hạ cú pháp xuống ~ES2019) và `modernPolyfills: true` (chunk `polyfills-*.js` cho `structuredClone`, `Object.hasOwn`, `.at()`, `findLast`, `toSorted`…). Plugin tự ghi đè `build.target`, đừng đặt `build.target` riêng.
+- Tạo id luôn dùng `newId()` trong `src/lib/uuid.ts`, không gọi thẳng `crypto.randomUUID()` (chỉ có từ Safari 15.4).
+- Không dùng lookbehind trong regex (`(?<!`, `(?<=`): Safari < 16.4 báo lỗi cú pháp và hỏng cả file JS. Kiểm ký tự đứng trước bằng tay (xem `splitExamChoices` trong `src/lib/examChoiceLayout.ts`).
+- `src/components/ErrorBoundary.tsx` bọc mọi route (và cả `<App/>` trong `main.tsx`): lỗi khi vẽ trang hiện «Có lỗi xảy ra, vui lòng tải lại trang» + nút «Tải lại» thay vì màn hình trắng.
+- Kiểm nhanh sau khi build: `grep -lF '(?<!' dist/assets/*.js` phải không ra file nào.
+
 ---
 
 ## 4. Deploy Cloudflare Worker

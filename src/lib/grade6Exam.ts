@@ -1,3 +1,4 @@
+import { newId } from './uuid';
 import { normalizeAnswer } from './answerMatch';
 
 export const MIDTERM_EXAM_COUNTS = { 6: 18, 7: 18, 8: 17, 9: 16 } as const;
@@ -92,7 +93,7 @@ export interface ExamAttempt {
   submitted: boolean;
   startedAt: number;
 }
-export const newAttempt = (): ExamAttempt => ({ submissionId: crypto.randomUUID(), revision: Date.now(), answers: {}, checked: [], submitted: false, startedAt: Date.now() });
+export const newAttempt = (): ExamAttempt => ({ submissionId: newId(), revision: Date.now(), answers: {}, checked: [], submitted: false, startedAt: Date.now() });
 export const attemptKey = (id: string, mode: ExamMode) => `coyen:grade${id.match(/^(?:vedec|ck1|nb)-g([6-9])-/)?.[1] ?? 6}:v1:${id}:${mode}`;
 
 // Short answers accept case, punctuation, apostrophe and contraction variants.
@@ -127,7 +128,7 @@ export function restoreAttempt(raw: string | null, questions: ExamQuestion[]): E
       if (q && typeof answer === 'string' && answer.length <= 10000 && (!q.options || q.options.includes(answer))) answers[id] = answer;
     }
     return { answers, checked: value.checked.filter((id: unknown): id is string => typeof id === 'string' && ids.has(id) && !!answers[id]?.trim()), submitted: value.submitted, startedAt: value.startedAt,
-      submissionId: typeof value.submissionId === 'string' && /^[a-zA-Z0-9-]{10,80}$/.test(value.submissionId) ? value.submissionId : crypto.randomUUID(),
+      submissionId: typeof value.submissionId === 'string' && /^[a-zA-Z0-9-]{10,80}$/.test(value.submissionId) ? value.submissionId : newId(),
       finishedAt: Number.isFinite(value.finishedAt) ? value.finishedAt : undefined,
       revision: Number.isSafeInteger(value.revision) && value.revision > 0 ? value.revision : Date.now(),
       identity: typeof value.identity?.studentName === 'string' && typeof value.identity?.className === 'string' ? { studentName: value.identity.studentName.slice(0, 100), className: value.identity.className.slice(0, 60) } : undefined,

@@ -27,7 +27,8 @@ export function splitExamChoices(html: string, labels: string[] | undefined) {
     if (block) text += '\n';
   }
   walk(root);
-  const matches = [...text.matchAll(/(?<![a-zA-Z])([A-D])\s*[.)]\s*/g)];
+  // A label must not follow a letter. Checked by hand: regex lookbehind breaks Safari < 16.4.
+  const matches = [...text.matchAll(/([A-D])\s*[.)]\s*/g)].filter(m => m.index === 0 || !/[a-zA-Z]/.test(text[m.index! - 1]));
   // Arrangement questions may label their sentences A–E before their answers.
   // Only the last complete answer sequence is eligible for reflow.
   const tail = matches.slice(-labels.length);

@@ -2,6 +2,7 @@ import { collection, doc, getDoc, getDocs, limit, onSnapshot, orderBy, query, ru
 import { db } from './firebase';
 import { z } from 'zod';
 import { publicExamResult } from './examLeaderboard';
+import { newId } from './uuid';
 
 export interface StudentIdentity { studentName: string; className: string }
 export interface SubmittedQuestion {
@@ -35,7 +36,7 @@ const progressPrefix = 'coyen:pending-progress:';
 const progressFlight = new Map<string, Promise<void>>();
 const receiptKey = (uid: string, id: string) => `coyen:submission-sent:${uid}:${id}`;
 const inFlight = new Map<string, Promise<void>>();
-export const newSubmissionId = () => crypto.randomUUID();
+export const newSubmissionId = () => newId();
 export const validIdentity = (identity: StudentIdentity) => identity.studentName.trim().length >= 2 && identity.studentName.trim().length <= 100 && identity.className.trim().length >= 1 && identity.className.trim().length <= 60;
 export const studentIdentityKey = (identity: StudentIdentity) => encodeURIComponent(JSON.stringify([identity.studentName, identity.className].map(s => s.normalize('NFKC').trim().replace(/\s+/g, ' ').toLocaleLowerCase('vi'))));
 export const studentAttemptKey = (base: string, identity: StudentIdentity) => `${base}:student:${studentIdentityKey(identity)}`;
@@ -131,7 +132,7 @@ export async function resendPendingSubmissions(uid: string) {
 export async function loadSubmissionPage(cursor?: QueryDocumentSnapshot) {
   const ref = collection(db, 'exam_submissions');
   const snapshot = await getDocs(query(ref, orderBy('receivedAt', 'desc'), ...(cursor ? [startAfter(cursor)] : []), limit(100)));
-  return { rows: snapshot.docs.map(d => readRecord(d.id, d.data())), cursor: snapshot.docs.at(-1), hasMore: snapshot.size === 100 };
+  return { rows: snapshot.docs.map(d => readRecord(d.id, d.data())), cursor: snapshot.docs[snapshot.docs.length - 1], hasMore: snapshot.size === 100 };
 }
 export async function loadSubmission(id: string) {
   const snapshot = await getDoc(doc(db, 'exam_submissions', id));

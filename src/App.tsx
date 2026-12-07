@@ -46,6 +46,7 @@ import VideoLessonsAdminPage from "./pages/admin/VideoLessons";
 import VideoLessonReviewPage from "./pages/admin/VideoLessonReview";
 import StudentResults, { StudentResultDetail } from './pages/admin/StudentResults';
 import { PendingExamSubmissions } from './components/ExamSubmission';
+import { RouteErrorBoundary } from './components/ErrorBoundary';
 
 const queryClient = new QueryClient();
 
@@ -57,6 +58,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <RouteErrorBoundary>
         <OnboardingGate />
         <PendingExamSubmissions />
         <Routes>
@@ -132,6 +134,7 @@ const App = () => (
           </Route>
           <Route path="*" element={<NotFound />} />
         </Routes>
+        </RouteErrorBoundary>
       </BrowserRouter>
     </MotionConfig>
     </TooltipProvider>

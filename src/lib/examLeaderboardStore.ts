@@ -13,6 +13,6 @@ export async function loadExamLeaderboard(grade: number): Promise<LeaderboardRec
       if (parsed.success) rows.push({ ...parsed.data, id: item.id });
     }
     if (page.size < 500) return rows;
-    cursor = page.docs.at(-1);
+    cursor = page.docs[page.docs.length - 1];
   }
 }

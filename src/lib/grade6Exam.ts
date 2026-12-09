@@ -2,8 +2,8 @@ import { newId } from './uuid';
 import { normalizeAnswer } from './answerMatch';
 
 export const MIDTERM_EXAM_COUNTS = { 6: 18, 7: 18, 8: 17, 9: 16 } as const;
-/** Grades that have paper collections (3–4 only in «CKI - Ninh Bình · Cấp 1»). */
-export type ExamGrade = 3 | 4 | keyof typeof MIDTERM_EXAM_COUNTS;
+/** Grades that have paper collections (3–5 only in «CKI - Ninh Bình · Cấp 1»). */
+export type ExamGrade = 3 | 4 | 5 | keyof typeof MIDTERM_EXAM_COUNTS;
 /** True for the grades of the midterm collection (6–9). */
 export const isExamGrade = (grade: number): grade is ExamGrade => grade in MIDTERM_EXAM_COUNTS;
 export function isValidMidtermExamId(grade: ExamGrade, id: string) {
@@ -14,8 +14,8 @@ export function isValidMidtermExamId(grade: ExamGrade, id: string) {
 export const NOV2026_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 6: 14, 8: 15, 9: 14 };
 // «CKI - Ninh Bình» = end-of-term I papers shared by Ninh Bình teachers (group 1, 2026-2027).
 export const NINHBINH_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 6: 31, 7: 30, 8: 20, 9: 35 };
-// «CKI - Ninh Bình · Cấp 1» = review lessons (bài) for primary grades 3 and 4; more grades may be added later.
-export const NBPRIMARY_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 3: 20, 4: 11 };
+// «CKI - Ninh Bình · Cấp 1» = review lessons and papers (bài) for primary grades 3–5; more grades may be added later.
+export const NBPRIMARY_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 3: 20, 4: 11, 5: 16 };
 export type ExamCollectionId = 'midterm' | 'nov2026' | 'ninhbinh' | 'nbprimary';
 export interface ExamCollection {
   id: ExamCollectionId;

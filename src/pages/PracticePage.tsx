@@ -54,7 +54,7 @@ const PracticePage = () => {
         { label: "Xếp câu", desc: "Sắp xếp từ thành câu hoàn chỉnh", icon: PuzzleIcon, to: `/practice/sentence-puzzle/${grade}`, tone: "bg-primary text-primary-foreground" },
         { label: "Tạo đề kiểm tra", desc: `Tự chọn nội dung lớp ${grade}, làm bài chấm điểm`, icon: FilePlus2, to: "/test/custom", tone: "bg-primary text-primary-foreground" },
         ...(hasCollectionGrade('nbprimary', grade)
-          ? [{ label: `CKI - Ninh Bình lớp ${grade}`, desc: `${NBPRIMARY_EXAM_COUNTS[grade]} bài ôn tập cuối kỳ I có đáp án và giải thích từng câu`, icon: GraduationCap, to: `/grade/${grade}/cki-ninh-binh`, tone: "bg-success text-success-foreground" }]
+          ? [{ label: `CKI - Ninh Bình lớp ${grade}`, desc: `${NBPRIMARY_EXAM_COUNTS[grade]} ${grade === 5 ? 'đề luyện cuối kỳ I' : 'bài ôn tập cuối kỳ I'} có đáp án và giải thích từng câu`, icon: GraduationCap, to: `/grade/${grade}/cki-ninh-binh`, tone: "bg-success text-success-foreground" }]
           : []),
         ...(hasCollectionGrade('ninhbinh', grade)
           ? [{ label: `CKI - Ninh Bình lớp ${grade}`, desc: `${NINHBINH_EXAM_COUNTS[grade]} đề cuối kỳ I có bài nghe và giải thích từng câu`, icon: GraduationCap, to: `/grade/${grade}/cki-ninh-binh`, tone: "bg-success text-success-foreground" }]

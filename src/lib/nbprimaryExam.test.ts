@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { attemptKey, EXAM_COLLECTIONS, isAutoScored, isCorrectExamAnswer, isValidCollectionExamId, NBPRIMARY_EXAM_COUNTS, type ExamGrade, type ExamSummary, type Grade6Exam } from './grade6Exam';
 
-const grades = ([3, 4] as ExamGrade[]).filter(g => NBPRIMARY_EXAM_COUNTS[g]);
+const grades = ([3, 4, 5] as ExamGrade[]).filter(g => NBPRIMARY_EXAM_COUNTS[g]);
 const load = (grade: ExamGrade) => {
   const root = resolve('public/data', EXAM_COLLECTIONS.nbprimary.folder(grade));
   const manifest: ExamSummary[] = JSON.parse(readFileSync(resolve(root, 'index.json'), 'utf8'));
@@ -14,7 +14,7 @@ const text = (html = '') => html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').t
 const local = (src: string) => existsSync(resolve('public', src.replace(/^\//, '')));
 
 describe('CKI - Ninh Bình · Cấp 1 lessons', () => {
-  it('covers grades 3 and 4', () => expect(grades).toEqual([3, 4]));
+  it('covers grades 3 to 5', () => expect(grades).toEqual([3, 4, 5]));
   it.each(grades)('grade %i has every reviewed lesson, answer, explanation and local picture', grade => {
     const { manifest, exams } = load(grade);
     expect(exams.map(e => e.number)).toEqual(Array.from({ length: NBPRIMARY_EXAM_COUNTS[grade]! }, (_, i) => i + 1));

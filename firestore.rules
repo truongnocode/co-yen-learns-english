@@ -99,7 +99,7 @@ service cloud.firestore {
         && request.resource.data.studentName.size() >= 2 && request.resource.data.studentName.size() <= 100
         && request.resource.data.className is string
         && request.resource.data.className.size() >= 1 && request.resource.data.className.size() <= 60
-        && request.resource.data.grade in [3, 4, 6, 7, 8, 9, 10]
+        && request.resource.data.grade in [3, 4, 5, 6, 7, 8, 9, 10]
         && request.resource.data.examId is string && request.resource.data.examId.size() <= 100
         && request.resource.data.examTitle is string && request.resource.data.examTitle.size() <= 1000
         && request.resource.data.mode in ['practice', 'test']

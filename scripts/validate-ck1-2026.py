@@ -1,7 +1,7 @@
 """Validate reviewed exam-collection JSON and rebuild each index.json.
 
 Collections: ck1 (Đề tháng 11/2026, lớp 6/8/9), ninhbinh (CKI - Ninh Bình, lớp 6–9) and
-nbprimary (CKI - Ninh Bình · Cấp 1, lớp 3–4; items are lessons titled "Bài NN").
+nbprimary (CKI - Ninh Bình · Cấp 1, lớp 3–5; items are lessons titled "Bài NN").
 Usage: py -X utf8 scripts/validate-ck1-2026.py [--collection ck1|ninhbinh|nbprimary] [--grade N] [--exam ID] [--draft-ok]
 --draft-ok skips checks that only reviewed papers must pass (explanations, transcripts).
 Exit code 1 when any error is found.
@@ -17,7 +17,7 @@ BASE = Path(__file__).resolve().parents[1]
 COLLECTIONS = {
     'ck1': {'grades': (6, 8, 9), 'folder': 'grade{g}-ck1-2026', 'glob': 'ck1-g{g}-2026-*.json'},
     'ninhbinh': {'grades': (6, 7, 8, 9), 'folder': 'grade{g}-cki-ninhbinh', 'glob': 'nb-g{g}-*.json'},
-    'nbprimary': {'grades': (3, 4), 'folder': 'grade{g}-cki-ninhbinh', 'glob': 'nb-g{g}-*.json', 'title': 'Bài'},
+    'nbprimary': {'grades': (3, 4, 5), 'folder': 'grade{g}-cki-ninhbinh', 'glob': 'nb-g{g}-*.json', 'title': 'Bài'},
 }
 KINDS = {'choice', 'tf', 'text', 'manual'}
 PARTS = {'LISTENING', 'LANGUAGE FOCUS', 'READING', 'WRITING', 'SPEAKING'}
@@ -108,7 +108,7 @@ def check_exam(path, draft_ok, title_word='Đề'):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--collection', choices=sorted(COLLECTIONS), default='ck1'); ap.add_argument('--grade', type=int, choices=(3, 4, 6, 7, 8, 9)); ap.add_argument('--exam'); ap.add_argument('--draft-ok', action='store_true')
+    ap = argparse.ArgumentParser(); ap.add_argument('--collection', choices=sorted(COLLECTIONS), default='ck1'); ap.add_argument('--grade', type=int, choices=(3, 4, 5, 6, 7, 8, 9)); ap.add_argument('--exam'); ap.add_argument('--draft-ok', action='store_true')
     args = ap.parse_args()
     failed = False
     config = COLLECTIONS[args.collection]

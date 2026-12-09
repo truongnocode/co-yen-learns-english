@@ -1,0 +1,506 @@
+{
+  "id": "nb-g5-01",
+  "number": 1,
+  "title": "Bài 01",
+  "subtitle": "Đề HKI số 1 · Mẫu khảo sát Ninh Bình",
+  "reviewed": true,
+  "scopeHtml": "<p>Đề ôn tập học kì I theo mẫu khảo sát Ninh Bình (Unit 3–10): tính cách và quốc tịch (<em>helpful, Japanese</em>), hoạt động lúc rảnh (<em>chess</em>), nghề nghiệp (<em>firefighter, reporter, dentist</em>), phòng học và vị trí (<em>library, ground floor, beside</em>), hoạt động yêu thích ở trường (<em>doing projects</em>), đồ dùng học tập (<em>crayon, pencil sharpener</em>), nơi vui chơi (<em>aquarium, theatre, campsite</em>) và chuyến đi dã ngoại ở thì quá khứ (<em>went, travelled by cable car, took photos</em>). Gồm đọc hiểu 4 câu và viết 4 câu, có một đoạn văn 35–45 từ về hoạt động yêu thích ở trường.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Question 1. Look and read. Choose the correct word and fill in the blanks. (1.25 pts) (Nhìn tranh, đọc câu và chọn từ đúng trong khung để điền.)",
+      "part": "READING",
+      "introHtml": "<table><tr><td style=\"text-align:center;padding:4px\"><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-r1-1.png\" alt=\"Tranh 1\" style=\"max-width:130px\"><br><strong>helpful</strong></td><td style=\"text-align:center;padding:4px\"><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-r1-2.png\" alt=\"Tranh 2\" style=\"max-width:130px\"><br><strong>aquarium</strong></td><td style=\"text-align:center;padding:4px\"><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-r1-3.png\" alt=\"Tranh 3\" style=\"max-width:130px\"><br><strong>chess</strong></td><td style=\"text-align:center;padding:4px\"><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-r1-4.png\" alt=\"Tranh 4\" style=\"max-width:130px\"><br><strong>firefighter</strong></td><td style=\"text-align:center;padding:4px\"><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-r1-5.png\" alt=\"Tranh 5\" style=\"max-width:130px\"><br><strong>Japanese</strong></td></tr></table>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> This is a person whose job is to put out fires and help people. ____</p>",
+          "kind": "text",
+          "answers": [
+            "firefighter"
+          ],
+          "explanation": "<p>«Người làm nghề dập lửa và giúp đỡ mọi người» là <strong>firefighter</strong> (lính cứu hỏa).</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> You need a board and special pieces to play this game. ____</p>",
+          "kind": "text",
+          "answers": [
+            "chess"
+          ],
+          "explanation": "<p>«Trò chơi cần một bàn cờ và những quân cờ đặc biệt» là <strong>chess</strong> (cờ vua).</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> This word describes someone from Japan. ____</p>",
+          "kind": "text",
+          "answers": [
+            "Japanese"
+          ],
+          "explanation": "<p>Người đến từ Japan (Nhật Bản) là người <strong>Japanese</strong> (người Nhật).</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> You can watch many different kinds of fish at this place. ____</p>",
+          "kind": "text",
+          "answers": [
+            "aquarium"
+          ],
+          "explanation": "<p>«Nơi em có thể ngắm nhiều loại cá khác nhau» là <strong>aquarium</strong> (thủy cung).</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> You can use this word for someone who enjoys helping others. ____</p>",
+          "kind": "text",
+          "answers": [
+            "helpful"
+          ],
+          "explanation": "<p>Người thích giúp đỡ người khác thì được gọi là <strong>helpful</strong> (hay giúp đỡ).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Question 2. Read the passage and tick (✓) True or False. (1.25 pts) (Đọc đoạn văn rồi chọn T – đúng hoặc F – sai.)",
+      "part": "READING",
+      "introHtml": "<p>My name is Sophie, and I am in Class 5B at a primary school in Ha Noi. Last Friday, our class visited Hoan Kiem Lake to prepare a poster about interesting places in our city. We travelled there by coach with two teachers.</p><p>In the morning, we walked around the lake and watched the fish near the bridge. After lunch, we visited an old building nearby. My friend Ben liked taking photographs of the buildings, while I preferred drawing pictures of the lake.</p><p>On Monday, we worked in groups in the school library, which is on the ground floor. We shared our pictures and completed a colourful poster. Our teacher liked it because everyone helped. We want to show the poster to other classes next week.</p>",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> The class travelled to Hoan Kiem Lake by coach.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài đọc: <em>“We travelled there by coach with two teachers.”</em> (Chúng tớ đi đến đó bằng xe khách). Đúng → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Ben preferred drawing pictures of the lake.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Ben thích <em>taking photographs</em> (chụp ảnh) các tòa nhà; người thích vẽ hồ là Sophie (<em>I preferred drawing…</em>). Sai → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> The pupils completed their poster before the trip.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Chuyến đi vào thứ Sáu, còn <em>“On Monday… we completed a colourful poster”</em> – các bạn làm xong áp phích vào thứ Hai, tức là <u>sau</u> chuyến đi. Sai → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> The school library is on the ground floor.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài đọc: <em>“the school library, which is on the ground floor”</em> (thư viện ở tầng trệt). Đúng → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> The teacher was pleased because the children worked together.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài đọc: <em>“Our teacher liked it because everyone helped.”</em> (Cô thích áp phích vì ai cũng góp sức). Đúng → <strong>T</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Question 3. Reorder the sentences to make a right dialogue. (1.25 pts) (Sắp xếp các câu thành đoạn hội thoại đúng.)",
+      "part": "READING",
+      "introHtml": "<p>A. Because we can share ideas and make interesting things.</p><p>B. Where do you usually work on your projects?</p><p>C. What school activity do you like, Anna?</p><p>D. In the computer room on the first floor.</p><p>E. I enjoy doing projects with my friends.</p><p>F. Why do you like doing projects?</p><p><em>Ví dụ:</em> 0. <strong>C</strong></p>",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Câu số 1 của đoạn hội thoại là câu nào?</p><p>A &nbsp;&nbsp; B &nbsp;&nbsp; C &nbsp;&nbsp; D &nbsp;&nbsp; E &nbsp;&nbsp; F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "E"
+          ],
+          "explanation": "<p>Anna được hỏi thích hoạt động nào ở trường (C), nên câu 1 là câu trả lời: <em>“I enjoy doing projects with my friends.”</em> (Tớ thích làm dự án với bạn) → <strong>E</strong>.</p>",
+          "note": "Đề không có đáp án. Chọn thứ tự C–E–F–A–B–D theo mẫu bài học (hỏi thích gì → vì sao → ở đâu). Thứ tự C–E–B–D–F–A cũng đọc được nhưng không dùng làm đáp án."
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Câu số 2 của đoạn hội thoại là câu nào?</p><p>A &nbsp;&nbsp; B &nbsp;&nbsp; C &nbsp;&nbsp; D &nbsp;&nbsp; E &nbsp;&nbsp; F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "F",
+            "B"
+          ],
+          "explanation": "<p>Biết bạn thích làm dự án, ta hỏi lí do: <em>“Why do you like doing projects?”</em> (Sao bạn thích làm dự án?) → <strong>F</strong>.</p> Thứ tự C-E-B-D-F-A cũng hợp lý nên đáp án <b>B</b> cũng được tính đúng."
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Câu số 3 của đoạn hội thoại là câu nào?</p><p>A &nbsp;&nbsp; B &nbsp;&nbsp; C &nbsp;&nbsp; D &nbsp;&nbsp; E &nbsp;&nbsp; F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "explanation": "<p>Câu hỏi <em>Why</em> được trả lời bằng <em>Because…</em>: <em>“Because we can share ideas…”</em> (Vì chúng tớ được chia sẻ ý tưởng) → <strong>A</strong>.</p> Thứ tự C-E-B-D-F-A cũng hợp lý nên đáp án <b>D</b> cũng được tính đúng."
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Câu số 4 của đoạn hội thoại là câu nào?</p><p>A &nbsp;&nbsp; B &nbsp;&nbsp; C &nbsp;&nbsp; D &nbsp;&nbsp; E &nbsp;&nbsp; F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "B",
+            "F"
+          ],
+          "explanation": "<p>Tiếp theo hỏi nơi làm dự án: <em>“Where do you usually work on your projects?”</em> (Bạn thường làm dự án ở đâu?) → <strong>B</strong>.</p> Thứ tự C-E-B-D-F-A cũng hợp lý nên đáp án <b>F</b> cũng được tính đúng."
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Câu số 5 của đoạn hội thoại là câu nào?</p><p>A &nbsp;&nbsp; B &nbsp;&nbsp; C &nbsp;&nbsp; D &nbsp;&nbsp; E &nbsp;&nbsp; F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "D",
+            "A"
+          ],
+          "explanation": "<p>Câu hỏi <em>Where</em> (ở đâu) được trả lời bằng nơi chốn: <em>“In the computer room on the first floor.”</em> (Ở phòng máy tính tầng một) → <strong>D</strong>.</p> Thứ tự C-E-B-D-F-A cũng hợp lý nên đáp án <b>A</b> cũng được tính đúng."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Question 4. Fill in the blanks with the words from the box, as the example. (1.25 pts) (Điền từ trong khung vào chỗ trống, theo ví dụ.)",
+      "part": "READING",
+      "introHtml": "<p style=\"border:1px solid #999;padding:6px;text-align:center\"><strong>reading</strong> &nbsp;|&nbsp; <strong>projects</strong> &nbsp;|&nbsp; <strong>ground</strong> &nbsp;|&nbsp; <strong>useful</strong> &nbsp;|&nbsp; <strong>beside</strong> &nbsp;|&nbsp; <strong>interesting</strong></p><p>Our school library is on the (0) <u>ground</u> floor, (1) ____ the computer room. I often go there on Friday afternoons. My best friend Lucy likes (2) ____ books, but I prefer doing (3) ____ with my classmates.</p><p>Last week, we made a poster about our school. We used books to find information and worked in a group. Lucy thinks the project was (4) ____, not boring, because she learnt many new things. I think group work is (5) ____ for learning to share ideas.</p>",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Chỗ trống (1): ____</p>",
+          "kind": "text",
+          "answers": [
+            "beside"
+          ],
+          "explanation": "<p>Trước <em>the computer room</em> cần một từ chỉ vị trí: <strong>beside</strong> (bên cạnh) – thư viện ở bên cạnh phòng máy tính.</p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Chỗ trống (2): ____</p>",
+          "kind": "text",
+          "answers": [
+            "reading"
+          ],
+          "explanation": "<p><em>likes ____ books</em> → <em>likes <strong>reading</strong> books</em> (thích đọc sách). Sau <em>like</em> dùng động từ thêm -ing.</p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Chỗ trống (3): ____</p>",
+          "kind": "text",
+          "answers": [
+            "projects"
+          ],
+          "explanation": "<p><em>doing ____</em> → <em>doing <strong>projects</strong></em> (làm dự án) với các bạn cùng lớp.</p>"
+        },
+        {
+          "id": "s4-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Chỗ trống (4): ____</p>",
+          "kind": "text",
+          "answers": [
+            "interesting"
+          ],
+          "explanation": "<p>Dự án <em>not boring</em> (không chán) vì bạn học được nhiều điều mới → <strong>interesting</strong> (thú vị).</p>"
+        },
+        {
+          "id": "s4-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Chỗ trống (5): ____</p>",
+          "kind": "text",
+          "answers": [
+            "useful"
+          ],
+          "explanation": "<p>Làm việc nhóm giúp học cách chia sẻ ý tưởng → <strong>useful</strong> (có ích). Đây là từ còn lại trong khung.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Question 1. Complete the passage by writing the words, as the example. (1.25 pts) (Nhìn tranh, viết từ còn thiếu vào đoạn văn.)",
+      "part": "WRITING",
+      "introHtml": "<p>Last month, our class visited Ba Na Hills with our teachers. We travelled there by (0) <u>coach</u>.</p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w1-0.png\" alt=\"coach\" style=\"max-width:160px\"></p><p>It was an exciting school trip!</p>",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> First, we travelled up the mountain by (1) ____. The views were beautiful.</p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w1-1.png\" alt=\"Tranh 1\" style=\"max-width:200px\"></p>",
+          "kind": "text",
+          "answers": [
+            "cable car"
+          ],
+          "explanation": "<p>Tranh là những cabin treo trên dây cáp đi lên núi → <strong>cable car</strong> (cáp treo).</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Next, we walked across the famous (2) ____ and enjoyed the mountain scenery.</p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w1-2.png\" alt=\"Tranh 2\" style=\"max-width:200px\"></p>",
+          "kind": "text",
+          "answers": [
+            "bridge",
+            "Golden Bridge"
+          ],
+          "explanation": "<p>Tranh là Cầu Vàng có hai bàn tay đỡ ở Bà Nà. <em>walked across</em> (đi bộ qua) → <strong>bridge</strong> (cây cầu).</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Then, we visited a (3) ____ with many colourful flowers.</p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w1-3.png\" alt=\"Tranh 3\" style=\"max-width:200px\"></p>",
+          "kind": "text",
+          "answers": [
+            "garden",
+            "flower garden"
+          ],
+          "explanation": "<p>Tranh có bạn nhỏ tưới hoa trong vườn, đề nói <em>many colourful flowers</em> (nhiều hoa sặc sỡ) → <strong>garden</strong> (khu vườn).</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> After lunch, we played (4) ____ with our friends near the picnic area.</p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w1-4.png\" alt=\"Tranh 4\" style=\"max-width:200px\"></p>",
+          "kind": "text",
+          "answers": [
+            "darts",
+            "games"
+          ],
+          "explanation": "<p>Tranh có bạn đang ném phi tiêu vào bảng tròn → <strong>darts</strong> (trò ném phi tiêu). Viết <em>games</em> (trò chơi) cũng được.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Before we returned to school, our teacher used a (5) ____ to take a group photo.</p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w1-5.png\" alt=\"Tranh 5\" style=\"max-width:200px\"></p>",
+          "kind": "text",
+          "answers": [
+            "camera"
+          ],
+          "explanation": "<p>Để <em>take a group photo</em> (chụp ảnh cả nhóm) thì cần <strong>camera</strong> (máy ảnh), như trong tranh.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Question 2. Complete the sentences by rearranging the words. (1.25 pts) (Sắp xếp các từ thành câu hoàn chỉnh.)",
+      "part": "WRITING",
+      "introHtml": "<p>Viết cả câu, có dấu chấm hoặc dấu chấm hỏi ở cuối.</p>",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> ground floor / the library / on / is / the / .</p>",
+          "kind": "text",
+          "answers": [
+            "The library is on the ground floor."
+          ],
+          "explanation": "<p>Mẫu câu chỉ vị trí phòng: <em>The … is on the … floor.</em> → <strong>The library is on the ground floor.</strong> (Thư viện ở tầng trệt.)</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> because / likes / interesting / solving maths problems / they are / my best friend / .</p>",
+          "kind": "text",
+          "answers": [
+            "My best friend likes solving maths problems because they are interesting."
+          ],
+          "explanation": "<p>Ai + thích gì + <em>because</em> + lí do → <strong>My best friend likes solving maths problems because they are interesting.</strong> (Bạn thân tớ thích giải toán vì nó thú vị.)</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> like / a reporter / why / she / to be / would / ?</p>",
+          "kind": "text",
+          "answers": [
+            "Why would she like to be a reporter?"
+          ],
+          "explanation": "<p>Câu hỏi lí do bắt đầu bằng <em>Why would…</em> → <strong>Why would she like to be a reporter?</strong> (Vì sao bạn ấy muốn làm phóng viên?)</p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> at the theatre / they / were / yesterday / ?</p>",
+          "kind": "text",
+          "answers": [
+            "Were they at the theatre yesterday?"
+          ],
+          "explanation": "<p>Câu hỏi Có/Không ở quá khứ: đưa <em>were</em> lên đầu → <strong>Were they at the theatre yesterday?</strong> (Hôm qua họ ở nhà hát phải không?)</p>"
+        },
+        {
+          "id": "s6-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> played games / on the school trip / the children / and / planted trees / .</p>",
+          "kind": "text",
+          "answers": [
+            "The children played games and planted trees on the school trip.",
+            "The children planted trees and played games on the school trip.",
+            "On the school trip, the children played games and planted trees.",
+            "On the school trip the children played games and planted trees.",
+            "On the school trip, the children planted trees and played games.",
+            "On the school trip the children planted trees and played games."
+          ],
+          "explanation": "<p>Ai + làm gì + <em>and</em> + làm gì + ở đâu → <strong>The children played games and planted trees on the school trip.</strong> (Trong chuyến đi, các bạn chơi trò chơi và trồng cây.)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Question 3. Look at the pictures and complete the words, as the example. (1.25 pts) (Nhìn tranh, hoàn thành từ, theo ví dụ.)",
+      "part": "WRITING",
+      "introHtml": "<p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w3-0.png\" alt=\"set square\" style=\"max-width:150px\"></p><p><em>Ví dụ:</em> 0. se_ sq____ → <strong>set square</strong></p>",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> cr_y_n <em>(Viết cả từ)</em></p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w3-1.png\" alt=\"Tranh 1\" style=\"max-width:180px\"></p>",
+          "kind": "text",
+          "answers": [
+            "crayon"
+          ],
+          "explanation": "<p>Tranh là cây bút sáp màu → <strong>crayon</strong>. Hai chữ còn thiếu là <em>a</em> và <em>o</em>.</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> p_nc_l sh_rp_n_r <em>(Viết cả từ)</em></p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w3-2.png\" alt=\"Tranh 2\" style=\"max-width:180px\"></p>",
+          "kind": "text",
+          "answers": [
+            "pencil sharpener"
+          ],
+          "explanation": "<p>Tranh là cái gọt bút chì → <strong>pencil sharpener</strong>. Các chữ còn thiếu: e, i, a, e, e.</p>"
+        },
+        {
+          "id": "s7-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> t_nn_s <em>(Viết cả từ)</em></p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w3-3.png\" alt=\"Tranh 3\" style=\"max-width:180px\"></p>",
+          "kind": "text",
+          "answers": [
+            "tennis"
+          ],
+          "explanation": "<p>Tranh là cây vợt và quả bóng quần vợt → <strong>tennis</strong> (quần vợt). Chữ còn thiếu là <em>e</em> và <em>i</em>.</p>"
+        },
+        {
+          "id": "s7-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> d_nt_st <em>(Viết cả từ)</em></p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w3-4.png\" alt=\"Tranh 4\" style=\"max-width:180px\"></p>",
+          "kind": "text",
+          "answers": [
+            "dentist"
+          ],
+          "explanation": "<p>Tranh là cô bác sĩ cầm gương nhỏ khám răng → <strong>dentist</strong> (nha sĩ). Chữ còn thiếu là <em>e</em> và <em>i</em>.</p>"
+        },
+        {
+          "id": "s7-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> c_mps_te <em>(Viết cả từ)</em></p><p><img src=\"/data/grade5-cki-ninhbinh/images/nb-g5-01-w3-5.png\" alt=\"Tranh 5\" style=\"max-width:180px\"></p>",
+          "kind": "text",
+          "answers": [
+            "campsite"
+          ],
+          "explanation": "<p>Tranh có lều trại giữa rừng núi → <strong>campsite</strong> (khu cắm trại). Chữ còn thiếu là <em>a</em> và <em>i</em>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Question 4. Write a paragraph (35–45 words) about your favourite school activity. Use the questions below to help you. (1.25 pts) (Viết đoạn văn 35–45 từ.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Write a paragraph (35–45 words) about your favourite school activity. Use the questions below to help you.</p><ol><li>Which class are you in?</li><li>What school activity do you enjoy most?</li><li>When and where do you usually do it?</li><li>Who do you do it with?</li><li>Why do you like this activity?</li></ol><p>Start with: <em>At school, I enjoy …</em></p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p><strong>Dàn ý:</strong> lớp em → hoạt động em thích nhất → làm khi nào, ở đâu → làm cùng ai → vì sao thích.</p><p><strong>Từ nên dùng:</strong> <em>I’m in Class 5…, I enjoy doing projects / reading books / solving maths problems, on Friday afternoons, in the library / in the classroom, with my friends, because it’s fun / useful / interesting.</em></p><p><strong>Đoạn mẫu (44 từ):</strong> <em>At school, I enjoy doing projects. I’m in Class 5A. I usually do projects on Friday afternoons in the library on the ground floor. I do them with my best friends, Nam and Lan. I like this activity because it is interesting and useful.</em></p>"
+        }
+      ]
+    }
+  ]
+}

@@ -136,19 +136,19 @@ const Index = () => {
           <div className="mb-6 flex items-start gap-4">
             <span className="hidden rounded-2xl bg-destructive/10 p-3 text-destructive sm:block"><BookOpen className="h-7 w-7" aria-hidden /></span>
             <div>
-              <span className="inline-block rounded-full bg-xp px-3 py-1 text-xs font-extrabold text-xp-foreground">MỚI · CẤP 1 · LỚP 3, 4</span>
+              <span className="inline-block rounded-full bg-xp px-3 py-1 text-xs font-extrabold text-xp-foreground">MỚI · CẤP 1 · LỚP 3, 4, 5</span>
               <h2 id="nbprimary-heading" className="mt-3 font-display text-2xl font-extrabold sm:text-3xl">CKI - Ninh Bình · Cấp 1</h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">Bài ôn tập cuối học kỳ I năm học 2026-2027 cho các em tiểu học. Mỗi bài ngắn, có đáp án và giải thích dễ hiểu từng câu.</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">Bài ôn tập và đề luyện cuối học kỳ I năm học 2026-2027 cho các em tiểu học. Có đáp án và giải thích dễ hiểu từng câu.</p>
             </div>
           </div>
           <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-            {([3, 4] as ExamGrade[]).filter(grade => NBPRIMARY_EXAM_COUNTS[grade]).map(grade => (
+            {([3, 4, 5] as ExamGrade[]).filter(grade => NBPRIMARY_EXAM_COUNTS[grade]).map(grade => (
               <Link key={grade} to={`/grade/${grade}/cki-ninh-binh`} className="group rounded-2xl border border-border bg-card p-4 shadow-1 transition hover:-translate-y-1 hover:border-primary/40 hover:shadow-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:p-5">
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="font-display text-2xl font-extrabold text-primary">Lớp {grade}</h3>
                   <span className="rounded-full bg-primary/10 p-2 text-primary"><ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden /></span>
                 </div>
-                <p className="mt-3 text-sm font-semibold text-muted-foreground">{NBPRIMARY_EXAM_COUNTS[grade]} bài ôn tập cuối kỳ I</p>
+                <p className="mt-3 text-sm font-semibold text-muted-foreground">{NBPRIMARY_EXAM_COUNTS[grade]} {grade === 5 ? 'đề luyện cuối kỳ I' : 'bài ôn tập cuối kỳ I'}</p>
                 <span className="mt-4 inline-block text-sm font-extrabold text-primary">Chọn bài</span>
               </Link>
             ))}
@@ -231,7 +231,7 @@ const Index = () => {
         </div>
       </section>
 
-      <section className="px-4 pb-12 sm:px-6" aria-labelledby="leaderboard-heading"><div className="mx-auto max-w-6xl rounded-3xl border border-xp/50 bg-xp/10 p-5 sm:p-8"><div className="flex flex-wrap items-center justify-between gap-4"><div><h2 id="leaderboard-heading" className="flex items-center gap-3 font-display text-2xl font-extrabold"><Trophy className="h-7 w-7 text-primary" aria-hidden /> Bảng xếp hạng</h2><p className="mt-2 text-sm text-muted-foreground">Cùng ghi điểm mỗi ngày · Xem thành tích theo từng khối</p></div><Link to="/leaderboard" className="inline-flex min-h-11 items-center rounded-xl bg-primary px-5 font-bold text-primary-foreground">Xem xếp hạng →</Link></div><div className="mt-5 grid grid-cols-4 gap-2 sm:grid-cols-7">{[3, 4, 6, 7, 8, 9, 10].map(g => <Link key={g} to={`/leaderboard?grade=${g}`} className="rounded-xl border bg-card py-3 text-center text-sm font-extrabold text-primary hover:border-primary sm:text-base">Lớp {g}</Link>)}</div></div></section>
+      <section className="px-4 pb-12 sm:px-6" aria-labelledby="leaderboard-heading"><div className="mx-auto max-w-6xl rounded-3xl border border-xp/50 bg-xp/10 p-5 sm:p-8"><div className="flex flex-wrap items-center justify-between gap-4"><div><h2 id="leaderboard-heading" className="flex items-center gap-3 font-display text-2xl font-extrabold"><Trophy className="h-7 w-7 text-primary" aria-hidden /> Bảng xếp hạng</h2><p className="mt-2 text-sm text-muted-foreground">Cùng ghi điểm mỗi ngày · Xem thành tích theo từng khối</p></div><Link to="/leaderboard" className="inline-flex min-h-11 items-center rounded-xl bg-primary px-5 font-bold text-primary-foreground">Xem xếp hạng →</Link></div><div className="mt-5 grid grid-cols-4 gap-2 sm:grid-cols-8">{[3, 4, 5, 6, 7, 8, 9, 10].map(g => <Link key={g} to={`/leaderboard?grade=${g}`} className="rounded-xl border bg-card py-3 text-center text-sm font-extrabold text-primary hover:border-primary sm:text-base">Lớp {g}</Link>)}</div></div></section>
 
       <footer className="border-t border-border py-8 text-center">
         <p className="font-display text-base font-extrabold text-foreground">{TEACHER.name}</p>

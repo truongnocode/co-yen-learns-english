@@ -1,0 +1,501 @@
+{
+  "id": "nb-g5-13",
+  "number": 13,
+  "title": "Bài 13",
+  "subtitle": "Đề luyện 07 · Global Success 5 · Units 1–10",
+  "reviewed": true,
+  "scopeHtml": "<p><strong>Phạm vi:</strong> Global Success 5, Units 1–10 (học kỳ I).</p><p><strong>Chủ đề chính:</strong> những người bạn nước ngoài đến từ Nhật Bản, Ma-lai-xi-a, Anh và tính cách của họ (Unit 3); chuyến tham quan bảo tàng ở Hà Nội (Unit 10); viết về nơi em sống (Units 1–2).</p><p><strong>Ôn thêm:</strong> quốc gia và quốc tịch, What's he / she like? (Unit 3), hoạt động lúc rảnh và How often (Unit 4), nghề nghiệp và Why (Unit 5), hoạt động ở trường (Unit 7), nơi vui chơi và Where were you? (Unit 9), đồ dùng học tập (Unit 8).</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Question 1. Look and read. Choose the correct word and fill in the blanks. (1.25 pts) (Nhìn tranh, đọc và chọn từ đúng điền vào chỗ trống.)",
+      "part": "READING",
+      "introHtml": "<table><tr><td style=\"text-align:center;padding:4px 10px\"><span style=\"font-size:48px;line-height:1\" role=\"img\" aria-label=\"museum\">🏛️</span><br><strong>museum</strong></td><td style=\"text-align:center;padding:4px 10px\"><span style=\"font-size:48px;line-height:1\" role=\"img\" aria-label=\"singer\">🧑‍🎤</span><br><strong>singer</strong></td><td style=\"text-align:center;padding:4px 10px\"><span style=\"font-size:48px;line-height:1\" role=\"img\" aria-label=\"ruler\">📏</span><br><strong>ruler</strong></td><td style=\"text-align:center;padding:4px 10px\"><span style=\"font-size:48px;line-height:1\" role=\"img\" aria-label=\"zoo\">🦁</span><br><strong>zoo</strong></td><td style=\"text-align:center;padding:4px 10px\"><span style=\"font-size:48px;line-height:1\" role=\"img\" aria-label=\"computer room\">💻</span><br><strong>computer room</strong></td></tr></table><p>Đọc mỗi câu, chọn một từ trong khung và viết vào chỗ trống.</p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> You can see lions, tigers and monkeys at this place. &nbsp;____________</p>",
+          "kind": "text",
+          "answers": [
+            "zoo"
+          ],
+          "explanation": "<p><em>Em có thể xem sư tử, hổ và khỉ ở nơi này.</em> → <strong>zoo</strong> (vườn thú).</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> This is a room at school where pupils learn to use computers. &nbsp;____________</p>",
+          "kind": "text",
+          "answers": [
+            "computer room"
+          ],
+          "explanation": "<p><em>Đây là phòng ở trường nơi học sinh học dùng máy tính.</em> → <strong>computer room</strong> (phòng máy tính).</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> You can see old things and learn about history at this place. &nbsp;____________</p>",
+          "kind": "text",
+          "answers": [
+            "museum"
+          ],
+          "explanation": "<p><em>Em có thể xem đồ vật xưa và học về lịch sử ở nơi này.</em> → <strong>museum</strong> (bảo tàng).</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> You use this to draw straight lines. &nbsp;____________</p>",
+          "kind": "text",
+          "answers": [
+            "ruler"
+          ],
+          "explanation": "<p><em>Em dùng đồ vật này để kẻ đường thẳng.</em> → <strong>ruler</strong> (thước kẻ).</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> This person sings songs on the stage. &nbsp;____________</p>",
+          "kind": "text",
+          "answers": [
+            "singer"
+          ],
+          "explanation": "<p><em>Người này hát trên sân khấu.</em> → <strong>singer</strong> (ca sĩ).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Question 2. Read the passage and tick (✓) True or False. (1.25 pts) (Đọc đoạn văn và chọn Đúng hoặc Sai.)",
+      "part": "READING",
+      "introHtml": "<p>Hi, I'm Phong. I have three foreign friends in my English club. Akiko is from Japan. She is Japanese. She is very clever and she is good at maths.</p><p>Aziz is from Malaysia. He is Malaysian. He is very active. He plays football and goes swimming every weekend. Lucy is from Britain. She is British. She is very kind and helpful. Last week, she helped me with my English homework.</p><p>We often meet at the weekend. Aziz and I play chess, and Akiko and Lucy surf the Internet. They are my best friends.</p><p><em>Chọn T (True = Đúng) hoặc F (False = Sai).</em></p>",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Akiko is Japanese and she is clever.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài đọc: <em>She is Japanese. She is very clever</em> (Bạn ấy là người Nhật, rất thông minh) → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Aziz is from Britain.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài đọc: <em>Aziz is from Malaysia</em> (Aziz đến từ Ma-lai-xi-a). Người đến từ Anh là Lucy → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Aziz plays football and goes swimming every weekend.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài đọc: <em>He plays football and goes swimming every weekend</em> (Cậu ấy đá bóng và đi bơi mỗi cuối tuần) → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Lucy helped Phong with his maths homework.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài đọc: Lucy giúp Phong làm bài tập <em>English</em> (Tiếng Anh), không phải <em>maths</em> (Toán) → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Phong plays chess with Akiko.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài đọc: <em>Aziz and I play chess</em> → Phong chơi cờ với Aziz, còn Akiko lướt mạng với Lucy → <strong>F</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Question 3. Reorder the sentences to make a right dialogue. (1.25 pts) (Sắp xếp các câu thành đoạn hội thoại đúng.)",
+      "part": "READING",
+      "introHtml": "<p><strong>A.</strong> She's from Japan.</p><p><strong>B.</strong> She's very kind and helpful.</p><p><strong>C.</strong> Who's that girl, Nam?</p><p><strong>D.</strong> Oh, so she's Japanese. What's she like?</p><p><strong>E.</strong> Where's she from?</p><p><strong>F.</strong> She's Yumi. She's my new classmate.</p><p><em>Example: 0. C</em><br>Mỗi câu hỏi dưới đây: chọn chữ cái (A–F) của câu đứng ở vị trí đó trong hội thoại.</p>",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Câu số 1 trong hội thoại là câu nào?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Hỏi <em>Who's that girl?</em> (Bạn gái kia là ai?) → trả lời tên: <em>She's Yumi. She's my new classmate.</em> (Đó là Yumi, bạn cùng lớp mới của tớ.) → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Câu số 2 trong hội thoại là câu nào?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "E"
+          ],
+          "explanation": "<p>Biết tên rồi thì hỏi quê: <em>Where's she from?</em> (Bạn ấy đến từ đâu?) → <strong>E</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Câu số 3 trong hội thoại là câu nào?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Trả lời câu hỏi <em>Where … from?</em> là <em>She's from Japan.</em> (Bạn ấy đến từ Nhật Bản.) → <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Câu số 4 trong hội thoại là câu nào?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Từ Japan suy ra <em>Japanese</em> (người Nhật), rồi hỏi tính cách <em>What's she like?</em> → <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Câu số 5 trong hội thoại là câu nào?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Trả lời <em>What's she like?</em> là tính cách: <em>She's very kind and helpful.</em> (Bạn ấy rất tốt bụng và hay giúp đỡ.) → <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Question 4. Fill in the blanks with the words from the box, as the example. (1.25 pts) (Chọn từ trong khung điền vào chỗ trống, theo ví dụ.)",
+      "part": "READING",
+      "introHtml": "<table><tr><td style=\"border:1px solid #888;padding:6px 12px\"><strong>farmer &nbsp;|&nbsp; nurse &nbsp;|&nbsp; pilot &nbsp;|&nbsp; because &nbsp;|&nbsp; acting &nbsp;|&nbsp; exciting</strong></td></tr></table><p>My uncle is a (0) <u>farmer</u>. He grows rice and vegetables in the countryside. My aunt is a (1) ________. She works in a hospital and looks after sick people. My cousin Ha would like to be a (2) ________ because she likes flying.</p><p>I would like to be a teacher (3) ________ I want to teach children. At school, I like (4) ________ out stories with my friends. I think it is very (5) ________.</p>",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> My aunt is a (1) ________. She works in a hospital and looks after sick people.</p>",
+          "kind": "text",
+          "answers": [
+            "nurse"
+          ],
+          "explanation": "<p>Làm ở bệnh viện, chăm sóc người ốm → <strong>nurse</strong> (y tá).</p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> My cousin Ha would like to be a (2) ________ because she likes flying.</p>",
+          "kind": "text",
+          "answers": [
+            "pilot"
+          ],
+          "explanation": "<p>Thích bay (<em>flying</em>) → muốn làm <strong>pilot</strong> (phi công).</p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> I would like to be a teacher (3) ________ I want to teach children.</p>",
+          "kind": "text",
+          "answers": [
+            "because"
+          ],
+          "explanation": "<p>Nêu lí do dùng <strong>because</strong> (bởi vì): muốn làm cô giáo vì muốn dạy trẻ em.</p>"
+        },
+        {
+          "id": "s4-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> At school, I like (4) ________ out stories with my friends.</p>",
+          "kind": "text",
+          "answers": [
+            "acting"
+          ],
+          "explanation": "<p><em>act out stories</em> = đóng vai kể chuyện. Sau <em>like</em> dùng dạng -ing → <strong>acting</strong>.</p>"
+        },
+        {
+          "id": "s4-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> I think it is very (5) ________.</p>",
+          "kind": "text",
+          "answers": [
+            "exciting"
+          ],
+          "explanation": "<p>Sau <em>it is very</em> cần một tính từ → <strong>exciting</strong> (thú vị, hào hứng).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Question 1. Complete the passage by writing the words, as the example. (1.25 pts) (Nhìn tranh, viết từ hoàn thành đoạn văn, theo ví dụ.)",
+      "part": "WRITING",
+      "introHtml": "<p>Last Sunday, my class visited a museum in Ha Noi. We travelled there by (0) <u>bus</u>. &nbsp;<span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 0\">🚌</span></p><p><em>Cuối đoạn: It was a very interesting day!</em></p>",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> When we arrived, our teacher gave us a (1) ________ of the museum. &nbsp;<span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 1\">🗺️</span></p>",
+          "kind": "text",
+          "answers": [
+            "map"
+          ],
+          "explanation": "<p>Tranh tấm bản đồ → <strong>map</strong>. Cô giáo đưa cho cả lớp bản đồ bảo tàng.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> In the garden, we saw an old (2) ________. It could fly a long time ago. &nbsp;<span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 2\">✈️</span></p>",
+          "kind": "text",
+          "answers": [
+            "plane",
+            "aeroplane",
+            "airplane"
+          ],
+          "explanation": "<p>Tranh máy bay, “có thể bay” → <strong>plane</strong> (máy bay).</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Then, I wrote some notes in my (3) ________. &nbsp;<span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 3\">📓</span></p>",
+          "kind": "text",
+          "answers": [
+            "notebook"
+          ],
+          "explanation": "<p>Tranh quyển vở, dùng để ghi chép → <strong>notebook</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> At noon, we had a (4) ________ in a small park near the museum. &nbsp;<span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 4\">🧺</span></p>",
+          "kind": "text",
+          "answers": [
+            "picnic"
+          ],
+          "explanation": "<p>Tranh giỏ đồ ăn: <em>have a picnic</em> = đi ăn ngoài trời → <strong>picnic</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Before we went home, we bought some (5) ________ for our families. &nbsp;<span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 5\">🎁</span></p>",
+          "kind": "text",
+          "answers": [
+            "gifts",
+            "presents"
+          ],
+          "explanation": "<p>Tranh hộp quà → <strong>gifts</strong> (những món quà). Có <em>some</em> nên dùng số nhiều.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Question 2. Complete the sentences by rearranging the words. (1.25 pts) (Sắp xếp các từ thành câu hoàn chỉnh. Viết cả câu.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> is / she / from / Where / ?</p>",
+          "kind": "text",
+          "answers": [
+            "Where is she from?",
+            "Where's she from?"
+          ],
+          "explanation": "<p>Hỏi đến từ đâu: <strong>Where is she from?</strong> (Bạn ấy đến từ đâu?)</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> very / He / and / is / friendly / clever / .</p>",
+          "kind": "text",
+          "answers": [
+            "He is very friendly and clever.",
+            "He is very clever and friendly.",
+            "He's very friendly and clever.",
+            "He's very clever and friendly."
+          ],
+          "explanation": "<p><strong>He is very friendly and clever.</strong> (Cậu ấy rất thân thiện và thông minh.)</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Linh / in / a house / lives / the countryside / in / .</p>",
+          "kind": "text",
+          "answers": [
+            "Linh lives in a house in the countryside."
+          ],
+          "explanation": "<p><strong>Linh lives in a house in the countryside.</strong> (Linh sống trong một ngôi nhà ở nông thôn.)</p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> yesterday / Where / you / were / ?</p>",
+          "kind": "text",
+          "answers": [
+            "Where were you yesterday?"
+          ],
+          "explanation": "<p>Hỏi hôm qua ở đâu: <strong>Where were you yesterday?</strong> (Hôm qua bạn ở đâu?)</p>"
+        },
+        {
+          "id": "s6-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> twice / I / a week / go / skating / .</p>",
+          "kind": "text",
+          "answers": [
+            "I go skating twice a week."
+          ],
+          "explanation": "<p><em>twice a week</em> đứng cuối câu: <strong>I go skating twice a week.</strong> (Tớ đi trượt băng hai lần một tuần.)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Question 3. Look at the pictures and complete the words, as the example. (1.25 pts) (Nhìn tranh và viết hoàn chỉnh từ, theo ví dụ.)",
+      "part": "WRITING",
+      "introHtml": "<p><span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 0\">🧑‍🏫</span> &nbsp;<em>Example: 0. t_ach_r → teacher</em></p><p>Nhìn tranh, điền chữ còn thiếu và viết <strong>cả từ</strong>.</p>",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "1",
+          "html": "<p><span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 1\">🧑‍⚕️</span></p><p><strong>1.</strong> d_ct_r &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "doctor"
+          ],
+          "explanation": "<p>Tranh người mặc áo blouse, đeo ống nghe → <strong>doctor</strong> (bác sĩ).</p><p>Các chữ cần điền theo thứ tự: <strong>o, o</strong>.</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "2",
+          "html": "<p><span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 2\">🧭</span></p><p><strong>2.</strong> c_mp_ss &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "compass"
+          ],
+          "explanation": "<p>Tranh com-pa → <strong>compass</strong>.</p><p>Các chữ cần điền theo thứ tự: <strong>o, a</strong>.</p>"
+        },
+        {
+          "id": "s7-q3",
+          "number": "3",
+          "html": "<p><span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 3\">🎭</span></p><p><strong>3.</strong> th__tr_ &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "theatre",
+            "theater"
+          ],
+          "explanation": "<p>Tranh mặt nạ sân khấu → <strong>theatre</strong> (nhà hát).</p><p>Các chữ cần điền theo thứ tự: <strong>e, a, e</strong>.</p>"
+        },
+        {
+          "id": "s7-q4",
+          "number": "4",
+          "html": "<p><span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 4\">🐼</span></p><p><strong>4.</strong> p_nd_ &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "panda"
+          ],
+          "explanation": "<p>Tranh con gấu trúc → <strong>panda</strong>.</p><p>Các chữ cần điền theo thứ tự: <strong>a, a</strong>.</p>"
+        },
+        {
+          "id": "s7-q5",
+          "number": "5",
+          "html": "<p><span style=\"font-size:56px;line-height:1\" role=\"img\" aria-label=\"Tranh 5\">🌉</span></p><p><strong>5.</strong> br_dg_ &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "bridge"
+          ],
+          "explanation": "<p>Tranh cây cầu → <strong>bridge</strong>.</p><p>Các chữ cần điền theo thứ tự: <strong>i, e</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Question 4. Write a paragraph (35–45 words) about where you live. (1.25 pts) (Viết đoạn văn 35–45 từ.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Use the questions below to help you. (Dựa vào các câu hỏi gợi ý.)</p><p>– Where do you live?</p><p>– What's your address?</p><p>– Do you live in a house or a flat?</p><p>– What is your home like?</p><p>– Do you like living there? Why?</p><p><em>Start with:</em> I live in …</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p><strong>Dàn ý:</strong> Em sống ở đâu → địa chỉ → nhà riêng hay căn hộ → nhà em thế nào (to, nhỏ, mới, đẹp) → em có thích sống ở đó không và vì sao.</p><p><strong>Từ nên dùng:</strong> <em>live in a house / a flat; My address is …; big, small, new, quiet, beautiful; I like it because …</em>.</p><p><strong>Đoạn mẫu (44 từ):</strong> <em>I live in Ninh Binh. My address is 18 Tran Hung Dao Street. I live in a house. It is not very big, but it is new and beautiful. I like living there because it is quiet and there is a big park near it.</em></p><p>Đếm lại số từ (35–45 từ), viết hoa đầu câu và có dấu chấm cuối câu nhé.</p>"
+        }
+      ]
+    }
+  ]
+}

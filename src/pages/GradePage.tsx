@@ -99,7 +99,7 @@ const GradePage = () => {
         {hasCollectionGrade('nbprimary', grade) && (
           <button onClick={() => navigate(`/grade/${grade}/cki-ninh-binh`)} className="mb-4 flex w-full items-center gap-4 rounded-2xl bg-success p-5 text-left text-success-foreground shadow-1 transition hover:shadow-2">
             <ClipboardList className="h-9 w-9 shrink-0" />
-            <span className="flex-1"><span className="block font-display text-xl font-extrabold">CKI - Ninh Bình · Cấp 1</span><span className="mt-1 block text-sm">{NBPRIMARY_EXAM_COUNTS[grade]} bài ôn tập cuối kỳ I · Có đáp án và giải thích từng câu</span></span>
+            <span className="flex-1"><span className="block font-display text-xl font-extrabold">CKI - Ninh Bình · Cấp 1</span><span className="mt-1 block text-sm">{NBPRIMARY_EXAM_COUNTS[grade]} {grade === 5 ? 'đề luyện theo mẫu khảo sát Ninh Bình' : 'bài ôn tập cuối kỳ I'} · Có đáp án và giải thích từng câu</span></span>
             <ArrowLeft className="h-5 w-5 rotate-180" />
           </button>
         )}

@@ -90,6 +90,8 @@ const App = () => (
           <Route path="/grade/3/cki-ninh-binh/:examId" element={<Grade6TestsPage grade={3} collection="nbprimary" />} />
           <Route path="/grade/4/cki-ninh-binh" element={<Grade6TestsPage grade={4} collection="nbprimary" />} />
           <Route path="/grade/4/cki-ninh-binh/:examId" element={<Grade6TestsPage grade={4} collection="nbprimary" />} />
+          <Route path="/grade/5/cki-ninh-binh" element={<Grade6TestsPage grade={5} collection="nbprimary" />} />
+          <Route path="/grade/5/cki-ninh-binh/:examId" element={<Grade6TestsPage grade={5} collection="nbprimary" />} />
           <Route path="/grade/6/cki-ninh-binh" element={<Grade6TestsPage grade={6} collection="ninhbinh" />} />
           <Route path="/grade/6/cki-ninh-binh/:examId" element={<Grade6TestsPage grade={6} collection="ninhbinh" />} />
           <Route path="/grade/7/cki-ninh-binh" element={<Grade6TestsPage grade={7} collection="ninhbinh" />} />

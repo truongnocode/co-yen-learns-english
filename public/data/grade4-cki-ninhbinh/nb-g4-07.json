@@ -1,0 +1,450 @@
+{
+  "id": "nb-g4-07",
+  "number": 7,
+  "title": "Bài 07",
+  "subtitle": "Unit 7 · Our Timetable",
+  "reviewed": true,
+  "scopeHtml": "<p><strong>Từ vựng:</strong> subject (môn học), lesson (bài học), Vietnamese (Tiếng Việt), English (Tiếng Anh), art (Mĩ thuật), history and geography (Lịch sử và Địa lí), maths (Toán), music (Âm nhạc), science (Khoa học), school day (ngày đi học), favourite (yêu thích).</p><p><strong>Mẫu câu:</strong> What subjects do you have today? – I have + môn học (vd: I have music.) · When do you have + môn học? – I have it on + thứ (vd: I have it on Mondays and Wednesdays.)</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 1. Reorder the letters then translate into Vietnamese. (Hãy sắp xếp các chữ cái sau thành tên môn học đúng và dịch nghĩa.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><em>Gõ tên môn học bằng tiếng Anh (viết cả từ). Nghĩa tiếng Việt có trong lời giải.</em></p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> t - r - A: ____ (Môn ____)</p>",
+          "kind": "text",
+          "answers": [
+            "Art"
+          ],
+          "explanation": "<p>Chữ in hoa <strong>A</strong> đứng đầu → từ <strong>Art</strong>, nghĩa là <em>môn Mĩ thuật</em>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> s - i - c - u - M: ____ (Môn ____)</p>",
+          "kind": "text",
+          "answers": [
+            "Music"
+          ],
+          "explanation": "<p>Chữ in hoa <strong>M</strong> đứng đầu → từ <strong>Music</strong>, nghĩa là <em>môn Âm nhạc</em>.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> h - t - a - M - s: ____ (Môn ____)</p>",
+          "kind": "text",
+          "answers": [
+            "Maths"
+          ],
+          "explanation": "<p>Chữ in hoa <strong>M</strong> đứng đầu → từ <strong>Maths</strong>, nghĩa là <em>môn Toán</em>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> s - i - l - g - n - E - h: ____ (Môn ____)</p>",
+          "kind": "text",
+          "answers": [
+            "English"
+          ],
+          "explanation": "<p>Chữ in hoa <strong>E</strong> đứng đầu → từ <strong>English</strong>, nghĩa là <em>môn Tiếng Anh</em>.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> n - c - e - i - c - S - e: ____ (Môn ____)</p>",
+          "kind": "text",
+          "answers": [
+            "Science"
+          ],
+          "explanation": "<p>Chữ in hoa <strong>S</strong> đứng đầu → từ <strong>Science</strong>, nghĩa là <em>môn Khoa học</em>.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> e - s - e - m - a - n - t - e - i - V: ____ (Môn ____)</p>",
+          "kind": "text",
+          "answers": [
+            "Vietnamese"
+          ],
+          "explanation": "<p>Chữ in hoa <strong>V</strong> đứng đầu → từ <strong>Vietnamese</strong>, nghĩa là <em>môn Tiếng Việt</em>.</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> y - r - o - t - s - i - H: ____ (Môn ____)</p>",
+          "kind": "text",
+          "answers": [
+            "History"
+          ],
+          "explanation": "<p>Chữ in hoa <strong>H</strong> đứng đầu → từ <strong>History</strong>, nghĩa là <em>môn Lịch sử</em>.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> y - h - p - a - r - g - o - e - G: ____ (Môn ____)</p>",
+          "kind": "text",
+          "answers": [
+            "Geography"
+          ],
+          "explanation": "<p>Chữ in hoa <strong>G</strong> đứng đầu → từ <strong>Geography</strong>, nghĩa là <em>môn Địa lí</em>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Exercise 2. Fill in the blanks with the words from the box. (Điền vào chỗ trống với các từ trong khung.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>Từ cho sẵn:</strong> have / has / on / today / it</p>",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> I ____ English today.</p>",
+          "kind": "text",
+          "answers": [
+            "have"
+          ],
+          "explanation": "<p>Với <em>I</em> ta dùng <strong>have</strong>: <em>I have English today.</em> (Hôm nay mình có môn Tiếng Anh.)</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> She ____ maths on Monday.</p>",
+          "kind": "text",
+          "answers": [
+            "has"
+          ],
+          "explanation": "<p>Với <em>she</em> ta dùng <strong>has</strong>: <em>She has maths on Monday.</em></p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> When do you have science? – I have ____ on Tuesday.</p>",
+          "kind": "text",
+          "answers": [
+            "it"
+          ],
+          "explanation": "<p>Dùng <strong>it</strong> để thay cho môn <em>science</em> khỏi nhắc lại: <em>I have it on Tuesday.</em></p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> We ____ art today.</p>",
+          "kind": "text",
+          "answers": [
+            "have"
+          ],
+          "explanation": "<p>Với <em>we</em> ta dùng <strong>have</strong>: <em>We have art today.</em></p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> He ____ music on Friday.</p>",
+          "kind": "text",
+          "answers": [
+            "has"
+          ],
+          "explanation": "<p>Với <em>he</em> ta dùng <strong>has</strong>: <em>He has music on Friday.</em></p>"
+        },
+        {
+          "id": "s2-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> I have English ____ Wednesday.</p>",
+          "kind": "text",
+          "answers": [
+            "on"
+          ],
+          "explanation": "<p>Trước thứ trong tuần ta dùng <strong>on</strong>: <em>on Wednesday</em> (vào thứ Tư).</p>"
+        },
+        {
+          "id": "s2-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> They ____ PE on Thursday.</p>",
+          "kind": "text",
+          "answers": [
+            "have"
+          ],
+          "explanation": "<p>Với <em>they</em> ta dùng <strong>have</strong>: <em>They have PE on Thursday.</em></p>"
+        },
+        {
+          "id": "s2-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> She ____ IT on Monday.</p>",
+          "kind": "text",
+          "answers": [
+            "has"
+          ],
+          "explanation": "<p>Với <em>she</em> ta dùng <strong>has</strong>: <em>She has IT on Monday.</em> (IT = môn Tin học)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Exercise 3. Find, circle and correct the mistake. (Tìm, khoanh và sửa lỗi sai.)",
+      "part": "WRITING",
+      "introHtml": "<p><em>Viết lại cả câu đã sửa đúng.</em></p>",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> When does you have English? → ____</p>",
+          "kind": "text",
+          "answers": [
+            "When do you have English?"
+          ],
+          "explanation": "<p>Với <em>you</em> ta dùng <strong>do</strong>, không dùng does: <em>When <strong>do</strong> you have English?</em></p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> I has maths on Mondays. → ____</p>",
+          "kind": "text",
+          "answers": [
+            "I have maths on Mondays."
+          ],
+          "explanation": "<p>Với <em>I</em> ta dùng <strong>have</strong>: <em>I <strong>have</strong> maths on Mondays.</em></p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> She have science today. → ____</p>",
+          "kind": "text",
+          "answers": [
+            "She has science today."
+          ],
+          "explanation": "<p>Với <em>she</em> ta dùng <strong>has</strong>: <em>She <strong>has</strong> science today.</em></p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Do he have music on Fridays? → ____</p>",
+          "kind": "text",
+          "answers": [
+            "Does he have music on Fridays?"
+          ],
+          "explanation": "<p>Với <em>he</em> ta hỏi bằng <strong>Does</strong>: <em><strong>Does</strong> he have music on Fridays?</em></p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> We doesn't have school on Sundays. → ____</p>",
+          "kind": "text",
+          "answers": [
+            "We don't have school on Sundays."
+          ],
+          "explanation": "<p>Với <em>we</em> ta dùng <strong>don't</strong>: <em>We <strong>don't</strong> have school on Sundays.</em></p>"
+        },
+        {
+          "id": "s3-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> What subjects does you have today? → ____</p>",
+          "kind": "text",
+          "answers": [
+            "What subjects do you have today?"
+          ],
+          "explanation": "<p>Với <em>you</em> ta dùng <strong>do</strong>: <em>What subjects <strong>do</strong> you have today?</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Exercise 4. Reorder the words to complete sentences. (Sắp xếp các từ để tạo thành câu hoàn chỉnh.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> have / When / you / do / science / ?</p>",
+          "kind": "text",
+          "answers": [
+            "When do you have science?"
+          ],
+          "explanation": "<p>Câu hỏi khi nào: <em>When do you have + môn học?</em> → <strong>When do you have science?</strong> (Khi nào bạn có môn Khoa học?)</p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> it / have / I / on / Wednesdays / .</p>",
+          "kind": "text",
+          "answers": [
+            "I have it on Wednesdays."
+          ],
+          "explanation": "<p>Mẫu trả lời: <em>I have it on + thứ.</em> → <strong>I have it on Wednesdays.</strong> (Mình có môn đó vào thứ Tư.)</p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> have / does / she / When / art / ?</p>",
+          "kind": "text",
+          "answers": [
+            "When does she have art?"
+          ],
+          "explanation": "<p>Với <em>she</em> dùng <em>does</em>: <strong>When does she have art?</strong> (Khi nào bạn ấy có môn Mĩ thuật?)</p>"
+        },
+        {
+          "id": "s4-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> has / She / it / on / Tuesdays / .</p>",
+          "kind": "text",
+          "answers": [
+            "She has it on Tuesdays."
+          ],
+          "explanation": "<p>Với <em>she</em> dùng <em>has</em>: <strong>She has it on Tuesdays.</strong> (Bạn ấy có môn đó vào thứ Ba.)</p>"
+        },
+        {
+          "id": "s4-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> you / Do / have / today / maths / ?</p>",
+          "kind": "text",
+          "answers": [
+            "Do you have maths today?"
+          ],
+          "explanation": "<p><em>Do</em> viết hoa nên đứng đầu: <strong>Do you have maths today?</strong> (Hôm nay bạn có môn Toán không?)</p>"
+        },
+        {
+          "id": "s4-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> subjects / What / you / do / have / today / ?</p>",
+          "kind": "text",
+          "answers": [
+            "What subjects do you have today?"
+          ],
+          "explanation": "<p><em>What</em> viết hoa đứng đầu: <strong>What subjects do you have today?</strong> (Hôm nay bạn có những môn gì?)</p>"
+        },
+        {
+          "id": "s4-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> have / English / I / Vietnamese / and / .</p>",
+          "kind": "text",
+          "answers": [
+            "I have English and Vietnamese.",
+            "I have Vietnamese and English."
+          ],
+          "explanation": "<p>Mẫu <em>I have + môn học</em>: <strong>I have English and Vietnamese.</strong> (Mình có môn Tiếng Anh và Tiếng Việt.) Đổi chỗ hai môn cũng đúng.</p>"
+        },
+        {
+          "id": "s4-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> on / have / We / music / Fridays / .</p>",
+          "kind": "text",
+          "answers": [
+            "We have music on Fridays."
+          ],
+          "explanation": "<p><em>We</em> viết hoa đứng đầu: <strong>We have music on Fridays.</strong> (Chúng mình có môn Âm nhạc vào thứ Sáu.)</p>"
+        },
+        {
+          "id": "s4-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> you / What / do / have / Fridays / subjects / on / ?</p>",
+          "kind": "text",
+          "answers": [
+            "What subjects do you have on Fridays?"
+          ],
+          "explanation": "<p>Câu hỏi: <strong>What subjects do you have on Fridays?</strong> (Bạn có những môn gì vào thứ Sáu?)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Exercise 5. Read the passage and answer the questions. (Đọc đoạn văn và trả lời câu hỏi.)",
+      "part": "READING",
+      "introHtml": "<p>My name is Nam. I'm eleven years old. I am studying at a school in a big city. My favourite subjects are maths and music. I don't like history because I'm not good at remembering dates. I like music because I want to be a singer in the future. I can sing many English songs. I also want to be a music teacher when I grow up. I have maths on Tuesdays and Music on Fridays. There is a large music room at my school. I often go there with my friends to practice singing. My best friend, Hoa, likes flowers very much. Her favourite subject is biology because she wants to be a doctor. We will try our best to study well.</p><p><em>Trả lời bằng câu đầy đủ, vd: He is …</em></p>",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> How old is Nam?</p>",
+          "kind": "text",
+          "answers": [
+            "He's eleven years old.",
+            "He is eleven years old.",
+            "He's eleven.",
+            "He is eleven.",
+            "He is 11 years old.",
+            "He's 11 years old.",
+            "He is 11.",
+            "He's 11.",
+            "Eleven years old.",
+            "Eleven.",
+            "11 years old.",
+            "11"
+          ],
+          "explanation": "<p>Bài đọc: <em>I'm eleven years old.</em> → <strong>He's eleven years old.</strong> (Bạn ấy 11 tuổi.)</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Where is his school?</p>",
+          "kind": "text",
+          "answers": [
+            "It's in a big city.",
+            "It is in a big city.",
+            "His school is in a big city.",
+            "In a big city."
+          ],
+          "explanation": "<p>Bài đọc: <em>a school in a big city</em> → <strong>It's in a big city.</strong> (Trường ở một thành phố lớn.)</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> What are his favourite subjects?</p>",
+          "kind": "text",
+          "answers": [
+            "His favourite subjects are maths and music.",
+            "They are maths and music.",
+            "They're maths and music.",
+            "Maths and music.",
+            "His favourite subjects are music and maths.",
+            "Music and maths."
+          ],
+          "explanation": "<p>Bài đọc: <em>My favourite subjects are maths and music.</em> → <strong>His favourite subjects are maths and music.</strong> (Toán và Âm nhạc.)</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Does he like history?</p>",
+          "kind": "text",
+          "answers": [
+            "No, he doesn't.",
+            "No.",
+            "No, he doesn't like history."
+          ],
+          "explanation": "<p>Bài đọc: <em>I don't like history…</em> (Mình không thích môn Lịch sử) → <strong>No, he doesn't.</strong></p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> What does he want to be in the future?</p>",
+          "kind": "text",
+          "answers": [
+            "He wants to be a singer.",
+            "A singer.",
+            "He wants to be a singer and a music teacher.",
+            "He wants to be a singer or a music teacher."
+          ],
+          "explanation": "<p>Bài đọc: <em>I want to be a singer in the future.</em> → <strong>He wants to be a singer.</strong> (Bạn ấy muốn làm ca sĩ.) Bạn ấy cũng muốn làm giáo viên âm nhạc.</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> What is Hoa's favourite subject?</p>",
+          "kind": "text",
+          "answers": [
+            "Her favourite subject is biology.",
+            "It's biology.",
+            "It is biology.",
+            "Biology.",
+            "Hoa's favourite subject is biology."
+          ],
+          "explanation": "<p>Bài đọc: <em>Her favourite subject is biology.</em> → <strong>It's biology.</strong> (môn Sinh học, vì Hoa muốn làm bác sĩ.)</p>"
+        }
+      ]
+    }
+  ]
+}

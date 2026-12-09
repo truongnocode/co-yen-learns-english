@@ -1,7 +1,8 @@
 """Validate reviewed exam-collection JSON and rebuild each index.json.
 
-Collections: ck1 (Đề tháng 11/2026, lớp 6/8/9) and ninhbinh (CKI - Ninh Bình, lớp 6–9).
-Usage: py -X utf8 scripts/validate-ck1-2026.py [--collection ck1|ninhbinh] [--grade N] [--exam ID] [--draft-ok]
+Collections: ck1 (Đề tháng 11/2026, lớp 6/8/9), ninhbinh (CKI - Ninh Bình, lớp 6–9) and
+nbprimary (CKI - Ninh Bình · Cấp 1, lớp 3–4; items are lessons titled "Bài NN").
+Usage: py -X utf8 scripts/validate-ck1-2026.py [--collection ck1|ninhbinh|nbprimary] [--grade N] [--exam ID] [--draft-ok]
 --draft-ok skips checks that only reviewed papers must pass (explanations, transcripts).
 Exit code 1 when any error is found.
 """
@@ -16,6 +17,7 @@ BASE = Path(__file__).resolve().parents[1]
 COLLECTIONS = {
     'ck1': {'grades': (6, 8, 9), 'folder': 'grade{g}-ck1-2026', 'glob': 'ck1-g{g}-2026-*.json'},
     'ninhbinh': {'grades': (6, 7, 8, 9), 'folder': 'grade{g}-cki-ninhbinh', 'glob': 'nb-g{g}-*.json'},
+    'nbprimary': {'grades': (3, 4), 'folder': 'grade{g}-cki-ninhbinh', 'glob': 'nb-g{g}-*.json', 'title': 'Bài'},
 }
 KINDS = {'choice', 'tf', 'text', 'manual'}
 PARTS = {'LISTENING', 'LANGUAGE FOCUS', 'READING', 'WRITING', 'SPEAKING'}
@@ -38,13 +40,13 @@ def plain(value):
     return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', value or '')).strip()
 
 
-def check_exam(path, draft_ok):
+def check_exam(path, draft_ok, title_word='Đề'):
     errors, warnings = [], []
     err = errors.append
     exam = json.loads(path.read_text(encoding='utf-8'))
     if exam['id'] != path.stem: err('id does not match file name')
     if not draft_ok and exam.get('reviewed') is not True: err('reviewed must be true')
-    if not re.fullmatch(r'Đề \d{2}', exam.get('title', '')): err('title must be "Đề NN"')
+    if not re.fullmatch(title_word + r' \d{2}', exam.get('title', '')): err(f'title must be "{title_word} NN"')
     section_ids, question_ids = set(), set()
     listening = []
     for s in exam['sections']:
@@ -65,7 +67,7 @@ def check_exam(path, draft_ok):
             answers = q.get('answers', [])
             if q['kind'] == 'choice':
                 opts = q.get('options') or []
-                if len(opts) < 2 or any(o not in 'ABCDEFGH' or len(o) != 1 for o in opts): err(f'{qid}: choice options {opts}')
+                if len(opts) < 2 or any(o not in 'ABCDEFGHIJ' or len(o) != 1 for o in opts): err(f'{qid}: choice options {opts}')
                 if not q.get('unscored') and (not answers or any(a not in opts for a in answers)): err(f'{qid}: answers {answers} not in options {opts}')
             elif q['kind'] == 'tf':
                 if q.get('options') != ['T', 'F']: err(f'{qid}: tf options must be ["T","F"]')
@@ -106,7 +108,7 @@ def check_exam(path, draft_ok):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--collection', choices=sorted(COLLECTIONS), default='ck1'); ap.add_argument('--grade', type=int, choices=(6, 7, 8, 9)); ap.add_argument('--exam'); ap.add_argument('--draft-ok', action='store_true')
+    ap = argparse.ArgumentParser(); ap.add_argument('--collection', choices=sorted(COLLECTIONS), default='ck1'); ap.add_argument('--grade', type=int, choices=(3, 4, 6, 7, 8, 9)); ap.add_argument('--exam'); ap.add_argument('--draft-ok', action='store_true')
     args = ap.parse_args()
     failed = False
     config = COLLECTIONS[args.collection]
@@ -118,7 +120,7 @@ def main():
             if args.exam and path.stem != args.exam:
                 exam = json.loads(path.read_text(encoding='utf-8'))
             else:
-                exam, errors, warnings = check_exam(path, args.draft_ok)
+                exam, errors, warnings = check_exam(path, args.draft_ok, config.get('title', 'Đề'))
                 status = 'OK' if not errors else f'{len(errors)} ERROR(S)'
                 print(f'{path.stem}: {status}')
                 for e in errors: print('  ERROR', e)

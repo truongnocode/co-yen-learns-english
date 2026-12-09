@@ -1,0 +1,347 @@
+{
+  "id": "nb-g4-05",
+  "number": 5,
+  "title": "Bài 05",
+  "subtitle": "Unit 5 · Things We Can Do",
+  "reviewed": true,
+  "scopeHtml": "<p><strong>Từ vựng:</strong> can (có thể), cook (nấu ăn), draw (vẽ), skip (nhảy dây), play (chơi), guitar (đàn ghi-ta), piano (đàn dương cầm), badminton (cầu lông), football (bóng đá), ride (đạp xe / cưỡi / lái), bike (xe đạp), horse (con ngựa), fly (bay, thả), kite (diều), roller skate (trượt pa-tanh), swim (bơi).</p><p><strong>Mẫu câu:</strong> Can + người + việc làm? (… có thể … không?) → Yes, … can. (Có, … có thể.) / No, … can't, but … can + việc làm. (Không, … không thể, nhưng … có thể ….) Ví dụ: Can you swim? → No, I can't, but I can play football.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 1. Read and circle the best answer. (Đọc và khoanh vào đáp án đúng.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Can you swim? – ____.</p><p>A. Yes, I do &nbsp;&nbsp; B. Yes, I can &nbsp;&nbsp; C. Yes, I am</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Hỏi bằng <em>Can</em> thì trả lời bằng <em>can</em>: <strong>Yes, I can.</strong> → chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> I ____ play football.</p><p>A. can &nbsp;&nbsp; B. am &nbsp;&nbsp; C. do</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>«Mình <strong>có thể</strong> chơi bóng đá.» <em>can</em> = có thể → chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> She can ____ a bike.</p><p>A. rides &nbsp;&nbsp; B. ride &nbsp;&nbsp; C. riding</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sau <em>can</em> động từ giữ nguyên, không thêm s hay ing: She can <strong>ride</strong> a bike. → chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Can he cook? – ____.</p><p>A. Yes, he can &nbsp;&nbsp; B. Yes, he does &nbsp;&nbsp; C. Yes, he is</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Hỏi bằng <em>Can</em> thì trả lời bằng <em>can</em>: <strong>Yes, he can.</strong> → chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> I can't swim, ____ I can play football.</p><p>A. and &nbsp;&nbsp; B. but &nbsp;&nbsp; C. because</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>«Mình không biết bơi, <strong>nhưng</strong> mình biết chơi bóng đá.» <em>but</em> = nhưng → chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> They can ____ badminton.</p><p>A. play &nbsp;&nbsp; B. plays &nbsp;&nbsp; C. playing</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Sau <em>can</em> động từ giữ nguyên: They can <strong>play</strong> badminton. → chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Can you draw? – ____.</p><p>A. No, I don't &nbsp;&nbsp; B. No, I can't &nbsp;&nbsp; C. No, I am not</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Hỏi bằng <em>Can</em> thì trả lời bằng <em>can't</em>: <strong>No, I can't.</strong> → chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> He can ____ the guitar.</p><p>A. play &nbsp;&nbsp; B. plays &nbsp;&nbsp; C. playing</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Sau <em>can</em> động từ giữ nguyên, dù là <em>he</em>: He can <strong>play</strong> the guitar. → chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Exercise 2. Write Can or Can't? (Dựa vào kiến thức thực tế về các con vật hoặc đồ vật, hãy điền “can” hoặc “can't” vào chỗ trống.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><em>Mỗi câu có hai chỗ trống: điền lần lượt chỗ (1) rồi chỗ (2).</em></p>",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1a",
+          "html": "<p><strong>1a.</strong> A <img src=\"/data/grade4-cki-ninhbinh/images/u05-fish.png\" alt=\"con cá\" style=\"max-width:160px\"> (1) ____ swim, but it (2) ____ walk.</p><p><em>Điền chỗ trống (1).</em></p>",
+          "kind": "text",
+          "answers": [
+            "can"
+          ],
+          "explanation": "<p>Tranh vẽ con cá. Cá <strong>biết bơi</strong> (can swim) nhưng <strong>không biết đi</strong> (can't walk). Chỗ (1) điền <strong>can</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "1b",
+          "html": "<p><strong>1b.</strong> A <img src=\"/data/grade4-cki-ninhbinh/images/u05-fish.png\" alt=\"con cá\" style=\"max-width:160px\"> (1) ____ swim, but it (2) ____ walk.</p><p><em>Điền chỗ trống (2).</em></p>",
+          "kind": "text",
+          "answers": [
+            "can't"
+          ],
+          "explanation": "<p>Tranh vẽ con cá. Cá <strong>biết bơi</strong> (can swim) nhưng <strong>không biết đi</strong> (can't walk). Chỗ (2) điền <strong>can't</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "2a",
+          "html": "<p><strong>2a.</strong> A <img src=\"/data/grade4-cki-ninhbinh/images/u05-bird.png\" alt=\"con chim\" style=\"max-width:160px\"> (1) ____ fly, but it (2) ____ play the piano.</p><p><em>Điền chỗ trống (1).</em></p>",
+          "kind": "text",
+          "answers": [
+            "can"
+          ],
+          "explanation": "<p>Tranh vẽ con chim. Chim <strong>biết bay</strong> (can fly) nhưng <strong>không biết chơi đàn</strong> (can't play the piano). Chỗ (1) điền <strong>can</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "2b",
+          "html": "<p><strong>2b.</strong> A <img src=\"/data/grade4-cki-ninhbinh/images/u05-bird.png\" alt=\"con chim\" style=\"max-width:160px\"> (1) ____ fly, but it (2) ____ play the piano.</p><p><em>Điền chỗ trống (2).</em></p>",
+          "kind": "text",
+          "answers": [
+            "can't"
+          ],
+          "explanation": "<p>Tranh vẽ con chim. Chim <strong>biết bay</strong> (can fly) nhưng <strong>không biết chơi đàn</strong> (can't play the piano). Chỗ (2) điền <strong>can't</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "3a",
+          "html": "<p><strong>3a.</strong> A <img src=\"/data/grade4-cki-ninhbinh/images/u05-cat.png\" alt=\"con mèo\" style=\"max-width:160px\"> (1) ____ climb a tree, but it (2) ____ drive a car.</p><p><em>Điền chỗ trống (1).</em></p>",
+          "kind": "text",
+          "answers": [
+            "can"
+          ],
+          "explanation": "<p>Tranh vẽ con mèo. Mèo <strong>biết trèo cây</strong> (can climb a tree) nhưng <strong>không biết lái ô tô</strong> (can't drive a car). Chỗ (1) điền <strong>can</strong>.</p>"
+        },
+        {
+          "id": "s2-q6",
+          "number": "3b",
+          "html": "<p><strong>3b.</strong> A <img src=\"/data/grade4-cki-ninhbinh/images/u05-cat.png\" alt=\"con mèo\" style=\"max-width:160px\"> (1) ____ climb a tree, but it (2) ____ drive a car.</p><p><em>Điền chỗ trống (2).</em></p>",
+          "kind": "text",
+          "answers": [
+            "can't"
+          ],
+          "explanation": "<p>Tranh vẽ con mèo. Mèo <strong>biết trèo cây</strong> (can climb a tree) nhưng <strong>không biết lái ô tô</strong> (can't drive a car). Chỗ (2) điền <strong>can't</strong>.</p>"
+        },
+        {
+          "id": "s2-q7",
+          "number": "4a",
+          "html": "<p><strong>4a.</strong> A <img src=\"/data/grade4-cki-ninhbinh/images/u05-elephant.png\" alt=\"con voi\" style=\"max-width:160px\"> (1) ____ skip, but it (2) ____ walk.</p><p><em>Điền chỗ trống (1).</em></p>",
+          "kind": "text",
+          "answers": [
+            "can't"
+          ],
+          "explanation": "<p>Tranh vẽ con voi. Voi <strong>không biết nhảy dây</strong> (can't skip) nhưng <strong>biết đi</strong> (can walk). Chỗ (1) điền <strong>can't</strong>.</p>"
+        },
+        {
+          "id": "s2-q8",
+          "number": "4b",
+          "html": "<p><strong>4b.</strong> A <img src=\"/data/grade4-cki-ninhbinh/images/u05-elephant.png\" alt=\"con voi\" style=\"max-width:160px\"> (1) ____ skip, but it (2) ____ walk.</p><p><em>Điền chỗ trống (2).</em></p>",
+          "kind": "text",
+          "answers": [
+            "can"
+          ],
+          "explanation": "<p>Tranh vẽ con voi. Voi <strong>không biết nhảy dây</strong> (can't skip) nhưng <strong>biết đi</strong> (can walk). Chỗ (2) điền <strong>can</strong>.</p>"
+        },
+        {
+          "id": "s2-q9",
+          "number": "5a",
+          "html": "<p><strong>5a.</strong> A <img src=\"/data/grade4-cki-ninhbinh/images/u05-monkey.png\" alt=\"con khỉ\" style=\"max-width:160px\"> (1) ____ swing, but it (2) ____ ride a bike.</p><p><em>Điền chỗ trống (1).</em></p>",
+          "kind": "text",
+          "answers": [
+            "can"
+          ],
+          "explanation": "<p>Tranh vẽ con khỉ. Khỉ <strong>biết đu cây</strong> (can swing) nhưng <strong>không biết đạp xe</strong> (can't ride a bike). Chỗ (1) điền <strong>can</strong>.</p>"
+        },
+        {
+          "id": "s2-q10",
+          "number": "5b",
+          "html": "<p><strong>5b.</strong> A <img src=\"/data/grade4-cki-ninhbinh/images/u05-monkey.png\" alt=\"con khỉ\" style=\"max-width:160px\"> (1) ____ swing, but it (2) ____ ride a bike.</p><p><em>Điền chỗ trống (2).</em></p>",
+          "kind": "text",
+          "answers": [
+            "can't"
+          ],
+          "explanation": "<p>Tranh vẽ con khỉ. Khỉ <strong>biết đu cây</strong> (can swing) nhưng <strong>không biết đạp xe</strong> (can't ride a bike). Chỗ (2) điền <strong>can't</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Exercise 3. Complete the dialogue with the words from the box. (Hoàn thành cuộc hội thoại với các từ trong khung.)",
+      "part": "READING",
+      "introHtml": "<p><strong>can / can't / play the piano / play / can't / fly</strong></p><p>Tom: Can you (1) ____?<br>Nam: No, I (2) ____.<br>Tom: What can you do?<br>Nam: I can (3) ____ football.<br>Tom: Can you ride a bike?<br>Nam: Yes, I (4) ____.<br>Tom: Can you swim?<br>Nam: No, I (5) ____, but I can (6) ____ a kite.</p>",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Tom: Can you (1) ____?</p>",
+          "kind": "text",
+          "answers": [
+            "play the piano"
+          ],
+          "explanation": "<p>Sau <em>Can you</em> cần một việc làm trọn vẹn. Trong khung chỉ <strong>play the piano</strong> (chơi đàn piano) là đủ nghĩa.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Nam: No, I (2) ____.</p>",
+          "kind": "text",
+          "answers": [
+            "can't"
+          ],
+          "explanation": "<p>Câu trả lời bắt đầu bằng <em>No</em> (không) → <strong>can't</strong>: No, I can't.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Nam: I can (3) ____ football.</p>",
+          "kind": "text",
+          "answers": [
+            "play"
+          ],
+          "explanation": "<em>play football</em> = chơi bóng đá. Trong khung còn từ <strong>play</strong>: I can play football."
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Nam: Yes, I (4) ____.</p>",
+          "kind": "text",
+          "answers": [
+            "can"
+          ],
+          "explanation": "<p>Câu trả lời bắt đầu bằng <em>Yes</em> (có) → <strong>can</strong>: Yes, I can.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Nam: No, I (5) ____, but …</p>",
+          "kind": "text",
+          "answers": [
+            "can't"
+          ],
+          "explanation": "<p>Có <em>No</em> (không) → <strong>can't</strong>: No, I can't (mình không biết bơi).</p>"
+        },
+        {
+          "id": "s3-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Nam: … but I can (6) ____ a kite.</p>",
+          "kind": "text",
+          "answers": [
+            "fly"
+          ],
+          "explanation": "<em>fly a kite</em> = thả diều. Trong khung còn từ <strong>fly</strong>: I can fly a kite."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Exercise 4. Write about you. (Viết về bản thân.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> I can ____.</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Con viết một việc con <strong>biết làm</strong>. Ví dụ: <em>I can ride a bike.</em> (Mình biết đạp xe.) Sau <em>can</em> động từ giữ nguyên.</p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> But I can't ____.</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Con viết một việc con <strong>chưa biết làm</strong>. Ví dụ: <em>But I can't swim.</em> (Nhưng mình không biết bơi.)</p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> My mother can ____.</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Con viết một việc mẹ <strong>biết làm</strong>. Ví dụ: <em>My mother can cook.</em> (Mẹ mình biết nấu ăn.) Nhớ: sau <em>can</em> không thêm s.</p>"
+        }
+      ]
+    }
+  ]
+}

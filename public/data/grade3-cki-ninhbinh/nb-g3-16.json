@@ -1,0 +1,131 @@
+{
+  "id": "nb-g3-16",
+  "number": 16,
+  "title": "Bài 16",
+  "subtitle": "Writing · Correct the underlined word and rewrite the sentence",
+  "reviewed": true,
+  "scopeHtml": "<p>Tìm và sửa từ gạch chân bị sai (is/are, your, -ing, to/at, have/has…) rồi viết lại cả câu cho đúng.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 16. Correct the underlined word and rewrite the sentence. (Sửa từ gạch chân và viết lại câu.)",
+      "part": "WRITING",
+      "introHtml": "<p><strong>Example:</strong> I have <u>a</u> eraser. → <em>I have an eraser.</em></p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> How old <u>is</u> you?</p><p><em>(Viết lại cả câu đã sửa)</em></p>",
+          "kind": "text",
+          "answers": [
+            "How old are you?"
+          ],
+          "explanation": "<p>Với <em>you</em> phải dùng <strong>are</strong>: <em>How old are you?</em> = Bạn bao nhiêu tuổi?</p>",
+          "referenceHtml": "<p>How old are you?</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> This <u>are</u> my friend, Lucy.</p><p><em>(Viết lại cả câu đã sửa)</em></p>",
+          "kind": "text",
+          "answers": [
+            "This is my friend, Lucy.",
+            "This is my friend Lucy."
+          ],
+          "explanation": "<p><em>This</em> chỉ một người nên dùng <strong>is</strong>: <em>This is my friend, Lucy.</em> = Đây là bạn của mình, Lucy.</p>",
+          "referenceHtml": "<p>This is my friend, Lucy.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Touch <u>you</u> nose!</p><p><em>(Viết lại cả câu đã sửa)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Touch your nose!"
+          ],
+          "explanation": "<p>Trước <em>nose</em> cần <strong>your</strong> (của em): <em>Touch your nose!</em> = Chạm vào mũi của em!</p>",
+          "referenceHtml": "<p>Touch your nose!</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> I like <u>swim</u>.</p><p><em>(Viết lại cả câu đã sửa)</em></p>",
+          "kind": "text",
+          "answers": [
+            "I like swimming."
+          ],
+          "explanation": "<p>Sau <em>I like</em> dùng từ có đuôi <em>-ing</em>: swim → <strong>swimming</strong>. <em>I like swimming.</em> = Mình thích bơi.</p>",
+          "referenceHtml": "<p>I like swimming.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Let's go <u>at</u> the gym.</p><p><em>(Viết lại cả câu đã sửa)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Let's go to the gym."
+          ],
+          "explanation": "<p>Đi đến đâu thì dùng <strong>go to</strong>: <em>Let's go to the gym.</em> = Chúng mình cùng đến phòng thể dục nhé.</p>",
+          "referenceHtml": "<p>Let's go to the gym.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> May I <u>opens</u> the book?</p><p><em>(Viết lại cả câu đã sửa)</em></p>",
+          "kind": "text",
+          "answers": [
+            "May I open the book?"
+          ],
+          "explanation": "<p>Sau <em>May I</em> động từ giữ nguyên, không thêm <em>s</em>: opens → <strong>open</strong>. <em>May I open the book?</em> = Em mở sách được không ạ?</p>",
+          "referenceHtml": "<p>May I open the book?</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Do you <u>has</u> a ruler?</p><p><em>(Viết lại cả câu đã sửa)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Do you have a ruler?"
+          ],
+          "explanation": "<p>Với <em>Do you</em> dùng <strong>have</strong>: <em>Do you have a ruler?</em> = Bạn có thước kẻ không?</p>",
+          "referenceHtml": "<p>Do you have a ruler?</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> What colour <u>is</u> the pencils?</p><p><em>(Viết lại cả câu đã sửa)</em></p>",
+          "kind": "text",
+          "answers": [
+            "What colour are the pencils?"
+          ],
+          "explanation": "<p><em>pencils</em> là nhiều cây bút chì nên dùng <strong>are</strong>: <em>What colour are the pencils?</em> = Những cây bút chì màu gì?</p>",
+          "referenceHtml": "<p>What colour are the pencils?</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> I play football <u>in</u> break time.</p><p><em>(Viết lại cả câu đã sửa)</em></p>",
+          "kind": "text",
+          "answers": [
+            "I play football at break time."
+          ],
+          "explanation": "<p>Ta nói <strong>at break time</strong> (vào giờ ra chơi): <em>I play football at break time.</em> = Mình chơi bóng đá vào giờ ra chơi.</p>",
+          "referenceHtml": "<p>I play football at break time.</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Is that Mary? Yes, it <u>are</u>.</p><p><em>(Viết lại cả câu đã sửa)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Is that Mary? Yes, it is.",
+            "Is that Mary? - Yes, it is."
+          ],
+          "explanation": "<p>Hỏi <em>Is that…?</em> thì trả lời <em>Yes, it <strong>is</strong></em>, vì <em>it</em> đi với <em>is</em>: <em>Is that Mary? Yes, it is.</em></p>",
+          "referenceHtml": "<p>Is that Mary? Yes, it is.</p>"
+        }
+      ]
+    }
+  ]
+}

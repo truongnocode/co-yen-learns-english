@@ -278,16 +278,17 @@ function flattenQuestions(test: TestData) {
 }
 function TestExamGate({ test, examId, onBack }: { test: TestData; examId: string; onBack: () => void }) {
   const [identity, setIdentity] = useState<StudentIdentity | null>(null);
+  const [restart, setRestart] = useState(false);
   const signature = useMemo(() => examSignature(test), [test]);
   const options = useMemo(() => flattenQuestions(test).map(q => q.opts), [test]);
-  if (!identity) return <PageShell><main className="mx-auto max-w-3xl px-5 pb-20 pt-28"><button className="font-bold text-primary" onClick={onBack}>← Chọn đề khác</button><ExamStudentStart title={test.title} saved={student => { const saved = restoreGrade10Attempt(grade10AttemptKey(examId, student), signature, options, test.partC?.fill_in?.length || 0); return saved ? { answered: saved.userAnswers.filter(a => a !== null).length + saved.partCAnswers.filter(a => a.trim()).length, submitted: !!saved.finishedAt } : null; }} onStart={student => setIdentity(student)} /></main></PageShell>;
-  return <TestExam key={studentIdentityKey(identity)} test={test} examId={examId} student={identity} onBack={onBack} onChangeStudent={() => setIdentity(null)} />;
+  if (!identity) return <PageShell><main className="mx-auto max-w-3xl px-5 pb-20 pt-28"><button className="font-bold text-primary" onClick={onBack}>← Chọn đề khác</button><ExamStudentStart title={test.title} saved={student => { const saved = restoreGrade10Attempt(grade10AttemptKey(examId, student), signature, options, test.partC?.fill_in?.length || 0); return saved ? { answered: saved.userAnswers.filter(a => a !== null).length + saved.partCAnswers.filter(a => a.trim()).length, submitted: !!saved.finishedAt } : null; }} onStart={(student, _unnamed, fresh) => { setRestart(fresh); setIdentity(student); }} /></main></PageShell>;
+  return <TestExam key={studentIdentityKey(identity)} test={test} examId={examId} student={identity} restart={restart} onBack={onBack} onChangeStudent={() => setIdentity(null)} />;
 }
-const TestExam = ({ test, examId, student, onBack, onChangeStudent }: { test: TestData; examId: string; student: StudentIdentity; onBack: () => void; onChangeStudent: () => void }) => {
+const TestExam = ({ test, examId, student, restart = false, onBack, onChangeStudent }: { test: TestData; examId: string; student: StudentIdentity; restart?: boolean; onBack: () => void; onChangeStudent: () => void }) => {
   const allQuestions = useMemo(() => flattenQuestions(test), [test]);
   const signature = useMemo(() => examSignature(test), [test]);
   const storageKey = grade10AttemptKey(examId, student);
-  const [attempt, setAttempt] = useState<Grade10Attempt>(() => restoreGrade10Attempt(storageKey, signature, allQuestions.map(q => q.opts), test.partC?.fill_in?.length || 0) ?? newGrade10Attempt(allQuestions.length, student));
+  const [attempt, setAttempt] = useState<Grade10Attempt>(() => (restart ? null : restoreGrade10Attempt(storageKey, signature, allQuestions.map(q => q.opts), test.partC?.fill_in?.length || 0)) ?? newGrade10Attempt(allQuestions.length, student));
   const [storageError, setStorageError] = useState(false);
   const { current, selected, submitted, score, finished, partCAnswers, partCSubmitted, showPartC, partCScore, reviewMode, timeLimit, userAnswers, timerStarted, finishedAt } = attempt;
   const setters = useMemo(() => {

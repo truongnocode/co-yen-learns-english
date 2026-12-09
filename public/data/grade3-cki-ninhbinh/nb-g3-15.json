@@ -1,0 +1,131 @@
+{
+  "id": "nb-g3-15",
+  "number": 15,
+  "title": "Bài 15",
+  "subtitle": "Writing · Put the words in order to make questions",
+  "reviewed": true,
+  "scopeHtml": "<p>Sắp xếp các từ thành câu hỏi đúng: hỏi thăm, hỏi tuổi, hỏi đồ vật, sở thích, màu sắc, xin phép và giờ ra chơi.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 15. Put the words in order to make questions. (Sắp xếp các từ thành câu hỏi.)",
+      "part": "WRITING",
+      "introHtml": "<p><strong>Example:</strong> your / name? / What's → <em>What's your name?</em></p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> are / How / you?</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "How are you?"
+          ],
+          "explanation": "<p><strong>How are you?</strong> = Bạn có khỏe không? Câu hỏi bắt đầu bằng từ hỏi <em>How</em>.</p>",
+          "referenceHtml": "<p>How are you?</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> How / you? / old / are</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "How old are you?"
+          ],
+          "explanation": "<p><em>How old</em> (bao nhiêu tuổi) đứng đầu: <strong>How old are you?</strong> = Bạn bao nhiêu tuổi?</p>",
+          "referenceHtml": "<p>How old are you?</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> this / Is / Mary?</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Is this Mary?"
+          ],
+          "explanation": "<p>Câu hỏi Có/Không đưa <em>Is</em> lên đầu: <strong>Is this Mary?</strong> = Đây có phải là Mary không?</p>",
+          "referenceHtml": "<p>Is this Mary?</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> this? / What's</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "What's this?",
+            "What is this?"
+          ],
+          "explanation": "<p><strong>What's this?</strong> = Đây là cái gì? Từ hỏi <em>What's</em> đứng đầu câu.</p>",
+          "referenceHtml": "<p>What's this?</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> your / hobby? / What's</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "What's your hobby?",
+            "What is your hobby?"
+          ],
+          "explanation": "<p><strong>What's your hobby?</strong> = Sở thích của bạn là gì?</p>",
+          "referenceHtml": "<p>What's your hobby?</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> our / that / school? / Is</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Is that our school?"
+          ],
+          "explanation": "<p><em>Is</em> đứng đầu câu hỏi Có/Không: <strong>Is that our school?</strong> = Kia có phải trường của chúng mình không?</p>",
+          "referenceHtml": "<p>Is that our school?</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> in? / come / May / I</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "May I come in?"
+          ],
+          "explanation": "<p>Xin phép: <em>May I + động từ?</em> → <strong>May I come in?</strong> = Em vào được không ạ?</p>",
+          "referenceHtml": "<p>May I come in?</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> have / Do / a / ruler? / you</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Do you have a ruler?"
+          ],
+          "explanation": "<p><em>Do you</em> đứng đầu câu hỏi: <strong>Do you have a ruler?</strong> = Bạn có thước kẻ không?</p>",
+          "referenceHtml": "<p>Do you have a ruler?</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> they? / colour / are / What</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "What colour are they?"
+          ],
+          "explanation": "<p><em>What colour</em> (màu gì) đứng đầu: <strong>What colour are they?</strong> = Chúng màu gì?</p>",
+          "referenceHtml": "<p>What colour are they?</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> you / at / What / do / break / do / time?</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "What do you do at break time?"
+          ],
+          "explanation": "<p><strong>What do you do at break time?</strong> = Giờ ra chơi bạn làm gì? Có hai chữ <em>do</em>: một chữ đứng sau <em>What</em>, một chữ sau <em>you</em>.</p>",
+          "referenceHtml": "<p>What do you do at break time?</p>"
+        }
+      ]
+    }
+  ]
+}

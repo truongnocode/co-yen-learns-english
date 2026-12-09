@@ -1,0 +1,433 @@
+{
+  "id": "nb-g4-03",
+  "number": 3,
+  "title": "Bài 03",
+  "subtitle": "Unit 3 · My Week",
+  "reviewed": true,
+  "scopeHtml": "<p><strong>Từ vựng:</strong> Monday (thứ Hai), Tuesday (thứ Ba), Wednesday (thứ Tư), Thursday (thứ Năm), Friday (thứ Sáu), Saturday (thứ Bảy), Sunday (Chủ nhật); today (hôm nay), do housework (làm việc nhà), do homework (làm bài tập về nhà), listen to music (nghe nhạc), study at school (học ở trường), read books (đọc sách), visit (thăm), weekend (cuối tuần), weekday (ngày trong tuần).</p><p><strong>Mẫu câu:</strong> What day is it today? (Hôm nay là thứ mấy?) → It's + thứ. What do you do on + thứ? → I + việc làm. What does he / she do on + thứ? → He / She + việc làm thêm s/es. Ví dụ: It's Wednesday. · I play the piano.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 1. Circle the odd one out. (Khoanh vào từ khác loại.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> A. Monday &nbsp;&nbsp; B. today &nbsp;&nbsp; C. Friday &nbsp;&nbsp; D. Sunday</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Monday, Friday, Sunday là tên các <strong>thứ</strong> trong tuần. <em>today</em> (hôm nay) không phải tên thứ → chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> A. visit &nbsp;&nbsp; B. study &nbsp;&nbsp; C. weekend &nbsp;&nbsp; D. listen</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<em>visit</em> (thăm), <em>study</em> (học), <em>listen</em> (nghe) là từ chỉ <strong>hoạt động</strong>. <em>weekend</em> (cuối tuần) chỉ thời gian → chọn <strong>C</strong>."
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> A. Saturday &nbsp;&nbsp; B. Sunday &nbsp;&nbsp; C. weekend &nbsp;&nbsp; D. Tuesday</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Saturday, Sunday, Tuesday là tên các <strong>thứ</strong>. <em>weekend</em> (cuối tuần) không phải tên một thứ → chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> A. do housework &nbsp;&nbsp; B. do homework &nbsp;&nbsp; C. listen to music &nbsp;&nbsp; D. school</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Ba cụm đầu là <strong>việc làm</strong> (làm việc nhà, làm bài tập, nghe nhạc). <em>school</em> (trường học) là nơi chốn → chọn <strong>D</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Exercise 2. Complete the sentences with the words from the box. (Hoàn thành các câu sau với các từ trong khung.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>visit, study, listen, at, What, does</strong></p>",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> ____ day is it today?</p>",
+          "kind": "text",
+          "answers": [
+            "What"
+          ],
+          "explanation": "<p>Hỏi «Hôm nay là thứ mấy?»: <strong>What</strong> day is it today?</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> I ____ at school from Monday to Friday.</p>",
+          "kind": "text",
+          "answers": [
+            "study"
+          ],
+          "explanation": "<p>«Mình <strong>học</strong> ở trường từ thứ Hai đến thứ Sáu.» <em>study</em> = học → <strong>study</strong>.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> We ____ our grandparents on Sundays.</p>",
+          "kind": "text",
+          "answers": [
+            "visit"
+          ],
+          "explanation": "<p>«Chúng mình <strong>thăm</strong> ông bà vào Chủ nhật.» <em>visit</em> = thăm → <strong>visit</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> What ____ she do on Thursdays?</p>",
+          "kind": "text",
+          "answers": [
+            "does"
+          ],
+          "explanation": "<p>Hỏi việc làm của <em>she</em> dùng <strong>does</strong>: What <strong>does</strong> she do on Thursdays?</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> I like to ____ to music in the evening.</p>",
+          "kind": "text",
+          "answers": [
+            "listen"
+          ],
+          "explanation": "<em>listen to music</em> = nghe nhạc → I like to <strong>listen</strong> to music."
+        },
+        {
+          "id": "s2-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> We don't go to school ____ the weekend.</p>",
+          "kind": "text",
+          "answers": [
+            "at"
+          ],
+          "explanation": "<p>«Vào cuối tuần» ta nói <strong>at</strong> the weekend: We do not go to school <strong>at</strong> the weekend.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Exercise 3. Reorder the words to complete sentence. (Sắp xếp các từ thành câu hoàn chỉnh.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> today / What / is / day / it / ?</p>",
+          "kind": "text",
+          "answers": [
+            "What day is it today?"
+          ],
+          "explanation": "<p>Câu hỏi thứ: <em>What day is it</em> + <em>today</em> ở cuối → <strong>What day is it today?</strong></p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> do / What / you / on / do / Sundays / ?</p>",
+          "kind": "text",
+          "answers": [
+            "What do you do on Sundays?"
+          ],
+          "explanation": "<em>What do you do</em> (bạn làm gì) + <em>on Sundays</em> (vào Chủ nhật) → <strong>What do you do on Sundays?</strong>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> grandparents / visit / my / I / on / Sundays / .</p>",
+          "kind": "text",
+          "answers": [
+            "I visit my grandparents on Sundays.",
+            "On Sundays, I visit my grandparents."
+          ],
+          "explanation": "<em>I visit</em> (mình thăm) + <em>my grandparents</em> (ông bà) + <em>on Sundays</em> → <strong>I visit my grandparents on Sundays.</strong>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> she / What / does / do / on / Fridays / ?</p>",
+          "kind": "text",
+          "answers": [
+            "What does she do on Fridays?"
+          ],
+          "explanation": "<p>Với <em>she</em> dùng <em>does</em>: <strong>What does she do on Fridays?</strong> (Cô ấy làm gì vào thứ Sáu?)</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> housework / He / does / the / on / weekend / .</p>",
+          "kind": "text",
+          "answers": [
+            "He does housework on the weekend.",
+            "On the weekend, he does housework."
+          ],
+          "explanation": "<em>He does housework</em> (anh ấy làm việc nhà) + <em>on the weekend</em> (vào cuối tuần) → <strong>He does housework on the weekend.</strong>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Exercise 4. Choose the correct answer. (Chọn đáp án đúng.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> I (____) my teacher on Fridays.</p><p>A. visit &nbsp;&nbsp; B. visits</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Với <em>I</em> động từ giữ nguyên → <strong>visit</strong>. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> She (____) housework on Sundays.</p><p>A. do &nbsp;&nbsp; B. does</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Với <em>she</em> dùng <strong>does</strong> → She does housework. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> They (____) at school today.</p><p>A. study &nbsp;&nbsp; B. studies</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Với <em>they</em> (họ) động từ giữ nguyên → <strong>study</strong>. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s4-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> My friend (____) to music every day.</p><p>A. listen &nbsp;&nbsp; B. listens</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<em>My friend</em> là một người (giống he/she) nên động từ thêm s → <strong>listens</strong>. Chọn <strong>B</strong>."
+        },
+        {
+          "id": "s4-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> (____) you go to school on Saturdays?</p><p>A. Do &nbsp;&nbsp; B. Does</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu hỏi với <em>you</em> bắt đầu bằng <strong>Do</strong>. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s4-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> What (____) he do on Wednesdays?</p><p>A. do &nbsp;&nbsp; B. does</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu hỏi với <em>he</em> (anh ấy) dùng <strong>does</strong>: What does he do on Wednesdays? Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s4-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> We (____) English today.</p><p>A. have &nbsp;&nbsp; B. has</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Với <em>we</em> (chúng mình) dùng <strong>have</strong>. <em>has</em> chỉ dùng cho he/she. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s4-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Lan (____) books at the weekend.</p><p>A. read &nbsp;&nbsp; B. reads</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<em>Lan</em> là một bạn (giống she) nên động từ thêm s → <strong>reads</strong>. Chọn <strong>B</strong>."
+        },
+        {
+          "id": "s4-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Today (____) Tuesday.</p><p>A. is &nbsp;&nbsp; B. are</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<em>Today</em> (hôm nay) là một ngày nên dùng <strong>is</strong>: Today is Tuesday. Chọn <strong>A</strong>."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Exercise 5. Write the missing letters. (Viết các chữ cái còn thiếu.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p>Ví dụ: 1. M<u>o</u>nd<u>a</u>y → Monday</p><p><em>Viết cả từ hoàn chỉnh vào ô trả lời.</em></p>",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "2",
+          "html": "<p><strong>2.</strong> S_t_rd_y &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Saturday"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>a, u, a</strong> → <strong>Saturday</strong> (thứ Bảy).</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "3",
+          "html": "<p><strong>3.</strong> we_k_n_ &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "weekend"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>e, e, d</strong> → <strong>weekend</strong> (cuối tuần).</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "4",
+          "html": "<p><strong>4.</strong> _e_kd_y &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "weekday"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>w, e, a</strong> → <strong>weekday</strong> (ngày trong tuần).</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "5",
+          "html": "<p><strong>5.</strong> S_nd_y &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Sunday"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>u, a</strong> → <strong>Sunday</strong> (Chủ nhật).</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "6",
+          "html": "<p><strong>6.</strong> h_us_w_rk &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "housework"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>o, e, o</strong> → <strong>housework</strong> (việc nhà).</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "7",
+          "html": "<p><strong>7.</strong> h_m_wo_k &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "homework"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>o, e, r</strong> → <strong>homework</strong> (bài tập về nhà).</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "8",
+          "html": "<p><strong>8.</strong> W_dn_sd_y &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Wednesday"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>e, e, a</strong> → <strong>Wednesday</strong> (thứ Tư).</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "9",
+          "html": "<p><strong>9.</strong> _hu_sda_ &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Thursday"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>T, r, y</strong> → <strong>Thursday</strong> (thứ Năm).</p>"
+        }
+      ]
+    }
+  ]
+}

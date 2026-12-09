@@ -1,0 +1,695 @@
+{
+  "id": "nb-g4-06",
+  "number": 6,
+  "title": "Bài 06",
+  "subtitle": "Unit 6 · Our School Facilities",
+  "reviewed": true,
+  "scopeHtml": "<p><strong>Từ vựng:</strong> city (thành phố), mountain (núi), village (làng), town (thị trấn), building (tòa nhà), playground (sân chơi), computer room (phòng máy tính), garden (vườn), library (thư viện), floor (tầng).</p><p><strong>Mẫu câu:</strong> Where's your school? – It's in the + nơi chốn (vd: It's in the city.) · How many + nơi chốn số nhiều + are there at your school? – There is one. (số 1) / There are + số (từ 2 trở lên), vd: There are two.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 1. Choose the correct answer. (Chọn đáp án đúng.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Where's your school? – ____</p><p>A. It's two.</p><p>B. It's in the city.</p><p>C. It's playground.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>Where's your school?</em> hỏi trường ở <strong>đâu</strong> → trả lời bằng nơi chốn: <em>It's in the city.</em> (Nó ở thành phố). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> How many classrooms ____ there?</p><p>A. is</p><p>B. are</p><p>C. am</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>classrooms</em> có <strong>s</strong> là nhiều phòng học → dùng <em>are</em>: <em>How many classrooms are there?</em> Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> There ____ one library.</p><p>A. is</p><p>B. are</p><p>C. am</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>one library</em> (một thư viện) là số ít → dùng <em>There is</em>. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> My school is ____ the village.</p><p>A. on</p><p>B. in</p><p>C. under</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Ở trong làng, thành phố, thị trấn ta dùng <strong>in</strong>: <em>in the village</em> (ở trong làng). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> How many computer rooms are there? – ____</p><p>A. There is two.</p><p>B. There are two.</p><p>C. There are one.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>two</em> (hai) là từ 2 trở lên → dùng <em>There are</em>: <em>There are two.</em> (Có hai phòng). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Where's your school? – ____</p><p>A. It's in the town.</p><p>B. There are two.</p><p>C. It's three.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Hỏi <em>Where</em> (ở đâu) → trả lời nơi chốn: <em>It's in the town.</em> (Nó ở thị trấn). Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Exercise 2. Fill in the blanks with at, in or on. (Điền vào chỗ trống với: at, in hoặc on.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> My school is ____ Tran Quoc Hoan Street.</p>",
+          "kind": "text",
+          "answers": [
+            "on"
+          ],
+          "explanation": "<p>Trước tên <strong>đường phố</strong> (Street) ta dùng <strong>on</strong>: <em>on Tran Quoc Hoan Street</em> (trên đường Trần Quốc Hoàn).</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> There are many books ____ the table.</p>",
+          "kind": "text",
+          "answers": [
+            "on"
+          ],
+          "explanation": "<p>Sách nằm <strong>trên mặt</strong> bàn → dùng <strong>on</strong>: <em>on the table</em> (trên bàn).</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> There is a big tree ____ the garden.</p>",
+          "kind": "text",
+          "answers": [
+            "in"
+          ],
+          "explanation": "<p>Cái cây ở <strong>trong</strong> khu vườn → dùng <strong>in</strong>: <em>in the garden</em> (trong vườn).</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> I often meet my teacher ____ the school gate.</p>",
+          "kind": "text",
+          "answers": [
+            "at"
+          ],
+          "explanation": "<p>Ở một điểm cụ thể như cổng trường ta dùng <strong>at</strong>: <em>at the school gate</em> (ở cổng trường).</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> We are ____ school now.</p>",
+          "kind": "text",
+          "answers": [
+            "at"
+          ],
+          "explanation": "<p>Cụm quen thuộc: <em>at school</em> (ở trường). Đáp án <strong>at</strong>.</p>"
+        },
+        {
+          "id": "s2-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> The library is ____ the first floor.</p>",
+          "kind": "text",
+          "answers": [
+            "on"
+          ],
+          "explanation": "<p>Nói ở tầng mấy ta dùng <strong>on</strong>: <em>on the first floor</em> (ở tầng một).</p>"
+        },
+        {
+          "id": "s2-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> There is a large map ____ the wall of the class.</p>",
+          "kind": "text",
+          "answers": [
+            "on"
+          ],
+          "explanation": "<p>Tấm bản đồ treo <strong>trên tường</strong> → dùng <strong>on</strong>: <em>on the wall</em>.</p>"
+        },
+        {
+          "id": "s2-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> There are many computers ____ the computer room.</p>",
+          "kind": "text",
+          "answers": [
+            "in"
+          ],
+          "explanation": "<p>Máy tính ở <strong>trong</strong> phòng → dùng <strong>in</strong>: <em>in the computer room</em> (trong phòng máy tính).</p>"
+        },
+        {
+          "id": "s2-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> We skip ____ the playground.</p>",
+          "kind": "text",
+          "answers": [
+            "in"
+          ],
+          "explanation": "<p>Sách Global Success dùng <em>in the playground</em> (ở sân chơi). Đáp án <strong>in</strong>. <em>skip</em> = nhảy dây.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Exercise 3. Read and write, then match column B with column C. (Đọc và điền đáp án đúng, sau đó nối cột B với cột C tương ứng.) – Phần 1: Điền từ",
+      "part": "READING",
+      "introHtml": "<p><strong>Từ cho sẵn:</strong> gym, library, art room, music room, computer room, garden</p><p><em>Chỉ gõ từ còn thiếu sau «It's the».</em></p>",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> We read books and borrow them here. It's the ____.</p>",
+          "kind": "text",
+          "answers": [
+            "library",
+            "the library",
+            "It's the library.",
+            "It is the library."
+          ],
+          "explanation": "<p>Ta đọc sách và mượn sách ở <strong>thư viện</strong>: <em>It's the library.</em> Đáp án <strong>library</strong>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> We have PE (Physical Education) class here. It's the ____.</p>",
+          "kind": "text",
+          "answers": [
+            "gym",
+            "the gym",
+            "It's the gym.",
+            "It is the gym."
+          ],
+          "explanation": "<p>Ta học thể dục ở <strong>phòng thể chất</strong>: <em>It's the gym.</em> Đáp án <strong>gym</strong>.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> We have many computers in this room. It's the ____.</p>",
+          "kind": "text",
+          "answers": [
+            "computer room",
+            "the computer room",
+            "It's the computer room.",
+            "It is the computer room."
+          ],
+          "explanation": "<p>Phòng có nhiều máy tính là <strong>phòng máy tính</strong>: <em>It's the computer room.</em> Đáp án <strong>computer room</strong>.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> We sing and play the piano here. It's the ____.</p>",
+          "kind": "text",
+          "answers": [
+            "music room",
+            "the music room",
+            "It's the music room.",
+            "It is the music room."
+          ],
+          "explanation": "<p>Ta hát và chơi đàn ở <strong>phòng âm nhạc</strong>: <em>It's the music room.</em> Đáp án <strong>music room</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> We draw and paint pictures here. It's the ____.</p>",
+          "kind": "text",
+          "answers": [
+            "art room",
+            "the art room",
+            "It's the art room.",
+            "It is the art room."
+          ],
+          "explanation": "<p>Ta vẽ và tô màu tranh ở <strong>phòng mĩ thuật</strong>: <em>It's the art room.</em> Đáp án <strong>art room</strong>.</p>"
+        },
+        {
+          "id": "s3-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> We have a lot of flowers and trees here. It's the ____.</p>",
+          "kind": "text",
+          "answers": [
+            "garden",
+            "the garden",
+            "It's the garden.",
+            "It is the garden."
+          ],
+          "explanation": "<p>Nơi có nhiều hoa và cây là <strong>khu vườn</strong>: <em>It's the garden.</em> Đáp án <strong>garden</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3b",
+      "title": "Exercise 3. Read and write, then match column B with column C. – Phần 2: Nối với tranh (chọn tranh A–F)",
+      "part": "READING",
+      "introHtml": "<p><img src=\"/data/grade4-cki-ninhbinh/images/u06-ex3-rooms.jpg\" alt=\"Sáu tranh A–F: phòng thể chất, phòng mĩ thuật, thư viện, phòng âm nhạc, phòng máy tính, khu vườn\" style=\"max-width:100%\"></p>",
+      "questions": [
+        {
+          "id": "s3b-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> It's the library.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>library</em> → tranh <strong>C</strong> có kệ sách và các bạn đang đọc sách.</p>"
+        },
+        {
+          "id": "s3b-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> It's the gym.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>gym</em> → tranh <strong>A</strong> có máy chạy bộ, tạ và bóng.</p>"
+        },
+        {
+          "id": "s3b-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> It's the computer room.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "E"
+          ],
+          "explanation": "<p><em>computer room</em> → tranh <strong>E</strong> có bàn ghế và màn hình máy tính.</p>"
+        },
+        {
+          "id": "s3b-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> It's the music room.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>music room</em> → tranh <strong>D</strong> có đàn ghi-ta và đàn dương cầm.</p>"
+        },
+        {
+          "id": "s3b-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> It's the art room.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>art room</em> → tranh <strong>B</strong> có các bạn đang vẽ tranh trên giá vẽ.</p>"
+        },
+        {
+          "id": "s3b-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> It's the garden.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p><em>garden</em> → tranh <strong>F</strong> có hàng rào, hoa và cây.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Exercise 4. Find the antonyms of the following words. (Tìm từ trái nghĩa.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Big &gt;&lt; ____</p>",
+          "kind": "text",
+          "answers": [
+            "small",
+            "little"
+          ],
+          "explanation": "<p>Từ trái nghĩa (nghĩa ngược nhau): big (to) >< <strong>small</strong> (nhỏ).</p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Old &gt;&lt; ____</p>",
+          "kind": "text",
+          "answers": [
+            "new",
+            "young"
+          ],
+          "explanation": "<p>Từ trái nghĩa (nghĩa ngược nhau): old (cũ) >< <strong>new</strong> (mới). Nói về người: old (già) >< young (trẻ) cũng đúng.</p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Beautiful &gt;&lt; ____</p>",
+          "kind": "text",
+          "answers": [
+            "ugly"
+          ],
+          "explanation": "<p>Từ trái nghĩa (nghĩa ngược nhau): beautiful (đẹp) >< <strong>ugly</strong> (xấu).</p>"
+        },
+        {
+          "id": "s4-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Clean &gt;&lt; ____</p>",
+          "kind": "text",
+          "answers": [
+            "dirty"
+          ],
+          "explanation": "<p>Từ trái nghĩa (nghĩa ngược nhau): clean (sạch) >< <strong>dirty</strong> (bẩn).</p>"
+        },
+        {
+          "id": "s4-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Large &gt;&lt; ____</p>",
+          "kind": "text",
+          "answers": [
+            "small",
+            "little"
+          ],
+          "explanation": "<p>Từ trái nghĩa (nghĩa ngược nhau): large (rộng, lớn) >< <strong>small</strong> (nhỏ).</p>"
+        },
+        {
+          "id": "s4-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Near &gt;&lt; ____</p>",
+          "kind": "text",
+          "answers": [
+            "far"
+          ],
+          "explanation": "<p>Từ trái nghĩa (nghĩa ngược nhau): near (gần) >< <strong>far</strong> (xa).</p>"
+        },
+        {
+          "id": "s4-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Many &gt;&lt; ____</p>",
+          "kind": "text",
+          "answers": [
+            "few"
+          ],
+          "explanation": "<p>Từ trái nghĩa (nghĩa ngược nhau): many (nhiều) >< <strong>few</strong> (ít).</p>"
+        },
+        {
+          "id": "s4-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Inside &gt;&lt; ____</p>",
+          "kind": "text",
+          "answers": [
+            "outside"
+          ],
+          "explanation": "<p>Từ trái nghĩa (nghĩa ngược nhau): inside (bên trong) >< <strong>outside</strong> (bên ngoài).</p>"
+        },
+        {
+          "id": "s4-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Bright &gt;&lt; ____</p>",
+          "kind": "text",
+          "answers": [
+            "dark"
+          ],
+          "explanation": "<p>Từ trái nghĩa (nghĩa ngược nhau): bright (sáng) >< <strong>dark</strong> (tối).</p>"
+        },
+        {
+          "id": "s4-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Black &gt;&lt; ____</p>",
+          "kind": "text",
+          "answers": [
+            "white"
+          ],
+          "explanation": "<p>Từ trái nghĩa (nghĩa ngược nhau): black (màu đen) >< <strong>white</strong> (màu trắng).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Exercise 5. Read and match. (Đọc và nối.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>B:</strong></p><p>A. Yes, there are.</p><p>B. It's in the city.</p><p>C. There are two.</p><p>D. Yes, there is.</p><p>E. There are three.</p>",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Where's your school?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Hỏi <em>Where</em> (ở đâu) → trả lời nơi chốn: <em>It's in the city.</em> Nối với <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> How many classrooms are there?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "C",
+            "E"
+          ],
+          "explanation": "<p>Hỏi <em>How many</em> (bao nhiêu) → trả lời bằng số: <em>There are two.</em> (C) hoặc <em>There are three.</em> (E) đều đúng. Đáp án <strong>C</strong> hoặc <strong>E</strong>.</p>",
+          "note": "Câu 2 và câu 5 đều hỏi «How many…?»; hai đáp án C (There are two.) và E (There are three.) đều hợp với cả hai câu nên chấp nhận cả C và E."
+        },
+        {
+          "id": "s5-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Is there a library?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>Is there…?</em> (Có… không?) với số ít → trả lời <em>Yes, there is.</em> Nối với <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Are there any playgrounds?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>Are there any…?</em> với số nhiều (playgrounds) → trả lời <em>Yes, there are.</em> Nối với <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> How many buildings are there?</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "C",
+            "E"
+          ],
+          "explanation": "<p>Hỏi <em>How many</em> (bao nhiêu tòa nhà) → trả lời bằng số: <em>There are three.</em> (E) hoặc <em>There are two.</em> (C) đều đúng. Đáp án <strong>E</strong> hoặc <strong>C</strong>.</p>",
+          "note": "Câu 2 và câu 5 đều hỏi «How many…?»; hai đáp án C (There are two.) và E (There are three.) đều hợp với cả hai câu nên chấp nhận cả C và E."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Exercise 6. Read the passage and decide if the sentences are True (T) or False (F). (Đọc đoạn văn và điền T hoặc F.)",
+      "part": "READING",
+      "introHtml": "<p>Our school is in a big city. It is large and modern. There are three buildings and a large gym at our school. During break time, we often play games in the school yard. We can play basketball, chess, and hide-and-seek. Moreover, we also have a big library and one art room in the main building. I love my school and my friends very much.</p>",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Their school is in a small village.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài đọc: <em>Our school is in a big city.</em> (Trường ở một thành phố lớn), không phải làng nhỏ → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> There are three buildings at the school.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài đọc: <em>There are three buildings…</em> (Có ba tòa nhà) → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> They play in the school yard during break time.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài đọc: <em>During break time, we often play games in the school yard.</em> (Giờ ra chơi các bạn chơi ở sân trường) → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> There is a small library in the main building.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài đọc nói <em>a big library</em> (thư viện <strong>lớn</strong>), không phải nhỏ (small) → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s6-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> The school has two art rooms.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài đọc: <em>one art room</em> (<strong>một</strong> phòng mĩ thuật), không phải hai → <strong>F</strong>.</p>"
+        }
+      ]
+    }
+  ]
+}

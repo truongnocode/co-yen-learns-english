@@ -1,0 +1,179 @@
+{
+  "id": "nb-g3-10",
+  "number": 10,
+  "title": "Bài 10",
+  "subtitle": "Language · Circle the correct answer",
+  "reviewed": true,
+  "scopeHtml": "<p>Chọn câu trả lời đúng cho các câu hỏi quen thuộc: tên, tuổi, sở thích, màu sắc, đồ dùng học tập, xin phép và rủ bạn.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 10. Circle the correct answer. (Khoanh vào câu trả lời đúng.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>Example:</strong> How are you?<br>A. I'm eight. &nbsp;&nbsp; B. It's red. &nbsp;&nbsp; <strong>C. Fine, thank you.</strong> &nbsp;&nbsp; D. It's a pen.</p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What's your name?</p><p><strong>A.</strong> I'm seven years old.</p><p><strong>B.</strong> I like painting.</p><p><strong>C.</strong> It's brown.</p><p><strong>D.</strong> My name's Mai.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>What's your name?</em> = Bạn tên là gì? Trả lời bằng tên: <em>My name's Mai.</em> (Tên mình là Mai). Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Is that Nam?</p><p><strong>A.</strong> No, I don't.</p><p><strong>B.</strong> No, you can't.</p><p><strong>C.</strong> No, it isn't. It's Ben.</p><p><strong>D.</strong> No, they aren't.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>Is that Nam?</em> = Kia có phải Nam không? Hỏi <em>Is that…?</em> thì trả lời <em>Yes, it is / No, it isn't</em>. Chọn <strong>C</strong> (Không phải. Đó là Ben).</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> May I go out?</p><p><strong>A.</strong> No, you can't.</p><p><strong>B.</strong> No, I don't.</p><p><strong>C.</strong> No, it isn't.</p><p><strong>D.</strong> No, they aren't.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>May I go out?</em> = Em ra ngoài được không ạ? Câu xin phép <em>May I…?</em> thì trả lời <em>Yes, you can / No, you can't</em>. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> What colour are the rulers?</p><p><strong>A.</strong> It's a ruler.</p><p><strong>B.</strong> They're blue.</p><p><strong>C.</strong> There are two.</p><p><strong>D.</strong> They're in my bag.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>What colour are the rulers?</em> = Những cây thước màu gì? Hỏi màu của nhiều thước → <em>They're blue.</em> (Chúng màu xanh dương). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> What's your hobby?</p><p><strong>A.</strong> I'm nine.</p><p><strong>B.</strong> I have a pencil.</p><p><strong>C.</strong> That's my school.</p><p><strong>D.</strong> I like singing.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>What's your hobby?</em> = Sở thích của bạn là gì? Trả lời <em>I like singing.</em> (Mình thích hát). Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Do you have an eraser?</p><p><strong>A.</strong> Yes, I do.</p><p><strong>B.</strong> Yes, you can.</p><p><strong>C.</strong> Yes, it is.</p><p><strong>D.</strong> Yes, they are.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>Do you have an eraser?</em> = Bạn có cục tẩy không? Câu hỏi bắt đầu bằng <em>Do you</em> → trả lời <em>Yes, I do.</em> Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Let's go to the library.</p><p><strong>A.</strong> Fine, thank you.</p><p><strong>B.</strong> They're green.</p><p><strong>C.</strong> OK, let's go.</p><p><strong>D.</strong> I'm eight years old.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>Let's go to the library.</em> = Chúng mình cùng đến thư viện nhé. Đồng ý lời rủ: <em>OK, let's go.</em> (Được, đi thôi). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> What do you do at break time?</p><p><strong>A.</strong> I have an eraser.</p><p><strong>B.</strong> I play chess.</p><p><strong>C.</strong> I'm eight.</p><p><strong>D.</strong> It's my classroom.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>What do you do at break time?</em> = Giờ ra chơi bạn làm gì? Trả lời bằng một hoạt động: <em>I play chess.</em> (Mình chơi cờ vua). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> What's this?</p><p><strong>A.</strong> I'm your friend.</p><p><strong>B.</strong> It's an eye.</p><p><strong>C.</strong> They're yellow.</p><p><strong>D.</strong> I'm fine.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>What's this?</em> = Đây là cái gì? Trả lời <em>It's a/an…</em>: <em>It's an eye.</em> (Đó là con mắt). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> How old are you?</p><p><strong>A.</strong> My name's Bill.</p><p><strong>B.</strong> It's a school bag.</p><p><strong>C.</strong> I'm six years old.</p><p><strong>D.</strong> I like swimming.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>How old are you?</em> = Bạn bao nhiêu tuổi? Trả lời bằng tuổi: <em>I'm six years old.</em> (Mình sáu tuổi). Chọn <strong>C</strong>.</p>"
+        }
+      ]
+    }
+  ]
+}

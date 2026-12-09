@@ -1,0 +1,121 @@
+{
+  "id": "nb-g3-13",
+  "number": 13,
+  "title": "Bài 13",
+  "subtitle": "Language · Choose and write the correct word",
+  "reviewed": true,
+  "scopeHtml": "<p>Chọn một trong hai từ cho sẵn để hoàn thành đoạn hội thoại ngắn: hỏi tên, xin phép, màu sắc, sở thích, a/an.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 13. Choose and write the correct word. (Chọn và viết từ đúng.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>Example:</strong> (thank / touch) A: How are you? B: Fine, <strong>thank</strong> you.</p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> (How's / What's)<br>A: ____ your name?<br>B: My name's Mary.</p>",
+          "kind": "text",
+          "answers": [
+            "What's",
+            "What is"
+          ],
+          "explanation": "<p>Hỏi tên: <strong>What's</strong> your name? = Bạn tên là gì? (<em>How's</em> dùng để hỏi thăm, không dùng để hỏi tên.)</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> (that / they)<br>A: Is ____ Bill?<br>B: Yes, it is.</p>",
+          "kind": "text",
+          "answers": [
+            "that"
+          ],
+          "explanation": "<p><em>Is that Bill?</em> = Kia có phải Bill không? Chỉ một người nên dùng <strong>that</strong>; <em>they</em> là nhiều người.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> (May / Am)<br>A: ____ I sit down?<br>B: Yes, you can.</p>",
+          "kind": "text",
+          "answers": [
+            "May"
+          ],
+          "explanation": "<p>Xin phép thì dùng <strong>May I…?</strong> <em>May I sit down?</em> = Em ngồi xuống được không ạ?</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> (They're / It's)<br>A: What colour is it?<br>B: ____ red.</p>",
+          "kind": "text",
+          "answers": [
+            "It's",
+            "It is"
+          ],
+          "explanation": "<p>Câu hỏi có <em>it</em> (nó, một vật) → trả lời <strong>It's</strong> red. = Nó màu đỏ.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> (isn't / don't)<br>A: Do you have a pen?<br>B: No, I ____.</p>",
+          "kind": "text",
+          "answers": [
+            "don't"
+          ],
+          "explanation": "<p>Hỏi <em>Do you…?</em> thì trả lời <em>No, I <strong>don't</strong>.</em> = Không, mình không có.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> (drawing / draw)<br>A: What's your hobby?<br>B: I like ____.</p>",
+          "kind": "text",
+          "answers": [
+            "drawing"
+          ],
+          "explanation": "<p>Sau <em>I like</em> nói sở thích dùng từ có đuôi <em>-ing</em>: I like <strong>drawing</strong>. = Mình thích vẽ.</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> (colour / please)<br>A: Close your book, ____!<br>B: OK.</p>",
+          "kind": "text",
+          "answers": [
+            "please"
+          ],
+          "explanation": "<p><em>Close your book, <strong>please</strong>!</em> = Các em gấp sách lại nào! Từ <em>please</em> làm câu nói lịch sự hơn.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> (do / are)<br>A: What do you ____ at break time?<br>B: I play football.</p>",
+          "kind": "text",
+          "answers": [
+            "do"
+          ],
+          "explanation": "<p><em>What do you <strong>do</strong> at break time?</em> = Giờ ra chơi bạn làm gì? Chữ <em>do</em> thứ hai nghĩa là «làm».</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> (an / a)<br>A: What's that?<br>B: It's ____ ear.</p>",
+          "kind": "text",
+          "answers": [
+            "an"
+          ],
+          "explanation": "<p><em>ear</em> bắt đầu bằng chữ <em>e</em> (nguyên âm) nên dùng <strong>an</strong>: It's an ear. = Đó là cái tai.</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> (we / our)<br>A: Is this ____ library?<br>B: Yes, it is.</p>",
+          "kind": "text",
+          "answers": [
+            "our"
+          ],
+          "explanation": "<p>Trước <em>library</em> cần <strong>our</strong> (của chúng mình): Is this our library? = Đây là thư viện của chúng mình phải không?</p>"
+        }
+      ]
+    }
+  ]
+}

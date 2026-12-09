@@ -7,6 +7,7 @@ import { HUBS, activeHubKey, type NavHub } from "@/data/nav";
 import { routes } from "@/data/routes";
 import bearUrl from "@/assets/emoji/bear.png";
 import { isAdminEmail } from '@/lib/admin';
+import { ChristmasLights, SantaHat } from './Christmas';
 
 /**
  * The single navigation system for the whole app (replaces the old Navbar,
@@ -39,13 +40,14 @@ const AppNav = () => {
     <>
       {/* ── Desktop / tablet: floating top bar ── */}
       <header className="fixed top-3 left-0 right-0 z-50 px-4">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 rounded-2xl border border-border bg-card/95 px-3 py-2 shadow-1 backdrop-blur-sm sm:px-5">
+        <div className="relative mx-auto flex max-w-6xl items-center justify-between gap-2 rounded-2xl border border-border bg-card/95 px-3 py-2 shadow-1 backdrop-blur-sm sm:px-5">
+          <ChristmasLights />
           <button
             onClick={() => navigate(user && !isGuest ? routes.dashboard : routes.home)}
             className="flex shrink-0 items-center gap-2"
             aria-label="Trang chủ"
           >
-            <img src={bearUrl} alt="" className="h-9 w-9" />
+            <span className="relative"><img src={bearUrl} alt="" className="h-9 w-9" /><SantaHat className="-left-2 -top-3.5 w-8 -rotate-[18deg]" /></span>
             <span className="hidden font-display text-lg font-extrabold tracking-tight text-foreground sm:block">Cô Yến</span>
           </button>
 

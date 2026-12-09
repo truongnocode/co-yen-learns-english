@@ -1,0 +1,616 @@
+{
+  "id": "nb-g4-11",
+  "number": 11,
+  "title": "Bài 11",
+  "subtitle": "Ôn tập tổng hợp · Final Test 1",
+  "reviewed": true,
+  "scopeHtml": "<p><strong>Ôn tập tổng hợp:</strong> hoạt động hằng ngày (get up, have breakfast), muốn ăn gì (want to eat), khả năng (can / can't), môn học và lý do thích (subject, favourite, because), tháng và ngày hội thể thao (When's your sports day? – It's in June), kì nghỉ đã qua (was / were), trường lớp (classroom, library).</p><p><strong>Dạng bài:</strong> chọn đáp án, điền từ trong khung, sắp xếp câu, đọc nối, đọc chọn từ điền đoạn văn, đọc chọn Đúng/Sai.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 1. Choose the correct answer. (Chọn đáp án đúng.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> I ____ up at 6 a.m.</p><p>A. get &nbsp;&nbsp; B. gets &nbsp;&nbsp; C. getting</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Với <em>I</em> thì động từ giữ nguyên: I <strong>get</strong> up at 6 a.m. (Tớ thức dậy lúc 6 giờ sáng.) Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> What do you want to ____?</p><p>A. eat &nbsp;&nbsp; B. eating &nbsp;&nbsp; C. eats</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Sau <em>want to</em> động từ giữ nguyên: want to <strong>eat</strong> (muốn ăn). Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Can you swim? – ____.</p><p>A. Yes, I do. &nbsp;&nbsp; B. Yes, I can. &nbsp;&nbsp; C. Yes, I am.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Hỏi bằng <em>Can</em> thì trả lời bằng <em>can</em>: <strong>Yes, I can.</strong> (Có, tớ bơi được.) Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> What subject do you have today? – ____.</p><p>A. I have Monday. &nbsp;&nbsp; B. I have English. &nbsp;&nbsp; C. I have on Monday.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Hỏi môn học (subject) → trả lời tên môn: <strong>I have English.</strong> (Hôm nay tớ có môn Tiếng Anh.) Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> My favourite subject ____ English.</p><p>A. is &nbsp;&nbsp; B. are &nbsp;&nbsp; C. am</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>My favourite subject</em> (môn học yêu thích của tớ) là một môn → dùng <strong>is</strong>. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> When's your sports day? – ____.</p><p>A. It's June. &nbsp;&nbsp; B. It's in June. &nbsp;&nbsp; C. It June.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Trước tên tháng phải có <em>in</em>: <strong>It's in June.</strong> (Nó vào tháng 6.) Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> I can't swim, ____ I can play football.</p><p>A. but &nbsp;&nbsp; B. and &nbsp;&nbsp; C. because</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Hai ý trái ngược nhau (không bơi được – chơi bóng đá được) → dùng <strong>but</strong> (nhưng). Chọn <strong>A</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Exercise 2. Fill in the blanks with the words from the box. (Điền vào chỗ trống với các từ trong khung.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>can / have / in / play / because</strong></p>",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> I ____ English today.</p>",
+          "kind": "text",
+          "answers": [
+            "have"
+          ],
+          "explanation": "<p><strong>have</strong> + môn học: I have English today. (Hôm nay tớ có môn Tiếng Anh.)</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> My birthday is ____ May.</p>",
+          "kind": "text",
+          "answers": [
+            "in"
+          ],
+          "explanation": "<p>Trước tên tháng dùng <strong>in</strong>: in May (vào tháng 5).</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> I ____ swim very well.</p>",
+          "kind": "text",
+          "answers": [
+            "can"
+          ],
+          "explanation": "<p><strong>can</strong> = có thể: I can swim very well. (Tớ bơi rất giỏi.)</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> I like maths ____ it is interesting.</p>",
+          "kind": "text",
+          "answers": [
+            "because"
+          ],
+          "explanation": "<p><strong>because</strong> = bởi vì, dùng để nói lý do: Tớ thích toán vì nó thú vị.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> We ____ football at break time.</p>",
+          "kind": "text",
+          "answers": [
+            "play"
+          ],
+          "explanation": "<p><strong>play</strong> football = chơi bóng đá: Chúng tớ chơi bóng đá vào giờ ra chơi.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Exercise 3. Reorder the words to make complete sentences. (Sắp xếp các từ thành câu hoàn chỉnh.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> your / When / birthday / is / ?</p>",
+          "kind": "text",
+          "answers": [
+            "When is your birthday?",
+            "When's your birthday?"
+          ],
+          "explanation": "<p>Hỏi khi nào → bắt đầu bằng <em>When is</em>: <strong>When is your birthday?</strong> (Sinh nhật bạn khi nào?)</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> subject / favourite / your / What / is / ?</p>",
+          "kind": "text",
+          "answers": [
+            "What is your favourite subject?",
+            "What's your favourite subject?"
+          ],
+          "explanation": "<p>Bắt đầu bằng <em>What is</em>: <strong>What is your favourite subject?</strong> (Môn học yêu thích của bạn là gì?)</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> do / What / you / break time / at / do / ?</p>",
+          "kind": "text",
+          "answers": [
+            "What do you do at break time?"
+          ],
+          "explanation": "<p><strong>What do you do at break time?</strong> (Bạn làm gì vào giờ ra chơi?) Chữ <em>do</em> đầu giúp hỏi, chữ <em>do</em> sau nghĩa là làm.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> want / I / to / a / be / Vietnamese / Vietnamese teacher / because / like / I / .</p>",
+          "kind": "text",
+          "answers": [
+            "I like Vietnamese because I want to be a Vietnamese teacher.",
+            "I want to be a Vietnamese teacher because I like Vietnamese."
+          ],
+          "explanation": "<p><strong>I like Vietnamese because I want to be a Vietnamese teacher.</strong> (Tớ thích môn Tiếng Việt vì tớ muốn trở thành cô giáo dạy Tiếng Việt.)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Exercise 4. Read and match. (Đọc và nối.)",
+      "part": "READING",
+      "introHtml": "<p><strong>B:</strong> A. I play football. &nbsp;&nbsp; B. It's in May. &nbsp;&nbsp; C. I have English. &nbsp;&nbsp; D. I want cake. &nbsp;&nbsp; E. Yes, I can.</p>",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> When's your birthday? &nbsp;→ chọn A, B, C, D hoặc E</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Hỏi <em>When</em> (khi nào) → trả lời thời gian: <strong>B. It's in May.</strong></p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> What do you want to eat? &nbsp;→ chọn A, B, C, D hoặc E</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Hỏi muốn ăn gì → <strong>D. I want cake.</strong> (Tớ muốn ăn bánh ngọt.)</p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Can you swim? &nbsp;→ chọn A, B, C, D hoặc E</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "E"
+          ],
+          "explanation": "<p>Hỏi bằng <em>Can</em> (có thể … không?) → trả lời <strong>E. Yes, I can.</strong> (Có, tớ bơi được.)</p>"
+        },
+        {
+          "id": "s4-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> What subject do you have today? &nbsp;→ chọn A, B, C, D hoặc E</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Hỏi môn học hôm nay → <strong>C. I have English.</strong></p>"
+        },
+        {
+          "id": "s4-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> What do you do at break time? &nbsp;→ chọn A, B, C, D hoặc E</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Hỏi làm gì giờ ra chơi → <strong>A. I play football.</strong></p>"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Exercise 5. Read and choose A, B or C to complete the text. (Đọc và chọn đáp án A, B hoặc C để hoàn thành đoạn văn.)",
+      "part": "READING",
+      "introHtml": "<p>Hello, my name is Nam. I'm from (1) ____. I was on holiday in Ha Long Bay last weekend. The weather was very (2) ____. We went on a boat cruise in the morning and took many photos. In the afternoon, we (3) ____ delicious seafood in a small restaurant. The local people were very kind and (4) ____. We had a great time there. My holiday was wonderful.</p>",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> I'm from (1) ____.</p><p>A. Japanese &nbsp;&nbsp; B. Vietnamese &nbsp;&nbsp; C. Viet Nam</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Sau <em>I'm from</em> là tên nước: <strong>Viet Nam</strong>. (Vietnamese là người / tiếng Việt.) Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> The weather was very (2) ____.</p><p>A. sunny &nbsp;&nbsp; B. thirsty &nbsp;&nbsp; C. hungry</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Nói về thời tiết → <strong>sunny</strong> (nắng). <em>thirsty</em> (khát), <em>hungry</em> (đói) là nói về người. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> In the afternoon, we (3) ____ delicious seafood.</p><p>A. ate &nbsp;&nbsp; B. played &nbsp;&nbsp; C. sang</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>seafood</em> là hải sản → ăn: <strong>ate</strong> (đã ăn). Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> The local people were very kind and (4) ____.</p><p>A. scary &nbsp;&nbsp; B. friendly &nbsp;&nbsp; C. noisy</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Người dân tốt bụng (kind) và <strong>friendly</strong> (thân thiện). <em>scary</em> là đáng sợ, <em>noisy</em> là ồn ào. Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Exercise 6. Read and tick (✓) True or False. (Đọc và đánh dấu ✓ vào cột Đúng hoặc Sai.)",
+      "part": "READING",
+      "introHtml": "<p>Mai is a student at Le Quy Don Primary School. On weekdays, she gets up early at 6:15. She has breakfast at 6:30 and goes to school at 7:00. Her classes start at 7:30 a.m. and finish at 11:00 a.m. She has lunch at home at 12:00. In the afternoon, she helps her mother with the housework at 5:00. In the evening, she does her homework and goes to bed at 10:00.</p><p><em>Example: 0. Mai is a student at Le Quy Don Primary School. → True</em><br>Chọn T (True = Đúng) hoặc F (False = Sai).</p>",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> She gets up at six fifteen.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài đọc: <em>she gets up early at 6:15</em>. 6:15 là <em>six fifteen</em> (6 giờ 15) → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Her classes finish at 11:30 a.m.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Bài đọc: lớp học kết thúc lúc <em>11:00 a.m.</em> (11 giờ), không phải 11:30 → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> In the afternoon, she does her housework at 5:00.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài đọc: buổi chiều lúc 5:00 Mai <em>helps her mother with the housework</em> (giúp mẹ làm việc nhà) → Mai có làm việc nhà lúc 5 giờ → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> She goes to bed at ten o'clock.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài đọc: <em>goes to bed at 10:00</em>. 10:00 là <em>ten o'clock</em> (10 giờ) → <strong>T</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Exercise 7. Choose the correct answers. (Khoanh vào đáp án đúng.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Which month comes after September?</p><p>A. October &nbsp;&nbsp; B. August &nbsp;&nbsp; C. November</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Sau September (tháng 9) là <strong>October</strong> (tháng 10). Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> She ____ English on Mondays.</p><p>A. have &nbsp;&nbsp; B. has &nbsp;&nbsp; C. having</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Với <em>She</em> thì have đổi thành <strong>has</strong>. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s7-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Why do you like Music? – ____ I want to be a singer.</p><p>A. But &nbsp;&nbsp; B. Because &nbsp;&nbsp; C. And</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Hỏi <em>Why</em> (tại sao) thì trả lời bằng <strong>Because</strong> (bởi vì). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s7-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Where ____ you last summer?</p><p>A. was &nbsp;&nbsp; B. were &nbsp;&nbsp; C. are</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>last summer</em> là chuyện đã qua; <em>you</em> đi với <strong>were</strong>. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s7-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> I can play the piano, ____ I can't swim.</p><p>A. and &nbsp;&nbsp; B. or &nbsp;&nbsp; C. but</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Hai ý trái ngược (chơi đàn được – không bơi được) → <strong>but</strong> (nhưng). Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s7-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Where is ____ classroom?</p><p>A. she &nbsp;&nbsp; B. her &nbsp;&nbsp; C. he</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Trước danh từ <em>classroom</em> cần từ chỉ “của ai”: <strong>her</strong> classroom (lớp học của bạn ấy). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s7-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> How many ____ are there in your school?</p><p>A. library &nbsp;&nbsp; B. librarys &nbsp;&nbsp; C. libraries</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>How many</em> hỏi số nhiều. library bỏ y thêm <em>ies</em> → <strong>libraries</strong>. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s7-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> When ____ they have music?</p><p>A. do &nbsp;&nbsp; B. does &nbsp;&nbsp; C. did</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Với <em>they</em> dùng <strong>do</strong> để hỏi: When do they have music? Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s7-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> My brother ____ science, IT, and PE today.</p><p>A. have &nbsp;&nbsp; B. having &nbsp;&nbsp; C. has</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>My brother</em> là một người (như he) → dùng <strong>has</strong>. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s7-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> ____ is his favourite subject? – It's English.</p><p>A. When &nbsp;&nbsp; B. What &nbsp;&nbsp; C. Who</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Trả lời tên môn học → hỏi <strong>What</strong> (cái gì). Chọn <strong>B</strong>.</p>"
+        }
+      ]
+    }
+  ]
+}

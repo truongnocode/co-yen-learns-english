@@ -52,6 +52,16 @@ describe('exam modes', () => {
     expect(within(screen.getByRole('article', { name: 'Câu 1' })).getByRole('button', { name: 'T · Đúng' })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.getByText('Đã làm 1/3 câu / bài')).toBeInTheDocument();
   });
+  it('lets a student with a saved attempt start over from the first screen', async () => {
+    localStorage.setItem(studentKey('vedec-2026-01', 'practice'), JSON.stringify({ answers: { q1: 'T' }, checked: ['q1'], submitted: false, startedAt: 1 }));
+    mount();
+    expect(await screen.findByText('Có bài đang làm: đã trả lời 1 câu. Em có thể tiếp tục hoặc làm lại từ đầu.')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Làm lại từ đầu' }));
+    fireEvent.click(within(screen.getByRole('alertdialog')).getByRole('button', { name: 'Làm lại từ đầu' }));
+    expect(screen.getByText('Đã làm 0/3 câu / bài')).toBeInTheDocument();
+    expect(within(screen.getByRole('article', { name: 'Câu 1' })).getByRole('button', { name: 'T · Đúng' })).toHaveAttribute('aria-pressed', 'false');
+    expect(JSON.parse(localStorage.getItem(studentKey('vedec-2026-01', 'practice'))!).answers).toEqual({});
+  });
   it('compacts printed rewrite blanks while keeping grading, input labels and saved answers', async () => {
     const compact: Grade6Exam = { ...fixture, sections: [{ ...fixture.sections[0], questions: [
       { id: 'q2', number: '33', kind: 'text', html: '<p>Question 33: There are many flowers in our garden.</p><p>=&gt; Our\n garden__________________________________________________________.</p>', answers: ['has many flowers'] },

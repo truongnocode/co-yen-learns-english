@@ -2,7 +2,9 @@ import { newId } from './uuid';
 import { normalizeAnswer } from './answerMatch';
 
 export const MIDTERM_EXAM_COUNTS = { 6: 18, 7: 18, 8: 17, 9: 16 } as const;
-export type ExamGrade = keyof typeof MIDTERM_EXAM_COUNTS;
+/** Grades that have paper collections (3–4 only in «CKI - Ninh Bình · Cấp 1»). */
+export type ExamGrade = 3 | 4 | keyof typeof MIDTERM_EXAM_COUNTS;
+/** True for the grades of the midterm collection (6–9). */
 export const isExamGrade = (grade: number): grade is ExamGrade => grade in MIDTERM_EXAM_COUNTS;
 export function isValidMidtermExamId(grade: ExamGrade, id: string) {
   return isValidCollectionExamId('midterm', grade, id);
@@ -12,7 +14,9 @@ export function isValidMidtermExamId(grade: ExamGrade, id: string) {
 export const NOV2026_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 6: 14, 8: 15, 9: 14 };
 // «CKI - Ninh Bình» = end-of-term I papers shared by Ninh Bình teachers (group 1, 2026-2027).
 export const NINHBINH_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 6: 31, 7: 30, 8: 20, 9: 35 };
-export type ExamCollectionId = 'midterm' | 'nov2026' | 'ninhbinh';
+// «CKI - Ninh Bình · Cấp 1» = review lessons (bài) for primary grades 3 and 4; more grades may be added later.
+export const NBPRIMARY_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 3: 20, 4: 11 };
+export type ExamCollectionId = 'midterm' | 'nov2026' | 'ninhbinh' | 'nbprimary';
 export interface ExamCollection {
   id: ExamCollectionId;
   counts: Partial<Record<ExamGrade, number>>;
@@ -27,11 +31,16 @@ export interface ExamCollection {
   titlePrefix: string;
   badge: string;
   heading: string;
+  /** What one item is called: a paper (đề) or a review lesson (bài). */
+  noun: 'đề' | 'bài';
+  /** False when no item of the collection has a listening part. */
+  hasAudio: boolean;
 }
 export const EXAM_COLLECTIONS: Record<ExamCollectionId, ExamCollection> = {
-  midterm: { id: 'midterm', counts: MIDTERM_EXAM_COUNTS, segment: 'tests', folder: g => `grade${g}-midterm`, idPrefix: g => g === 6 ? 'vedec-2026-' : `vedec-g${g}-2026-`, term: 'Giữa kỳ I', titlePrefix: '', badge: 'GLOBAL SUCCESS · VEDEC 2026', heading: 'Cùng ôn thi giữa kỳ I' },
-  nov2026: { id: 'nov2026', counts: NOV2026_EXAM_COUNTS, segment: 'de-thang-11-2026', folder: g => `grade${g}-ck1-2026`, idPrefix: g => `ck1-g${g}-2026-`, term: 'Cuối kỳ I', titlePrefix: 'Tháng 11/2026 · ', badge: 'ĐỀ THÁNG 11/2026 · CUỐI KỲ I', heading: 'Đề tháng 11/2026 · Ôn thi cuối kỳ I' },
-  ninhbinh: { id: 'ninhbinh', counts: NINHBINH_EXAM_COUNTS, segment: 'cki-ninh-binh', folder: g => `grade${g}-cki-ninhbinh`, idPrefix: g => `nb-g${g}-`, term: 'CKI - Ninh Bình', titlePrefix: 'CKI Ninh Bình · ', badge: 'CKI - NINH BÌNH · NĂM HỌC 2026-2027', heading: 'CKI - Ninh Bình' },
+  midterm: { id: 'midterm', counts: MIDTERM_EXAM_COUNTS, segment: 'tests', folder: g => `grade${g}-midterm`, idPrefix: g => g === 6 ? 'vedec-2026-' : `vedec-g${g}-2026-`, term: 'Giữa kỳ I', titlePrefix: '', badge: 'GLOBAL SUCCESS · VEDEC 2026', heading: 'Cùng ôn thi giữa kỳ I', noun: 'đề', hasAudio: true },
+  nov2026: { id: 'nov2026', counts: NOV2026_EXAM_COUNTS, segment: 'de-thang-11-2026', folder: g => `grade${g}-ck1-2026`, idPrefix: g => `ck1-g${g}-2026-`, term: 'Cuối kỳ I', titlePrefix: 'Tháng 11/2026 · ', badge: 'ĐỀ THÁNG 11/2026 · CUỐI KỲ I', heading: 'Đề tháng 11/2026 · Ôn thi cuối kỳ I', noun: 'đề', hasAudio: true },
+  ninhbinh: { id: 'ninhbinh', counts: NINHBINH_EXAM_COUNTS, segment: 'cki-ninh-binh', folder: g => `grade${g}-cki-ninhbinh`, idPrefix: g => `nb-g${g}-`, term: 'CKI - Ninh Bình', titlePrefix: 'CKI Ninh Bình · ', badge: 'CKI - NINH BÌNH · NĂM HỌC 2026-2027', heading: 'CKI - Ninh Bình', noun: 'đề', hasAudio: true },
+  nbprimary: { id: 'nbprimary', counts: NBPRIMARY_EXAM_COUNTS, segment: 'cki-ninh-binh', folder: g => `grade${g}-cki-ninhbinh`, idPrefix: g => `nb-g${g}-`, term: 'CKI - Ninh Bình', titlePrefix: 'CKI Ninh Bình · ', badge: 'CKI - NINH BÌNH · CẤP 1 · NĂM HỌC 2026-2027', heading: 'CKI - Ninh Bình · Cấp 1', noun: 'bài', hasAudio: false },
 };
 export const hasCollectionGrade = (collection: ExamCollectionId, grade: number): grade is ExamGrade => !!EXAM_COLLECTIONS[collection].counts[grade as ExamGrade];
 export function isValidCollectionExamId(collection: ExamCollectionId, grade: ExamGrade, id: string) {
@@ -94,7 +103,7 @@ export interface ExamAttempt {
   startedAt: number;
 }
 export const newAttempt = (): ExamAttempt => ({ submissionId: newId(), revision: Date.now(), answers: {}, checked: [], submitted: false, startedAt: Date.now() });
-export const attemptKey = (id: string, mode: ExamMode) => `coyen:grade${id.match(/^(?:vedec|ck1|nb)-g([6-9])-/)?.[1] ?? 6}:v1:${id}:${mode}`;
+export const attemptKey = (id: string, mode: ExamMode) => `coyen:grade${id.match(/^(?:vedec|ck1|nb)-g([3-9])-/)?.[1] ?? 6}:v1:${id}:${mode}`;
 
 // Short answers accept case, punctuation, apostrophe and contraction variants.
 // They deliberately do not use fuzzy matching, which could accept wrong grammar.

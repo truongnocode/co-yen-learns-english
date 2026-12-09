@@ -1,0 +1,684 @@
+{
+  "id": "nb-g4-01",
+  "number": 1,
+  "title": "Bài 01",
+  "subtitle": "Unit 1 · My Friends",
+  "reviewed": true,
+  "scopeHtml": "<p><strong>Từ vựng:</strong> Viet Nam (nước Việt Nam), Britain (Vương quốc Anh), America (nước Mỹ), Australia (nước Úc), Singapore (nước Xinh-ga-po), Malaysia (nước Ma-lay-xi-a), Thailand (nước Thái Lan), Japan (nước Nhật Bản); new (mới), friend (bạn), where (ở đâu), from (từ / đến từ), come (đến).</p><p><strong>Mẫu câu:</strong> Where are you from? (Bạn đến từ đâu?) → I'm from + tên nước. Where is she / he from? (Cô ấy / Anh ấy đến từ đâu?) → She's / He's from + tên nước. Ví dụ: I'm from Viet Nam. · She is from Thailand.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 1. Circle the odd one out. (Tìm từ khác loại.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> A. Japan &nbsp;&nbsp; B. Thailand &nbsp;&nbsp; C. friend &nbsp;&nbsp; D. America</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Japan (Nhật Bản), Thailand (Thái Lan), America (Mỹ) đều là tên <strong>nước</strong>. <em>friend</em> (bạn) không phải tên nước → chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> A. new &nbsp;&nbsp; B. come &nbsp;&nbsp; C. where &nbsp;&nbsp; D. from</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C",
+            "A"
+          ],
+          "explanation": "<p><em>where</em> (ở đâu) là <strong>từ để hỏi</strong>, ba từ còn lại không dùng để hỏi → chọn <strong>C</strong>.</p><p>Chọn <strong>A</strong> cũng được tính đúng: <em>come, where, from</em> cùng nằm trong câu hỏi «Where do you come from?», còn <em>new</em> (mới) thì không.</p>",
+          "note": "Bốn từ new / come / where / from thuộc bốn loại khác nhau nên sách chưa rõ đáp án; nhận cả C (từ để hỏi) và A (không nằm trong câu hỏi Where do you come from?)."
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> A. Singapore &nbsp;&nbsp; B. Britain &nbsp;&nbsp; C. Australia &nbsp;&nbsp; D. hello</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Singapore, Britain (Vương quốc Anh), Australia (Úc) là tên <strong>nước</strong>. <em>hello</em> (xin chào) là lời chào → chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> A. is &nbsp;&nbsp; B. am &nbsp;&nbsp; C. are &nbsp;&nbsp; D. from</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<em>is, am, are</em> đều có nghĩa là «thì, là, ở» (I am, she is, they are). <em>from</em> (từ) khác hẳn → chọn <strong>D</strong>."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Exercise 2. Fill in the missing letters. (Điền chữ cái còn thiếu.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><em>Viết cả từ hoàn chỉnh vào ô trả lời.</em></p>",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> V_et N_m &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Viet Nam",
+            "Vietnam"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>i, a</strong> → <strong>Viet Nam</strong> (nước Việt Nam). Nhớ viết hoa chữ cái đầu của tên nước nhé.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> A_er_ca &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "America"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>m, i</strong> → <strong>America</strong> (nước Mỹ). Nhớ viết hoa chữ cái đầu của tên nước nhé.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Th_il_nd &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Thailand"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>a, a</strong> → <strong>Thailand</strong> (nước Thái Lan). Nhớ viết hoa chữ cái đầu của tên nước nhé.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> S_ng_pore &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Singapore"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>i, a</strong> → <strong>Singapore</strong> (nước Xinh-ga-po). Nhớ viết hoa chữ cái đầu của tên nước nhé.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> M_l_ysia &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Malaysia"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>a, a</strong> → <strong>Malaysia</strong> (nước Ma-lay-xi-a). Nhớ viết hoa chữ cái đầu của tên nước nhé.</p>"
+        },
+        {
+          "id": "s2-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> A_str_lia &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Australia"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>u, a</strong> → <strong>Australia</strong> (nước Úc). Nhớ viết hoa chữ cái đầu của tên nước nhé.</p>"
+        },
+        {
+          "id": "s2-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> B_it_in &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Britain"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>r, a</strong> → <strong>Britain</strong> (Vương quốc Anh). Nhớ viết hoa chữ cái đầu của tên nước nhé.</p>"
+        },
+        {
+          "id": "s2-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> J_p_n &nbsp;(Viết cả từ)</p>",
+          "kind": "text",
+          "answers": [
+            "Japan"
+          ],
+          "explanation": "<p>Chữ còn thiếu là <strong>a, a</strong> → <strong>Japan</strong> (nước Nhật Bản). Nhớ viết hoa chữ cái đầu của tên nước nhé.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Exercise 3. Reorder the words to make sentences. (Sắp xếp các từ thành câu.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> from / Where / you / are / ?</p>",
+          "kind": "text",
+          "answers": [
+            "Where are you from?"
+          ],
+          "explanation": "<p>Câu hỏi bắt đầu bằng <em>Where</em> (ở đâu), rồi đến <em>are you from</em>: <strong>Where are you from?</strong> (Bạn đến từ đâu?)</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> my / This / friend / is / new / .</p>",
+          "kind": "text",
+          "answers": [
+            "This is my new friend."
+          ],
+          "explanation": "<em>This is</em> (đây là) + <em>my new friend</em> (người bạn mới của mình). Từ <em>new</em> đứng trước <em>friend</em>: <strong>This is my new friend.</strong>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> are / America / from / They / .</p>",
+          "kind": "text",
+          "answers": [
+            "They are from America.",
+            "They're from America."
+          ],
+          "explanation": "<em>They</em> (họ) đi với <em>are</em>, sau đó là <em>from + tên nước</em>: <strong>They are from America.</strong> (Họ đến từ Mỹ.)"
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> friend / is / from / My / Singapore / .</p>",
+          "kind": "text",
+          "answers": [
+            "My friend is from Singapore."
+          ],
+          "explanation": "<em>My friend</em> (bạn của mình) + <em>is from</em> + <em>Singapore</em>: <strong>My friend is from Singapore.</strong>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Are / from / they / Thailand / ?</p>",
+          "kind": "text",
+          "answers": [
+            "Are they from Thailand?"
+          ],
+          "explanation": "<p>Câu hỏi có/không bắt đầu bằng <em>Are</em>, rồi đến <em>they</em>: <strong>Are they from Thailand?</strong> (Họ đến từ Thái Lan phải không?)</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Exercise 4. Choose the correct answer. (Chọn đáp án đúng.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Where ____ you from?</p><p>A. is &nbsp;&nbsp; B. am &nbsp;&nbsp; C. are</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<em>you</em> (bạn) luôn đi với <strong>are</strong>: Where <strong>are</strong> you from? → chọn <strong>C</strong>."
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> I am ____ Australia.</p><p>A. to &nbsp;&nbsp; B. from &nbsp;&nbsp; C. at</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Nói mình đến từ nước nào ta dùng <strong>from</strong> (từ): I am <strong>from</strong> Australia. → chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Where is ____ from?</p><p>A. she &nbsp;&nbsp; B. you &nbsp;&nbsp; C. they</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu có <em>is</em> nên đi với <strong>she</strong> (cô ấy). <em>you</em> và <em>they</em> phải đi với <em>are</em> → chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s4-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> He ____ from Malaysia.</p><p>A. are &nbsp;&nbsp; B. am &nbsp;&nbsp; C. is</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<em>He</em> (anh ấy) đi với <strong>is</strong>: He <strong>is</strong> from Malaysia. → chọn <strong>C</strong>."
+        },
+        {
+          "id": "s4-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Nice to meet you, my new ____.</p><p>A. country &nbsp;&nbsp; B. friend &nbsp;&nbsp; C. where</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>«Rất vui được gặp bạn, người <strong>bạn</strong> mới của mình.» <em>friend</em> = bạn → chọn <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Exercise 5. Complete the dialogue with the words in the box. (Hoàn thành hội thoại.)",
+      "part": "READING",
+      "introHtml": "<p><strong>America, where, hello, from, is, new</strong></p><p>Nam: (1) ____, I'm Nam.<br>Peter: Hi, Nam. I'm Peter. I'm your (2) ____ friend.<br>Nam: (3) ____ are you from, Peter?<br>Peter: I'm (4) ____ Britain.<br>Nam: And this is Mary. She (5) ____ from (6) ____.<br>Peter: Nice to meet you, Mary.</p>",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Nam: (1) ____, I'm Nam.</p>",
+          "kind": "text",
+          "answers": [
+            "Hello"
+          ],
+          "explanation": "<p>Câu mở đầu là lời chào: <strong>Hello</strong>, I'm Nam. (Xin chào, mình là Nam.)</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Peter: I'm your (2) ____ friend.</p>",
+          "kind": "text",
+          "answers": [
+            "new"
+          ],
+          "explanation": "<p>«Mình là bạn <strong>mới</strong> của bạn.» <em>new</em> = mới, đứng trước <em>friend</em> → <strong>new</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Nam: (3) ____ are you from, Peter?</p>",
+          "kind": "text",
+          "answers": [
+            "Where"
+          ],
+          "explanation": "<p>Hỏi «Bạn đến từ đâu?» dùng <strong>Where</strong>: Where are you from?</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Peter: I'm (4) ____ Britain.</p>",
+          "kind": "text",
+          "answers": [
+            "from"
+          ],
+          "explanation": "<p>Trả lời đến từ nước nào: I'm <strong>from</strong> Britain. (Mình đến từ Vương quốc Anh.)</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Nam: She (5) ____ from …</p>",
+          "kind": "text",
+          "answers": [
+            "is"
+          ],
+          "explanation": "<p>Mary là một bạn gái, ta gọi là <em>She</em> (cô ấy). <em>She</em> đi với <strong>is</strong>: She <strong>is</strong> from …</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Nam: She is from (6) ____.</p>",
+          "kind": "text",
+          "answers": [
+            "America"
+          ],
+          "explanation": "<p>Sau <em>from</em> cần tên một nước. Trong khung chỉ còn <strong>America</strong> (nước Mỹ).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Exercise 6. Correct the mistakes. (Sửa lỗi sai.)",
+      "part": "WRITING",
+      "introHtml": "<p><em>Viết lại cả câu đã sửa đúng.</em></p>",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Where are she from?</p>",
+          "kind": "text",
+          "answers": [
+            "Where is she from?",
+            "Where's she from?"
+          ],
+          "explanation": "<em>she</em> đi với <em>is</em>, không đi với <em>are</em>. Câu đúng: <strong>Where is she from?</strong>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> I from America.</p>",
+          "kind": "text",
+          "answers": [
+            "I am from America.",
+            "I'm from America."
+          ],
+          "explanation": "<p>Câu thiếu <em>am</em>. <em>I</em> đi với <em>am</em>: <strong>I am from America.</strong> (hoặc I'm from America.)</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> He are from Japan.</p>",
+          "kind": "text",
+          "answers": [
+            "He is from Japan.",
+            "He's from Japan."
+          ],
+          "explanation": "<em>He</em> đi với <em>is</em>, không đi với <em>are</em>: <strong>He is from Japan.</strong>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Where is you from?</p>",
+          "kind": "text",
+          "answers": [
+            "Where are you from?"
+          ],
+          "explanation": "<em>you</em> đi với <em>are</em>, không đi với <em>is</em>: <strong>Where are you from?</strong>"
+        },
+        {
+          "id": "s6-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> She is from Thai.</p>",
+          "kind": "text",
+          "answers": [
+            "She is from Thailand.",
+            "She's from Thailand."
+          ],
+          "explanation": "<p>Tên nước Thái Lan là <em>Thailand</em>, không phải <em>Thai</em>: <strong>She is from Thailand.</strong></p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Exercise 7. Translate into English. (Dịch sang tiếng Anh.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s7-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Bạn đến từ đâu?</p>",
+          "kind": "text",
+          "answers": [
+            "Where are you from?",
+            "Where do you come from?"
+          ],
+          "explanation": "<p>«Bạn đến từ đâu?» là <strong>Where are you from?</strong></p>"
+        },
+        {
+          "id": "s7-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Tôi đến từ Việt Nam.</p>",
+          "kind": "text",
+          "answers": [
+            "I am from Viet Nam.",
+            "I come from Viet Nam.",
+            "I'm from Viet Nam.",
+            "I am from Vietnam.",
+            "I come from Vietnam.",
+            "I'm from Vietnam."
+          ],
+          "explanation": "<p>«Tôi đến từ …» là <em>I'm from …</em> → <strong>I'm from Viet Nam.</strong></p>"
+        },
+        {
+          "id": "s7-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Anh ấy là người bạn mới của tôi.</p>",
+          "kind": "text",
+          "answers": [
+            "He is my new friend.",
+            "He's my new friend."
+          ],
+          "explanation": "<p>«Anh ấy là» = <em>He is</em>, «người bạn mới của tôi» = <em>my new friend</em> → <strong>He is my new friend.</strong></p>"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Exercise 8. Read and answer the questions. (Đọc và trả lời các câu hỏi.)",
+      "part": "READING",
+      "introHtml": "<p>Hello. My name's Minh. I'm a student at Thang Long Primary School. I have four friends from different countries. They are Tom, Anna, Kim and Toby. Tom is from America. Anna is from England. Kim is from Korea and Toby is from Singapore. We like playing football together.</p><p><em>Trả lời bằng câu đầy đủ.</em></p>",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Which school does Minh go to?</p>",
+          "kind": "text",
+          "answers": [
+            "He goes to Thang Long Primary School.",
+            "Minh goes to Thang Long Primary School.",
+            "He is a student at Thang Long Primary School.",
+            "Thang Long Primary School.",
+            "He's a student at Thang Long Primary School."
+          ],
+          "explanation": "<p>Bài đọc: «I'm a student at Thang Long Primary School.» → <strong>He goes to Thang Long Primary School.</strong></p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> How many friends does Minh have?</p>",
+          "kind": "text",
+          "answers": [
+            "He has four friends.",
+            "Minh has four friends.",
+            "He has 4 friends.",
+            "Four friends.",
+            "Four."
+          ],
+          "explanation": "<p>Bài đọc: «I have four friends» (Mình có bốn người bạn) → <strong>He has four friends.</strong></p>"
+        },
+        {
+          "id": "s8-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Who is from England?</p>",
+          "kind": "text",
+          "answers": [
+            "Anna is from England.",
+            "Anna.",
+            "Anna is."
+          ],
+          "explanation": "<p>Bài đọc: «Anna is from England.» → <strong>Anna is from England.</strong></p>"
+        },
+        {
+          "id": "s8-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Where is Kim from?</p>",
+          "kind": "text",
+          "answers": [
+            "Kim is from Korea.",
+            "She is from Korea.",
+            "He is from Korea.",
+            "Korea.",
+            "She's from Korea.",
+            "He's from Korea."
+          ],
+          "explanation": "<p>Bài đọc: «Kim is from Korea» (Kim đến từ Hàn Quốc) → <strong>Kim is from Korea.</strong></p>"
+        },
+        {
+          "id": "s8-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Is Toby from Singapore?</p>",
+          "kind": "text",
+          "answers": [
+            "Yes, he is.",
+            "Yes.",
+            "Yes, he is from Singapore.",
+            "Yes, Toby is from Singapore.",
+            "Yes, he's from Singapore."
+          ],
+          "explanation": "<p>Bài đọc: «Toby is from Singapore.» Đúng như câu hỏi → <strong>Yes, he is.</strong></p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "Exercise 9. Read and number the sentences to make a complete conversation. (Đọc và sắp xếp các câu thành 1 đoạn hội thoại hoàn chỉnh.)",
+      "part": "READING",
+      "introHtml": "<table><tr><th>Code</th><th>Sentences</th></tr><tr><td>A</td><td>Ms. Hoa: Nice to meet you, Nam. How old are you?</td></tr><tr><td>B</td><td>Nam: I'm from Ha Noi, Viet Nam.</td></tr><tr><td>C</td><td>Ms. Hoa: Hello. I'm Ms. Hoa. Are you a new student?</td></tr><tr><td>D</td><td>Nam: Hello, Ms. Hoa. Yes, I am. My name's Nam. Nice to meet you.</td></tr><tr><td>E</td><td>Ms. Hoa: Great. And where are you from?</td></tr><tr><td>F</td><td>Nam: I'm nine years old.</td></tr></table><p><em>Chọn câu đứng ở từng vị trí trong đoạn hội thoại.</em></p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Câu nói thứ nhất (Order 1) là câu nào?</p><p>A. A &nbsp;&nbsp; B. B &nbsp;&nbsp; C. C &nbsp;&nbsp; D. D &nbsp;&nbsp; E. E &nbsp;&nbsp; F. F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Cô Hoa chào trước và hỏi Nam có phải học sinh mới không: câu <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Câu nói thứ hai (Order 2) là câu nào?</p><p>A. A &nbsp;&nbsp; B. B &nbsp;&nbsp; C. C &nbsp;&nbsp; D. D &nbsp;&nbsp; E. E &nbsp;&nbsp; F. F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p>Nam chào lại, trả lời «Yes, I am» và nói tên mình: câu <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Câu nói thứ ba (Order 3) là câu nào?</p><p>A. A &nbsp;&nbsp; B. B &nbsp;&nbsp; C. C &nbsp;&nbsp; D. D &nbsp;&nbsp; E. E &nbsp;&nbsp; F. F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Cô Hoa nói rất vui được gặp Nam và hỏi tuổi (How old are you?): câu <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Câu nói thứ tư (Order 4) là câu nào?</p><p>A. A &nbsp;&nbsp; B. B &nbsp;&nbsp; C. C &nbsp;&nbsp; D. D &nbsp;&nbsp; E. E &nbsp;&nbsp; F. F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Nam trả lời tuổi: «I'm nine years old.» → câu <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s9-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Câu nói thứ năm (Order 5) là câu nào?</p><p>A. A &nbsp;&nbsp; B. B &nbsp;&nbsp; C. C &nbsp;&nbsp; D. D &nbsp;&nbsp; E. E &nbsp;&nbsp; F. F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "E"
+          ],
+          "explanation": "<p>Cô Hoa hỏi tiếp Nam đến từ đâu (where are you from?): câu <strong>E</strong>.</p>"
+        },
+        {
+          "id": "s9-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Câu nói thứ sáu (Order 6) là câu nào?</p><p>A. A &nbsp;&nbsp; B. B &nbsp;&nbsp; C. C &nbsp;&nbsp; D. D &nbsp;&nbsp; E. E &nbsp;&nbsp; F. F</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Nam trả lời mình đến từ Hà Nội, Việt Nam: câu <strong>B</strong>. Thứ tự đúng: C – D – A – F – E – B.</p>"
+        }
+      ]
+    }
+  ]
+}

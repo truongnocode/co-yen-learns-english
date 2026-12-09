@@ -1,0 +1,134 @@
+{
+  "id": "nb-g3-14",
+  "number": 14,
+  "title": "Bài 14",
+  "subtitle": "Writing · Put the words in order to make sentences",
+  "reviewed": true,
+  "scopeHtml": "<p>Sắp xếp các từ thành câu đúng: chào hỏi, nói tuổi, giới thiệu bạn, câu ra lệnh, rủ bạn, nói đồ vật và sở thích.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 14. Put the words in order to make sentences. (Sắp xếp các từ thành câu.)",
+      "part": "WRITING",
+      "introHtml": "<p><strong>Example:</strong> like / swimming. / I → <em>I like swimming.</em></p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> thank / Fine, / you.</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Fine, thank you."
+          ],
+          "explanation": "<p><em>Fine, thank you.</em> = Mình khỏe, cảm ơn bạn. Đây là câu trả lời cho <em>How are you?</em></p>",
+          "referenceHtml": "<p>Fine, thank you.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> eight / I'm / old. / years</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "I'm eight years old.",
+            "I am eight years old."
+          ],
+          "explanation": "<p>Mẫu nói tuổi: <em>I'm + số + years old.</em> → <strong>I'm eight years old.</strong> = Mình tám tuổi.</p>",
+          "referenceHtml": "<p>I'm eight years old.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> friend, / my / Linh. / This / is</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "This is my friend, Linh.",
+            "This is my friend Linh."
+          ],
+          "explanation": "<p>Mẫu giới thiệu bạn: <em>This is my friend, + tên.</em> → <strong>This is my friend, Linh.</strong> = Đây là bạn của mình, Linh.</p>",
+          "referenceHtml": "<p>This is my friend, Linh.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> your / eyes! / Open</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Open your eyes!"
+          ],
+          "explanation": "<p>Câu ra lệnh bắt đầu bằng động từ <em>Open</em> (mở): <strong>Open your eyes!</strong> = Mở mắt ra nào!</p>",
+          "referenceHtml": "<p>Open your eyes!</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> to / Let's / library. / the / go</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Let's go to the library."
+          ],
+          "explanation": "<p>Mẫu rủ bạn: <em>Let's go to the + nơi chốn.</em> → <strong>Let's go to the library.</strong> = Chúng mình cùng đến thư viện nhé.</p>",
+          "referenceHtml": "<p>Let's go to the library.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> book, / please! / your / Close</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Close your book, please!",
+            "Close your book please!"
+          ],
+          "explanation": "<p>Câu ra lệnh bắt đầu bằng động từ <em>Close</em> (gấp lại), <em>please</em> đứng cuối: <strong>Close your book, please!</strong> = Các em gấp sách lại nào!</p>",
+          "referenceHtml": "<p>Close your book, please!</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> an / I / eraser. / have</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "I have an eraser."
+          ],
+          "explanation": "<p>Mẫu: <em>I have + an + đồ vật.</em> → <strong>I have an eraser.</strong> = Mình có một cục tẩy.</p>",
+          "referenceHtml": "<p>I have an eraser.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> notebooks / blue. / The / are</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "The notebooks are blue."
+          ],
+          "explanation": "<p>Nhiều quyển vở (<em>notebooks</em>) đi với <em>are</em>: <strong>The notebooks are blue.</strong> = Những quyển vở màu xanh dương.</p>",
+          "referenceHtml": "<p>The notebooks are blue.</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> chess / break / play / at / I / time.</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "I play chess at break time.",
+            "At break time, I play chess.",
+            "At break time I play chess."
+          ],
+          "explanation": "<p><em>at break time</em> (vào giờ ra chơi) đặt cuối câu: <strong>I play chess at break time.</strong> = Mình chơi cờ vua vào giờ ra chơi.</p>",
+          "referenceHtml": "<p>I play chess at break time.</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> cooking. / like / I</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "I like cooking."
+          ],
+          "explanation": "<p>Mẫu nói sở thích: <em>I like + từ có -ing.</em> → <strong>I like cooking.</strong> = Mình thích nấu ăn.</p>",
+          "referenceHtml": "<p>I like cooking.</p>"
+        }
+      ]
+    }
+  ]
+}

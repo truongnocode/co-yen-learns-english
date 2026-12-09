@@ -1,0 +1,433 @@
+{
+  "id": "nb-g4-02",
+  "number": 2,
+  "title": "Bài 02",
+  "subtitle": "Unit 2 · Time and Daily Routines",
+  "reviewed": true,
+  "scopeHtml": "<p><strong>Từ vựng:</strong> time (thời gian), get up (thức dậy), have breakfast / lunch / dinner (ăn sáng / trưa / tối), watch TV (xem ti vi), go to school (đi học), wash the face (rửa mặt), brush the teeth (đánh răng), do homework (làm bài tập về nhà), read a book (đọc sách), chat with friends (nói chuyện với bạn bè), break time (giờ ra chơi).</p><p><strong>Mẫu câu:</strong> What time is it? (Bây giờ là mấy giờ?) → It's + giờ + o'clock. What time do you + việc làm? (Mấy giờ bạn …?) → I + việc làm + at + giờ. Ví dụ: It's 7 o'clock. · I get up at 6 a.m.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 1. Fill in the blanks in the following phrases with correct verbs. (Hoàn thành các cụm từ sau bằng cách điền động từ phù hợp.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>get, have, wash, brush, do, watch, read, chat, go</strong></p><p><em>Có 10 chỗ trống nhưng chỉ 9 từ: một từ được dùng hai lần.</em></p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> ____ up early in the morning.</p>",
+          "kind": "text",
+          "answers": [
+            "get"
+          ],
+          "explanation": "<em>get up</em> = thức dậy → <strong>get</strong> up early in the morning (dậy sớm vào buổi sáng)."
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> ____ breakfast with family.</p>",
+          "kind": "text",
+          "answers": [
+            "have"
+          ],
+          "explanation": "<em>have breakfast</em> = ăn sáng → <strong>have</strong> breakfast with family."
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> ____ the face with cold water.</p>",
+          "kind": "text",
+          "answers": [
+            "wash"
+          ],
+          "explanation": "<em>wash the face</em> = rửa mặt → <strong>wash</strong> the face with cold water (rửa mặt bằng nước lạnh)."
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> ____ the teeth twice a day.</p>",
+          "kind": "text",
+          "answers": [
+            "brush"
+          ],
+          "explanation": "<em>brush the teeth</em> = đánh răng → <strong>brush</strong> the teeth twice a day (đánh răng hai lần một ngày)."
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> ____ to school by bike.</p>",
+          "kind": "text",
+          "answers": [
+            "go"
+          ],
+          "explanation": "<em>go to school</em> = đi học → <strong>go</strong> to school by bike (đi học bằng xe đạp)."
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> ____ TV in the living room.</p>",
+          "kind": "text",
+          "answers": [
+            "watch"
+          ],
+          "explanation": "<em>watch TV</em> = xem ti vi → <strong>watch</strong> TV in the living room (xem ti vi ở phòng khách)."
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> ____ homework after dinner.</p>",
+          "kind": "text",
+          "answers": [
+            "do"
+          ],
+          "explanation": "<em>do homework</em> = làm bài tập về nhà → <strong>do</strong> homework after dinner (sau bữa tối)."
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> ____ a book before bedtime.</p>",
+          "kind": "text",
+          "answers": [
+            "read"
+          ],
+          "explanation": "<em>read a book</em> = đọc sách → <strong>read</strong> a book before bedtime (trước giờ đi ngủ)."
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> ____ with friends at break time.</p>",
+          "kind": "text",
+          "answers": [
+            "chat"
+          ],
+          "explanation": "<em>chat with friends</em> = nói chuyện với bạn bè → <strong>chat</strong> with friends at break time."
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> ____ lunch at school.</p>",
+          "kind": "text",
+          "answers": [
+            "have"
+          ],
+          "explanation": "<em>have lunch</em> = ăn trưa → <strong>have</strong> lunch at school. Từ <em>have</em> được dùng hai lần (câu 2 và câu 10)."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Exercise 2. Fill in the blanks with at, in, on or with. (Điền vào chỗ trống với in, on, at, hoặc with.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What time do you get up ____ the morning?</p>",
+          "kind": "text",
+          "answers": [
+            "in"
+          ],
+          "explanation": "<p>Buổi trong ngày dùng <strong>in</strong>: <em>in the morning</em> (vào buổi sáng).</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> I have lunch ____ 11:30.</p>",
+          "kind": "text",
+          "answers": [
+            "at"
+          ],
+          "explanation": "<p>Trước giờ cụ thể dùng <strong>at</strong>: <em>at 11:30</em> (lúc 11 giờ 30).</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> She chats ____ her friends at break time.</p>",
+          "kind": "text",
+          "answers": [
+            "with"
+          ],
+          "explanation": "<em>chat with</em> = nói chuyện <strong>với</strong> ai → <strong>with</strong> her friends."
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> We don't go to school ____ Sundays.</p>",
+          "kind": "text",
+          "answers": [
+            "on"
+          ],
+          "explanation": "<p>Trước thứ trong tuần dùng <strong>on</strong>: <em>on Sundays</em> (vào các ngày Chủ nhật).</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> My father watches TV ____ the evening.</p>",
+          "kind": "text",
+          "answers": [
+            "in"
+          ],
+          "explanation": "<p>Buổi trong ngày dùng <strong>in</strong>: <em>in the evening</em> (vào buổi tối).</p>"
+        },
+        {
+          "id": "s2-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> I go to bed ____ ten o'clock.</p>",
+          "kind": "text",
+          "answers": [
+            "at"
+          ],
+          "explanation": "<p>Trước giờ cụ thể dùng <strong>at</strong>: <em>at ten o'clock</em> (lúc 10 giờ).</p>"
+        },
+        {
+          "id": "s2-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> They play football ____ the afternoon.</p>",
+          "kind": "text",
+          "answers": [
+            "in"
+          ],
+          "explanation": "<p>Buổi trong ngày dùng <strong>in</strong>: <em>in the afternoon</em> (vào buổi chiều).</p>"
+        },
+        {
+          "id": "s2-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> He reads books ____ night.</p>",
+          "kind": "text",
+          "answers": [
+            "at"
+          ],
+          "explanation": "<p>Riêng «ban đêm» ta nói <strong>at</strong> night (không có <em>the</em>).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Exercise 3. Write the questions for the underlined parts. (Đặt câu hỏi cho các câu trả lời sau.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> It is <u>eight o'clock</u>.</p>",
+          "kind": "text",
+          "answers": [
+            "What time is it?",
+            "What time is it now?"
+          ],
+          "explanation": "<p>Phần gạch chân là giờ → hỏi «Bây giờ là mấy giờ?»: <strong>What time is it?</strong></p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> I get up at <u>6:15</u>.</p>",
+          "kind": "text",
+          "answers": [
+            "What time do you get up?"
+          ],
+          "explanation": "<p>Hỏi giờ làm việc gì dùng <em>What time do you …?</em>. Câu trả lời dùng <em>I</em> nên câu hỏi dùng <em>you</em>: <strong>What time do you get up?</strong></p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> She <u>watches TV</u> in the evening.</p>",
+          "kind": "text",
+          "answers": [
+            "What does she do in the evening?"
+          ],
+          "explanation": "<p>Phần gạch chân là việc làm → hỏi «làm gì» bằng <em>What … do</em>. Với <em>she</em> dùng <em>does</em>: <strong>What does she do in the evening?</strong></p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> My brother <u>does homework</u> after school.</p>",
+          "kind": "text",
+          "answers": [
+            "What does your brother do after school?",
+            "What does he do after school?"
+          ],
+          "explanation": "<p>Hỏi việc làm: <em>What does … do</em>. «My brother» (anh trai mình) đổi thành <em>your brother</em>: <strong>What does your brother do after school?</strong></p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Exercise 4. Find, circle the mistake and correct it. (Tìm, khoanh vào lỗi sai và sửa.)",
+      "part": "WRITING",
+      "introHtml": "<p><em>Viết lại câu đã sửa đúng.</em></p>",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What time is it? – It are ten o'clock. &nbsp;(Viết lại câu trả lời đã sửa)</p>",
+          "kind": "text",
+          "answers": [
+            "It is ten o'clock.",
+            "What time is it? - It is ten o'clock.",
+            "What time is it? – It is ten o'clock.",
+            "It is 10 o'clock.",
+            "It's ten o'clock.",
+            "What time is it? - It's ten o'clock.",
+            "What time is it? – It's ten o'clock.",
+            "It's 10 o'clock."
+          ],
+          "explanation": "<p>Lỗi sai: <em>are</em>. <em>It</em> đi với <em>is</em>: <strong>It is ten o'clock.</strong> (hoặc It's ten o'clock.)</p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> What time does you get up?</p>",
+          "kind": "text",
+          "answers": [
+            "What time do you get up?"
+          ],
+          "explanation": "<p>Lỗi sai: <em>does</em>. <em>you</em> đi với <em>do</em>: <strong>What time do you get up?</strong></p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> I goes to school at 7:15.</p>",
+          "kind": "text",
+          "answers": [
+            "I go to school at 7:15."
+          ],
+          "explanation": "<p>Lỗi sai: <em>goes</em>. Với <em>I</em> động từ giữ nguyên, không thêm <em>es</em>: <strong>I go to school at 7:15.</strong></p>"
+        },
+        {
+          "id": "s4-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> He wash his face in the morning.</p>",
+          "kind": "text",
+          "answers": [
+            "He washes his face in the morning."
+          ],
+          "explanation": "<p>Lỗi sai: <em>wash</em>. Với <em>he</em> động từ phải thêm <em>es</em>: <strong>He washes his face in the morning.</strong></p>"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Exercise 5. Reorder the words to make complete sentences. (Sắp xếp các từ để tạo thành câu hoàn chỉnh.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> time / is / What / now / it / ?</p>",
+          "kind": "text",
+          "answers": [
+            "What time is it now?"
+          ],
+          "explanation": "<p>Câu hỏi giờ: <em>What time is it</em> + <em>now</em> (bây giờ) ở cuối → <strong>What time is it now?</strong></p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> up / at / I / six / get / o'clock / .</p>",
+          "kind": "text",
+          "answers": [
+            "I get up at six o'clock."
+          ],
+          "explanation": "<em>I get up</em> (mình thức dậy) + <em>at six o'clock</em> (lúc 6 giờ) → <strong>I get up at six o'clock.</strong>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> breakfast / seven / She / has / at / .</p>",
+          "kind": "text",
+          "answers": [
+            "She has breakfast at seven."
+          ],
+          "explanation": "<em>She has breakfast</em> (cô ấy ăn sáng) + <em>at seven</em> (lúc 7 giờ) → <strong>She has breakfast at seven.</strong>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> time / do / go / What / school / you / to / ?</p>",
+          "kind": "text",
+          "answers": [
+            "What time do you go to school?"
+          ],
+          "explanation": "<p>Hỏi giờ: <em>What time do you</em> + <em>go to school</em> → <strong>What time do you go to school?</strong></p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> teeth / I / brush / my / after / meals / .</p>",
+          "kind": "text",
+          "answers": [
+            "I brush my teeth after meals."
+          ],
+          "explanation": "<em>I brush my teeth</em> (mình đánh răng) + <em>after meals</em> (sau bữa ăn) → <strong>I brush my teeth after meals.</strong>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Exercise 6. Read the text and answer the questions. (Đọc đoạn văn và trả lời các câu hỏi.)",
+      "part": "READING",
+      "introHtml": "<p>Minh gets up at 6:00. He washes his face and cleans his teeth. He has breakfast at 6:45 and goes to school at 7:15. At school, he chats with his friends at break time. He comes home at 4:30. He has dinner at 7:00. Then he does his homework and reads books. He goes to bed at 10:00.</p><p><em>Trả lời bằng câu đầy đủ.</em></p>",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What time does Minh get up?</p>",
+          "kind": "text",
+          "answers": [
+            "He gets up at 6:00.",
+            "Minh gets up at 6:00.",
+            "He gets up at six o'clock.",
+            "He gets up at 6 o'clock.",
+            "He gets up at 6.",
+            "Minh gets up at six o'clock.",
+            "At 6:00.",
+            "At six o'clock."
+          ],
+          "explanation": "<p>Bài đọc: «Minh gets up at 6:00.» → <strong>He gets up at 6:00.</strong> (Bạn ấy thức dậy lúc 6 giờ.)</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> What does he do after getting up?</p>",
+          "kind": "text",
+          "answers": [
+            "He washes his face and cleans his teeth.",
+            "He washes his face and brushes his teeth.",
+            "Minh washes his face and cleans his teeth.",
+            "Minh washes his face and brushes his teeth."
+          ],
+          "explanation": "<p>Ngay sau khi dậy: «He washes his face and cleans his teeth.» (rửa mặt và đánh răng) → <strong>He washes his face and cleans his teeth.</strong></p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Does he have breakfast at 7:00?</p>",
+          "kind": "text",
+          "answers": [
+            "No, he doesn't.",
+            "No.",
+            "No, he doesn't. He has breakfast at 6:45.",
+            "No, he has breakfast at 6:45."
+          ],
+          "explanation": "<p>Bài đọc: «He has breakfast at 6:45», không phải 7:00 → <strong>No, he doesn't.</strong></p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> What time does he go to school?</p>",
+          "kind": "text",
+          "answers": [
+            "He goes to school at 7:15.",
+            "Minh goes to school at 7:15.",
+            "At 7:15."
+          ],
+          "explanation": "<p>Bài đọc: «… and goes to school at 7:15.» → <strong>He goes to school at 7:15.</strong></p>"
+        }
+      ]
+    }
+  ]
+}

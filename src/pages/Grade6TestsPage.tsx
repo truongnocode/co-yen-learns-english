@@ -10,6 +10,8 @@ import { compactExamHtml, compactExamInstruction } from '@/lib/compactExamConten
 import ExamStudentStart from '@/components/ExamStudentStart';
 import ExamProgressSync from '@/components/ExamProgressSync';
 import ExamSubmission from '@/components/ExamSubmission';
+import { ChristmasGreeting } from '@/components/Christmas';
+import { isChristmasSeason } from '@/lib/season';
 import { plainExamText, nextExamRevision, studentAttemptKey, studentIdentityKey, type StudentIdentity } from '@/lib/examSubmissions';
 
 const button = 'inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 font-bold text-primary-foreground transition-colors hover:bg-primary/90 disabled:opacity-50';
@@ -48,20 +50,21 @@ function ExamCatalog({ grade, collection }: { grade: ExamGrade; collection: Exam
   }, [collection, grade, retry]);
   return <PageShell><main className="mx-auto max-w-5xl px-4 pb-16 pt-28 sm:px-6">
     <Link to={`/grade/${grade}`} className="inline-flex items-center gap-2 text-sm font-bold text-muted-foreground hover:text-primary"><ArrowLeft className="h-4 w-4" /> Lớp {grade}</Link>
-    <header className="my-6 rounded-3xl bg-primary p-6 text-primary-foreground sm:p-9">
+    <header className={`my-6 rounded-3xl bg-primary p-6 text-primary-foreground sm:p-9 ${isChristmasSeason() ? 'xmas-banner' : ''}`}>
       <span className="text-sm font-bold opacity-85">{config.badge}</span>
       <h1 className="mt-2 font-display text-3xl font-extrabold sm:text-4xl">{config.heading}</h1>
-      <p className="mt-3 max-w-2xl leading-relaxed opacity-90">{count} đề Tiếng Anh lớp {grade}, có bài nghe và đáp án{collection !== 'midterm' ? ' giải thích chi tiết từng câu' : ''}. Chọn cách học, chọn một đề và bắt đầu nhé!</p>
-      <div className="mt-5 flex flex-wrap gap-3 text-sm font-bold"><span className="rounded-full bg-white/15 px-3 py-1.5">{count} đề tham khảo</span><span className="flex items-center gap-2 rounded-full bg-white/15 px-3 py-1.5"><Headphones className="h-4 w-4" /> Có file nghe gốc</span>{collection !== 'midterm' && <span className="rounded-full bg-white/15 px-3 py-1.5">Có giải thích đáp án</span>}</div>
+      <p className="mt-3 max-w-2xl leading-relaxed opacity-90">{config.noun === 'bài' ? `${count} bài ôn tập Tiếng Anh lớp ${grade}, có đáp án và giải thích ngắn gọn, dễ hiểu từng câu. Chọn cách học, chọn một bài và bắt đầu nhé!` : `${count} đề Tiếng Anh lớp ${grade}, có bài nghe và đáp án${collection !== 'midterm' ? ' giải thích chi tiết từng câu' : ''}. Chọn cách học, chọn một đề và bắt đầu nhé!`}</p>
+      <div className="mt-5 flex flex-wrap gap-3 text-sm font-bold"><span className="rounded-full bg-white/15 px-3 py-1.5">{count} {config.noun === 'bài' ? 'bài ôn tập' : 'đề tham khảo'}</span>{config.hasAudio && <span className="flex items-center gap-2 rounded-full bg-white/15 px-3 py-1.5"><Headphones className="h-4 w-4" /> Có file nghe gốc</span>}{collection !== 'midterm' && <span className="rounded-full bg-white/15 px-3 py-1.5">Có giải thích đáp án</span>}</div>
     </header>
+    <ChristmasGreeting className="mb-4">Mùa Giáng sinh: ôn bài thật chăm, đón Noel thật vui!</ChristmasGreeting>
     <ModePicker mode={mode} onChange={setMode} />
-    <p className="my-5 text-sm leading-relaxed text-muted-foreground">Phần viết đoạn văn và nói để em tự luyện, đối chiếu hướng dẫn hoặc nhờ cô chấm. Bài làm được lưu trên trình duyệt của thiết bị này.</p>
-    {error ? <div role="alert" className="rounded-2xl border p-5">{error}<button className={`${secondary} ml-3`} onClick={() => setRetry(x => x + 1)}>Thử lại</button></div> : !exams.length ? <p role="status">Đang tải danh sách đề…</p> : <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <p className="my-5 text-sm leading-relaxed text-muted-foreground">{config.noun === 'bài' ? 'Làm từng câu, bấm kiểm tra để xem đáp án và giải thích. Bài làm được lưu trên trình duyệt của thiết bị này.' : 'Phần viết đoạn văn và nói để em tự luyện, đối chiếu hướng dẫn hoặc nhờ cô chấm. Bài làm được lưu trên trình duyệt của thiết bị này.'}</p>
+    {error ? <div role="alert" className="rounded-2xl border p-5">{error}<button className={`${secondary} ml-3`} onClick={() => setRetry(x => x + 1)}>Thử lại</button></div> : !exams.length ? <p role="status">Đang tải danh sách {config.noun}…</p> : <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {exams.map(exam => <Link key={exam.id} to={`/grade/${grade}/${config.segment}/${exam.id}?mode=${mode}`} className="group rounded-2xl border border-border bg-card p-5 shadow-1 transition hover:-translate-y-1 hover:shadow-2">
         <div className="mb-4 flex items-center justify-between"><span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 font-display text-xl font-extrabold text-primary">{String(exam.number).padStart(2, '0')}</span>{exam.audioCount > 0 && <Headphones className="h-5 w-5 text-primary" aria-hidden />}</div>
         <h2 className="font-display text-xl font-extrabold">{exam.title}</h2>
         <p className="mt-1 text-sm text-muted-foreground">{config.term} · Tiếng Anh {grade}</p>
-        <p className="mt-3 text-sm text-muted-foreground">{exam.questionCount} câu / bài · {exam.audioCount ? `${exam.audioCount} file nghe` : 'Không có phần nghe'}</p>
+        <p className="mt-3 text-sm text-muted-foreground">{config.noun === 'bài' ? `${exam.questionCount} câu` : `${exam.questionCount} câu / bài · ${exam.audioCount ? `${exam.audioCount} file nghe` : 'Không có phần nghe'}`}</p>{config.noun === 'bài' && exam.subtitle && <p className="mt-1 text-sm font-semibold text-foreground" lang="en">{exam.subtitle}</p>}
         <span className="mt-5 flex items-center gap-2 font-bold text-primary">{mode === 'practice' ? 'Vào luyện tập' : 'Vào làm bài'}<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
       </Link>)}
     </div>}
@@ -114,7 +117,7 @@ function QuestionCard({ question: q, attempt, mode, onAnswer, onCheck }: { quest
     {layout?.afterHtml && <div className="mt-3 border-t border-border pt-2 text-sm font-semibold text-muted-foreground"><RichText value={layout.afterHtml} /></div>}
     {q.note && (!scored || revealed) && <p className="mt-4 rounded-xl bg-muted p-3 text-sm leading-relaxed">{q.note}</p>}
     {revealed && <div role="status" className={`mt-4 rounded-xl p-4 text-sm leading-relaxed ${scored && correct ? 'bg-success/10' : 'bg-muted'}`}>
-      {scored ? <><p className="font-extrabold">{!value.trim() ? 'Em chưa trả lời câu này.' : correct ? '✓ Chính xác!' : q.kind === 'text' ? 'Câu trả lời chưa khớp đáp án mẫu.' : 'Em chưa chọn đúng.'}</p><p className="mt-1">Đáp án{q.kind === 'text' ? ' mẫu' : ''}: <strong lang="en">{q.kind === 'text' ? q.answers[0] : q.answers.join(' / ')}</strong></p></> : <p className="font-semibold">{q.kind === 'manual' ? 'Em có thể nhờ cô xem và chấm bài này.' : 'Câu này không tính vào điểm tự động.'}</p>}
+      {scored ? <>{correct && isChristmasSeason() && <span aria-hidden="true" className="float-right text-2xl leading-none">🎁</span>}<p className="font-extrabold">{!value.trim() ? 'Em chưa trả lời câu này.' : correct ? '✓ Chính xác!' : q.kind === 'text' ? 'Câu trả lời chưa khớp đáp án mẫu.' : 'Em chưa chọn đúng.'}</p><p className="mt-1">Đáp án{q.kind === 'text' ? ' mẫu' : ''}: <strong lang="en">{q.kind === 'text' ? q.answers[0] : q.answers.join(' / ')}</strong></p></> : <p className="font-semibold">{q.kind === 'manual' ? 'Em có thể nhờ cô xem và chấm bài này.' : 'Câu này không tính vào điểm tự động.'}</p>}
       {q.explanation && <Explanation value={q.explanation} title={q.kind === 'manual' ? 'Gợi ý làm bài' : 'Giải thích'} />}
       {q.referenceHtml && <details className="mt-3"><summary className="cursor-pointer font-bold text-primary">{q.kind === 'manual' ? 'Xem hướng dẫn / bài tham khảo' : 'Xem đối chiếu đáp án'}</summary><div className="mt-3"><RichText value={q.referenceHtml} /></div></details>}
     </div>}
@@ -132,18 +135,18 @@ function readMidtermAttempt(exam: Grade6Exam, mode: ExamMode, identity?: Student
   } catch { return null; }
 }
 function ExamPlayer(props: { exam: Grade6Exam; mode: ExamMode; grade: ExamGrade; collection: ExamCollectionId }) {
-  const [student, setStudent] = useState<{ identity: StudentIdentity; resumeUnnamed: boolean } | null>(null);
+  const [student, setStudent] = useState<{ identity: StudentIdentity; resumeUnnamed: boolean; restart: boolean } | null>(null);
   const legacy = readMidtermAttempt(props.exam, props.mode);
-  if (!student) return <ExamStudentStart title={`${props.exam.title} · ${EXAM_COLLECTIONS[props.collection].term} · Lớp ${props.grade}`} hasUnnamed={!!legacy && !legacy.identity && !legacy.submitted} saved={identity => { const value = readMidtermAttempt(props.exam, props.mode, identity); return value ? { answered: Object.values(value.answers).filter(a => a.trim()).length, submitted: value.submitted } : null; }} onStart={(identity, resumeUnnamed) => setStudent({ identity, resumeUnnamed })} />;
-  return <StudentExamPlayer {...props} student={student.identity} resumeUnnamed={student.resumeUnnamed} onChangeStudent={() => setStudent(null)} />;
+  if (!student) return <ExamStudentStart title={`${props.exam.title} · ${EXAM_COLLECTIONS[props.collection].term} · Lớp ${props.grade}`} hasUnnamed={!!legacy && !legacy.identity && !legacy.submitted} saved={identity => { const value = readMidtermAttempt(props.exam, props.mode, identity); return value ? { answered: Object.values(value.answers).filter(a => a.trim()).length, submitted: value.submitted } : null; }} onStart={(identity, resumeUnnamed, restart) => setStudent({ identity, resumeUnnamed, restart })} />;
+  return <StudentExamPlayer {...props} student={student.identity} resumeUnnamed={student.resumeUnnamed} restart={student.restart} onChangeStudent={() => setStudent(null)} />;
 }
-function StudentExamPlayer({ exam, mode, grade, collection, student, resumeUnnamed, onChangeStudent }: { exam: Grade6Exam; mode: ExamMode; grade: ExamGrade; collection: ExamCollectionId; student: StudentIdentity; resumeUnnamed: boolean; onChangeStudent: () => void }) {
+function StudentExamPlayer({ exam, mode, grade, collection, student, resumeUnnamed, restart, onChangeStudent }: { exam: Grade6Exam; mode: ExamMode; grade: ExamGrade; collection: ExamCollectionId; student: StudentIdentity; resumeUnnamed: boolean; restart: boolean; onChangeStudent: () => void }) {
   const config = EXAM_COLLECTIONS[collection];
   const questions = useMemo(() => exam.sections.flatMap(s => s.questions), [exam]);
   const listeningSections = exam.sections.filter(s => s.part === 'LISTENING' && s.questions.length);
   const storageKey = studentAttemptKey(attemptKey(exam.id, mode), student);
   const [attempt, setAttempt] = useState<ExamAttempt>(() => {
-    const saved = readMidtermAttempt(exam, mode, student) ?? (resumeUnnamed ? readMidtermAttempt(exam, mode) : null) ?? newAttempt();
+    const saved = restart ? newAttempt() : readMidtermAttempt(exam, mode, student) ?? (resumeUnnamed ? readMidtermAttempt(exam, mode) : null) ?? newAttempt();
     return { ...saved, identity: saved.identity ?? student };
   });
   const identity = attempt.identity!;
@@ -175,10 +178,10 @@ function StudentExamPlayer({ exam, mode, grade, collection, student, resumeUnnam
   return <>
     <div className="my-6 flex flex-wrap items-start justify-between gap-4">
       <div><p className="text-sm font-bold text-primary">{mode === 'practice' ? 'LUYỆN TẬP · CHẤM NGAY' : 'LÀM BÀI KIỂM TRA · CHẤM SAU KHI NỘP'}</p><h1 className="mt-2 font-display text-3xl font-extrabold">{exam.title} · {config.term}</h1><p className="mt-2 text-sm text-muted-foreground">{exam.subtitle}</p></div>
-      <div className="flex flex-wrap gap-2"><button className={secondary} onClick={onChangeStudent}>Đổi học sinh</button><button className={secondary} onClick={() => setConfirm('reset')}><RotateCcw className="h-4 w-4" /> Làm lại</button></div>
+      <div className="flex flex-wrap gap-2"><button className={secondary} onClick={onChangeStudent}>Đổi học sinh</button><button className={secondary} onClick={() => setConfirm('reset')}><RotateCcw className="h-4 w-4" /> Làm lại từ đầu</button></div>
     </div>
     <p className="mb-3 text-sm font-bold">{identity.studentName} · {identity.className}</p>
-    {exam.scopeHtml && <details className="mb-4 rounded-2xl border border-border bg-card p-4 text-sm"><summary className="cursor-pointer font-bold text-primary">Nội dung kiểm tra của đề</summary><div className="exam-explanation mt-3" lang="vi" dangerouslySetInnerHTML={{ __html: exam.scopeHtml }} /></details>}
+    {exam.scopeHtml && <details className="mb-4 rounded-2xl border border-border bg-card p-4 text-sm"><summary className="cursor-pointer font-bold text-primary">{config.noun === 'bài' ? 'Nội dung ôn tập của bài' : 'Nội dung kiểm tra của đề'}</summary><div className="exam-explanation mt-3" lang="vi" dangerouslySetInnerHTML={{ __html: exam.scopeHtml }} /></details>}
     <div className="sticky top-20 z-20 mb-6 rounded-2xl border border-border bg-card/95 p-4 shadow-1 backdrop-blur-sm">
       <div className="flex flex-wrap items-center justify-between gap-3"><p className="text-sm font-bold">{attempt.submitted ? 'Đã nộp bài' : `Đã làm ${answered}/${questions.length} câu / bài`}</p><span className={`flex items-center gap-1 text-xs ${storageError ? 'text-destructive' : 'text-muted-foreground'}`}><Save className="h-3 w-3" />{storageError ? 'Không lưu được trên thiết bị này' : 'Lưu trên thiết bị này'}</span></div>
       <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-muted"><div className="h-full bg-primary transition-all" style={{ width: `${answered / Math.max(1, questions.length) * 100}%` }} /></div>
@@ -186,7 +189,7 @@ function StudentExamPlayer({ exam, mode, grade, collection, student, resumeUnnam
       <nav aria-label="Các phần trong đề" className="mt-3 flex flex-wrap gap-2">{exam.sections.filter((s, i, sections) => s.questions.length && sections.findIndex(other => other.part === s.part && other.questions.length) === i).map(s => <a key={s.id} href={`#${s.id}`} className="rounded-lg bg-muted px-3 py-1.5 text-xs font-bold hover:bg-primary/10">{s.part === 'LISTENING' ? 'Nghe' : s.part === 'READING' ? 'Đọc' : s.part === 'WRITING' ? 'Viết' : s.part === 'SPEAKING' ? 'Nói' : 'Ngôn ngữ'}</a>)}</nav>
     </div>
     {attempt.submitted && <section id="exam-result" tabIndex={-1} className="mb-8 scroll-mt-52 rounded-3xl border-2 border-primary bg-primary/5 p-6" aria-label="Kết quả bài làm">
-      <CheckCircle2 className="mb-3 h-8 w-8 text-primary" /><h2 className="font-display text-2xl font-extrabold">Em đã hoàn thành!</h2>
+      <CheckCircle2 className="mb-3 h-8 w-8 text-primary" /><h2 className="font-display text-2xl font-extrabold">Em đã hoàn thành!</h2><ChristmasGreeting className="mt-2">Giỏi lắm! Chúc em Giáng sinh thật vui!</ChristmasGreeting>
       <p className="mt-3 text-xl font-bold">Đúng {result.correct}/{result.total} câu chấm tự động</p><p className="mt-2 text-sm text-muted-foreground">Điểm luyện tập quy đổi: <strong className="text-foreground">{result.score}/10</strong>. Các câu có cùng trọng số.</p>
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{result.manual} câu / bài cần tự đối chiếu hoặc nhờ cô chấm, không tính trong điểm trên. Đây là kết quả phần tự động, chưa phải điểm toàn bộ đề gốc.</p>
       <p className="mt-3 font-semibold">Xem từng câu phía dưới để đối chiếu và học lại nhé.</p>
@@ -207,14 +210,14 @@ function StudentExamPlayer({ exam, mode, grade, collection, student, resumeUnnam
       <div className="space-y-3">{section.questions.map(q => <QuestionCard key={q.id} question={q} attempt={attempt} mode={mode} onAnswer={onAnswer} onCheck={id => setAttempt(current => ({ ...current, checked: [...new Set([...current.checked, id])] }))} />)}</div>
     </section>; })}</div>
     <div className="my-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-border bg-card p-5">
-      <p className="text-sm text-muted-foreground">{attempt.submitted ? 'Em có thể làm lại hoặc thử một đề khác.' : `${unanswered} câu / bài chưa trả lời. Em vẫn có thể nộp và xem kết quả.`}</p>
-      {attempt.submitted ? <Link to={`/grade/${grade}/${config.segment}`} className={button}>Chọn đề khác <ArrowRight className="h-4 w-4" /></Link> : <button className={button} onClick={() => setConfirm('submit')}><ClipboardCheck className="h-4 w-4" /> Nộp bài và xem kết quả</button>}
+      <p className="text-sm text-muted-foreground">{attempt.submitted ? `Em có thể làm lại hoặc thử một ${config.noun} khác.` : `${unanswered} câu / bài chưa trả lời. Em vẫn có thể nộp và xem kết quả.`}</p>
+      {attempt.submitted ? <div className="flex flex-wrap gap-2"><button className={secondary} onClick={() => setConfirm('reset')}><RotateCcw className="h-4 w-4" /> Làm lại từ đầu</button><Link to={`/grade/${grade}/${config.segment}`} className={button}>Chọn {config.noun} khác <ArrowRight className="h-4 w-4" /></Link></div> : <button className={button} onClick={() => setConfirm('submit')}><ClipboardCheck className="h-4 w-4" /> Nộp bài và xem kết quả</button>}
     </div>
-    <AlertDialog open={confirm !== null} onOpenChange={open => { if (!open) setConfirm(null); }}><AlertDialogContent><AlertDialogHeader><AlertDialogTitle>{confirm === 'reset' ? 'Làm lại từ đầu?' : 'Em muốn nộp bài?'}</AlertDialogTitle><AlertDialogDescription>{confirm === 'reset' ? 'Bài làm đã lưu của đề này trong chế độ hiện tại sẽ được thay bằng một lượt làm mới.' : unanswered ? `Còn ${unanswered} câu / bài chưa trả lời. Khi nộp, em sẽ xem được kết quả và đáp án; câu chấm tự động chưa trả lời tính là chưa đúng.` : 'Sau khi nộp, em sẽ xem được kết quả và đáp án từng câu.'}</AlertDialogDescription></AlertDialogHeader>{confirm === 'submit' && <p className="text-sm font-bold">{identity.studentName} · {identity.className}</p>}<AlertDialogFooter><AlertDialogCancel>Quay lại</AlertDialogCancel><AlertDialogAction onClick={() => {
+    <AlertDialog open={confirm !== null} onOpenChange={open => { if (!open) setConfirm(null); }}><AlertDialogContent><AlertDialogHeader><AlertDialogTitle>{confirm === 'reset' ? 'Làm lại từ đầu?' : 'Em muốn nộp bài?'}</AlertDialogTitle><AlertDialogDescription>{confirm === 'reset' ? attempt.submitted ? 'Bài đã nộp vẫn được giữ ở chỗ cô. Em sẽ bắt đầu một lượt làm mới, các câu trả lời cũ trên máy này được xoá.' : 'Các câu đã trả lời sẽ được xoá để em làm lại từ câu đầu tiên.' : unanswered ? `Còn ${unanswered} câu / bài chưa trả lời. Khi nộp, em sẽ xem được kết quả và đáp án; câu chấm tự động chưa trả lời tính là chưa đúng.` : 'Sau khi nộp, em sẽ xem được kết quả và đáp án từng câu.'}</AlertDialogDescription></AlertDialogHeader>{confirm === 'submit' && <p className="text-sm font-bold">{identity.studentName} · {identity.className}</p>}<AlertDialogFooter><AlertDialogCancel>Quay lại</AlertDialogCancel><AlertDialogAction onClick={() => {
       const action = confirm; setConfirm(null);
       if (action === 'reset') { setAttempt({ ...newAttempt(), identity }); window.scrollTo({ top: 0, behavior: 'smooth' }); }
       else { setAttempt(current => ({ ...current, submitted: true, finishedAt: Math.max(Date.now(), current.revision ?? 0), revision: nextExamRevision(current.revision), identity })); resultFocusTimer.current = window.setTimeout(() => { const result = document.getElementById('exam-result'); result?.focus(); result?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50); }
-    }}>{confirm === 'reset' ? 'Làm lại' : 'Nộp bài'}</AlertDialogAction></AlertDialogFooter></AlertDialogContent></AlertDialog>
+    }}>{confirm === 'reset' ? 'Làm lại từ đầu' : 'Nộp bài'}</AlertDialogAction></AlertDialogFooter></AlertDialogContent></AlertDialog>
   </>;
 }
 
@@ -229,13 +232,13 @@ function ExamDetail({ examId, grade, collection }: { examId: string; grade: Exam
   const [setupMode, setSetupMode] = useState<ExamMode>('practice');
   useEffect(() => {
     const controller = new AbortController(); setExam(null); setError('');
-    if (!isValidCollectionExamId(collection, grade, examId)) { setError('Không tìm thấy đề này.'); return; }
+    if (!isValidCollectionExamId(collection, grade, examId)) { setError(`Không tìm thấy ${EXAM_COLLECTIONS[collection].noun} này.`); return; }
     getData<Grade6Exam>(collection, grade, examId + '.json', controller.signal).then(setExam).catch(e => { if (!controller.signal.aborted) setError(e.message); });
     return () => controller.abort();
   }, [collection, examId, grade, retry]);
   return <PageShell><main className="mx-auto max-w-4xl px-4 pb-12 pt-28 sm:px-6">
-    <Link to={`/grade/${grade}/${config.segment}`} className="inline-flex items-center gap-2 text-sm font-bold text-muted-foreground hover:text-primary"><ArrowLeft className="h-4 w-4" /> Chọn đề khác</Link>
-    {error ? <div role="alert" className="mt-8 rounded-2xl border p-5">{error}<button className={`${secondary} ml-3`} onClick={() => setRetry(x => x + 1)}>Thử lại</button></div> : !exam ? <p role="status" className="py-10">Đang mở đề…</p> : selected !== 'practice' && selected !== 'test' ? <div className="py-8"><h1 className="mb-6 font-display text-3xl font-extrabold">{exam.title} · {config.term} · Lớp {grade}</h1><ModePicker mode={setupMode} onChange={setSetupMode} /><button className={`${button} mt-6`} onClick={() => setParams({ mode: setupMode })}>Bắt đầu làm bài <ArrowRight className="h-4 w-4" /></button></div> : <ExamPlayer key={exam.id + mode} exam={exam} mode={mode} grade={grade} collection={collection} />}
+    <Link to={`/grade/${grade}/${config.segment}`} className="inline-flex items-center gap-2 text-sm font-bold text-muted-foreground hover:text-primary"><ArrowLeft className="h-4 w-4" /> Chọn {config.noun} khác</Link>
+    {error ? <div role="alert" className="mt-8 rounded-2xl border p-5">{error}<button className={`${secondary} ml-3`} onClick={() => setRetry(x => x + 1)}>Thử lại</button></div> : !exam ? <p role="status" className="py-10">Đang mở {config.noun}…</p> : selected !== 'practice' && selected !== 'test' ? <div className="py-8"><h1 className="mb-6 font-display text-3xl font-extrabold">{exam.title} · {config.term} · Lớp {grade}</h1><ModePicker mode={setupMode} onChange={setSetupMode} /><button className={`${button} mt-6`} onClick={() => setParams({ mode: setupMode })}>Bắt đầu làm bài <ArrowRight className="h-4 w-4" /></button></div> : <ExamPlayer key={exam.id + mode} exam={exam} mode={mode} grade={grade} collection={collection} />}
   </main></PageShell>;
 }
 

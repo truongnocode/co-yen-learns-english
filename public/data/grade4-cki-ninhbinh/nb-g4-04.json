@@ -1,0 +1,381 @@
+{
+  "id": "nb-g4-04",
+  "number": 4,
+  "title": "Bài 04",
+  "subtitle": "Unit 4 · My Birthday Party",
+  "reviewed": true,
+  "scopeHtml": "<p><strong>Từ vựng:</strong> January (tháng Giêng), February (tháng Hai), March (tháng Ba), April (tháng Tư), May (tháng Năm), month (tháng), when (khi nào), birthday (ngày sinh), party (buổi tiệc), chips (khoai tây chiên), grape (quả nho), jam (mứt), cake (bánh kem), milk (sữa), juice (nước ép), lemonade (nước chanh), water (nước lọc), eat (ăn), drink (uống), want (muốn), make (làm), hat (cái mũ).</p><p><strong>Mẫu câu:</strong> When's your / his / her birthday? (Sinh nhật của bạn / anh ấy / cô ấy vào khi nào?) → It's in + tháng. What do you want to eat / drink? (Bạn muốn ăn / uống gì?) → I want + đồ ăn / đồ uống. Ví dụ: It's in June. · I want some jam. · I want some juice.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 1. Reorder the letters to make complete words. (Sắp xếp các chữ cái để tạo thành từ hoàn chỉnh.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> y - r - a - u - n - a - J</p>",
+          "kind": "text",
+          "answers": [
+            "January"
+          ],
+          "explanation": "<p>Chữ cái viết hoa đứng đầu. Xếp lại được <strong>January</strong> (tháng Giêng).</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> r - u - a - r - b - e - F</p>",
+          "kind": "text",
+          "answers": [
+            "February"
+          ],
+          "explanation": "<p>Chữ cái viết hoa đứng đầu. Xếp lại được <strong>February</strong> (tháng Hai). Sách in thiếu chữ <em>y</em> ở cuối, con nhớ viết đủ nhé.</p>",
+          "note": "Sách in thiếu chữ y (chỉ có r-u-a-r-b-e-F, 7 chữ), nhưng từ đúng là February (8 chữ). Vẫn chấm đáp án February."
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> h - c - r - a - M</p>",
+          "kind": "text",
+          "answers": [
+            "March"
+          ],
+          "explanation": "<p>Chữ cái viết hoa đứng đầu. Xếp lại được <strong>March</strong> (tháng Ba).</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> l - i - r - p - A</p>",
+          "kind": "text",
+          "answers": [
+            "April"
+          ],
+          "explanation": "<p>Chữ cái viết hoa đứng đầu. Xếp lại được <strong>April</strong> (tháng Tư).</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> y - a - M</p>",
+          "kind": "text",
+          "answers": [
+            "May"
+          ],
+          "explanation": "<p>Chữ cái viết hoa đứng đầu. Xếp lại được <strong>May</strong> (tháng Năm).</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> n - u - J - e</p>",
+          "kind": "text",
+          "answers": [
+            "June"
+          ],
+          "explanation": "<p>Chữ cái viết hoa đứng đầu. Xếp lại được <strong>June</strong> (tháng Sáu).</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> t - s - u - g - u - A</p>",
+          "kind": "text",
+          "answers": [
+            "August"
+          ],
+          "explanation": "<p>Chữ cái viết hoa đứng đầu. Xếp lại được <strong>August</strong> (tháng Tám).</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> r - e - b - o - t - c - O</p>",
+          "kind": "text",
+          "answers": [
+            "October"
+          ],
+          "explanation": "<p>Chữ cái viết hoa đứng đầu. Xếp lại được <strong>October</strong> (tháng Mười).</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> h - t - n - o - m</p>",
+          "kind": "text",
+          "answers": [
+            "month"
+          ],
+          "explanation": "<p>Chữ cái viết hoa đứng đầu. Xếp lại được <strong>month</strong> (tháng).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Exercise 2. Complete the sentences with “eat” or “drink”. (Điền “eat” hoặc “drink” vào chỗ trống để hoàn thiện câu.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What do you want to ____? – I want some lemonade.</p>",
+          "kind": "text",
+          "answers": [
+            "drink"
+          ],
+          "explanation": "<em>lemonade</em> (nước chanh) là đồ uống → <strong>drink</strong> (uống)."
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Do you want to ____ some cake?</p>",
+          "kind": "text",
+          "answers": [
+            "eat"
+          ],
+          "explanation": "<em>cake</em> (bánh kem) là đồ ăn, nên ta dùng <strong>eat</strong> (ăn): eat some cake."
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> I want to ____ some water.</p>",
+          "kind": "text",
+          "answers": [
+            "drink"
+          ],
+          "explanation": "<em>water</em> (nước lọc) là đồ uống → <strong>drink</strong> (uống)."
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> She wants to ____ some grapes.</p>",
+          "kind": "text",
+          "answers": [
+            "eat"
+          ],
+          "explanation": "<em>grapes</em> (quả nho) là đồ ăn, nên ta dùng <strong>eat</strong> (ăn): eat some grapes."
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Does he want to ____ some milk?</p>",
+          "kind": "text",
+          "answers": [
+            "drink"
+          ],
+          "explanation": "<em>milk</em> (sữa) là đồ uống, nên ta dùng <strong>drink</strong> (uống): drink some milk."
+        },
+        {
+          "id": "s2-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> My friend wants to ____ some jam.</p>",
+          "kind": "text",
+          "answers": [
+            "eat"
+          ],
+          "explanation": "<em>jam</em> (mứt) là đồ ăn, nên ta dùng <strong>eat</strong> (ăn): eat some jam."
+        },
+        {
+          "id": "s2-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> What does she want to ____? – She wants some juice.</p>",
+          "kind": "text",
+          "answers": [
+            "drink"
+          ],
+          "explanation": "<em>juice</em> (nước ép) là đồ uống → <strong>drink</strong> (uống)."
+        },
+        {
+          "id": "s2-q8",
+          "number": "8a",
+          "html": "<p><strong>8a.</strong> We want to ____ pizza and … orange juice at the party. &nbsp;(chỗ trống thứ nhất)</p>",
+          "kind": "text",
+          "answers": [
+            "eat"
+          ],
+          "explanation": "<em>pizza</em> (bánh pi-za) là đồ ăn, nên ta dùng <strong>eat</strong> (ăn): eat pizza."
+        },
+        {
+          "id": "s2-q9",
+          "number": "8b",
+          "html": "<p><strong>8b.</strong> We want to eat pizza and ____ orange juice at the party. &nbsp;(chỗ trống thứ hai)</p>",
+          "kind": "text",
+          "answers": [
+            "drink"
+          ],
+          "explanation": "<em>orange juice</em> (nước cam) là đồ uống → <strong>drink</strong> (uống)."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Exercise 3. Complete the conversation with the words from the box. (Hoàn thành đoạn hội thoại với các từ trong khung.)",
+      "part": "READING",
+      "introHtml": "<p><strong>in / When / My / eat / drink / juice / cake / chips</strong></p><p>Nam: Hi Mary. (1) ____ is your birthday?<br>Mary: It's (2) ____ June. And you?<br>Nam: (3) ____ birthday is in March.<br>Mary: What do you want to (4) ____ at your party?<br>Nam: I want to eat (5) ____ and (6) ____.<br>Mary: Do you want to (7) ____ some (8) ____?<br>Nam: Yes, I do. I like lemonade.</p>",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Nam: Hi Mary. (1) ____ is your birthday?</p>",
+          "kind": "text",
+          "answers": [
+            "When"
+          ],
+          "explanation": "<p>Mary trả lời bằng tháng, nên Nam hỏi «khi nào»: <strong>When</strong> is your birthday?</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Mary: It's (2) ____ June.</p>",
+          "kind": "text",
+          "answers": [
+            "in"
+          ],
+          "explanation": "<p>Trước tên tháng dùng <strong>in</strong>: It's <strong>in</strong> June. (Vào tháng Sáu.)</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Nam: (3) ____ birthday is in March.</p>",
+          "kind": "text",
+          "answers": [
+            "My"
+          ],
+          "explanation": "<p>Nam nói về sinh nhật của mình: <strong>My</strong> birthday is in March. (Sinh nhật của mình vào tháng Ba.)</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Mary: What do you want to (4) ____ at your party?</p>",
+          "kind": "text",
+          "answers": [
+            "eat"
+          ],
+          "explanation": "<p>Nam trả lời «I want to eat …» nên Mary hỏi muốn <strong>ăn</strong> gì → <strong>eat</strong>.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Nam: I want to eat (5) ____ and …</p>",
+          "kind": "text",
+          "answers": [
+            "cake",
+            "chips"
+          ],
+          "explanation": "<p>Sau <em>eat</em> là đồ ăn. Trong khung có hai đồ ăn: <strong>cake</strong> (bánh kem) và <strong>chips</strong> (khoai tây chiên). Chỗ (5) và (6) điền mỗi chỗ một từ.</p>"
+        },
+        {
+          "id": "s3-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Nam: I want to eat … and (6) ____.</p>",
+          "kind": "text",
+          "answers": [
+            "chips",
+            "cake"
+          ],
+          "explanation": "<p>Chỗ này điền đồ ăn còn lại: nếu (5) là <strong>cake</strong> thì (6) là <strong>chips</strong> (hoặc ngược lại).</p>"
+        },
+        {
+          "id": "s3-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Mary: Do you want to (7) ____ some …?</p>",
+          "kind": "text",
+          "answers": [
+            "drink"
+          ],
+          "explanation": "<p>Nam đáp «I like lemonade» (thích nước chanh), nên Mary hỏi về đồ <strong>uống</strong> → <strong>drink</strong>.</p>"
+        },
+        {
+          "id": "s3-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Mary: Do you want to drink some (8) ____?</p>",
+          "kind": "text",
+          "answers": [
+            "juice"
+          ],
+          "explanation": "<p>Sau <em>drink some</em> cần đồ uống. Trong khung còn <strong>juice</strong> (nước ép).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Exercise 4. Choose the correct answer. (Khoanh vào đáp án đúng.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> When's your birthday? – It's ____ October.</p><p>A. on &nbsp;&nbsp; B. in &nbsp;&nbsp; C. at</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Trước tên tháng dùng <strong>in</strong>: It's <strong>in</strong> October. (Vào tháng Mười.) → chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> I want ____ some chips.</p><p>A. eat &nbsp;&nbsp; B. to eat &nbsp;&nbsp; C. eats</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sau <em>want</em> (muốn) dùng <strong>to</strong> + việc làm: I want <strong>to eat</strong> some chips. → chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> What ____ he want to drink?</p><p>A. do &nbsp;&nbsp; B. is &nbsp;&nbsp; C. does</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Câu hỏi với <em>he</em> dùng <strong>does</strong>: What does he want to drink? → chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s4-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> My birthday is in ____.</p><p>A. Monday &nbsp;&nbsp; B. May &nbsp;&nbsp; C. today</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Sau <em>in</em> là tên <strong>tháng</strong>. <em>May</em> (tháng Năm) là tháng; Monday là thứ, today là hôm nay → chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s4-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> She ____ some lemonade.</p><p>A. wants &nbsp;&nbsp; B. want &nbsp;&nbsp; C. wanting</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Với <em>she</em> động từ thêm s: She <strong>wants</strong> some lemonade. → chọn <strong>A</strong>.</p>"
+        }
+      ]
+    }
+  ]
+}

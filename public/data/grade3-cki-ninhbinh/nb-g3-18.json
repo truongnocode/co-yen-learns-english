@@ -1,0 +1,159 @@
+{
+  "id": "nb-g3-18",
+  "number": 18,
+  "title": "Bài 18",
+  "subtitle": "Reading · Read and write T (True) or F (False)",
+  "reviewed": true,
+  "scopeHtml": "<p>Đọc đoạn văn «Break time at school» rồi cho biết mỗi câu đúng (T) hay sai (F).</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 18. Read and write T (True) or F (False). (Đọc và viết T – đúng hoặc F – sai.)",
+      "part": "READING",
+      "introHtml": "<p><strong>Break time at school</strong></p><p>Hi! I'm Linh. I'm nine years old. My friend Mai is eight. Our teacher is Mr Long. We are in our classroom. I have a green school bag, two blue pens and a red notebook. Mai has a red school bag and a blue ruler. Her notebook is yellow.</p><p>It is break time now. Mai and I go to the playground. I play badminton with Lucy. Mai plays chess with Nam. Ben is at the playground, too. He does word puzzles with Bill. Mai says, \"Let's go to the art room.\" We like painting. Mr Long is in the art room, too.</p><p><strong>Example:</strong> Linh's teacher is Mr Long. → <strong>T</strong></p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Linh is nine years old.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Bài viết: <em>I'm nine years old.</em> (Linh chín tuổi) → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> Mai and Linh are the same age.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Linh chín tuổi, còn Mai tám tuổi (<em>My friend Mai is eight</em>). <em>same age</em> = cùng tuổi → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Mr Long is their teacher.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p><em>Our teacher is Mr Long.</em> = Thầy giáo của chúng mình là thầy Long → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Mai has the green school bag.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Linh mới có cặp màu xanh lá (<em>I have a green school bag</em>), còn Mai có cặp màu đỏ → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Linh's notebook and Mai's school bag are the same colour.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Vở của Linh màu đỏ (<em>a red notebook</em>), cặp của Mai cũng màu đỏ (<em>a red school bag</em>) → cùng màu → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> Mai and Linh go to the playground at break time.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p><em>It is break time now. Mai and I go to the playground.</em> = Giờ ra chơi Mai và Linh ra sân chơi → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Linh plays badminton with Nam.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p><em>I play badminton with Lucy.</em> Linh chơi cầu lông với Lucy, không phải với Nam → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Mai and Nam play chess together.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p><em>Mai plays chess with Nam.</em> = Mai chơi cờ vua với Nam → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Bill plays chess with Ben.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Ben và Bill giải ô chữ (<em>He does word puzzles with Bill</em>), không chơi cờ → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Mr Long is in the music room at the end.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Cuối bài: <em>Mr Long is in the art room, too.</em> Thầy Long ở phòng mỹ thuật, không phải phòng âm nhạc (<em>music room</em>) → <strong>F</strong>.</p>"
+        }
+      ]
+    }
+  ]
+}

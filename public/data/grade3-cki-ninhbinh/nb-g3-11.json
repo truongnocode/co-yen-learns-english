@@ -1,0 +1,119 @@
+{
+  "id": "nb-g3-11",
+  "number": 11,
+  "title": "Bài 11",
+  "subtitle": "Language · Complete each sentence with a word from the box",
+  "reviewed": true,
+  "scopeHtml": "<p>Chọn từ trong khung để hoàn thành câu hỏi, câu trả lời và câu ra lệnh quen thuộc của Unit 1–10.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 11. Complete each sentence with a word from the box. (Hoàn thành mỗi câu bằng một từ trong khung.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>Word box:</strong> do · teacher · to · nose · are · Goodbye · book · old · May · have · your</p><p><strong>Example:</strong> Touch your <strong>nose</strong>!</p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What's ____ name? - My name's Bill.</p>",
+          "kind": "text",
+          "answers": [
+            "your"
+          ],
+          "explanation": "<p><em>What's your name?</em> = Bạn tên là gì? Trước <em>name</em> cần <strong>your</strong> (của bạn).</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> How ____ are you? - I'm eight years old.</p>",
+          "kind": "text",
+          "answers": [
+            "old"
+          ],
+          "explanation": "<p><em>How old are you?</em> = Bạn bao nhiêu tuổi? Câu trả lời nói tuổi (<em>eight years old</em>) → điền <strong>old</strong>.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> What colour ____ they? - They're green.</p>",
+          "kind": "text",
+          "answers": [
+            "are"
+          ],
+          "explanation": "<p><em>they</em> (chúng) là nhiều vật nên dùng <strong>are</strong>: <em>What colour are they?</em> = Chúng màu gì?</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Let's go ____ the computer room.</p>",
+          "kind": "text",
+          "answers": [
+            "to"
+          ],
+          "explanation": "<p><em>Let's go to the computer room.</em> = Cùng đến phòng máy tính nhé. Đi đến đâu thì dùng <strong>go to</strong>.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> I ____ a school bag and a book.</p>",
+          "kind": "text",
+          "answers": [
+            "have"
+          ],
+          "explanation": "<p><em>have</em> = có. <em>I have a school bag and a book.</em> = Mình có một cái cặp và một quyển sách. Đáp án <strong>have</strong>.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> ____ I come in? - Yes, you can.</p>",
+          "kind": "text",
+          "answers": [
+            "May"
+          ],
+          "explanation": "<p>Câu trả lời <em>Yes, you can</em> cho biết đây là câu xin phép: <strong>May</strong> I come in? = Em vào được không ạ?</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> This is my ____, Ms Hoa.</p>",
+          "kind": "text",
+          "answers": [
+            "teacher"
+          ],
+          "explanation": "<p><em>Ms Hoa</em> là cô giáo: <em>This is my teacher, Ms Hoa.</em> = Đây là cô giáo của mình, cô Hoa. Đáp án <strong>teacher</strong>.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Open your ____, please!</p>",
+          "kind": "text",
+          "answers": [
+            "book"
+          ],
+          "explanation": "<p><em>Open your book, please!</em> = Các em mở sách ra nào! Đáp án <strong>book</strong>.</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> I ____ word puzzles at break time.</p>",
+          "kind": "text",
+          "answers": [
+            "do"
+          ],
+          "explanation": "<p>Với <em>word puzzles</em> (ô chữ) ta nói <strong>do</strong> word puzzles = giải ô chữ. Câu: Giờ ra chơi mình giải ô chữ.</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> ____, Linh. - Bye, Ben.</p>",
+          "kind": "text",
+          "answers": [
+            "Goodbye"
+          ],
+          "explanation": "<p>Bạn kia đáp <em>Bye, Ben</em> (Tạm biệt Ben) → câu đầu cũng là lời chào tạm biệt: <strong>Goodbye</strong>, Linh.</p>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": "nb-g3-12",
+  "number": 12,
+  "title": "Bài 12",
+  "subtitle": "Language · Match the questions with the answers",
+  "reviewed": true,
+  "scopeHtml": "<p>Nối mỗi câu hỏi với câu trả lời phù hợp: tên, tuổi, sở thích, màu sắc, xin phép, đồ vật và hoạt động giờ ra chơi.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 12. Match the questions with the answers. (Nối câu hỏi với câu trả lời.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>Example:</strong> 0. How are you? → Fine, thank you.</p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What's your name?</p><p><strong>A.</strong> Yes, you can.</p><p><strong>B.</strong> I'm nine years old.</p><p><strong>C.</strong> My name's Lucy.</p><p><strong>D.</strong> They're orange.</p><p><strong>E.</strong> It's swimming.</p><p><strong>F.</strong> Yes, it is.</p><p><strong>G.</strong> It's yellow.</p><p><strong>H.</strong> No, I don't.</p><p><strong>I.</strong> I play basketball.</p><p><strong>J.</strong> It's a hand.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>What's your name?</em> (Bạn tên gì?) → trả lời bằng tên: <em>My name's Lucy.</em> Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> What's your hobby?</p><p><strong>A.</strong> Yes, you can.</p><p><strong>B.</strong> I'm nine years old.</p><p><strong>C.</strong> My name's Lucy.</p><p><strong>D.</strong> They're orange.</p><p><strong>E.</strong> It's swimming.</p><p><strong>F.</strong> Yes, it is.</p><p><strong>G.</strong> It's yellow.</p><p><strong>H.</strong> No, I don't.</p><p><strong>I.</strong> I play basketball.</p><p><strong>J.</strong> It's a hand.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "answers": [
+            "E"
+          ],
+          "explanation": "<p><em>What's your hobby?</em> (Sở thích của bạn là gì?) → <em>It's swimming.</em> (Đó là bơi lội). Chọn <strong>E</strong>.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> What colour is it?</p><p><strong>A.</strong> Yes, you can.</p><p><strong>B.</strong> I'm nine years old.</p><p><strong>C.</strong> My name's Lucy.</p><p><strong>D.</strong> They're orange.</p><p><strong>E.</strong> It's swimming.</p><p><strong>F.</strong> Yes, it is.</p><p><strong>G.</strong> It's yellow.</p><p><strong>H.</strong> No, I don't.</p><p><strong>I.</strong> I play basketball.</p><p><strong>J.</strong> It's a hand.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "answers": [
+            "G"
+          ],
+          "explanation": "<p><em>What colour is it?</em> (Nó màu gì?) – một vật, có <em>is</em> → <em>It's yellow.</em> Chọn <strong>G</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> May I come in?</p><p><strong>A.</strong> Yes, you can.</p><p><strong>B.</strong> I'm nine years old.</p><p><strong>C.</strong> My name's Lucy.</p><p><strong>D.</strong> They're orange.</p><p><strong>E.</strong> It's swimming.</p><p><strong>F.</strong> Yes, it is.</p><p><strong>G.</strong> It's yellow.</p><p><strong>H.</strong> No, I don't.</p><p><strong>I.</strong> I play basketball.</p><p><strong>J.</strong> It's a hand.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>May I come in?</em> (Em vào được không ạ?) → <em>Yes, you can.</em> Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> What do you do at break time?</p><p><strong>A.</strong> Yes, you can.</p><p><strong>B.</strong> I'm nine years old.</p><p><strong>C.</strong> My name's Lucy.</p><p><strong>D.</strong> They're orange.</p><p><strong>E.</strong> It's swimming.</p><p><strong>F.</strong> Yes, it is.</p><p><strong>G.</strong> It's yellow.</p><p><strong>H.</strong> No, I don't.</p><p><strong>I.</strong> I play basketball.</p><p><strong>J.</strong> It's a hand.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "answers": [
+            "I"
+          ],
+          "explanation": "<p><em>What do you do at break time?</em> (Giờ ra chơi bạn làm gì?) → <em>I play basketball.</em> (Mình chơi bóng rổ). Chọn <strong>I</strong>.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> What's that?</p><p><strong>A.</strong> Yes, you can.</p><p><strong>B.</strong> I'm nine years old.</p><p><strong>C.</strong> My name's Lucy.</p><p><strong>D.</strong> They're orange.</p><p><strong>E.</strong> It's swimming.</p><p><strong>F.</strong> Yes, it is.</p><p><strong>G.</strong> It's yellow.</p><p><strong>H.</strong> No, I don't.</p><p><strong>I.</strong> I play basketball.</p><p><strong>J.</strong> It's a hand.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "answers": [
+            "J"
+          ],
+          "explanation": "<p><em>What's that?</em> (Kia là cái gì?) → <em>It's a hand.</em> (Đó là bàn tay). Chọn <strong>J</strong>.</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> How old are you?</p><p><strong>A.</strong> Yes, you can.</p><p><strong>B.</strong> I'm nine years old.</p><p><strong>C.</strong> My name's Lucy.</p><p><strong>D.</strong> They're orange.</p><p><strong>E.</strong> It's swimming.</p><p><strong>F.</strong> Yes, it is.</p><p><strong>G.</strong> It's yellow.</p><p><strong>H.</strong> No, I don't.</p><p><strong>I.</strong> I play basketball.</p><p><strong>J.</strong> It's a hand.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>How old are you?</em> (Bạn mấy tuổi?) → <em>I'm nine years old.</em> (Mình chín tuổi). Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Is this our school?</p><p><strong>A.</strong> Yes, you can.</p><p><strong>B.</strong> I'm nine years old.</p><p><strong>C.</strong> My name's Lucy.</p><p><strong>D.</strong> They're orange.</p><p><strong>E.</strong> It's swimming.</p><p><strong>F.</strong> Yes, it is.</p><p><strong>G.</strong> It's yellow.</p><p><strong>H.</strong> No, I don't.</p><p><strong>I.</strong> I play basketball.</p><p><strong>J.</strong> It's a hand.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p><em>Is this our school?</em> (Đây là trường mình phải không?) → hỏi <em>Is this…?</em> thì trả lời <em>Yes, it is.</em> Chọn <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Do you have a pencil case?</p><p><strong>A.</strong> Yes, you can.</p><p><strong>B.</strong> I'm nine years old.</p><p><strong>C.</strong> My name's Lucy.</p><p><strong>D.</strong> They're orange.</p><p><strong>E.</strong> It's swimming.</p><p><strong>F.</strong> Yes, it is.</p><p><strong>G.</strong> It's yellow.</p><p><strong>H.</strong> No, I don't.</p><p><strong>I.</strong> I play basketball.</p><p><strong>J.</strong> It's a hand.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "answers": [
+            "H"
+          ],
+          "explanation": "<p><em>Do you have a pencil case?</em> (Bạn có hộp bút không?) → hỏi <em>Do you…?</em> thì trả lời <em>No, I don't.</em> Chọn <strong>H</strong>.</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> What colour are the books?</p><p><strong>A.</strong> Yes, you can.</p><p><strong>B.</strong> I'm nine years old.</p><p><strong>C.</strong> My name's Lucy.</p><p><strong>D.</strong> They're orange.</p><p><strong>E.</strong> It's swimming.</p><p><strong>F.</strong> Yes, it is.</p><p><strong>G.</strong> It's yellow.</p><p><strong>H.</strong> No, I don't.</p><p><strong>I.</strong> I play basketball.</p><p><strong>J.</strong> It's a hand.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>What colour are the books?</em> (Những quyển sách màu gì?) – nhiều vật, có <em>are</em> → <em>They're orange.</em> Chọn <strong>D</strong>.</p>"
+        }
+      ]
+    }
+  ]
+}

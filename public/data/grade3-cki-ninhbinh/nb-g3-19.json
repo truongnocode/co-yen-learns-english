@@ -1,0 +1,192 @@
+{
+  "id": "nb-g3-19",
+  "number": 19,
+  "title": "Bài 19",
+  "subtitle": "Reading · Read and write short answers",
+  "reviewed": true,
+  "scopeHtml": "<p>Đọc đoạn văn «A visit to the art room» rồi viết câu trả lời ngắn về tên, sở thích, hoạt động giờ ra chơi, đồ dùng và màu sắc.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 19. Read and write short answers. (Đọc và viết câu trả lời ngắn.)",
+      "part": "READING",
+      "introHtml": "<p><strong>A visit to the art room</strong></p><p>Hello! My name is Mary. I'm eight years old. My friend Nam is nine. Our teacher is Ms Hoa. This is our school. We have a library, a computer room and an art room. Nam likes drawing, and I like painting.</p><p>At break time, I play table tennis with Lucy. Nam plays football with Ben. Now we are in the art room. I have a green pencil case, an orange ruler and two black pens. Nam has a brown school bag, a blue book and a white eraser. Lucy has a red notebook and a blue pencil case. She does not have an eraser. She says, \"May I use your eraser, Nam?\" \"Yes, you can,\" says Nam.</p><p><strong>Example:</strong> How old is Mary? → <em>She's eight years old.</em></p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> What is the teacher's name?</p>",
+          "kind": "text",
+          "answers": [
+            "Her name is Ms Hoa.",
+            "Her name is Ms. Hoa.",
+            "Her name's Ms Hoa.",
+            "Her name's Ms. Hoa.",
+            "It's Ms Hoa.",
+            "It's Ms. Hoa.",
+            "It is Ms Hoa.",
+            "It is Ms. Hoa.",
+            "The teacher's name is Ms Hoa.",
+            "The teacher's name is Ms. Hoa.",
+            "She is Ms Hoa.",
+            "She is Ms. Hoa.",
+            "She's Ms Hoa.",
+            "She's Ms. Hoa.",
+            "Ms Hoa.",
+            "Ms. Hoa.",
+            "Their teacher is Ms Hoa.",
+            "Their teacher is Ms. Hoa."
+          ],
+          "explanation": "<p>Bài viết: <em>Our teacher is Ms Hoa.</em> Cô giáo tên là cô Hoa → <strong>Her name is Ms Hoa.</strong></p>",
+          "referenceHtml": "<p>Her name is Ms Hoa.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> What is Mary's hobby?</p>",
+          "kind": "text",
+          "answers": [
+            "She likes painting.",
+            "Her hobby is painting.",
+            "Her hobby's painting.",
+            "It's painting.",
+            "It is painting.",
+            "Mary likes painting.",
+            "Mary's hobby is painting.",
+            "Painting."
+          ],
+          "explanation": "<p>Mary kể: <em>I like painting.</em> (Mình thích vẽ tranh tô màu) → <strong>She likes painting.</strong> Chú ý: Nam mới thích <em>drawing</em>.</p>",
+          "referenceHtml": "<p>She likes painting.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> Who plays table tennis with Mary?</p>",
+          "kind": "text",
+          "answers": [
+            "Lucy does.",
+            "Lucy.",
+            "Lucy plays table tennis with Mary.",
+            "Lucy plays table tennis with her.",
+            "It's Lucy.",
+            "It is Lucy."
+          ],
+          "explanation": "<p><em>At break time, I play table tennis with Lucy.</em> Lucy chơi bóng bàn với Mary → <strong>Lucy does.</strong></p>",
+          "referenceHtml": "<p>Lucy does.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> What does Nam play at break time?</p>",
+          "kind": "text",
+          "answers": [
+            "He plays football.",
+            "He plays football with Ben.",
+            "He plays football at break time.",
+            "Nam plays football.",
+            "Nam plays football with Ben.",
+            "Football."
+          ],
+          "explanation": "<p><em>Nam plays football with Ben.</em> Nam chơi bóng đá với Ben → <strong>He plays football.</strong></p>",
+          "referenceHtml": "<p>He plays football.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> What room are they in now?</p>",
+          "kind": "text",
+          "answers": [
+            "They're in the art room.",
+            "They are in the art room.",
+            "They're in the art room now.",
+            "They are in the art room now.",
+            "In the art room.",
+            "The art room.",
+            "Art room."
+          ],
+          "explanation": "<p><em>Now we are in the art room.</em> = Bây giờ các bạn đang ở phòng mỹ thuật → <strong>They're in the art room.</strong></p>",
+          "referenceHtml": "<p>They're in the art room.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> What colour is Mary's ruler?</p>",
+          "kind": "text",
+          "answers": [
+            "It's orange.",
+            "It is orange.",
+            "Her ruler is orange.",
+            "Mary's ruler is orange.",
+            "Orange."
+          ],
+          "explanation": "<p>Mary có <em>an orange ruler</em> (một cây thước màu cam) → <strong>It's orange.</strong></p>",
+          "referenceHtml": "<p>It's orange.</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> How many black pens does Mary have?</p>",
+          "kind": "text",
+          "answers": [
+            "She has two black pens.",
+            "She has two.",
+            "She has 2 black pens.",
+            "Mary has two black pens.",
+            "Two black pens.",
+            "Two.",
+            "2 black pens.",
+            "2."
+          ],
+          "explanation": "<p>Mary có <em>two black pens</em> (hai cây bút màu đen) → <strong>She has two black pens.</strong></p>",
+          "referenceHtml": "<p>She has two black pens.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> What colour is the eraser Lucy can use?</p>",
+          "kind": "text",
+          "answers": [
+            "It's white.",
+            "It is white.",
+            "The eraser is white.",
+            "Nam's eraser is white.",
+            "White."
+          ],
+          "explanation": "<p>Lucy mượn tẩy của Nam. Nam có <em>a white eraser</em> (cục tẩy màu trắng) → <strong>It's white.</strong></p>",
+          "referenceHtml": "<p>It's white.</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> Do Lucy and Mary have pencil cases of the same colour?</p>",
+          "kind": "text",
+          "answers": [
+            "No, they don't.",
+            "No."
+          ],
+          "explanation": "<p>Hộp bút của Mary màu xanh lá (<em>green</em>), của Lucy màu xanh dương (<em>blue</em>) → khác màu: <strong>No, they don't.</strong></p>",
+          "referenceHtml": "<p>No, they don't.</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> Why does Lucy ask Nam to use his eraser?</p>",
+          "kind": "text",
+          "answers": [
+            "She does not have an eraser.",
+            "Because she does not have an eraser.",
+            "She has no eraser.",
+            "Because she has no eraser.",
+            "She does not have one.",
+            "Because she does not have one.",
+            "She doesn't have an eraser.",
+            "Because she doesn't have an eraser."
+          ],
+          "explanation": "<p><em>She does not have an eraser.</em> Lucy không có cục tẩy nên mượn của Nam → <strong>(Because) she does not have an eraser.</strong></p>",
+          "referenceHtml": "<p>She does not have an eraser.</p>"
+        }
+      ]
+    }
+  ]
+}

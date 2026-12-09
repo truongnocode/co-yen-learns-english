@@ -1,0 +1,670 @@
+{
+  "id": "nb-g4-08",
+  "number": 8,
+  "title": "Bài 08",
+  "subtitle": "Unit 8 · My Favourite Subjects",
+  "reviewed": true,
+  "scopeHtml": "<p><strong>Từ vựng:</strong> favourite (yêu thích), IT – Information Technology (Tin học), PE – Physical Education (Thể dục), computer (máy tính), English teacher (giáo viên Tiếng Anh), maths teacher (giáo viên Toán), painter (họa sĩ), singer (ca sĩ), writer (nhà văn), why (tại sao), because (bởi vì).</p><p><strong>Mẫu câu:</strong> What's your favourite subject? – It's + môn học (vd: It's English.) · Why do you like + môn học? – Because I want to be + nghề (vd: Because I want to be an English teacher.)</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 1. Choose the odd one out. (Chọn từ khác loại.)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> A. science &nbsp;&nbsp; B. scientist &nbsp;&nbsp; C. artist &nbsp;&nbsp; D. singer</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>scientist</em> (nhà khoa học), <em>artist</em> (họa sĩ), <em>singer</em> (ca sĩ) là <strong>người</strong>; <em>science</em> (môn Khoa học) là môn học → khác loại. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> A. like &nbsp;&nbsp; B. favourite &nbsp;&nbsp; C. subject &nbsp;&nbsp; D. love</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>like</em> (thích), <em>love</em> (yêu thích), <em>favourite</em> (yêu thích nhất) đều nói về sự thích; <em>subject</em> (môn học) → khác loại. Chọn <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> A. why &nbsp;&nbsp; B. because &nbsp;&nbsp; C. when &nbsp;&nbsp; D. what</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p><em>why</em> (tại sao), <em>when</em> (khi nào), <em>what</em> (cái gì) là từ để <strong>hỏi</strong>; <em>because</em> (bởi vì) dùng để trả lời → khác loại. Chọn <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> A. numbers &nbsp;&nbsp; B. pictures &nbsp;&nbsp; C. songs &nbsp;&nbsp; D. Thursday</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>numbers</em> (con số), <em>pictures</em> (tranh), <em>songs</em> (bài hát) là đồ vật/thứ ta học; <em>Thursday</em> (thứ Năm) là <strong>ngày</strong> → khác loại. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> A. painting &nbsp;&nbsp; B. singing &nbsp;&nbsp; C. running &nbsp;&nbsp; D. canteen</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>painting</em> (vẽ tranh), <em>singing</em> (hát), <em>running</em> (chạy) là <strong>hoạt động</strong>; <em>canteen</em> (căng tin) là nơi chốn → khác loại. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> A. teacher &nbsp;&nbsp; B. pupil &nbsp;&nbsp; C. doctor &nbsp;&nbsp; D. art</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>teacher</em> (giáo viên), <em>pupil</em> (học sinh), <em>doctor</em> (bác sĩ) là <strong>người</strong>; <em>art</em> (môn Mĩ thuật) là môn học → khác loại. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> A. English &nbsp;&nbsp; B. America &nbsp;&nbsp; C. Viet Nam &nbsp;&nbsp; D. Japan</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p><em>America</em> (nước Mỹ), <em>Viet Nam</em>, <em>Japan</em> (Nhật Bản) là tên <strong>nước</strong>; <em>English</em> (tiếng Anh) là môn học/ngôn ngữ → khác loại. Chọn <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> A. modern &nbsp;&nbsp; B. new &nbsp;&nbsp; C. old &nbsp;&nbsp; D. subject</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>modern</em> (hiện đại), <em>new</em> (mới), <em>old</em> (cũ) là từ <strong>miêu tả</strong>; <em>subject</em> (môn học) → khác loại. Chọn <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> A. study &nbsp;&nbsp; B. read &nbsp;&nbsp; C. book &nbsp;&nbsp; D. listen</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>study</em> (học), <em>read</em> (đọc), <em>listen</em> (nghe) là từ chỉ <strong>hành động</strong>; <em>book</em> (quyển sách) là đồ vật → khác loại. Chọn <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Exercise 2. Read and write. (Đọc mô tả về các hoạt động trong lớp và điền tên môn học tương ứng.)",
+      "part": "READING",
+      "introHtml": "<p><strong>Từ cho sẵn:</strong> English, maths, music, art, science, IT, PE, history, Vietnamese</p><p><em>Chỉ gõ tên môn học sau «It's».</em></p>",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> You work with numbers, shapes and calculations. It's ____.</p>",
+          "kind": "text",
+          "answers": [
+            "maths",
+            "It's maths.",
+            "It is maths."
+          ],
+          "explanation": "<p>Làm việc với con số, hình và phép tính là môn <strong>maths</strong> (Toán).</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> You learn about the past and famous people in history. It's ____.</p>",
+          "kind": "text",
+          "answers": [
+            "history",
+            "It's history.",
+            "It is history."
+          ],
+          "explanation": "<p>Học về quá khứ và người nổi tiếng là môn <strong>history</strong> (Lịch sử).</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> You use computers to search for information and type. It's ____.</p>",
+          "kind": "text",
+          "answers": [
+            "IT",
+            "It's IT.",
+            "It is IT."
+          ],
+          "explanation": "<p>Dùng máy tính để tìm thông tin và gõ chữ là môn <strong>IT</strong> (Tin học).</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> You study how to speak, listen, read and write in a foreign language. It's ____.</p>",
+          "kind": "text",
+          "answers": [
+            "English",
+            "It's English.",
+            "It is English."
+          ],
+          "explanation": "<p>Học nói, nghe, đọc, viết một <em>ngoại ngữ</em> (foreign language) là môn <strong>English</strong> (Tiếng Anh).</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> You do experiments with plants and animals. It's ____.</p>",
+          "kind": "text",
+          "answers": [
+            "science",
+            "It's science.",
+            "It is science."
+          ],
+          "explanation": "<p>Làm thí nghiệm về cây cối và con vật là môn <strong>science</strong> (Khoa học).</p>"
+        },
+        {
+          "id": "s2-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> You use pencils and paints to create beautiful pictures. It's ____.</p>",
+          "kind": "text",
+          "answers": [
+            "art",
+            "It's art.",
+            "It is art."
+          ],
+          "explanation": "<p>Dùng bút chì và màu để vẽ tranh đẹp là môn <strong>art</strong> (Mĩ thuật).</p>"
+        },
+        {
+          "id": "s2-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> You sing songs and learn how to play instruments. It's ____.</p>",
+          "kind": "text",
+          "answers": [
+            "music",
+            "It's music.",
+            "It is music."
+          ],
+          "explanation": "<p>Hát và học chơi nhạc cụ là môn <strong>music</strong> (Âm nhạc).</p>"
+        },
+        {
+          "id": "s2-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> You exercise, run and play sports in the gym. It's ____.</p>",
+          "kind": "text",
+          "answers": [
+            "PE",
+            "It's PE.",
+            "It is PE."
+          ],
+          "explanation": "<p>Tập thể dục, chạy, chơi thể thao là môn <strong>PE</strong> (Thể dục).</p>"
+        },
+        {
+          "id": "s2-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> You study the grammar and literature of your own country. It's ____.</p>",
+          "kind": "text",
+          "answers": [
+            "Vietnamese",
+            "It's Vietnamese.",
+            "It is Vietnamese."
+          ],
+          "explanation": "<p>Học ngữ pháp và văn học của <em>đất nước mình</em> là môn <strong>Vietnamese</strong> (Tiếng Việt).</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Exercise 3. Match column A with B to make meaningful sentences. (Nối vế câu ở cột A với lý do phù hợp ở cột B để tạo thành câu có nghĩa.)",
+      "part": "READING",
+      "introHtml": "<p><strong>B:</strong></p><p>A. because I want to be a computer programmer.</p><p>B. because I like numbers and shapes.</p><p>C. because she wants to be a singer.</p><p>D. because they want to be artists.</p><p>E. because he wants to be a scientist.</p><p>F. because I want to be an English teacher.</p><p>G. because we love playing sports.</p><p>H. because he likes stories about the past.</p><p>I. because she likes reading stories and poems.</p><p><em>Chọn chữ cái (A–I) của vế B phù hợp.</em></p>",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> I like English ____</p>",
+          "kind": "choice",
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Thích Tiếng Anh vì muốn làm <em>English teacher</em> (giáo viên Tiếng Anh) → <strong>F</strong>.</p>",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ]
+        },
+        {
+          "id": "s3-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> She likes music ____</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p><em>She</em> thích Âm nhạc vì muốn làm <em>singer</em> (ca sĩ) → <strong>C</strong>.</p>",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ]
+        },
+        {
+          "id": "s3-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> He likes science ____</p>",
+          "kind": "choice",
+          "answers": [
+            "E"
+          ],
+          "explanation": "<p><em>He</em> thích Khoa học vì muốn làm <em>scientist</em> (nhà khoa học) → <strong>E</strong>.</p>",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ]
+        },
+        {
+          "id": "s3-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> They like art ____</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "explanation": "<p><em>They</em> thích Mĩ thuật vì muốn làm <em>artists</em> (họa sĩ) → <strong>D</strong>.</p>",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ]
+        },
+        {
+          "id": "s3-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> We like PE ____</p>",
+          "kind": "choice",
+          "answers": [
+            "G"
+          ],
+          "explanation": "<p><em>We</em> thích Thể dục vì yêu thích chơi thể thao (<em>playing sports</em>) → <strong>G</strong>.</p>",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ]
+        },
+        {
+          "id": "s3-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> I like IT ____</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Thích Tin học vì muốn làm <em>computer programmer</em> (lập trình viên máy tính) → <strong>A</strong>.</p>",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ]
+        },
+        {
+          "id": "s3-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Nam likes history ____</p>",
+          "kind": "choice",
+          "answers": [
+            "H"
+          ],
+          "explanation": "<p>Nam (bạn trai, <em>he</em>) thích Lịch sử vì thích chuyện về quá khứ (<em>the past</em>) → <strong>H</strong>.</p>",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ]
+        },
+        {
+          "id": "s3-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> Hoa likes Vietnamese ____</p>",
+          "kind": "choice",
+          "answers": [
+            "I"
+          ],
+          "explanation": "<p>Hoa (bạn gái, <em>she</em>) thích Tiếng Việt vì thích đọc truyện và thơ → <strong>I</strong>.</p>",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ]
+        },
+        {
+          "id": "s3-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> I like maths ____</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Thích Toán vì thích con số và hình (<em>numbers and shapes</em>) → <strong>B</strong>.</p>",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Exercise 4. Find, circle and correct mistakes. (Tìm, khoanh vào lỗi sai và sửa.)",
+      "part": "WRITING",
+      "introHtml": "<p><em>Viết lại cả câu đã sửa đúng.</em></p>",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> My favourite subject are English. → ____</p>",
+          "kind": "text",
+          "answers": [
+            "My favourite subject is English."
+          ],
+          "explanation": "<p><em>subject</em> là số ít (một môn) → dùng <strong>is</strong>: <em>My favourite subject <strong>is</strong> English.</em></p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> I like English because I want be a teacher. → ____</p>",
+          "kind": "text",
+          "answers": [
+            "I like English because I want to be a teacher."
+          ],
+          "explanation": "<p>Sau <em>want</em> phải có <strong>to</strong>: <em>want <strong>to</strong> be a teacher</em> (muốn trở thành giáo viên).</p>"
+        },
+        {
+          "id": "s4-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> She like maths. → ____</p>",
+          "kind": "text",
+          "answers": [
+            "She likes maths."
+          ],
+          "explanation": "<p>Với <em>she</em> thì động từ thêm <strong>s</strong>: <em>She <strong>likes</strong> maths.</em></p>"
+        },
+        {
+          "id": "s4-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Why you like English? → ____</p>",
+          "kind": "text",
+          "answers": [
+            "Why do you like English?"
+          ],
+          "explanation": "<p>Câu hỏi thiếu <strong>do</strong>: <em>Why <strong>do</strong> you like English?</em> (Tại sao bạn thích Tiếng Anh?)</p>"
+        },
+        {
+          "id": "s4-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Because I want to a teacher. → ____</p>",
+          "kind": "text",
+          "answers": [
+            "Because I want to be a teacher."
+          ],
+          "explanation": "<p>Thiếu từ <strong>be</strong> (trở thành): <em>Because I want to <strong>be</strong> a teacher.</em></p>"
+        },
+        {
+          "id": "s4-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> He likes music because he want to be a singer. → ____</p>",
+          "kind": "text",
+          "answers": [
+            "He likes music because he wants to be a singer."
+          ],
+          "explanation": "<p>Với <em>he</em> thì động từ thêm <strong>s</strong>: <em>he <strong>wants</strong> to be a singer</em>.</p>"
+        },
+        {
+          "id": "s4-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> My favourite subject is Monday. → ____</p>",
+          "kind": "text",
+          "answers": [
+            "My favourite day is Monday.",
+            "My favourite subject is maths.",
+            "My favourite subject is English.",
+            "My favourite subject is music.",
+            "My favourite subject is art.",
+            "My favourite subject is science.",
+            "My favourite subject is IT.",
+            "My favourite subject is PE.",
+            "My favourite subject is Vietnamese.",
+            "My favourite subject is history.",
+            "My favourite subject is geography."
+          ],
+          "explanation": "<p><em>Monday</em> (thứ Hai) là một <strong>ngày</strong>, không phải môn học. Sửa: <em>My favourite <strong>day</strong> is Monday.</em> (hoặc giữ <em>subject</em> và đổi Monday thành một môn học, vd: <em>My favourite subject is maths.</em>)</p>",
+          "note": "Câu sai về nghĩa: Monday không phải môn học. Chấp nhận sửa «subject» thành «day», hoặc thay Monday bằng một môn học."
+        },
+        {
+          "id": "s4-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> When does she has maths? – She has in on Mondays and Wednesdays. → ____<br><em>(Viết lại cả câu hỏi và câu trả lời.)</em></p>",
+          "kind": "text",
+          "answers": [
+            "When does she have maths? – She has it on Mondays and Wednesdays.",
+            "When does she have maths? - She has it on Mondays and Wednesdays.",
+            "When does she have maths? She has it on Mondays and Wednesdays.",
+            "When does she have maths?-She has it on Mondays and Wednesdays."
+          ],
+          "explanation": "<p>Có hai lỗi: sau <em>does</em> dùng <strong>have</strong> (không dùng has); và <em>in</em> phải là <strong>it</strong>: <em>When does she <strong>have</strong> maths? – She has <strong>it</strong> on Mondays and Wednesdays.</em></p>",
+          "note": "Câu này có hai lỗi (has → have ở câu hỏi, in → it ở câu trả lời); học sinh cần viết lại cả câu hỏi và câu trả lời."
+        },
+        {
+          "id": "s4-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> What subjects does you have today? → ____</p>",
+          "kind": "text",
+          "answers": [
+            "What subjects do you have today?"
+          ],
+          "explanation": "<p>Với <em>you</em> ta dùng <strong>do</strong>: <em>What subjects <strong>do</strong> you have today?</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Exercise 5. Reorder the words to make complete sentences. (Sắp xếp các từ thành câu hoàn chỉnh.)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> subject / favourite / What / your / is / ?</p>",
+          "kind": "text",
+          "answers": [
+            "What's your favourite subject?",
+            "What is your favourite subject?"
+          ],
+          "explanation": "<p>Câu hỏi môn yêu thích: <strong>What is your favourite subject?</strong> (Môn học yêu thích của bạn là gì?)</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> English / because / like / I / English / want / I / to / teacher / be / an / .</p>",
+          "kind": "text",
+          "answers": [
+            "I like English because I want to be an English teacher."
+          ],
+          "explanation": "<p><strong>I like English because I want to be an English teacher.</strong> (Mình thích Tiếng Anh vì mình muốn làm giáo viên Tiếng Anh.)</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> like / she / Why / does / science / ?</p>",
+          "kind": "text",
+          "answers": [
+            "Why does she like science?"
+          ],
+          "explanation": "<p>Với <em>she</em> dùng <em>does</em>: <strong>Why does she like science?</strong> (Tại sao bạn ấy thích môn Khoa học?)</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> wants / Because / she / to / experiments / do / .</p>",
+          "kind": "text",
+          "answers": [
+            "Because she wants to do experiments."
+          ],
+          "explanation": "<p><em>Because</em> viết hoa đứng đầu: <strong>Because she wants to do experiments.</strong> (Vì bạn ấy muốn làm thí nghiệm.)</p>"
+        },
+        {
+          "id": "s5-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> brother / My / likes / IT / because / he / likes / computers / .</p>",
+          "kind": "text",
+          "answers": [
+            "My brother likes IT because he likes computers."
+          ],
+          "explanation": "<p><strong>My brother likes IT because he likes computers.</strong> (Anh/em trai mình thích Tin học vì thích máy tính.)</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> favourite / is / Music / subject / her / .</p>",
+          "kind": "text",
+          "answers": [
+            "Music is her favourite subject.",
+            "Her favourite subject is music."
+          ],
+          "explanation": "<p><em>Music</em> viết hoa đứng đầu: <strong>Music is her favourite subject.</strong> (Âm nhạc là môn yêu thích của bạn ấy.)</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> numbers / like / I / because / Maths / is / favourite / my / subject</p>",
+          "kind": "text",
+          "answers": [
+            "Maths is my favourite subject because I like numbers.",
+            "My favourite subject is maths because I like numbers."
+          ],
+          "explanation": "<p><em>Maths</em> viết hoa đứng đầu: <strong>Maths is my favourite subject because I like numbers.</strong> (Toán là môn mình thích nhất vì mình thích con số.)</p>"
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { Link, useNavigate } from "react-router-dom";
 import PageShell from "@/components/PageShell";
 import { useAuth } from "@/contexts/AuthContext";
 import { isOnboarded } from "@/lib/progress";
-import { MIDTERM_EXAM_COUNTS, NINHBINH_EXAM_COUNTS, NOV2026_EXAM_COUNTS, type ExamGrade } from "@/lib/grade6Exam";
+import { MIDTERM_EXAM_COUNTS, NBPRIMARY_EXAM_COUNTS, NINHBINH_EXAM_COUNTS, NOV2026_EXAM_COUNTS, type ExamGrade } from "@/lib/grade6Exam";
 import bearUrl from "@/assets/emoji/bear.png";
 import rabbitUrl from "@/assets/emoji/rabbit.png";
 import carrotUrl from "@/assets/emoji/carrot-char.svg";
@@ -13,6 +13,8 @@ import bookUrl from "@/assets/emoji/open-book.png";
 import pencilUrl from "@/assets/emoji/pencil.png";
 import rocketUrl from "@/assets/emoji/rocket.png";
 import starUrl from "@/assets/emoji/star.png";
+import { ChristmasGreeting, SantaHat } from "@/components/Christmas";
+import { isChristmasSeason } from "@/lib/season";
 
 const TEACHER = {
   name: "Cô giáo Bùi Yến",
@@ -36,6 +38,7 @@ const Index = () => {
   const navigate = useNavigate();
   const { profile } = useAuth();
   const onboarded = isOnboarded(profile);
+  const xmas = isChristmasSeason();
 
   const handleCTA = useCallback(() => {
     navigate(onboarded ? "/dashboard" : "/onboarding");
@@ -52,6 +55,7 @@ const Index = () => {
             transition={{ ...smooth, delay: 0.1 }}
             className="text-center lg:text-left"
           >
+            <ChristmasGreeting className="mb-3 mr-2" />
             <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-xp px-4 py-1.5 text-sm font-extrabold text-xp-foreground shadow-1">
               <Sparkles className="h-4 w-4" aria-hidden /> Cho học sinh lớp 3 – lớp 10
             </div>
@@ -67,7 +71,7 @@ const Index = () => {
             <div className="relative mt-7 flex items-end justify-center md:hidden">
               <div className="absolute inset-x-8 bottom-2 -z-0 h-20 rounded-[50%] bg-primary/10 blur-sm" aria-hidden />
               <img src={rabbitUrl} alt="Thỏ" className="relative h-24 w-auto -rotate-[6deg] drop-shadow-md" />
-              <img src={bearUrl} alt="Gấu" className="relative z-10 -mx-3 h-28 w-auto drop-shadow-md" />
+              <span className="relative z-10 -mx-3"><img src={bearUrl} alt="Gấu" className="h-28 w-auto drop-shadow-md" /><SantaHat className="-top-7 left-1 w-20 -rotate-[14deg]" /></span>
               <img src={carrotUrl} alt="Cà Rốt" className="relative h-28 w-auto rotate-[6deg] drop-shadow-md" />
             </div>
 
@@ -111,23 +115,53 @@ const Index = () => {
             <motion.img src={pencilUrl} alt="" {...float(5.4, 0.9)} className="absolute right-12 top-40 z-30 h-12 w-12 rotate-[20deg] drop-shadow-sm" aria-hidden />
             <motion.img src={starUrl} alt="" {...float(4.4, 0.2)} className="absolute left-8 top-40 z-10 h-9 w-9 -rotate-12" aria-hidden />
             <img src={starUrl} alt="" className="absolute right-1/3 top-4 z-10 h-6 w-6" aria-hidden />
+            {xmas && <>
+              <motion.span {...float(5.2, 0.6)} className="absolute bottom-44 left-12 z-30 text-7xl drop-shadow-md" aria-hidden>🎄</motion.span>
+              <motion.span {...float(4.2, 1.1)} className="absolute bottom-10 right-4 z-30 text-5xl drop-shadow-md" aria-hidden>🎁</motion.span>
+              <motion.span {...float(6.4, 0.2)} className="absolute left-[38%] top-0 z-10 text-5xl drop-shadow-sm" aria-hidden>⛄</motion.span>
+            </>}
             <img src={starUrl} alt="" className="absolute left-1/4 bottom-28 z-0 h-5 w-5 opacity-80" aria-hidden />
 
             <div className="absolute inset-x-0 bottom-6 z-20 flex items-end justify-center">
               <motion.img src={rabbitUrl} alt="Thỏ" {...float(4.6, 0.3)} className="relative z-10 h-36 w-auto -rotate-[6deg] drop-shadow-xl" />
-              <motion.img src={bearUrl} alt="Gấu" {...float(5, 0)} className="relative z-20 -mx-4 h-52 w-auto drop-shadow-xl" />
+              <motion.span {...float(5, 0)} className="relative z-20 -mx-4"><img src={bearUrl} alt="Gấu" className="h-52 w-auto drop-shadow-xl" /><SantaHat className="-top-12 left-3 w-36 -rotate-[14deg]" /></motion.span>
               <motion.img src={carrotUrl} alt="Cà Rốt" {...float(4.8, 0.5)} className="relative z-10 h-52 w-auto rotate-[6deg] drop-shadow-xl" />
             </div>
           </motion.div>
         </div>
       </header>
 
+      <section aria-labelledby="nbprimary-heading" className="px-4 pb-12 sm:px-6">
+        <div className="mx-auto max-w-6xl rounded-3xl border border-destructive/25 bg-destructive/5 p-5 sm:p-8">
+          <div className="mb-6 flex items-start gap-4">
+            <span className="hidden rounded-2xl bg-destructive/10 p-3 text-destructive sm:block"><BookOpen className="h-7 w-7" aria-hidden /></span>
+            <div>
+              <span className="inline-block rounded-full bg-xp px-3 py-1 text-xs font-extrabold text-xp-foreground">MỚI · CẤP 1 · LỚP 3, 4</span>
+              <h2 id="nbprimary-heading" className="mt-3 font-display text-2xl font-extrabold sm:text-3xl">CKI - Ninh Bình · Cấp 1</h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">Bài ôn tập cuối học kỳ I năm học 2026-2027 cho các em tiểu học. Mỗi bài ngắn, có đáp án và giải thích dễ hiểu từng câu.</p>
+            </div>
+          </div>
+          <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+            {([3, 4] as ExamGrade[]).filter(grade => NBPRIMARY_EXAM_COUNTS[grade]).map(grade => (
+              <Link key={grade} to={`/grade/${grade}/cki-ninh-binh`} className="group rounded-2xl border border-border bg-card p-4 shadow-1 transition hover:-translate-y-1 hover:border-primary/40 hover:shadow-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:p-5">
+                <div className="flex items-center justify-between gap-2">
+                  <h3 className="font-display text-2xl font-extrabold text-primary">Lớp {grade}</h3>
+                  <span className="rounded-full bg-primary/10 p-2 text-primary"><ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden /></span>
+                </div>
+                <p className="mt-3 text-sm font-semibold text-muted-foreground">{NBPRIMARY_EXAM_COUNTS[grade]} bài ôn tập cuối kỳ I</p>
+                <span className="mt-4 inline-block text-sm font-extrabold text-primary">Chọn bài</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section aria-labelledby="ninhbinh-heading" className="px-4 pb-12 sm:px-6">
         <div className="mx-auto max-w-6xl rounded-3xl border border-success/30 bg-success/10 p-5 sm:p-8">
           <div className="mb-6 flex items-start gap-4">
             <span className="hidden rounded-2xl bg-success/20 p-3 text-success sm:block"><BookOpen className="h-7 w-7" aria-hidden /></span>
             <div>
-              <span className="inline-block rounded-full bg-xp px-3 py-1 text-xs font-extrabold text-xp-foreground">MỚI · LỚP 6, 7, 8, 9</span>
+              <span className="inline-block rounded-full bg-xp px-3 py-1 text-xs font-extrabold text-xp-foreground">MỚI · THCS · LỚP 6, 7, 8, 9</span>
               <h2 id="ninhbinh-heading" className="mt-3 font-display text-2xl font-extrabold sm:text-3xl">CKI - Ninh Bình</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">Đề ôn thi cuối học kỳ I năm học 2026-2027. Có bài nghe, đáp án và giải thích chi tiết từng câu.</p>
             </div>
@@ -197,13 +231,14 @@ const Index = () => {
         </div>
       </section>
 
-      <section className="px-4 pb-12 sm:px-6" aria-labelledby="leaderboard-heading"><div className="mx-auto max-w-6xl rounded-3xl border border-xp/50 bg-xp/10 p-5 sm:p-8"><div className="flex flex-wrap items-center justify-between gap-4"><div><h2 id="leaderboard-heading" className="flex items-center gap-3 font-display text-2xl font-extrabold"><Trophy className="h-7 w-7 text-primary" aria-hidden /> Bảng xếp hạng</h2><p className="mt-2 text-sm text-muted-foreground">Cùng ghi điểm mỗi ngày · Xem thành tích theo từng khối</p></div><Link to="/leaderboard" className="inline-flex min-h-11 items-center rounded-xl bg-primary px-5 font-bold text-primary-foreground">Xem xếp hạng →</Link></div><div className="mt-5 grid grid-cols-5 gap-2">{[6, 7, 8, 9, 10].map(g => <Link key={g} to={`/leaderboard?grade=${g}`} className="rounded-xl border bg-card py-3 text-center text-sm font-extrabold text-primary hover:border-primary sm:text-base">Lớp {g}</Link>)}</div></div></section>
+      <section className="px-4 pb-12 sm:px-6" aria-labelledby="leaderboard-heading"><div className="mx-auto max-w-6xl rounded-3xl border border-xp/50 bg-xp/10 p-5 sm:p-8"><div className="flex flex-wrap items-center justify-between gap-4"><div><h2 id="leaderboard-heading" className="flex items-center gap-3 font-display text-2xl font-extrabold"><Trophy className="h-7 w-7 text-primary" aria-hidden /> Bảng xếp hạng</h2><p className="mt-2 text-sm text-muted-foreground">Cùng ghi điểm mỗi ngày · Xem thành tích theo từng khối</p></div><Link to="/leaderboard" className="inline-flex min-h-11 items-center rounded-xl bg-primary px-5 font-bold text-primary-foreground">Xem xếp hạng →</Link></div><div className="mt-5 grid grid-cols-4 gap-2 sm:grid-cols-7">{[3, 4, 6, 7, 8, 9, 10].map(g => <Link key={g} to={`/leaderboard?grade=${g}`} className="rounded-xl border bg-card py-3 text-center text-sm font-extrabold text-primary hover:border-primary sm:text-base">Lớp {g}</Link>)}</div></div></section>
 
       <footer className="border-t border-border py-8 text-center">
         <p className="font-display text-base font-extrabold text-foreground">{TEACHER.name}</p>
         <p className="mt-1 text-sm font-semibold text-muted-foreground">
           {TEACHER.address} · <a href={`tel:${TEACHER.tel}`} className="font-bold text-primary hover:underline">{TEACHER.phone}</a>
         </p>
+        {xmas && <p className="mt-3 text-sm font-bold text-destructive">🎄 Cô Yến chúc các em Giáng sinh an lành và học thật giỏi! 🎅</p>}
         <p className="mt-3 text-sm font-semibold text-muted-foreground">© 2026 Học tiếng Anh cùng cô Yến ❤️</p>
       </footer>
     </PageShell>

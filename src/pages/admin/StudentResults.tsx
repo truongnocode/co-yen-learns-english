@@ -38,7 +38,7 @@ export default function StudentResults() {
     <div className="mb-5 flex flex-wrap items-center justify-between gap-3"><div><h2 className="font-display text-2xl font-extrabold">Kết quả học sinh</h2><p className="mt-1 text-sm text-muted-foreground">Bài đang làm và đã nộp · Lớp 6–10 · Bấm Làm mới để cập nhật danh sách</p></div><button className={button} disabled={loading} onClick={() => void load()}>Làm mới</button></div>
     <div className="mb-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-[1fr_8rem_11rem_11rem]">
       <input aria-label="Tìm học sinh, lớp hoặc đề" value={search} onChange={e => setSearch(e.target.value)} placeholder="Tìm tên học sinh, lớp hoặc đề…" className={field} />
-      <select aria-label="Khối lớp" value={grade} onChange={e => setGrade(e.target.value)} className={field}><option value="">Tất cả khối</option>{[6, 7, 8, 9, 10].map(g => <option key={g} value={g}>Lớp {g}</option>)}</select>
+      <select aria-label="Khối lớp" value={grade} onChange={e => setGrade(e.target.value)} className={field}><option value="">Tất cả khối</option>{[3, 4, 6, 7, 8, 9, 10].map(g => <option key={g} value={g}>Lớp {g}</option>)}</select>
       <select aria-label="Chế độ làm bài" value={mode} onChange={e => setMode(e.target.value)} className={field}><option value="">Cả hai chế độ</option><option value="test">Kiểm tra</option><option value="practice">Luyện tập</option></select>
       <select aria-label="Trạng thái bài" value={state} onChange={e => setState(e.target.value)} className={field}><option value="">Tất cả trạng thái</option><option value="in_progress">Đang làm dở</option><option value="submitted">Đã nộp</option></select>
     </div>

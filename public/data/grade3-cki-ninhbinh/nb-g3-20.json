@@ -1,0 +1,153 @@
+{
+  "id": "nb-g3-20",
+  "number": 20,
+  "title": "Bài 20",
+  "subtitle": "Writing · Use the cues to write complete sentences",
+  "reviewed": true,
+  "scopeHtml": "<p>Dùng từ gợi ý để viết câu hoàn chỉnh: nói tuổi, giới thiệu thầy cô, ra lệnh, rủ bạn, xin phép, đồ vật, màu sắc và sở thích.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 20. Use the cues to write complete sentences. (Dùng từ gợi ý để viết câu hoàn chỉnh.)",
+      "part": "WRITING",
+      "introHtml": "<p><strong>Example:</strong> name / Minh → <em>My name's Minh.</em></p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> I / ten years old</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "I'm ten years old.",
+            "I am ten years old.",
+            "I'm ten.",
+            "I am ten."
+          ],
+          "explanation": "<p>Nói tuổi: <em>I'm + số + years old.</em> → <strong>I'm ten years old.</strong> = Mình mười tuổi.</p>",
+          "referenceHtml": "<p>I'm ten years old.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> that / my teacher / Mr Long</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "That's my teacher, Mr Long.",
+            "That's my teacher, Mr. Long.",
+            "That is my teacher, Mr Long.",
+            "That is my teacher, Mr. Long.",
+            "That's my teacher Mr Long.",
+            "That's my teacher Mr. Long.",
+            "That is my teacher Mr Long.",
+            "That is my teacher Mr. Long.",
+            "That's Mr Long, my teacher.",
+            "That's Mr. Long, my teacher.",
+            "That is Mr Long, my teacher.",
+            "That is Mr. Long, my teacher."
+          ],
+          "explanation": "<p>Giới thiệu người ở xa dùng <em>That's</em>: <strong>That's my teacher, Mr Long.</strong> = Kia là thầy giáo của mình, thầy Long.</p>",
+          "referenceHtml": "<p>That's my teacher, Mr Long.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> instruction / touch / your nose</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Touch your nose!",
+            "Touch your nose, please!",
+            "Please touch your nose!"
+          ],
+          "explanation": "<p><em>instruction</em> = câu ra lệnh, bắt đầu bằng động từ: <strong>Touch your nose!</strong> = Chạm vào mũi của em!</p>",
+          "referenceHtml": "<p>Touch your nose!</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> I / like / running</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "I like running."
+          ],
+          "explanation": "<p>Nói sở thích: <em>I like + từ có -ing.</em> → <strong>I like running.</strong> = Mình thích chạy bộ.</p>",
+          "referenceHtml": "<p>I like running.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> suggestion / let's / go / music room</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "Let's go to the music room.",
+            "Let us go to the music room."
+          ],
+          "explanation": "<p><em>suggestion</em> = lời rủ: <strong>Let's go to the music room.</strong> = Chúng mình cùng đến phòng âm nhạc nhé. Nhớ thêm <em>to the</em>.</p>",
+          "referenceHtml": "<p>Let's go to the music room.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> ask permission / may I / stand up</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "May I stand up?",
+            "May I stand up, please?"
+          ],
+          "explanation": "<p><em>ask permission</em> = xin phép: <strong>May I stand up?</strong> = Em đứng lên được không ạ? Cuối câu có dấu chấm hỏi.</p>",
+          "referenceHtml": "<p>May I stand up?</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> I / have / three notebooks</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "I have three notebooks.",
+            "I have 3 notebooks."
+          ],
+          "explanation": "<p><strong>I have three notebooks.</strong> = Mình có ba quyển vở. Mẫu: <em>I have + số + đồ vật.</em></p>",
+          "referenceHtml": "<p>I have three notebooks.</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> the five pencils / yellow</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "The five pencils are yellow.",
+            "The 5 pencils are yellow."
+          ],
+          "explanation": "<p>Nhiều cây bút chì → dùng <em>are</em>: <strong>The five pencils are yellow.</strong> = Năm cây bút chì màu vàng.</p>",
+          "referenceHtml": "<p>The five pencils are yellow.</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> my school bag / black</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "My school bag is black.",
+            "My school bag's black.",
+            "My schoolbag is black."
+          ],
+          "explanation": "<p>Một cái cặp → dùng <em>is</em>: <strong>My school bag is black.</strong> = Cặp sách của mình màu đen.</p>",
+          "referenceHtml": "<p>My school bag is black.</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> I / chat with my friends / at break time</p><p><em>(Viết cả câu)</em></p>",
+          "kind": "text",
+          "answers": [
+            "I chat with my friends at break time.",
+            "At break time, I chat with my friends.",
+            "At break time I chat with my friends."
+          ],
+          "explanation": "<p><strong>I chat with my friends at break time.</strong> = Mình trò chuyện với các bạn vào giờ ra chơi.</p>",
+          "referenceHtml": "<p>I chat with my friends at break time.</p>"
+        }
+      ]
+    }
+  ]
+}

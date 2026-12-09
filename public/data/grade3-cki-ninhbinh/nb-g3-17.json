@@ -1,0 +1,119 @@
+{
+  "id": "nb-g3-17",
+  "number": 17,
+  "title": "Bài 17",
+  "subtitle": "Reading · Read and complete the text",
+  "reviewed": true,
+  "scopeHtml": "<p>Đọc đoạn văn «My school and my friends» và chọn từ trong khung để điền vào chỗ trống, mỗi từ dùng một lần.</p>",
+  "audio": [],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Exercise 17. Read and complete the text. Use each word once. (Đọc và hoàn thành đoạn văn. Mỗi từ chỉ dùng một lần.)",
+      "part": "READING",
+      "introHtml": "<p><strong>Word box:</strong> chess · eight · drawing · name · school · eraser · have · time · brown · do · teacher</p><p><strong>My school and my friends</strong></p><p>Hello! My (0) <strong>name</strong> is Anna. I'm (1) ____ years old. This is my friend, Ben. He is eight, too. That is my (2) ____, Ms Hoa. This is our (3) ____. We have a library, an art room and a gym.</p><p>This is my school bag. It is (4) ____. I (5) ____ a pencil, a book and an (6) ____ in my bag. My hobby is (7) ____. Ben likes singing. At break (8) ____, I play (9) ____ with Lucy. Ben likes word puzzles. He can (10) ____ word puzzles with Mai.</p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> I'm (1) ____ years old.</p>",
+          "kind": "text",
+          "answers": [
+            "eight"
+          ],
+          "explanation": "<p>Câu sau nói Ben <em>is eight, too</em> (cũng tám tuổi) → Anna tám tuổi: I'm <strong>eight</strong> years old.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> That is my (2) ____, Ms Hoa.</p>",
+          "kind": "text",
+          "answers": [
+            "teacher"
+          ],
+          "explanation": "<p><em>Ms Hoa</em> là cô giáo: That is my <strong>teacher</strong>, Ms Hoa. = Kia là cô giáo của mình, cô Hoa.</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> This is our (3) ____.</p>",
+          "kind": "text",
+          "answers": [
+            "school"
+          ],
+          "explanation": "<p>Câu sau kể thư viện, phòng mỹ thuật, phòng thể dục → đó là trường học: This is our <strong>school</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> It is (4) ____.</p>",
+          "kind": "text",
+          "answers": [
+            "brown"
+          ],
+          "explanation": "<p>Sau <em>It is</em> cần màu của cái cặp. Trong khung chỉ có <strong>brown</strong> (màu nâu) là từ chỉ màu.</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> I (5) ____ a pencil, a book and … in my bag.</p>",
+          "kind": "text",
+          "answers": [
+            "have"
+          ],
+          "explanation": "<p><em>have</em> = có: I <strong>have</strong> a pencil, a book… = Mình có bút chì, quyển sách… trong cặp.</p>"
+        },
+        {
+          "id": "s1-q6",
+          "number": "6",
+          "html": "<p><strong>6.</strong> … and an (6) ____ in my bag.</p>",
+          "kind": "text",
+          "answers": [
+            "eraser"
+          ],
+          "explanation": "<p>Sau <em>an</em> cần một đồ dùng học tập bắt đầu bằng nguyên âm: an <strong>eraser</strong> (cục tẩy).</p>"
+        },
+        {
+          "id": "s1-q7",
+          "number": "7",
+          "html": "<p><strong>7.</strong> My hobby is (7) ____.</p>",
+          "kind": "text",
+          "answers": [
+            "drawing"
+          ],
+          "explanation": "<p><em>My hobby is…</em> = Sở thích của mình là… Từ chỉ sở thích trong khung: <strong>drawing</strong> (vẽ).</p>"
+        },
+        {
+          "id": "s1-q8",
+          "number": "8",
+          "html": "<p><strong>8.</strong> At break (8) ____, …</p>",
+          "kind": "text",
+          "answers": [
+            "time"
+          ],
+          "explanation": "<p>Cụm <strong>break time</strong> = giờ ra chơi. At break time = vào giờ ra chơi.</p>"
+        },
+        {
+          "id": "s1-q9",
+          "number": "9",
+          "html": "<p><strong>9.</strong> I play (9) ____ with Lucy.</p>",
+          "kind": "text",
+          "answers": [
+            "chess"
+          ],
+          "explanation": "<p><em>I play … with Lucy</em> = Mình chơi … với Lucy. Trò chơi trong khung là <strong>chess</strong> (cờ vua).</p>"
+        },
+        {
+          "id": "s1-q10",
+          "number": "10",
+          "html": "<p><strong>10.</strong> He can (10) ____ word puzzles with Mai.</p>",
+          "kind": "text",
+          "answers": [
+            "do"
+          ],
+          "explanation": "<p>Với <em>word puzzles</em> ta dùng <strong>do</strong>: He can do word puzzles = Bạn ấy có thể giải ô chữ.</p>"
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,8 @@ English learning platform for Vietnamese students (grades 3–10). Production: *
 - **Practice games**: word matching, listen-and-choose, sentence puzzles, shadowing, flashcard matching, listen-to-picture
 - **Practice exams**: Multi-part grade-10 mock tests with auto-grading and explanations
 - **Term exams (grades 6–9)**: VEDEC midterm papers (`/grade/N/tests`) and the November 2026 end-of-term collection for grades 6, 8, 9 (`/grade/N/de-thang-11-2026`) with original audio, transcripts and Vietnamese explanations — see `docs/NOV2026-CK1-IMPORT.md`; and the «CKI - Ninh Bình» end-of-term collection for grades 6–9 (`/grade/N/cki-ninh-binh`) — see `docs/NINHBINH-CKI-IMPORT.md`
+- **Primary review lessons (grades 3–4)**: «CKI - Ninh Bình · Cấp 1» (`/grade/3/cki-ninh-binh`, `/grade/4/cki-ninh-binh`), short lessons with answers and simple Vietnamese explanations — see `docs/NBPRIMARY-CKI-IMPORT.md`
+- **Seasonal theme**: Christmas decorations switch on 1 Dec – 6 Jan (`src/lib/season.ts`, `?noel=1` to preview)
 - **Progress tracking**: quiz history, streaks, virtual pet that evolves with study activity
 - **Admin panel** (teacher-only): upload Word/PDF → AI-parsed JSON → publish exams without code changes
 

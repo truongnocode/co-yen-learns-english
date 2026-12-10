@@ -494,9 +494,11 @@
   "cloze": [
     {
       "title": "HANDICRAFT FAIR ANNOUNCEMENT",
-      "instruction": "Read the following announcement and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "This weekend, a special fair will be held to promote traditional crafts. Students will display handmade products, including pottery, paper flowers, and silk items.\n\nThe event is open to (1) ______ students and parents.\n\nIt takes place (2) ______ 8 a.m. to 4 p.m. on Saturday at the school yard.\n\n(3) ______ you enjoy creative activities, don't miss this chance!\n\nCome and buy lovely (4) ______ to support our talented students.",
       "questions": [
         {
+          "q": "The event is open to (1) ______ students and parents.",
           "opts": [
             "some",
             "much",
@@ -504,9 +506,10 @@
             "each"
           ],
           "ans": 2,
-          "explain": "'All' (tất cả) đúng vì muốn nói tất cả mọi người đều được chào đón. 'Some' (một số), 'much' (nhiều - không đếm được), 'each' (mỗi) không phù hợp ngữ cảnh."
+          "explain": "\"All\" phù hợp vì thông báo mở cửa cho tất cả học sinh và phụ huynh; \"much\" không dùng với danh từ đếm được số nhiều."
         },
         {
+          "q": "It takes place (2) ______ 8 a.m. to 4 p.m. on Saturday at the school yard.",
           "opts": [
             "from",
             "at",
@@ -514,9 +517,10 @@
             "in"
           ],
           "ans": 0,
-          "explain": "'From' đúng vì dùng trong cấu trúc 'from... to...' chỉ khoảng thời gian. Ví dụ: from 9 a.m. to 5 p.m."
+          "explain": "Cấu trúc cố định \"from... to...\" chỉ khoảng thời gian từ lúc này đến lúc khác."
         },
         {
+          "q": "(3) ______ you enjoy creative activities, don't miss this chance!",
           "opts": [
             "If",
             "Because",
@@ -524,9 +528,10 @@
             "Although"
           ],
           "ans": 0,
-          "explain": "'If' (nếu) đúng vì câu mang nghĩa điều kiện: 'Nếu bạn quan tâm, hãy...' 'Because' (vì), 'When' (khi), 'Although' (mặc dù) không phù hợp ngữ cảnh."
+          "explain": "\"If\" dùng trong câu điều kiện mang tính mời gọi; phù hợp nhất với ngữ cảnh thông báo hội chợ."
         },
         {
+          "q": "Come and buy lovely (4) ______ to support our talented students.",
           "opts": [
             "facilities",
             "suburbs",
@@ -534,15 +539,17 @@
             "electricians"
           ],
           "ans": 2,
-          "explain": "'Handicrafts' (đồ thủ công) đúng vì bài nói về hội chợ thủ công. 'Facilities' (cơ sở), 'suburbs' (ngoại ô), 'electricians' (thợ điện) không liên quan."
+          "explain": "Theo ngữ cảnh hội chợ thủ công mỹ nghệ, \"handicrafts\" (đồ thủ công) là đáp án phù hợp duy nhất."
         }
       ]
     },
     {
       "title": "CITY DISCOVERY TOUR - FOR TEENS",
-      "instruction": "Read the following advertisement and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Want to explore the city in a fun way? Join our City Discovery Tour for students aged 13-16! You'll visit the Old Quarter, try local food, and join a mini quiz. This tour is great for those who enjoy learning about (1) ______ life. The bus leaves (2) ______ 8:30 a.m. on Saturday from the Youth Centre. (3) ______ you want to join, please sign up before Friday. There are only (4) ______ few seats left. Don't miss out!",
       "questions": [
         {
+          "q": "This tour is great for those who enjoy learning about (1) ______ life.",
           "opts": [
             "rural",
             "urban",
@@ -550,9 +557,10 @@
             "simple"
           ],
           "ans": 1,
-          "explain": "'Urban' (đô thị) đúng vì bài nói về tour khám phá thành phố. 'Rural' (nông thôn), 'remote' (xa xôi), 'simple' (đơn giản) không phù hợp."
+          "explain": "'Urban' (thuộc thành thị/đô thị) phù hợp với chủ đề 'City Discovery Tour' - tour khám phá thành phố. 'Rural' là nông thôn, không hợp với ngữ cảnh khám phá thành phố."
         },
         {
+          "q": "The bus leaves (2) ______ 8:30 a.m. on Saturday from the Youth Centre.",
           "opts": [
             "from",
             "on",
@@ -560,9 +568,10 @@
             "in"
           ],
           "ans": 2,
-          "explain": "'At' đúng vì dùng với thời điểm cụ thể, ví dụ 'at 9 a.m.' Giới từ 'on' dùng cho ngày, 'in' dùng cho tháng/năm."
+          "explain": "Dùng giới từ 'at' trước giờ cụ thể: 'at 8:30 a.m.'. Quy tắc giới từ thời gian: at + giờ, on + ngày/thứ, in + tháng/năm."
         },
         {
+          "q": "(3) ______ you want to join, please sign up before Friday.",
           "opts": [
             "If",
             "So",
@@ -570,25 +579,28 @@
             "When"
           ],
           "ans": 0,
-          "explain": "'If' (nếu) đúng vì câu mang nghĩa điều kiện: 'Nếu bạn muốn tham gia...'"
+          "explain": "'If' (nếu) mở đầu câu điều kiện: 'If you want to join...' = nếu bạn muốn tham gia. 'So' chỉ kết quả, 'Because' chỉ nguyên nhân, 'When' chỉ thời gian - đều không hợp với cấu trúc mời tham gia này."
         },
         {
+          "q": "There are only (4) ______ few seats left. Don't miss out!",
           "opts": [
             "much",
             "most",
             "some",
-            "few"
+            "a"
           ],
           "ans": 3,
-          "explain": "'Few' (ít - đếm được) đúng vì chỗ có hạn. 'Much' và 'most' dùng cho danh từ không đếm được. 'Some' không diễn tả đúng ý chỗ còn ít."
+          "explain": "'A few' (một vài) là cụm từ cố định đi với danh từ đếm được số nhiều ('seats'). 'Much' đi với danh từ không đếm được, 'some few' và 'most few' không phải cụm từ chuẩn."
         }
       ]
     },
     {
       "title": "TAKE CARE OF YOUR MENTAL HEALTH",
-      "instruction": "Read the following public message and circle the letter A, B, C, or D to indicate the correct option that best fits each gap.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Being a teenager can be stressful. It's normal to feel (1) ______ about exams, friendships, or family issues.\n\nDon't keep these worries inside. Talking to someone you trust can really help. Stress becomes easier to manage (2) ______ you take time to understand your emotions.\n\nThere are (3) ______ online resources for teens who need support.\n\nStudents (4) ______ feel overwhelmed should contact the school counsellor.",
       "questions": [
         {
+          "q": "It's normal to feel (1) ______ about exams, friendships, or family issues.",
           "opts": [
             "anxious",
             "happy",
@@ -596,9 +608,10 @@
             "confident"
           ],
           "ans": 0,
-          "explain": "'Anxious' (lo lắng) đúng vì bài nói về chăm sóc sức khỏe tinh thần, khi cảm thấy lo lắng. 'Happy', 'relaxed', 'confident' đều là cảm xúc tích cực, không cần tìm kiếm sự giúp đỡ."
+          "explain": "'Anxious' (lo lắng) phù hợp với ngữ cảnh nói về stress của tuổi teen đối với kỳ thi và các vấn đề gia đình."
         },
         {
+          "q": "Stress becomes easier to manage (2) ______ you take time to understand your emotions.",
           "opts": [
             "when",
             "because",
@@ -606,9 +619,10 @@
             "unless"
           ],
           "ans": 0,
-          "explain": "'When' (khi) đúng vì diễn tả thời điểm: 'Khi bạn cảm thấy...' 'Because' (vì), 'although' (mặc dù), 'unless' (trừ khi) không phù hợp ngữ cảnh."
+          "explain": "'When' (khi) diễn tả điều kiện/thời gian hợp lý; 'because' sẽ cần đảo vị trí mệnh đề, 'although/unless' sai nghĩa."
         },
         {
+          "q": "There are (3) ______ online resources for teens who need support.",
           "opts": [
             "much",
             "many",
@@ -616,9 +630,10 @@
             "few"
           ],
           "ans": 1,
-          "explain": "'Many' (nhiều) đúng vì đi với danh từ đếm được số nhiều. 'Much' đi với danh từ không đếm được. 'Little' và 'few' nghĩa là ít."
+          "explain": "'Resources' là danh từ đếm được số nhiều → dùng 'many' (many resources); 'much' dùng cho danh từ không đếm được."
         },
         {
+          "q": "Students (4) ______ feel overwhelmed should contact the school counsellor.",
           "opts": [
             "which",
             "where",
@@ -626,15 +641,17 @@
             "whose"
           ],
           "ans": 2,
-          "explain": "'Who' đúng vì dùng đại từ quan hệ thay thế cho người. 'Which' dùng cho vật, 'where' dùng cho nơi chốn, 'whose' chỉ sở hữu."
+          "explain": "Mệnh đề quan hệ rút gọn bổ nghĩa cho 'students' (người) → dùng 'who'."
         }
       ]
     },
     {
       "title": "TRADITIONAL LIVING DAY",
-      "instruction": "Read the following advertisement and mark the letter A, B, C, or D to indicate the correct option.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Would you like to know how people lived a hundred years ago? Come to our Traditional Living Day! You will cook rice on a wood fire, make paper lanterns and play (1) ______ games that children have enjoyed for generations.\n\nThe fun starts (2) ______ 8 a.m. this Sunday in the village yard.\n\nLast year, (3) ______ had a great time and no one wanted to go home!\n\nThere are only ten (4) ______ left for visitors, so sign up today to keep your place.",
       "questions": [
         {
+          "q": "You will make paper lanterns and play (1) ______ games that children have enjoyed for generations.",
           "opts": [
             "cultural",
             "harmful",
@@ -642,9 +659,10 @@
             "traditional"
           ],
           "ans": 3,
-          "explain": "'Traditional' (truyền thống) đúng vì bài nói về ngày sống truyền thống. 'Cultural' (văn hóa), 'modern' (hiện đại), 'harmful' (có hại) không phù hợp tiêu đề."
+          "explain": "'Traditional games' là trò chơi truyền thống, được trẻ em chơi qua nhiều thế hệ ('for generations'). 'Modern' (hiện đại) và 'harmful' (có hại) trái nghĩa với câu; 'cultural' (thuộc về văn hóa) không tả trò chơi."
         },
         {
+          "q": "The fun starts (2) ______ 8 a.m. this Sunday in the village yard.",
           "opts": [
             "at",
             "during",
@@ -652,9 +670,10 @@
             "on"
           ],
           "ans": 0,
-          "explain": "'At' đúng vì dùng với địa điểm cụ thể. Ví dụ: 'at the community center.'"
+          "explain": "Dùng 'at' trước giờ cụ thể: 'at 8 a.m.'"
         },
         {
+          "q": "Last year, (3) ______ had a great time and no one wanted to go home!",
           "opts": [
             "nobody",
             "everybody",
@@ -662,9 +681,10 @@
             "anybody"
           ],
           "ans": 1,
-          "explain": "'Everybody' (mọi người) đúng vì sự kiện mở cho tất cả mọi người. 'Nobody' (không ai), 'someone' (ai đó), 'anybody' (bất kỳ ai) không phù hợp ngữ cảnh mời."
+          "explain": "'Everybody' (mọi người) đúng vì vế sau nói không ai muốn về nhà. 'Nobody' trái nghĩa; 'anybody' không dùng trong câu khẳng định này."
         },
         {
+          "q": "There are only ten (4) ______ left for visitors, so sign up today to keep your place.",
           "opts": [
             "classes",
             "dishes",
@@ -672,15 +692,17 @@
             "costumes"
           ],
           "ans": 2,
-          "explain": "'Slots' (suất/chỗ) đúng vì nói về số chỗ tham gia có hạn. 'Classes' (lớp học), 'dishes' (món ăn), 'costumes' (trang phục) không phù hợp."
+          "explain": "'Slots' (suất, chỗ) đúng vì vế sau bảo đăng kí để giữ chỗ ('keep your place')."
         }
       ]
     },
     {
       "title": "DISCOVER PHONG NHA - ONE-DAY TOUR",
-      "instruction": "Read the following advertisement and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Don't miss the chance to explore one of Vietnam's natural wonders - Phong Nha Cave!\n\nThis special tour is great for teens who love nature and adventure. You'll travel by boat, explore the caves, and take (1) ______ photos with the help of your guide. The tour includes lunch and tickets. Please arrive (2) ______ the tourist office by 7:45 a.m. (3) ______ it's only one day, the trip is full of fun and learning!\n\nThere are just (4) ______ places left, so book now!",
       "questions": [
         {
+          "q": "You'll travel by boat, explore the caves, and take (1) ______ photos with the help of your guide.",
           "opts": [
             "beautiful",
             "terrible",
@@ -688,9 +710,10 @@
             "popular"
           ],
           "ans": 0,
-          "explain": "'Beautiful' (đẹp) đúng vì mô tả vẻ đẹp của Phong Nha. 'Terrible' (khủng khiếp), 'boring' (nhàm chán) mang nghĩa tiêu cực."
+          "explain": "'Take beautiful photos' là cụm từ tự nhiên. Ngữ cảnh tour tích cực nên cần tính từ mang nghĩa đẹp/tốt."
         },
         {
+          "q": "Please arrive (2) ______ the tourist office by 7:45 a.m.",
           "opts": [
             "on",
             "into",
@@ -698,9 +721,10 @@
             "of"
           ],
           "ans": 2,
-          "explain": "'At' đúng vì dùng với thời điểm cụ thể hoặc địa điểm cụ thể. Ví dụ: 'at the entrance.'"
+          "explain": "Giới từ 'at' dùng với địa điểm cụ thể: 'arrive at + địa điểm' (đến một nơi cụ thể)."
         },
         {
+          "q": "(3) ______ it's only one day, the trip is full of fun and learning!",
           "opts": [
             "Because",
             "Although",
@@ -708,9 +732,10 @@
             "So"
           ],
           "ans": 1,
-          "explain": "'Although' (mặc dù) đúng vì câu mang nghĩa nhượng bộ: 'Mặc dù... nhưng...' Tạo sự tương phản giữa hai vế câu."
+          "explain": "'Although' (mặc dù) nối hai mệnh đề tương phản: dù chỉ một ngày nhưng chuyến đi vẫn rất thú vị."
         },
         {
+          "q": "There are just (4) ______ places left, so book now!",
           "opts": [
             "each",
             "much",
@@ -718,15 +743,17 @@
             "a few"
           ],
           "ans": 3,
-          "explain": "'A few' (một vài) đúng vì dùng với danh từ đếm được số nhiều. 'Much' và 'a little' dùng cho danh từ không đếm được. 'Each' dùng cho từng cái một."
+          "explain": "'A few' dùng với danh từ đếm được số nhiều ('places'). 'Much/a little' dùng với danh từ không đếm được."
         }
       ]
     },
     {
       "title": "CLEAN-UP FRIDAY!",
-      "instruction": "Read the following announcement and mark the letter A, B, C, or D to indicate the correct word that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "This Friday afternoon, our school is having a clean-up day. All students will (1) ______ litter in the schoolyard and plant new flowers.\n\nWe will meet (2) ______ 2 p.m. in front of the library.\n\n(3) ______ the work may be tiring, it will be a lot of fun!\n\nYou don't have to be strong. With just (4) ______ effort from each of us, our school will look beautiful.",
       "questions": [
         {
+          "q": "All students will (1) ______ litter in the schoolyard and plant new flowers.",
           "opts": [
             "give up",
             "pick up",
@@ -734,9 +761,10 @@
             "bring up"
           ],
           "ans": 1,
-          "explain": "'Pick up' (nhặt lên) đúng vì nói về việc nhặt rác. 'Give up' (từ bỏ), 'take off' (cất cánh/cởi), 'bring up' (nuôi dưỡng) không phù hợp."
+          "explain": "'Pick up litter' là nhặt rác. 'Give up' (từ bỏ), 'take off' (cởi, cất cánh), 'bring up' (nuôi dưỡng) không phù hợp."
         },
         {
+          "q": "We will meet (2) ______ 2 p.m. in front of the library.",
           "opts": [
             "at",
             "on",
@@ -744,9 +772,10 @@
             "from"
           ],
           "ans": 0,
-          "explain": "'At' đúng vì dùng với thời điểm cụ thể. Ví dụ: 'at 3 p.m.'"
+          "explain": "Dùng 'at' trước giờ cụ thể: 'at 2 p.m.'"
         },
         {
+          "q": "(3) ______ the work may be tiring, it will be a lot of fun!",
           "opts": [
             "When",
             "So",
@@ -754,9 +783,10 @@
             "Because"
           ],
           "ans": 2,
-          "explain": "'Although' (mặc dù) đúng vì câu mang nghĩa nhượng bộ: mặc dù điều này nhưng điều kia vẫn xảy ra."
+          "explain": "'Although' (mặc dù) nối hai vế trái ngược: việc có thể mệt nhưng vẫn rất vui."
         },
         {
+          "q": "With just (4) ______ effort from each of us, our school will look beautiful.",
           "opts": [
             "many",
             "a little",
@@ -764,15 +794,17 @@
             "little"
           ],
           "ans": 1,
-          "explain": "'A little' (một ít) đúng vì dùng với danh từ không đếm được, mang nghĩa tích cực (có một ít). 'Little' (ít) mang nghĩa tiêu cực (gần như không có)."
+          "explain": "'Effort' ở đây không đếm được; 'just a little effort' là chỉ cần một chút cố gắng. 'Little' (không có 'a') mang nghĩa gần như không có."
         }
       ]
     },
     {
       "title": "HEALTHY EATING WEEK",
-      "instruction": "Read the following poster and circle the letter A, B, C, or D to indicate the correct option that best fits each gap.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Want to learn how to eat better? Take part in our Healthy Eating Week at school! We'll have (1) ______ fun activities like fruit tasting, cooking classes, and food quizzes.\n\nCome and get tips on choosing a balanced meal.\n\nWe'll also talk about how to cut down (2) ______ sugar and fried food.\n\n(3) ______ fast food is tasty, it's not good for your health.\n\nLet's start eating more (4) ______ food like vegetables, fruits, and fish.",
       "questions": [
         {
+          "q": "(1) ______ fun activities like fruit tasting, cooking classes, and food quizzes.",
           "opts": [
             "many",
             "much",
@@ -780,9 +812,10 @@
             "a little"
           ],
           "ans": 0,
-          "explain": "'Many' (nhiều) đúng vì dùng với danh từ đếm được số nhiều. 'Much' dùng cho danh từ không đếm được. 'Little/a little' cũng dùng cho không đếm được."
+          "explain": "'Many' dùng với danh từ đếm được số nhiều; 'activities' là danh từ đếm được số nhiều."
         },
         {
+          "q": "We'll also talk about how to cut down (2) ______ sugar and fried food.",
           "opts": [
             "of",
             "with",
@@ -790,9 +823,10 @@
             "on"
           ],
           "ans": 3,
-          "explain": "'On' đúng vì dùng với ngày trong tuần hoặc ngày cụ thể. Ví dụ: 'on Monday.'"
+          "explain": "'Cut down on' là cụm động từ cố định nghĩa là giảm bớt lượng tiêu thụ."
         },
         {
+          "q": "(3) ______ fast food is tasty, it's not good for your health.",
           "opts": [
             "Because",
             "Although",
@@ -800,9 +834,10 @@
             "Unless"
           ],
           "ans": 1,
-          "explain": "'Although' (mặc dù) đúng vì tạo sự tương phản: 'Mặc dù bạn thích đồ ngọt, hãy thử...'"
+          "explain": "Câu có sự tương phản (ngon nhưng không tốt cho sức khỏe) → dùng 'Although' (mặc dù)."
         },
         {
+          "q": "Let's start eating more (4) ______ food like vegetables, fruits, and fish.",
           "opts": [
             "spicy",
             "healthy",
@@ -810,15 +845,17 @@
             "dry"
           ],
           "ans": 1,
-          "explain": "'Healthy' (lành mạnh) đúng vì bài nói về ăn uống lành mạnh. 'Junk' (rác) dùng trong 'junk food' là đồ ăn vặt, trái ngược ý bài."
+          "explain": "Ngữ cảnh đề cập rau, trái cây, cá → 'healthy food' (thực phẩm lành mạnh) phù hợp."
         }
       ]
     },
     {
       "title": "ENGLISH CAMP TRIP TO DA NANG!",
-      "instruction": "Read the following notice and circle the letter A, B, C, or D to indicate the correct option that best fits each gap.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Our school is organising a one-day trip to Da Nang next Saturday. Students will visit the beach, enjoy local food, and take part in fun group games.\n\nPlease bring hats, sunscreen, and (1) ______ water.\n\nAll students should (2) ______ at the school gate by 6:30 a.m.\n\n(3) ______ the weather is hot, wear light clothes and stay hydrated.\n\nThis trip will be a great (4) ______ to explore and make new friends.",
       "questions": [
         {
+          "q": "Please bring hats, sunscreen, and (1) ______ water.",
           "opts": [
             "many",
             "a few",
@@ -826,9 +863,10 @@
             "all"
           ],
           "ans": 2,
-          "explain": "'Some' (một số) đúng vì nói về một số hoạt động. 'Many' (nhiều), 'a few' (vài), 'all' (tất cả) không phù hợp ngữ cảnh."
+          "explain": "'some' dùng với danh từ không đếm được (uncountable noun) như 'water'; 'many' và 'a few' chỉ dùng với danh từ đếm được số nhiều."
         },
         {
+          "q": "All students should (2) ______ at the school gate by 6:30 a.m.",
           "opts": [
             "put out",
             "look after",
@@ -836,9 +874,10 @@
             "turn up"
           ],
           "ans": 3,
-          "explain": "'Turn up' (đến/xuất hiện) đúng vì nói về việc có mặt. 'Put out' (dập tắt), 'look after' (chăm sóc), 'take off' (cất cánh) không phù hợp."
+          "explain": "'turn up' = xuất hiện/có mặt tại một nơi nào đó; phù hợp nghĩa 'có mặt tại cổng trường'."
         },
         {
+          "q": "(3) ______ the weather is hot, wear light clothes and stay hydrated.",
           "opts": [
             "Because",
             "Unless",
@@ -846,9 +885,10 @@
             "When"
           ],
           "ans": 0,
-          "explain": "'Because' (vì) đúng vì giải thích lý do. Câu nêu nguyên nhân tại sao nên tham gia."
+          "explain": "'Because the weather is hot' = mệnh đề chỉ nguyên nhân, giải thích lý do cần mặc quần áo mỏng nhẹ."
         },
         {
+          "q": "This trip will be a great (4) ______ to explore and make new friends.",
           "opts": [
             "lesson",
             "event",
@@ -856,15 +896,17 @@
             "thing"
           ],
           "ans": 2,
-          "explain": "'Opportunity' (cơ hội) đúng vì nói về cơ hội học hỏi. 'Lesson' (bài học), 'event' (sự kiện), 'thing' (thứ) không diễn tả đúng ý."
+          "explain": "'a great opportunity to + V' = cơ hội tuyệt vời để làm gì; 'opportunity' phù hợp nghĩa nhất trong ngữ cảnh này."
         }
       ]
     },
     {
       "title": "JOIN THE GLOBAL ENGLISH QUIZ!",
-      "instruction": "Read the following instruction and mark the letter A, B, C, or D to indicate the correct option that best fits each gap.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Our English Club invites (1) ______ students in grades 8 and 9 to join the Global English Quiz.\n\nPlease read these rules carefully:\n\n• The quiz will be held (2) ______ Friday, 20 March, in the computer room.\n\n• Do not leave your seat or open other websites (3) ______ you are doing the quiz.\n\n• The winner will get the first (4) ______: a new dictionary and a school bag.",
       "questions": [
         {
+          "q": "Our English Club invites (1) ______ students in grades 8 and 9 to join the Global English Quiz.",
           "opts": [
             "all",
             "every",
@@ -872,9 +914,10 @@
             "a little"
           ],
           "ans": 0,
-          "explain": "'All' (tất cả) đúng vì nói tất cả học sinh đều có thể tham gia. 'Every' đi với danh từ số ít. 'Much' và 'a little' dùng cho không đếm được."
+          "explain": "'All students' là tất cả học sinh. 'Every' đi với danh từ số ít; 'much' và 'a little' đi với danh từ không đếm được."
         },
         {
+          "q": "The quiz will be held (2) ______ Friday, 20 March, in the computer room.",
           "opts": [
             "on",
             "at",
@@ -882,19 +925,21 @@
             "in"
           ],
           "ans": 0,
-          "explain": "'On' đúng vì dùng với ngày cụ thể hoặc ngày trong tuần. Ví dụ: 'on Friday.'"
+          "explain": "Dùng 'on' trước thứ và ngày: 'on Friday, 20 March'."
         },
         {
+          "q": "Do not leave your seat or open other websites (3) ______ you are doing the quiz.",
           "opts": [
-            "So",
-            "Because",
-            "While",
-            "Unless"
+            "so",
+            "because",
+            "while",
+            "unless"
           ],
           "ans": 2,
-          "explain": "'While' (trong khi) đúng vì diễn tả hai hành động xảy ra đồng thời. 'So' (vì vậy), 'because' (vì), 'unless' (trừ khi) không phù hợp."
+          "explain": "'While' (trong khi) đúng: không rời chỗ trong khi đang làm bài."
         },
         {
+          "q": "The winner will get the first (4) ______: a new dictionary and a school bag.",
           "opts": [
             "present",
             "gift",
@@ -902,35 +947,39 @@
             "prize"
           ],
           "ans": 3,
-          "explain": "'Prize' (giải thưởng) đúng vì nói về giải thưởng cuộc thi. 'Present/gift' (quà tặng) là quà thông thường. 'Award' (giải thưởng danh dự) thường dùng cho thành tựu lớn."
+          "explain": "'First prize' là giải nhất. 'Present' và 'gift' là quà tặng; 'award' không đi với 'first' trong cụm này."
         }
       ]
     },
     {
       "title": "SPACE TALK WITH AN ASTRONAUT",
-      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the correct option.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "The event will take place (1) ______ Monday morning in the school hall. We'll welcome a special guest: Mai Lan, a Vietnamese engineer who trained at NASA.\n\nShe'll share her experiences living and working in zero gravity.\n\n(2) ______ the room is small, the event will be streamed to all classes.\n\nIt's a great chance to ask questions and learn about this (3) ______ topic.\n\nOnly (4) ______ students can attend in person, so sign up now at Room B1.",
       "questions": [
         {
+          "q": "The event will take place (1) ______ Monday morning in the school hall.",
           "opts": [
             "on",
             "for",
             "in",
             "under"
           ],
-          "ans": 2,
-          "explain": "'In' đúng vì dùng với lĩnh vực hoặc chủ đề: 'interested in' (quan tâm đến). Đây là giới từ cố định đi với 'interested.'"
+          "ans": 0,
+          "explain": "Dùng giới từ 'on' trước ngày và buổi cụ thể: 'on Monday morning'. 'In' dùng với tháng/năm/buổi chung; 'for' chỉ khoảng thời gian kéo dài."
         },
         {
+          "q": "(2) ______ the room is small, the event will be streamed to all classes.",
           "opts": [
             "Unless",
             "Although",
             "While",
             "Since"
           ],
-          "ans": 3,
-          "explain": "'Since' (vì/kể từ) đúng vì giải thích lý do. Dùng 'since' để nêu nguyên nhân. 'Unless' (trừ khi), 'although' (mặc dù) không phù hợp."
+          "ans": 1,
+          "explain": "'Although' (mặc dù) diễn tả sự tương phản: phòng nhỏ nhưng sự kiện vẫn được phát trực tuyến. 'Unless' (trừ khi), 'While' (trong khi đó), 'Since' (vì) không phù hợp ý nghĩa tương phản ở đây."
         },
         {
+          "q": "It's a great chance to ask questions and learn about this (3) ______ topic.",
           "opts": [
             "boring",
             "useless",
@@ -938,9 +987,10 @@
             "simple"
           ],
           "ans": 2,
-          "explain": "'Fascinating' (hấp dẫn) đúng vì bài nói về buổi nói chuyện thú vị về vũ trụ. 'Boring' (nhàm chán), 'useless' (vô dụng) mang nghĩa tiêu cực."
+          "explain": "'Fascinating' (hấp dẫn, thú vị) phù hợp khi mô tả chủ đề không gian. 'Boring' (nhàm chán), 'useless' (vô dụng), 'simple' (đơn giản) đều mang nghĩa tiêu cực hoặc không khuyến khích tham gia."
         },
         {
+          "q": "Only (4) ______ students can attend in person, so sign up now at Room B1.",
           "opts": [
             "a few",
             "many",
@@ -948,15 +998,17 @@
             "little"
           ],
           "ans": 0,
-          "explain": "'A few' (một vài) đúng vì dùng với danh từ đếm được số nhiều. 'Much' và 'little' dùng cho không đếm được. 'Many' quá nhiều, không phù hợp."
+          "explain": "'A few' (một số ít) dùng với danh từ đếm được số nhiều ('students'), diễn tả số lượng giới hạn. 'Much' và 'little' dùng với danh từ không đếm được; 'many' nghĩa là nhiều, trái với ý 'chỉ một số ít'."
         }
       ]
     },
     {
       "title": "MESSAGE FROM THE SCHOOL COUNCIL",
-      "instruction": "Read the following invitation and mark the letter A, B, C, or D to indicate the correct word that best fits each numbered blank.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Dear students,\n\nThe School Council invites you to our Folk Games Festival. You can try (1) ______ games such as bamboo dancing and tug of war, which have been passed down from generation to generation.\n\nThe festival will take place (2) ______ December, just before the school holiday.\n\n(3) ______ you arrive, please go to the front desk to get your ticket.\n\nWe hope that (4) ______ of you will have a great time!",
       "questions": [
         {
+          "q": "You can try (1) ______ games such as bamboo dancing and tug of war, which have been passed down from generation to generation.",
           "opts": [
             "traditional",
             "popular",
@@ -964,9 +1016,10 @@
             "careful"
           ],
           "ans": 0,
-          "explain": "'Traditional' (truyền thống) đúng vì bài nói về hoạt động truyền thống của trường. 'Popular' (phổ biến), 'modern' (hiện đại) không phù hợp ngữ cảnh."
+          "explain": "'Traditional' (truyền thống) đúng vì các trò chơi được truyền từ đời này sang đời khác."
         },
         {
+          "q": "The festival will take place (2) ______ December, just before the school holiday.",
           "opts": [
             "with",
             "in",
@@ -974,9 +1027,10 @@
             "at"
           ],
           "ans": 1,
-          "explain": "'In' đúng vì dùng với tháng, mùa, năm. Ví dụ: 'in October', 'in the morning.'"
+          "explain": "Dùng 'in' trước tháng: 'in December'."
         },
         {
+          "q": "(3) ______ you arrive, please go to the front desk to get your ticket.",
           "opts": [
             "Unless",
             "Because",
@@ -984,9 +1038,10 @@
             "While"
           ],
           "ans": 2,
-          "explain": "'When' (khi) đúng vì diễn tả thời điểm. 'Unless' (trừ khi), 'while' (trong khi) không phù hợp ngữ cảnh."
+          "explain": "'When' (khi) đúng: khi đến nơi, em ra bàn lễ tân lấy vé."
         },
         {
+          "q": "We hope that (4) ______ of you will have a great time!",
           "opts": [
             "all",
             "much",
@@ -994,15 +1049,17 @@
             "every"
           ],
           "ans": 0,
-          "explain": "'All' (tất cả) đúng vì nói tất cả đều được chào đón. 'Much' dùng cho không đếm được, 'few' (ít), 'every' đi với danh từ số ít."
+          "explain": "'All of you' là tất cả các em. 'Every' và 'much' không đi với 'of you'; 'few' (rất ít) trái với lời chúc."
         }
       ]
     },
     {
       "title": "CAREER TALK FOR STUDENTS",
-      "instruction": "Read the following invitation and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Dear students,\n\nYou are invited to our Career Orientation Day this Saturday!\n\nThe talk will help you explore (1) ______ like becoming a doctor, teacher, or graphic designer.\n\nThe event takes place (2) ______ the school hall at 9.00 a.m.\n\nThere are (3) ______ career booths for you to visit and talk to professionals.\n\nYou'll meet teachers (4) ______ classes will help you explore new interests.\n\nRegister at the Student Office.",
       "questions": [
         {
+          "q": "The talk will help you explore (1) ______ like becoming a doctor, teacher, or graphic designer.",
           "opts": [
             "subjects",
             "schedules",
@@ -1010,19 +1067,21 @@
             "talents"
           ],
           "ans": 2,
-          "explain": "'Careers' (nghề nghiệp) đúng vì bài nói về buổi nói chuyện hướng nghiệp. 'Subjects' (môn học), 'schedules' (lịch trình), 'talents' (tài năng) không phù hợp."
+          "explain": "Ngữ cảnh nêu ví dụ các nghề (bác sĩ, giáo viên); \"careers\" (nghề nghiệp) là nghĩa đúng nhất."
         },
         {
+          "q": "The event takes place (2) ______ the school hall at 9.00 a.m.",
           "opts": [
-            "at",
+            "of",
             "in",
             "on",
             "to"
           ],
           "ans": 1,
-          "explain": "'In' đúng vì dùng trong cụm 'in different fields' (trong các lĩnh vực khác nhau). Giới từ 'in' dùng cho lĩnh vực/ngành."
+          "explain": "Dùng 'in' trước một nơi có không gian bên trong: 'in the school hall' (trong hội trường của trường)."
         },
         {
+          "q": "There are (3) ______ career booths for you to visit and talk to professionals.",
           "opts": [
             "a little",
             "much",
@@ -1030,9 +1089,10 @@
             "many"
           ],
           "ans": 3,
-          "explain": "'Many' (nhiều) đúng vì dùng với danh từ đếm được số nhiều. 'Much' dùng cho không đếm được. 'A little' dùng cho không đếm được."
+          "explain": "\"Many\" đi với danh từ đếm được số nhiều; \"career booths\" là danh từ đếm được, nên dùng \"many\"."
         },
         {
+          "q": "You'll meet teachers (4) ______ classes will help you explore new interests.",
           "opts": [
             "whose",
             "who",
@@ -1040,15 +1100,17 @@
             "that"
           ],
           "ans": 0,
-          "explain": "'Whose' (của ai) đúng vì dùng đại từ quan hệ chỉ sở hữu. Ví dụ: 'speakers whose experience...' (diễn giả có kinh nghiệm...)."
+          "explain": "\"Whose\" là đại từ quan hệ chỉ sở hữu: \"teachers whose classes\" = giáo viên mà các lớp của họ."
         }
       ]
     },
     {
       "title": "SCHOOL ANNOUNCEMENT: CLEAN-UP DAY",
-      "instruction": "Read the following announcement and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Our school is having a Clean-up Day this Saturday. We would like all students to (1) ______ this activity and help make our town cleaner.\n\nA bus will take us from the school gate (2) ______ Green Lake at 7 a.m.\n\nStudents (3) ______ want to join should give their names to the class monitor before Thursday.\n\nThere are (4) ______ things to do, such as collecting rubbish and planting trees, so bring your friends!",
       "questions": [
         {
+          "q": "We would like all students to (1) ______ this activity and help make our town cleaner.",
           "opts": [
             "take part in",
             "take off",
@@ -1056,9 +1118,10 @@
             "take away"
           ],
           "ans": 0,
-          "explain": "'Take part in' (tham gia) đúng vì mời học sinh tham gia ngày dọn dẹp. 'Take off' (cất cánh), 'take after' (giống), 'take away' (mang đi) không phù hợp."
+          "explain": "'Take part in' là tham gia. 'Take off' (cởi, cất cánh), 'take after' (giống), 'take away' (mang đi) không phù hợp."
         },
         {
+          "q": "A bus will take us from the school gate (2) ______ Green Lake at 7 a.m.",
           "opts": [
             "at",
             "for",
@@ -1066,9 +1129,10 @@
             "to"
           ],
           "ans": 3,
-          "explain": "'To' đúng vì dùng trong cụm 'contribute to' (đóng góp cho) hoặc chỉ hướng đến mục đích."
+          "explain": "Cấu trúc 'from … to …' là từ nơi này đến nơi kia."
         },
         {
+          "q": "Students (3) ______ want to join should give their names to the class monitor before Thursday.",
           "opts": [
             "which",
             "whose",
@@ -1076,9 +1140,10 @@
             "where"
           ],
           "ans": 2,
-          "explain": "'Who' đúng vì dùng đại từ quan hệ thay thế cho người. 'Which' dùng cho vật, 'where' cho nơi chốn, 'whose' chỉ sở hữu."
+          "explain": "'Who' thay cho người ('students') và làm chủ ngữ của 'want'."
         },
         {
+          "q": "There are (4) ______ things to do, such as collecting rubbish and planting trees.",
           "opts": [
             "many",
             "little",
@@ -1086,35 +1151,39 @@
             "each"
           ],
           "ans": 0,
-          "explain": "'Many' (nhiều) đúng vì dùng với danh từ đếm được số nhiều. 'Much' dùng cho không đếm được, 'little' cũng dùng cho không đếm được."
+          "explain": "'Many' đi với danh từ đếm được số nhiều ('things'). 'Much' và 'little' đi với danh từ không đếm được; 'each' đi với danh từ số ít."
         }
       ]
     },
     {
       "title": "CHANGES TO CITY BUS ROUTES",
-      "instruction": "Read the following announcement and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Starting next month, (1) ______ new bus routes will be used to help reduce traffic.\n\nThe new plan will offer better access for all residents (2) ______ live in outer areas.\n\nBus lanes will be added on main streets to make travel faster.\n\n(3) ______ some delays may happen, these changes will benefit all in the long run.\n\nPlease check the updated map at your local (4) ______ stop or on the city app.",
       "questions": [
         {
+          "q": "Starting next month, (1) ______ new bus routes will be used to help reduce traffic.",
           "opts": [
-            "a little",
-            "all",
+            "much",
+            "some",
             "each",
             "little"
           ],
           "ans": 1,
-          "explain": "'All' (tất cả) đúng vì nói về tất cả các tuyến xe buýt. 'A little' và 'little' dùng cho không đếm được. 'Each' đi với danh từ số ít."
+          "explain": "'Some' là từ chỉ số lượng phù hợp với danh từ đếm được số nhiều 'routes'; 'much' và 'little' dùng với danh từ không đếm được."
         },
         {
+          "q": "The new plan will offer better access for all residents (2) ______ live in outer areas.",
           "opts": [
-            "on",
-            "at",
-            "under",
-            "between"
+            "who",
+            "which",
+            "whose",
+            "whom"
           ],
           "ans": 0,
-          "explain": "'On' đúng vì dùng với đường phố, tuyến đường. Ví dụ: 'on Route 5', 'on the street.'"
+          "explain": "'Who' là đại từ quan hệ thay thế cho danh từ chỉ người 'residents' và làm chủ ngữ trong mệnh đề quan hệ."
         },
         {
+          "q": "(3) ______ some delays may happen, these changes will benefit all in the long run.",
           "opts": [
             "Because",
             "If",
@@ -1122,25 +1191,28 @@
             "Though"
           ],
           "ans": 3,
-          "explain": "'Though' (mặc dù) đúng vì tạo sự tương phản giữa hai vế câu. 'Because' (vì), 'if' (nếu), 'unless' (trừ khi) không phù hợp."
+          "explain": "'Though' (mặc dù) là liên từ chỉ sự nhượng bộ, phù hợp với ý 'dù có thể có chậm trễ nhưng sẽ có lợi về lâu dài'."
         },
         {
+          "q": "Please check the updated map at your local (4) ______ stop or on the city app.",
           "opts": [
             "car",
             "travel",
-            "transport",
-            "bus"
+            "bus",
+            "transport"
           ],
-          "ans": 3,
-          "explain": "'Bus' đúng vì bài nói về thay đổi tuyến xe buýt. 'Car' (ô tô), 'travel' (du lịch), 'transport' (giao thông) không cụ thể bằng."
+          "ans": 2,
+          "explain": "'Bus stop' (bến xe buýt) là cụm danh từ cố định, phù hợp với ngữ cảnh thông báo về tuyến xe buýt thành phố."
         }
       ]
     },
     {
       "title": "VOLUNTEER TO PRESERVE HISTORY!",
-      "instruction": "Read the following advertisement and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Our city has (1) ______ old buildings: more than a hundred houses, temples and bridges! They need our care.\n\nThe City Museum is looking for teen volunteers this summer. You will welcome visitors, clean old objects and listen (2) ______ stories told by local people.\n\nWe need young people (3) ______ love history and enjoy working in a team.\n\nYou will learn from real experts and gain useful work (4) ______ for your future. Sign up now!",
       "questions": [
         {
+          "q": "Our city has (1) ______ old buildings: more than a hundred houses, temples and bridges!",
           "opts": [
             "many",
             "few",
@@ -1148,9 +1220,10 @@
             "much"
           ],
           "ans": 0,
-          "explain": "'Many' (nhiều) đúng vì dùng với danh từ đếm được số nhiều. 'Few' (ít), 'little' (ít - không đếm được), 'much' (nhiều - không đếm được) không phù hợp ngữ cảnh tích cực."
+          "explain": "'Many' đi với danh từ đếm được số nhiều, và câu nói có hơn một trăm công trình. 'Few' là rất ít; 'little' và 'much' đi với danh từ không đếm được."
         },
         {
+          "q": "You will welcome visitors, clean old objects and listen (2) ______ stories told by local people.",
           "opts": [
             "in",
             "on",
@@ -1158,9 +1231,10 @@
             "to"
           ],
           "ans": 3,
-          "explain": "'To' đúng vì dùng trong cụm 'contribute to' (đóng góp cho) hoặc 'go to' chỉ hướng."
+          "explain": "'Listen to' là nghe ai hoặc nghe điều gì."
         },
         {
+          "q": "We need young people (3) ______ love history and enjoy working in a team.",
           "opts": [
             "which",
             "whom",
@@ -1168,9 +1242,10 @@
             "where"
           ],
           "ans": 2,
-          "explain": "'Who' đúng vì dùng đại từ quan hệ thay thế cho người. Ví dụ: 'volunteers who want to help.' 'Which' dùng cho vật."
+          "explain": "'Who' thay cho người ('young people') và làm chủ ngữ của 'love'."
         },
         {
+          "q": "You will learn from real experts and gain useful work (4) ______ for your future.",
           "opts": [
             "help",
             "experience",
@@ -1178,15 +1253,17 @@
             "weight"
           ],
           "ans": 1,
-          "explain": "'Experience' (kinh nghiệm) đúng vì tình nguyện giúp có thêm kinh nghiệm. 'Help' (giúp đỡ), 'advice' (lời khuyên), 'weight' (cân nặng) không phù hợp."
+          "explain": "'Work experience' là kinh nghiệm làm việc, đi với 'gain' (có được)."
         }
       ]
     },
     {
       "title": "INVITATION TO YOUTH TECH FAIR",
-      "instruction": "Read the following invitation and mark the letter A, B, C, or D to indicate the correct word that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "We welcome (1) ______ students who love innovation and technology to the Youth Tech Fair this Saturday!\n\nThe event will be held (2) ______ 8 a.m. at the City Youth Center.\n\nYou'll experience robotics demos, coding games, and talks by young tech leaders.\n\n(3) ______ you're curious about the future, this event is the perfect place to begin.\n\nBring your curiosity and enjoy this (4) ______ event made just for you!",
       "questions": [
         {
+          "q": "We welcome (1) ______ students who love innovation and technology to the Youth Tech Fair this Saturday!",
           "opts": [
             "much",
             "a little",
@@ -1194,9 +1271,10 @@
             "any"
           ],
           "ans": 3,
-          "explain": "'Any' (bất kỳ) đúng vì dùng trong câu hỏi hoặc câu mời: 'Do you have any interest...' 'Much' (nhiều - không đếm được), 'a little' (một ít) không phù hợp."
+          "explain": "'Any' (bất kỳ) dùng trước danh từ đếm được số nhiều trong câu mời, hàm ý tất cả học sinh đều được chào đón. 'Much' và 'a little' dùng với danh từ không đếm được."
         },
         {
+          "q": "The event will be held (2) ______ 8 a.m. at the City Youth Center.",
           "opts": [
             "at",
             "on",
@@ -1204,9 +1282,10 @@
             "of"
           ],
           "ans": 0,
-          "explain": "'At' đúng vì dùng với địa điểm cụ thể. Ví dụ: 'at the tech center.'"
+          "explain": "Giới từ chỉ thời gian cụ thể (giờ): 'at' + giờ (at 8 a.m., at noon). 'On' dùng với ngày; 'for' dùng với khoảng thời gian."
         },
         {
+          "q": "(3) ______ you're curious about the future, this event is the perfect place to begin.",
           "opts": [
             "So",
             "Unless",
@@ -1214,9 +1293,10 @@
             "Although"
           ],
           "ans": 2,
-          "explain": "'If' (nếu) đúng vì câu điều kiện: 'Nếu bạn quan tâm, hãy đăng ký.' 'So' (vì vậy), 'unless' (trừ khi) không phù hợp."
+          "explain": "'If' (nếu) dùng trong câu điều kiện: nếu bạn tò mò về tương lai, đây là nơi phù hợp. 'Unless' = trừ khi (nghĩa ngược); 'Although' = mặc dù (nhượng bộ)."
         },
         {
+          "q": "Bring your curiosity and enjoy this (4) ______ event made just for you!",
           "opts": [
             "boring",
             "interactive",
@@ -1224,15 +1304,17 @@
             "normal"
           ],
           "ans": 1,
-          "explain": "'Interactive' (tương tác) đúng vì hội chợ công nghệ có các hoạt động tương tác. 'Boring' (nhàm chán) mang nghĩa tiêu cực. 'Annual' (hàng năm), 'normal' (bình thường) không phù hợp."
+          "explain": "'Interactive' (tương tác) phù hợp nhất để mô tả sự kiện công nghệ có robotics, coding games. 'Boring' nghĩa tiêu cực; 'annual' và 'normal' không đủ hấp dẫn trong ngữ cảnh này."
         }
       ]
     },
     {
       "title": "EXPLORE THE BEAUTY OF HALONG BAY!",
-      "instruction": "Read the following advertisement and mark the letter A, B, C, or D to indicate the correct word that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Join our 3-day cruise to discover Halong Bay – a world-famous destination in Vietnam.\n\nYou'll meet (1) ______ travellers from different countries and enjoy exciting activities.\n\nThe boat takes you through hidden caves and sails (2) ______ limestone cliffs. (3) ______ you want to relax or take photos, this trip has it all.\n\nThis will be a truly (4) ______ journey you won't forget.",
       "questions": [
         {
+          "q": "You'll meet (1) ______ travellers from different countries and enjoy exciting activities.",
           "opts": [
             "another",
             "other",
@@ -1240,9 +1322,10 @@
             "one"
           ],
           "ans": 1,
-          "explain": "'Other' (khác) đúng vì dùng trong cụm 'other activities' (các hoạt động khác). 'Another' đi với danh từ số ít, 'every' (mọi), 'one' (một) không phù hợp."
+          "explain": "'Other travellers' (những du khách khác) đứng trước danh từ số nhiều. 'Another' đi với danh từ số ít; 'every' đi với danh từ số ít; 'one' không hợp ngữ cảnh."
         },
         {
+          "q": "The boat takes you through hidden caves and sails (2) ______ limestone cliffs.",
           "opts": [
             "above",
             "under",
@@ -1250,9 +1333,10 @@
             "on"
           ],
           "ans": 2,
-          "explain": "'Between' đúng vì dùng để chỉ giữa hai mốc thời gian hoặc hai điểm. Ví dụ: 'between 8 a.m. and 5 p.m.'"
+          "explain": "'Sail between limestone cliffs' (lái thuyền giữa các vách đá vôi) là cụm giới từ phù hợp nhất về mặt địa lý. 'Above' là bên trên; 'under' là bên dưới; 'on' là trên bề mặt."
         },
         {
+          "q": "(3) ______ you want to relax or take photos, this trip has it all.",
           "opts": [
             "Unless",
             "So",
@@ -1260,9 +1344,10 @@
             "Whether"
           ],
           "ans": 3,
-          "explain": "'Whether' (dù cho/liệu) đúng vì diễn tả hai lựa chọn: 'Dù bạn thích A hay B.' 'Unless' (trừ khi), 'so' (vì vậy), 'while' (trong khi) không phù hợp."
+          "explain": "'Whether ... or ...' (dù ... hay ...) diễn tả hai khả năng. Câu có nghĩa: dù muốn thư giãn hay chụp ảnh, chuyến đi đều đáp ứng được."
         },
         {
+          "q": "This will be a truly (4) ______ journey you won't forget.",
           "opts": [
             "wonderful",
             "boring",
@@ -1270,15 +1355,17 @@
             "common"
           ],
           "ans": 0,
-          "explain": "'Wonderful' (tuyệt vời) đúng vì mô tả vẻ đẹp Vịnh Hạ Long. 'Boring' (nhàm chán), 'terrible' (khủng khiếp), 'common' (bình thường) đều không phù hợp quảng cáo du lịch."
+          "explain": "'Wonderful' (tuyệt vời) phù hợp với ngữ cảnh quảng cáo du lịch tích cực. 'Boring', 'terrible', 'common' mang nghĩa tiêu cực hoặc không hợp ngữ cảnh."
         }
       ]
     },
     {
       "title": "YOUTH CLIMATE VOICE - JOIN THE ACTION!",
-      "instruction": "Read the following public message and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Climate change is everyone's problem, and young people can make a difference. It is our job to care (1) ______ the Earth.\n\nJoin Youth Climate Voice this Saturday! We will share (2) ______ simple ideas to save energy and cut down on waste at home.\n\nThe meeting will be at Green Park Hall, (3) ______ you can talk to teenagers from other schools.\n\nLet's show a strong (4) ______ of responsibility for our planet.",
       "questions": [
         {
+          "q": "It is our job to care (1) ______ the Earth.",
           "opts": [
             "for",
             "in",
@@ -1286,9 +1373,10 @@
             "of"
           ],
           "ans": 0,
-          "explain": "'For' đúng vì dùng trong cụm 'care for' (quan tâm đến) hoặc 'fight for' (đấu tranh cho). Giới từ cố định."
+          "explain": "'Care for' là chăm sóc, quan tâm đến."
         },
         {
+          "q": "We will share (2) ______ simple ideas to save energy and cut down on waste at home.",
           "opts": [
             "much",
             "some",
@@ -1296,9 +1384,10 @@
             "an"
           ],
           "ans": 1,
-          "explain": "'Some' (một số) đúng vì nói về một số ý tưởng hoặc hoạt động. 'Much' dùng cho không đếm được, 'a little' cũng vậy."
+          "explain": "'Some' (một vài) đi với danh từ đếm được số nhiều 'ideas'. 'Much' và 'a little' đi với danh từ không đếm được; 'an' đi với danh từ số ít."
         },
         {
+          "q": "The meeting will be at Green Park Hall, (3) ______ you can talk to teenagers from other schools.",
           "opts": [
             "where",
             "who",
@@ -1306,35 +1395,39 @@
             "which"
           ],
           "ans": 0,
-          "explain": "'Where' đúng vì dùng đại từ quan hệ chỉ nơi chốn. Ví dụ: 'a place where you can share ideas.'"
+          "explain": "'Where' thay cho nơi chốn ('Green Park Hall')."
         },
         {
+          "q": "Let's show a strong (4) ______ of responsibility for our planet.",
           "opts": [
             "memory",
             "motive",
-            "feeling",
+            "meaning",
             "sense"
           ],
           "ans": 3,
-          "explain": "'Sense' (cảm giác/ý thức) đúng vì dùng trong cụm 'a sense of responsibility' (ý thức trách nhiệm). 'Memory' (ký ức), 'motive' (động cơ), 'feeling' (cảm xúc) không phù hợp."
+          "explain": "'A sense of responsibility' là tinh thần trách nhiệm. 'Memory' (trí nhớ), 'motive' (động cơ), 'meaning' (ý nghĩa) không đi với cụm này."
         }
       ]
     },
     {
       "title": "JOIN OUR TEEN CHEF COOKING CLASS!",
-      "instruction": "Read the following advertisement and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Do you love food and want to make your own meals? We offer a cooking class just for teens (1) ______ June.\n\nYou don't need (2) ______ experience to join our fun and creative lessons.\n\nChefs will guide you step by step and help you develop useful kitchen (3) ______.\n\nThe lessons are designed for beginners, (4) ______ you will find them easy to follow.\n\nAt the end, you'll receive a certificate and an illustrated cookbook to take home.",
       "questions": [
         {
+          "q": "We offer a cooking class just for teens (1) ______ June.",
           "opts": [
             "at",
             "on",
             "for",
             "in"
           ],
-          "ans": 2,
-          "explain": "'For' đúng vì dùng trong cụm 'for teens' hoặc 'for beginners' chỉ đối tượng. 'At' (tại), 'on' (trên), 'in' (trong) không phù hợp."
+          "ans": 3,
+          "explain": "Dùng 'in' trước tên tháng: 'in June'. 'At' dùng cho thời điểm cụ thể; 'on' dùng cho ngày/thứ."
         },
         {
+          "q": "You don't need (2) ______ experience to join our fun and creative lessons.",
           "opts": [
             "many",
             "few",
@@ -1342,9 +1435,10 @@
             "much"
           ],
           "ans": 3,
-          "explain": "'Much' (nhiều) đúng vì dùng với danh từ không đếm được như 'fun' (niềm vui). 'Many' dùng cho đếm được, 'an' là mạo từ, 'few' dùng cho đếm được."
+          "explain": "'Experience' là danh từ không đếm được, nên dùng 'much'. 'Many' và 'few' dùng cho danh từ đếm được; 'an' dùng trước danh từ đếm được số ít."
         },
         {
+          "q": "Chefs will guide you step by step and help you develop useful kitchen (3) ______.",
           "opts": [
             "tools",
             "skills",
@@ -1352,9 +1446,10 @@
             "furniture"
           ],
           "ans": 1,
-          "explain": "'Skills' (kỹ năng) đúng vì lớp nấu ăn giúp học kỹ năng nấu nướng. 'Tools' (dụng cụ), 'appliances' (thiết bị), 'furniture' (đồ nội thất) không phù hợp."
+          "explain": "'Skills' (kĩ năng) đúng: 'develop kitchen skills' là phát triển kĩ năng nấu nướng. 'Tools' (dụng cụ), 'appliances' (đồ điện), 'furniture' (nội thất) không đi với 'develop'."
         },
         {
+          "q": "The lessons are designed for beginners, (4) ______ you will find them easy to follow.",
           "opts": [
             "because",
             "although",
@@ -1362,15 +1457,17 @@
             "so"
           ],
           "ans": 3,
-          "explain": "'So' (vì vậy) đúng vì nối hai vế có quan hệ nguyên nhân - kết quả. 'Because' (vì) nêu nguyên nhân, 'although' (mặc dù) nhượng bộ, 'but' (nhưng) tương phản."
+          "explain": "'So' = vì vậy, diễn tả kết quả. Vì bài học được thiết kế cho người mới bắt đầu, kết quả là bạn sẽ thấy dễ theo dõi."
         }
       ]
     },
     {
       "title": "HOW TO ENROLL IN OUR GLOBAL ENGLISH COURSE",
-      "instruction": "Read the following instruction and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks.",
+      "instruction": "Read the text and choose the best option for each blank.",
+      "passage": "Would you like to learn English with friends from all over the world? Just follow these steps:\n\nStep 1: Take our free online test. It will show your English (1) ______, from beginner to advanced, so that we can choose the right class for you.\n\nStep 2: Fill in the form. Please answer (2) ______ the questions and do not leave any spaces.\n\nStep 3: Choose the centre (3) ______ you would like to study.\n\nStep 4: Send your form to us (4) ______ email before 30 June.",
       "questions": [
         {
+          "q": "The test will show your English (1) ______, from beginner to advanced.",
           "opts": [
             "grammar",
             "level",
@@ -1378,9 +1475,10 @@
             "subject"
           ],
           "ans": 1,
-          "explain": "'Level' (trình độ) đúng vì nói về trình độ tiếng Anh khi đăng ký khóa học. 'Grammar' (ngữ pháp), 'accent' (giọng), 'subject' (môn học) không phù hợp."
+          "explain": "'Level' là trình độ: từ mới bắt đầu ('beginner') đến nâng cao ('advanced')."
         },
         {
+          "q": "Please answer (2) ______ the questions and do not leave any spaces.",
           "opts": [
             "much",
             "all",
@@ -1388,9 +1486,10 @@
             "most"
           ],
           "ans": 1,
-          "explain": "'All' (tất cả) đúng vì nói tất cả tài liệu hoặc thông tin cần thiết. 'Much' (nhiều - không đếm được), 'every' (mọi - số ít), 'most' (hầu hết) không phù hợp."
+          "explain": "'All the questions' là tất cả câu hỏi. 'Every' và 'much' không đứng trước 'the questions'; 'most' phải có 'of'."
         },
         {
+          "q": "Choose the centre (3) ______ you would like to study.",
           "opts": [
             "which",
             "when",
@@ -1398,9 +1497,10 @@
             "who"
           ],
           "ans": 2,
-          "explain": "'Where' đúng vì dùng đại từ quan hệ chỉ nơi chốn. Ví dụ: 'a place where you can practice.'"
+          "explain": "'Where' thay cho nơi chốn ('the centre')."
         },
         {
+          "q": "Send your form to us (4) ______ email before 30 June.",
           "opts": [
             "to",
             "in",
@@ -1408,7 +1508,7 @@
             "by"
           ],
           "ans": 3,
-          "explain": "'By' đúng vì dùng trong cụm chỉ phương tiện hoặc cách thức: 'by email', 'by phone.' 'To' (đến), 'in' (trong), 'at' (tại) không phù hợp."
+          "explain": "'By email' là qua thư điện tử."
         }
       ]
     }
@@ -1416,6 +1516,7 @@
   "comprehension": [
     {
       "title": "Tan Cuong Tea",
+      "passage": "Tan Cuong tea is a renowned specialty from Thai Nguyen, situated 75 kilometers north of Ha Noi. Among the tea-growing places in this province, Tan Cuong Commune stands out as the prime area for tea leaves and related products.\n\nTan Cuong Tea is one of the most exceptional tea products from this region. What makes it unique is the method of nurturing tea trees with organic fertilizer, ensuring they are free from harmful pesticides or chemical residues. The tea leaves are harvested using traditional methods. Carefully selected green tea buds from the trees are stored to maintain the quality before being sent to the factory for processing.\n\nIn recent years, Thai Nguyen Province has implemented various strategies to support businesses, cooperatives, and farmers involved in tea cultivation. Their goal is to preserve and expand the Tan Cuong speciality tea area, which has brought prosperity to many families through substantial annual earnings from tea sales and manufacturing.\n\nMoreover, many families in Tan Cuong who own tea farms have established facilities for tourists. Visitors can enjoy tea, observe tea harvesting and processing, and even arrange for an overnight homestay at a local house, all while taking in the stunning views of the tea-covered hills.",
       "questions": [
         {
           "q": "What is the main idea of the passage?",
@@ -1426,10 +1527,10 @@
             "How to grow tea trees."
           ],
           "ans": 1,
-          "explain": "Đáp án B đúng vì toàn bài nói về trà đặc sản Tân Cương của Thái Nguyên - nguồn gốc, cách trồng và giá trị của nó."
+          "explain": "Toàn bài đọc giới thiệu trà Tân Cương – đặc sản nổi tiếng của Thái Nguyên, từ phương pháp trồng, thu hoạch đến du lịch."
         },
         {
-          "q": "According to the passage, Tan Cuong Tea is unique because ___.",
+          "q": "According to the passage, Tan Cuong Tea is unique because ______.",
           "opts": [
             "it is free from harmful pesticides",
             "it is harvested in a traditional way",
@@ -1437,21 +1538,21 @@
             "it is exported to many countries"
           ],
           "ans": 0,
-          "explain": "Đáp án A đúng vì bài viết nói trà Tân Cương đặc biệt vì không sử dụng thuốc trừ sâu có hại, đảm bảo an toàn cho sức khỏe."
+          "explain": "Bài đọc: 'What makes it unique is the method of nurturing tea trees with organic fertilizer, ensuring they are free from harmful pesticides.' Đây là điểm đặc biệt chính."
         },
         {
-          "q": "Why has there been support for businesses and farmers in tea cultivation?",
+          "q": "Why has there been support for businesses, cooperatives, and farmers involved in tea cultivation in Thai Nguyen in recent years?",
           "opts": [
             "To preserve and expand the unique Tan Cuong tea-producing region.",
-            "To ensure tea trees are free from harmful pesticide.",
-            "To maintain the quality of tea leaves.",
-            "To help tea farm owners establish facilities for tourists."
+            "To ensure tea trees are free from harmful pesticide or chemical residues.",
+            "To maintain the quality of tea leaves before they are sent to the factory.",
+            "To help tea farm owners to establish facilities for foreign tourists."
           ],
           "ans": 0,
-          "explain": "Đáp án A đúng vì chính quyền hỗ trợ doanh nghiệp và nông dân nhằm bảo tồn và mở rộng vùng trà Tân Cương đặc trưng."
+          "explain": "Bài đọc đoạn 3: 'Their goal is to preserve and expand the Tan Cuong speciality tea area.' Đây là mục tiêu được nêu rõ ràng."
         },
         {
-          "q": "The word 'preserve' in paragraph 3 is closest in meaning to ___.",
+          "q": "The word \"preserve\" in paragraph 3 is closest in meaning to ______.",
           "opts": [
             "destroy",
             "damage",
@@ -1459,10 +1560,10 @@
             "provide"
           ],
           "ans": 2,
-          "explain": "Đáp án C đúng vì 'preserve' nghĩa là bảo tồn, gần nghĩa nhất với 'protect' (bảo vệ). 'Destroy' (phá hủy) và 'damage' (làm hư hại) trái nghĩa."
+          "explain": "'Preserve' = bảo tồn, gần nghĩa nhất với 'protect' (bảo vệ, giữ gìn). 'Destroy' và 'damage' là từ trái nghĩa."
         },
         {
-          "q": "According to the passage, visitors to Tan Cuong Commune can do all of the following EXCEPT ___.",
+          "q": "According to the passage, visitors to Tan Cuong Commune can do all of the following EXCEPT ______.",
           "opts": [
             "staying overnight",
             "enjoying tea",
@@ -1470,12 +1571,13 @@
             "harvesting tea"
           ],
           "ans": 3,
-          "explain": "Đáp án D đúng vì bài không đề cập du khách có thể thu hoạch trà. Bài chỉ nói du khách có thể ngắm đồi trà, thưởng trà và nghỉ qua đêm."
+          "explain": "Khách có thể 'observe tea harvesting' (quan sát việc hái chè), không phải tự hái. Ba hoạt động còn lại (nghỉ đêm homestay, thưởng thức trà, ngắm đồi chè) đều được nêu trong bài."
         }
       ]
     },
     {
       "title": "Unusual Community Helper Jobs",
+      "passage": "There are many community helpers who make our world better and more liveable. However, there are some jobs that may seem quite strange and surprising to you.\n\nA. Train pushers\nIn Japan, the railway system is huge and everyone there uses trains. This makes them overcrowded most of the time. During rush hour, railway station attendants called 'pushers' or 'oshiya' do the strangest job in the world - they push passengers into trains. They have to do this because of the large number of commuters who wish to arrive at their desired locations on time. That's why they must endure the pain of squeezing themselves inside the train.\n\nB. Cleaners of the world's highest building\nHave you ever wondered how the world's tallest building, Burj Khalifa, in Dubai, is cleaned? It takes a team of 36 window cleaners a total of three months to clean the tower's reflective windows. Working from a height of more than 800 metres, the cleaners face huge challenges especially during bad weather. They must be the bravest cleaners in the world.\n\nC. Golf balls divers\nEvery year in the UK, millions of golf balls get lost in the water around golf courses. This gave rise to the demand for golf ball divers whose job is to dive deep into the lakes and ponds around golf courses to find the lost balls. Most of them are professional scuba divers, but they spend long hours crawling around in mud and carrying heavy buckets. On average, they find 5,000 balls per lake. After cleaning them, they resell or recycle the balls. Sounds dangerous, doesn't it?",
       "questions": [
         {
           "q": "Which best serves as the title for the passage?",
@@ -1486,10 +1588,10 @@
             "Low-paid Jobs"
           ],
           "ans": 2,
-          "explain": "Đáp án C 'Unusual Jobs' (Nghề nghiệp bất thường) đúng vì bài giới thiệu các công việc kỳ lạ như oshiya, người rửa tòa nhà cao tầng, người lặn nhặt bóng golf."
+          "explain": "Bài đọc giới thiệu các công việc kỳ lạ và bất ngờ (strange and surprising) trên thế giới. Tiêu đề 'Unusual Jobs' = Những công việc bất thường phù hợp nhất."
         },
         {
-          "q": "The word 'overcrowded' in paragraph A is CLOSEST in meaning to ___.",
+          "q": "The word \"overcrowded\" in paragraph A is CLOSEST in meaning to ______.",
           "opts": [
             "packed",
             "peaceful",
@@ -1497,7 +1599,7 @@
             "unlimited"
           ],
           "ans": 0,
-          "explain": "Đáp án A đúng vì 'overcrowded' nghĩa là quá đông đúc, gần nghĩa với 'packed' (chật kín). 'Peaceful' (yên bình) và 'empty' (trống) trái nghĩa."
+          "explain": "'Overcrowded' = quá đông đúc, chật cứng người. 'Packed' = chật ních, đồng nghĩa gần nhất. 'Peaceful' = yên bình, 'empty' = trống rỗng là nghĩa trái."
         },
         {
           "q": "According to paragraph A, what do 'oshiya' do during rush hour?",
@@ -1508,48 +1610,49 @@
             "They pay attention to each commuter."
           ],
           "ans": 2,
-          "explain": "Đáp án C đúng vì theo bài, 'oshiya' là người đẩy hành khách vào tàu điện trong giờ cao điểm ở Nhật Bản."
+          "explain": "Bài đọc nêu rõ: 'railway station attendants called pushers or oshiya ... they push passengers into trains' — nhân viên nhà ga đẩy hành khách lên tàu."
         },
         {
-          "q": "How long does it take to clean the Burj Khalifa in Dubai?",
+          "q": "How long does it take to clean the building Burj Khalifa, in Dubai?",
           "opts": [
             "800 days",
             "three months",
             "36 weeks",
-            "more than three months"
+            "5000 hours"
           ],
           "ans": 1,
-          "explain": "Đáp án B đúng vì theo bài, việc lau rửa tòa Burj Khalifa ở Dubai mất ba tháng."
+          "explain": "Bài nêu rõ: 'It takes a team of 36 window cleaners a total of three months to clean the tower's reflective windows.' = ba tháng."
         },
         {
-          "q": "All of the following are said about golf ball divers EXCEPT ___.",
+          "q": "All of the following are said about golf ball divers EXCEPT ______.",
           "opts": [
-            "most of them are scuba divers",
-            "they clean the balls before selling or recycling them",
-            "they look for lost golf balls in lakes and ponds",
-            "they make a very high salary from this job"
+            "the majority of them are professional scuba divers.",
+            "they resell or recycle the balls after cleaning them.",
+            "their job is to find lost golf balls underwater.",
+            "they earn a lot of money from their job."
           ],
           "ans": 3,
-          "explain": "Đáp án D đúng vì bài KHÔNG nói người lặn bóng golf kiếm lương rất cao. Bài nói họ nhặt bóng, rửa sạch và bán/tái chế."
+          "explain": "Bài đọc không đề cập đến thu nhập của thợ lặn bóng golf. Các thông tin A, B, C đều được nêu trong bài."
         }
       ]
     },
     {
       "title": "Problems in Johannesburg",
+      "passage": "I believe all humans have the right to live in a safe and clean place. However, that needs solutions. Johannesburg, South Africa, is one of these cities. I will explain some of its problems and potential solutions below.\n\nA big problem is that crime is high in the city. There are so many criminals that life for normal people is beginning to break down. They may move away from the city. For this reason, the government should provide more police officers on the streets.\n\nAnother problem is that the population is rising quickly. It might make more people homeless. Having more homeless people can cause many problems. The government should build more apartments around the city.\n\nThe final problem is that air pollution is getting worse. Because of this, more people will need medical help. This could make hospitals very busy. To improve this, the government should ask people to ride bicycles more and use cars less.\n\nTo conclude, crime, population growth, and air pollution are problems in Johannesburg. However, there are solutions the government can implement. They should train more police officers, build more apartments, and ask people to ride bicycles instead of using cars.",
       "questions": [
         {
           "q": "What is the main idea of the passage?",
           "opts": [
-            "Johannesburg is a clean and safe city.",
+            "Johannesburg is a clean and safe city to live in.",
             "Johannesburg has some problems and possible solutions.",
-            "The government doesn't care about the people.",
-            "People don't want to live there anymore."
+            "The government doesn't care about the people in Johannesburg.",
+            "People in Johannesburg don't want to live there anymore."
           ],
           "ans": 1,
-          "explain": "Đáp án B đúng vì bài nói về các vấn đề của Johannesburg (tội phạm, nhà ở, ô nhiễm) và các giải pháp có thể."
+          "explain": "Bài đọc đề cập đến ba vấn đề (tội phạm, dân số tăng, ô nhiễm không khí) và các giải pháp tương ứng của chính phủ. Ý chính là thành phố có vấn đề nhưng cũng có giải pháp."
         },
         {
-          "q": "The word 'They' in paragraph 2 refers to ___.",
+          "q": "The word \"They\" in paragraph 2 refers to ______.",
           "opts": [
             "cities",
             "people living in Johannesburg",
@@ -1557,10 +1660,10 @@
             "government"
           ],
           "ans": 1,
-          "explain": "Đáp án B đúng vì 'They' ở đoạn 2 chỉ người dân sống ở Johannesburg, được đề cập trước đó trong đoạn văn."
+          "explain": "Trong đoạn 2, câu trước 'They' là 'life for normal people is beginning to break down', do đó 'They' chỉ những người bình thường sống ở Johannesburg có thể phải rời bỏ thành phố."
         },
         {
-          "q": "Which best describes the impact of crime on people's daily lives?",
+          "q": "Which of the following best describes the impact of crime on people's daily lives in Johannesburg?",
           "opts": [
             "They choose to leave the city permanently.",
             "They are unable to maintain a normal way of life.",
@@ -1568,7 +1671,7 @@
             "They can no longer receive support from the government."
           ],
           "ans": 1,
-          "explain": "Đáp án B đúng vì tội phạm khiến người dân không thể duy trì cuộc sống bình thường, ảnh hưởng đến sinh hoạt hàng ngày."
+          "explain": "Bài đọc nêu: 'life for normal people is beginning to break down' — cuộc sống của người bình thường bắt đầu sụp đổ, tức là họ không thể duy trì cuộc sống bình thường. Đáp án A sai vì 'may move away' không có nghĩa là họ chắc chắn rời đi vĩnh viễn."
         },
         {
           "q": "Which of the following is TRUE about Johannesburg?",
@@ -1576,62 +1679,30 @@
             "There won't be enough homes for people in the future.",
             "There aren't enough jobs for people.",
             "Johannesburg doesn't have any homeless people anymore.",
-            "There aren't many apartment buildings now."
+            "There aren't many apartment buildings in Johannesburg now."
           ],
           "ans": 0,
-          "explain": "Đáp án A đúng vì bài nói trong tương lai sẽ không đủ nhà ở cho người dân do dân số tăng nhanh."
+          "explain": "Bài đọc nêu dân số tăng nhanh 'might make more people homeless' (có thể khiến nhiều người vô gia cư hơn), suy ra trong tương lai sẽ không đủ nhà ở. Các đáp án còn lại không được đề cập hoặc trái với bài."
         },
         {
-          "q": "Which solutions are suggested to improve living conditions?",
+          "q": "Which solutions are suggested to improve living conditions in Johannesburg?",
           "opts": [
-            "Reducing the city's population.",
-            "Focusing mainly on economic growth.",
-            "Encouraging people to use private cars.",
+            "Reducing the city's population to solve social problems.",
+            "Focusing mainly on economic growth and job creation.",
+            "Encouraging people to use private cars as much as possible.",
             "Improving public safety, housing conditions, and environmental quality."
           ],
           "ans": 3,
-          "explain": "Đáp án D đúng vì bài đề xuất cải thiện an ninh công cộng, điều kiện nhà ở và chất lượng môi trường."
+          "explain": "Ba giải pháp trong bài: thêm cảnh sát (an toàn công cộng), xây thêm chung cư (nhà ở), đi xe đạp thay xe hơi (chất lượng môi trường). Đáp án D tóm gọn đúng cả ba giải pháp này."
         }
       ]
     },
     {
       "title": "Advantages of Living in Cities",
+      "passage": "Magic city hustle attracts enormous crowds because of several advantages of living in dynamic cities. Many capital cities, huge metropolises, and educational and financial centers of the countries are well known for their active urban life. The first pro of living in cities is that people can access great preschools, schools, and higher education institutions. Parents who live in cities can conveniently drop their kids off at preschools. Pre-school education in cities features perfect quality, thanks to highly skilled and educated teaching staff. Due to the high salaries, preschool teachers prefer working in cities. Also, city life offers a wide variety of schools, among which the families choose the most affordable one. When the kids enjoy the busy, engaging, and interesting preschool life, families are busy hustling and working long hours. As a result, parents earn more and ensure greater financial security for their family.\n\nAnother huge advantage of living in cities is related to career and financial success. It is a worldwide trend for people to move from rural to urban areas to find better jobs. Cities are home to enormous markets, companies, government institutions, and banks that offer a myriad of jobs. Both high-skilled and low-skilled labour forces can find jobs very easily in urban areas. Workplaces continuously need to hire new people because the market forces change at a swift pace. Therefore, people usually move to cities confidently, believing that they will get jobs very conveniently.",
       "questions": [
         {
-          "q": "What could be the best title for the passage?",
-          "opts": [
-            "Advantages of living in Cities",
-            "Features of Dynamic Cities",
-            "Education and Employment in Cities",
-            "High-skilled and Low-skilled Labour Forces"
-          ],
-          "ans": 0,
-          "explain": "Đáp án A đúng vì toàn bài nói về các lợi thế khi sống ở thành phố: giáo dục, việc làm, dịch vụ."
-        },
-        {
-          "q": "The word 'pro' is closest in meaning to ___.",
-          "opts": [
-            "disadvantage",
-            "advantage",
-            "trouble",
-            "feature"
-          ],
-          "ans": 1,
-          "explain": "Đáp án B đúng vì 'pro' nghĩa là lợi thế, ưu điểm. Trái nghĩa với 'con' (nhược điểm). 'Disadvantage' (bất lợi) là trái nghĩa."
-        },
-        {
-          "q": "Why do pre-school teachers prefer working in cities?",
-          "opts": [
-            "Because parents leave their kids at preschool.",
-            "Because they can earn high salaries.",
-            "Because they can have access to great education.",
-            "Because they can have more job opportunities."
-          ],
-          "ans": 1,
-          "explain": "Đáp án B đúng vì theo bài, giáo viên mầm non thích làm việc ở thành phố vì có thể kiếm được lương cao hơn."
-        },
-        {
-          "q": "How many advantages of living in cities are mentioned?",
+          "q": "According to the passage, how many advantages of living in cities are mentioned?",
           "opts": [
             "four",
             "three",
@@ -1639,26 +1710,60 @@
             "one"
           ],
           "ans": 2,
-          "explain": "Đáp án C đúng vì bài đề cập hai lợi thế chính: giáo dục tốt hơn và nhiều cơ hội việc làm hơn."
+          "explain": "Bài đọc đề cập hai lợi thế: (1) tiếp cận giáo dục, (2) cơ hội nghề nghiệp và tài chính. Chọn C (two)."
         },
         {
-          "q": "Which of the following statements is TRUE?",
+          "q": "Which of the following statements is NOT true?",
           "opts": [
             "Pre-school education in cities is of good quality because of well-trained teachers.",
-            "People living in cities find it difficult to get a job.",
-            "Families in cities cannot choose suitable schools.",
+            "People living in cities find it is easy to get a job.",
+            "Families in cities can choose suitable schools for their children.",
             "City life offers few chances for both skilled and unskilled workers."
           ],
+          "ans": 3,
+          "explain": "Bài đọc nêu 'Both high-skilled and low-skilled labour forces can find jobs very easily' → D sai. Chọn D."
+        },
+        {
+          "q": "The word \"pro\" is closest in meaning to ______.",
+          "opts": [
+            "disadvantage",
+            "advantage",
+            "trouble",
+            "feature"
+          ],
+          "ans": 1,
+          "explain": "'Pro' trong ngữ cảnh này nghĩa là 'lợi thế, điểm thuận lợi' (= advantage). Chọn B."
+        },
+        {
+          "q": "What could be the best title for the passage?",
+          "opts": [
+            "Advantages of living in Cities",
+            "Features of Dynamic Cities",
+            "Education and Employment in Cities",
+            "High-skilled and Low-skilled Labor Forces in Cities"
+          ],
           "ans": 0,
-          "explain": "Đáp án A đúng vì bài nói giáo dục mầm non ở thành phố có chất lượng tốt nhờ giáo viên được đào tạo bài bản. Các đáp án khác trái với nội dung bài."
+          "explain": "Bài đọc tập trung vào các lợi thế của cuộc sống thành thị → tiêu đề phù hợp nhất là A. Chọn A."
+        },
+        {
+          "q": "Why do pre-school teachers prefer working in cities?",
+          "opts": [
+            "Because parents leave their kids at the preschool educational facilities.",
+            "Because they can earn higher salaries.",
+            "Because they can have access to great pre-school, school, and higher education institutions.",
+            "Because they can have more job opportunities."
+          ],
+          "ans": 1,
+          "explain": "Bài đọc nêu rõ: 'Due to the high salaries, preschool teachers prefer working in cities'. Chọn B."
         }
       ]
     },
     {
       "title": "Making Homework Less Stressful",
+      "passage": "Do you often worry about your homework? You are not alone. Many students find homework stressful, especially when they have a lot of subjects. However, a few good habits can help you feel much better.\n\nFirst of all, make sure you understand what you have to do in your assignment. Write it down in your day planner and read it again carefully before you start. If you begin without understanding the task, you may lose a lot of time.\n\nNext, use your time at school wisely. If you have some extra time between lessons or after lunch, study or get your homework done. The more you do at school, the less you have to do at home.\n\nWhen you work at home, do the difficult exercises first, while you are still full of energy. Keep your phone away from your desk, and take a short break every thirty minutes.\n\nFinally, ask for help when you get stuck. Your teacher is the first person you should talk to, because he or she knows the lesson best. After that, you can ask a classmate or someone in your family.",
       "questions": [
         {
-          "q": "The first thing to do to make homework less stressful is ___.",
+          "q": "The first thing to do to make homework less stressful is ______.",
           "opts": [
             "to remember the deadline",
             "to understand what you have to do in your assignment",
@@ -1669,7 +1774,7 @@
           "explain": "Đáp án B đúng vì bước đầu tiên là hiểu rõ bài tập được giao, biết mình cần làm gì trước khi bắt đầu."
         },
         {
-          "q": "The word 'stressful' in paragraph 1 is opposite in meaning to ___.",
+          "q": "The word \"stressful\" in paragraph 1 is opposite in meaning to ______.",
           "opts": [
             "annoying",
             "relaxing",
@@ -1710,12 +1815,13 @@
             "Some reasons to do homework in school libraries"
           ],
           "ans": 0,
-          "explain": "Đáp án A đúng vì bài đưa ra các mẹo giúp giảm lo lắng về bài tập: lên kế hoạch, hiểu bài, nhờ giúp đỡ."
+          "explain": "Đáp án A đúng vì cả bài đưa ra các mẹo giúp bớt lo về bài tập: hiểu đề, tận dụng thời gian ở trường, tránh điện thoại, nhờ giúp đỡ."
         }
       ]
     },
     {
       "title": "Time Management - Jane and Jack",
+      "passage": "We all have twenty-four hours a day, but not everyone uses them well. Jane, a ninth grader, and her cousin Jack, an office worker, are both very busy. However, they still find time for the things and the people they love.\n\nJane has lessons all day and a lot of homework in the evening. To stay organized, she writes a to-do list every morning and does the most important tasks first. She used to spend hours on social media, but now she only allows herself thirty minutes a day. In this way, she does not waste time and stays focused on her studies. At the weekend, she enjoys volunteering at a local charity.\n\nJack works for a big company. He plans his week with a calendar on his computer. In the past, messages from social media often stopped him from working. Now he turns off all notifications in the office to avoid distractions, so he can finish his work on time and have dinner with his wife and children every evening.\n\nJane and Jack use different ways, but they have learned the same lesson. Good time management does not mean doing more. It means having enough time for work or study, for yourself and for the people around you.",
       "questions": [
         {
           "q": "What is the main idea of the passage?",
@@ -1725,8 +1831,8 @@
             "Differences between a student's lifestyle and an adult's family responsibilities",
             "Ways people can improve their health by doing volunteer work"
           ],
-          "ans": 2,
-          "explain": "Đáp án C đúng vì bài so sánh lối sống của Jane (học sinh) và Jack (người lớn) về cách quản lý thời gian trong cuộc sống hàng ngày."
+          "ans": 1,
+          "explain": "Đáp án B đúng vì cả bài nói về cách Jane và Jack quản lí thời gian tốt để cân bằng công việc, học tập và cuộc sống riêng."
         },
         {
           "q": "What is the main difference between Jane and Jack's approach?",
@@ -1770,12 +1876,13 @@
             "Jane enjoys volunteering at a local charity."
           ],
           "ans": 0,
-          "explain": "Đáp án A sai (NOT TRUE) vì bài nói Jack tắt thông báo mạng xã hội khi làm việc, không phải thường xuyên kiểm tra."
+          "explain": "Đáp án A sai với bài: Jack tắt hết thông báo khi làm việc, không hề kiểm tra thường xuyên."
         }
       ]
     },
     {
       "title": "My First Group Discussion",
+      "passage": "Last month, my English teacher asked us to have a group discussion about how to protect the environment. It was the first time I had ever spoken in a group discussion, and I am quite shy, so I knew that I had to prepare carefully.\n\nFirst, I looked for information about recycling and saving energy on the Internet. Then I wrote notes on small cards and practised speaking in front of the mirror several times. My sister listened to me and told me to speak more slowly.\n\nOn the day of the discussion, I was very nervous at first. My hands were shaking and I forgot my first sentence. Luckily, I could look at my notes, and my friends smiled at me. After a few minutes, I began to share my ideas and even answered two questions from my classmates.\n\nAt the end of the lesson, our teacher praised the whole group because we had listened to each other and given useful ideas. She said that she was very happy with our work.\n\nNow I feel much more confident. I have learned that good preparation can help me overcome my fear, and I can't wait for our next discussion.",
       "questions": [
         {
           "q": "What is the main idea of the passage?",
@@ -1811,7 +1918,7 @@
           "explain": "Đáp án C đúng vì lúc đầu người kể cảm thấy lo lắng (nervous) trước buổi thảo luận nhóm đầu tiên."
         },
         {
-          "q": "The word 'praised' in paragraph 4 is closest in meaning to ___.",
+          "q": "The word \"praised\" in paragraph 4 is closest in meaning to ______.",
           "opts": [
             "criticized",
             "admired",
@@ -1836,6 +1943,7 @@
     },
     {
       "title": "The Impact of Experiences on Personal Growth",
+      "passage": "Everything we go through in life helps to make us who we are. Some experiences are big, such as moving to a new city. Others are small things that happen every day, such as helping a neighbour or cooking a meal for the first time. All of them help us grow.\n\nTravelling is one of the best ways to learn. When we visit a new place, we find out about different cultures and ways of life. We try new food, meet local people and begin to see the world with different eyes.\n\nFacing challenges is also important. A school project may seem difficult at first, and we may even fail. However, each time we try again, we become stronger. Challenges teach us to keep trying.\n\nWe can learn from other people, too. When we attend a workshop on communication, for example, we practise listening carefully and speaking clearly. This makes us better at working with our friends and, later, with people in our jobs.\n\nIn short, our experiences change the way we think and feel. They help us understand ourselves better and get ready for the future. So don't be afraid to try something new today!",
       "questions": [
         {
           "q": "What is the main topic of the passage?",
@@ -1849,7 +1957,7 @@
           "explain": "Đáp án D đúng vì bài nói tổng quát về tác động của trải nghiệm đến sự phát triển cá nhân, bao gồm du lịch, thử thách và hội thảo."
         },
         {
-          "q": "The word 'difficult' in paragraph 3 means ___.",
+          "q": "The word \"difficult\" in paragraph 3 means ______.",
           "opts": [
             "easy",
             "simple",
@@ -1871,7 +1979,7 @@
           "explain": "Đáp án B đúng vì bài nói du lịch giúp ta tìm hiểu về các nền văn hóa và lối sống khác nhau."
         },
         {
-          "q": "The word 'They' in paragraph 5 refers to ___.",
+          "q": "The word \"They\" in paragraph 5 refers to ______.",
           "opts": [
             "experiences",
             "workshops",
@@ -1896,6 +2004,7 @@
     },
     {
       "title": "Trang An Landscape Complex",
+      "passage": "Trang An Landscape Complex, located in Ninh Binh Province, is one of the most famous tourist attractions in Vietnam. It was recognized by UNESCO as a World Heritage Site in 2014 for its outstanding natural beauty and cultural value. The area covers nearly 12,000 hectares and includes a system of limestone mountains, caves, and rivers surrounded by lush forests and rice fields.\n\nTrang An is sometimes called \"Ha Long Bay on land\" because of its breathtaking scenery. Visitors can take boat trips through winding waterways and mysterious caves such as Sang Cave, Toi Cave, and Nau Ruou Cave. Along the way, they can enjoy peaceful views of green rice paddies and towering cliffs reflected in the water.\n\nBesides its natural charm, Trang An also has great historical importance. It was once the capital of Vietnam during the Dinh and Early Le Dynasties. Many ancient temples and pagodas in the area remind visitors of its rich cultural heritage.\n\nToday, Trang An attracts millions of tourists every year. Local authorities are working to promote eco-tourism and preserve the environment so that future generations can continue to enjoy this unique site.",
       "questions": [
         {
           "q": "What is the passage mainly about?",
@@ -1906,7 +2015,7 @@
             "The caves and mountains in Ha Long Bay"
           ],
           "ans": 1,
-          "explain": "Đáp án B đúng vì bài nói chính về vẻ đẹp và giá trị của Quần thể Danh thắng Tràng An."
+          "explain": "Bài đọc giới thiệu tổng quan vẻ đẹp thiên nhiên, giá trị lịch sử và nỗ lực bảo tồn Quần thể danh thắng Tràng An."
         },
         {
           "q": "When was Trang An recognized as a World Heritage Site?",
@@ -1917,10 +2026,10 @@
             "In 2020"
           ],
           "ans": 2,
-          "explain": "Đáp án C đúng vì theo bài, Tràng An được UNESCO công nhận là Di sản Thế giới năm 2014."
+          "explain": "Bài đọc nêu rõ: \"recognized by UNESCO as a World Heritage Site in 2014\"."
         },
         {
-          "q": "The word 'breathtaking' in paragraph 2 is closest in meaning to ___.",
+          "q": "The word \"breathtaking\" in paragraph 2 is closest in meaning to ______.",
           "opts": [
             "ordinary",
             "impressive",
@@ -1928,10 +2037,10 @@
             "dangerous"
           ],
           "ans": 1,
-          "explain": "Đáp án B đúng vì 'breathtaking' nghĩa là ngoạn mục, gần nghĩa với 'impressive' (ấn tượng). 'Ordinary' (bình thường) và 'boring' (nhàm chán) trái nghĩa."
+          "explain": "\"Breathtaking\" = ngoạn mục, ấn tượng đến mức ngỡ ngàng; từ gần nghĩa nhất là \"impressive\"."
         },
         {
-          "q": "Which of the following statements is TRUE?",
+          "q": "According to the passage, which of the following statements is TRUE?",
           "opts": [
             "Trang An was once the capital of Vietnam in ancient times.",
             "Trang An is famous only for its temples and pagodas.",
@@ -1939,7 +2048,7 @@
             "The local authorities don't care about protecting the environment."
           ],
           "ans": 0,
-          "explain": "Đáp án A đúng vì bài đề cập Tràng An từng là kinh đô của Việt Nam thời cổ đại (cố đô Hoa Lư)."
+          "explain": "Đoạn 3 xác nhận: \"It was once the capital of Vietnam during the Dinh and Early Le Dynasties\"."
         },
         {
           "q": "Which of the following is NOT mentioned in the passage?",
@@ -1950,12 +2059,13 @@
             "The comparison between Trang An and Ha Long Bay."
           ],
           "ans": 2,
-          "explain": "Đáp án C đúng vì bài KHÔNG đề cập số lượng du khách chính xác đến Tràng An mỗi năm. Các thông tin khác đều có trong bài."
+          "explain": "Bài đọc chỉ nêu \"millions of tourists every year\" mà không đưa ra con số chính xác; đây là điều không được đề cập."
         }
       ]
     },
     {
       "title": "Career Guidance in British Schools",
+      "passage": "In many British schools, students have a careers lesson once a week. Careers teachers tell the class about different jobs and help each student decide what to do after leaving school. It may sound simple, but both teachers and students often have problems.\n\nThe first problem is that the world of work is changing very fast. Many of today's jobs may disappear, and new ones will be created, so it is hard for teachers to say accurately what skills students will need in ten years' time. Besides, one teacher may have to give advice to more than two hundred students.\n\nStudents have their own difficulties. Many of them think only of office jobs and know little about other kinds of work. Some youngsters choose a career without thinking about their personal skills. They follow their friends or do what their parents want, and later feel unhappy at work.\n\nMr. Hemmings, who has been a careers teacher for twelve years, knows these problems well. However, he has never wanted to change his job. \"When a former student comes back to tell me about a job he or she loves, I know my work has been useful,\" he says. \"It is a rewarding experience.\"",
       "questions": [
         {
           "q": "What does Mr. Hemmings say about his job as a careers teacher?",
@@ -1980,7 +2090,7 @@
           "explain": "Đáp án D đúng vì theo bài, học sinh Anh có tiết hướng nghiệp mỗi tuần một lần (once a week). 'Fortnight' là hai tuần."
         },
         {
-          "q": "The word 'accurately' in paragraph 2 is closest in meaning to ___.",
+          "q": "The word \"accurately\" in paragraph 2 is closest in meaning to ______.",
           "opts": [
             "frequently",
             "exactly",
@@ -1991,7 +2101,7 @@
           "explain": "Đáp án B đúng vì 'accurately' nghĩa là chính xác, đồng nghĩa với 'exactly'. 'Frequently' (thường xuyên), 'incorrectly' (không chính xác) khác nghĩa."
         },
         {
-          "q": "The word 'They' in paragraph 3 refers to ___.",
+          "q": "The word \"They\" in paragraph 3 refers to ______.",
           "opts": [
             "the senses",
             "some youngsters",

@@ -34,7 +34,7 @@ Các file JSON gốc:
 | `public/data/grade10_tests.json` | Đề thi thử lớp 10 (Part A/B/C) — ~9 MB |
 | `public/data/grade10_vocab.json` | Chuyên đề từ vựng lớp 10 (MCQ) |
 | `public/data/grade10_grammar.json` | Chuyên đề ngữ pháp lớp 10 (MCQ + rearrange + completion + rewrite) |
-| `public/data/grade10_reading.json` | Bài đọc / biển báo / cloze lớp 10 |
+| `public/data/grade10_reading.json` | Bài đọc / biển báo / cloze lớp 10. Mỗi bài cloze, đọc hiểu phải có `passage`; cloze đánh số chỗ trống `(1) ______` (test: `src/data/grade10Reading.test.ts`) |
 | `public/data/grade10_writing.json` | Bài luyện viết lớp 10 |
 | `public/data/images/` | Ảnh nhúng (biển báo, minh hoạ) |
 

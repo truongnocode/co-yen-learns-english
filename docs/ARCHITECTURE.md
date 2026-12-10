@@ -101,7 +101,7 @@ D:\co-yen-learns-english\
 │   │   ├── PracticePage.tsx    # Hub các game luyện tập
 │   │   ├── games/              # WordMatch, ListenChoose, SentencePuzzle,
 │   │   │                       #   Shadowing, FlashcardMatch, ListenChoosePicture
-│   │   ├── PhoneticsPage.tsx   # Bảng phiên âm IPA
+│   │   ├── PhoneticsPage.tsx   # Luyện ngữ âm (câu sinh từ IPA: src/lib/phonetics.ts; lớp 3–5 dùng src/data/primaryIpa.ts)
 │   │   ├── VirtualPetPage.tsx  # Thú ảo (gamification)
 │   │   ├── DynamicTestPage.tsx # Đề tự sinh
 │   │   ├── CameraPage.tsx      # Bài tập đọc biển báo qua camera

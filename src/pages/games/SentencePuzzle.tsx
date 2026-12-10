@@ -1,7 +1,9 @@
 import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
+import { Volume2 } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
-import type { MCQuestion } from "@/data/types";
+import { speakUS } from "@/lib/tts";
+import { sentencesOf, splitSentence } from "@/lib/sentences";
 import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
 
 const TILE_COLORS = ["", "lp-tile--pink", "lp-tile--gold", "lp-tile--violet", "lp-tile--pine"];
@@ -16,15 +18,26 @@ function shuffle<T>(arr: T[]): T[] {
 }
 
 interface PuzzleQ {
-  sentence: string;
   words: string[];
   original: string;
+  end: string;
 }
+
+/** Xáo từ, tránh ra lại đúng thứ tự câu gốc. */
+const puzzleOf = (text: string): PuzzleQ => {
+  const { words, end } = splitSentence(text);
+  let mixed = shuffle(words);
+  for (let i = 0; i < 5 && mixed.join(" ") === words.join(" "); i++) mixed = shuffle(words);
+  return { words: mixed, original: words.join(" "), end };
+};
+
+const pick = (sentences: string[]) => shuffle(sentences).slice(0, 8).map(puzzleOf);
 
 const SentencePuzzle = () => {
   const { gradeId } = useParams();
   const grade = Number(gradeId || 6);
 
+  const [pool, setPool] = useState<string[]>([]);
   const [puzzles, setPuzzles] = useState<PuzzleQ[]>([]);
   const [current, setCurrent] = useState(0);
   const [placed, setPlaced] = useState<string[]>([]);
@@ -36,17 +49,9 @@ const SentencePuzzle = () => {
 
   useEffect(() => {
     loadSGKData(grade).then((data) => {
-      // Use exercise questions as sentences to rearrange
-      const allQ: MCQuestion[] = [];
-      Object.values(data.units).forEach((u) => allQ.push(...u.exercises));
-
-      // Pick questions that have reasonable answer options as sentences
-      const picked = shuffle(allQ).slice(0, 8).map((q) => {
-        const answer = q.opts[q.ans];
-        const words = answer.split(/\s+/).filter(Boolean);
-        return { sentence: q.q, words: shuffle(words), original: answer };
-      });
-      setPuzzles(picked);
+      const sentences = sentencesOf(data);
+      setPool(sentences);
+      setPuzzles(pick(sentences));
     }).finally(() => setLoading(false));
   }, [grade]);
 
@@ -74,7 +79,8 @@ const SentencePuzzle = () => {
   const checkAnswer = () => {
     const answer = placed.join(" ");
     const correct = puzzles[current].original;
-    if (answer.toLowerCase() === correct.toLowerCase()) {
+    const ok = answer === correct;
+    if (ok) {
       setStatus("correct");
       setScore((s) => s + 1);
     } else {
@@ -83,7 +89,7 @@ const SentencePuzzle = () => {
     setTimeout(() => {
       if (current < puzzles.length - 1) setCurrent((c) => c + 1);
       else setFinished(true);
-    }, 1500);
+    }, ok ? 1500 : 3500);
   };
 
   if (loading) return <LoadingPage />;
@@ -93,7 +99,7 @@ const SentencePuzzle = () => {
   if (finished) return (
     <LearnPage title="Xếp câu">
       <EndScreen score={score} total={puzzles.length} title={score >= puzzles.length * 0.7 ? "Xếp khéo quá!" : "Cố thêm chút nữa nhé!"}>
-        <GameActions onAgain={() => { setCurrent(0); setScore(0); setFinished(false); }} />
+        <GameActions onAgain={() => { setPuzzles(pick(pool)); setCurrent(0); setScore(0); setFinished(false); }} />
       </EndScreen>
     </LearnPage>
   );
@@ -109,17 +115,15 @@ const SentencePuzzle = () => {
           <div className="lp-flow">
             <Bulbs total={puzzles.length} current={current} />
             <div className="lp-mid">
-              <p className="ask" style={{ textAlign: "center" }}>{p.sentence}</p>
-
               <div className={`lp-slot ${status === "correct" ? "good" : status === "wrong" ? "bad" : ""}`} style={{ justifyContent: "center" }}>
                 {placed.map((word, i) => (
                   <button key={`placed-${i}-${word}`} type="button" className={`lp-tile ${color(word)}`} onClick={() => removeWord(i)}>{word}</button>
                 ))}
-                {placed.length === 0 && <span className="dim font-semibold">Câu của em ở đây</span>}
+                {placed.length === 0 ? <span className="dim font-semibold">Câu của em ở đây</span> : <b style={{ fontSize: "1.5rem" }}>{p.end}</b>}
               </div>
 
               <p className="lp-line" role="status">
-                {status === "correct" ? <span className="text-success">Đúng rồi!</span> : status === "wrong" ? <>Đáp án: <span className="text-primary">{p.original}</span></> : null}
+                {status === "correct" ? <span className="text-success">Đúng rồi!</span> : status === "wrong" ? <>Đáp án: <span className="text-primary">{p.original}{p.end}</span></> : null}
               </p>
 
               <div className="lp-bank">
@@ -128,7 +132,8 @@ const SentencePuzzle = () => {
                 ))}
               </div>
 
-              <div className="lp-center">
+              <div className="lp-center" style={{ display: "flex", justifyContent: "center", alignItems: "center" }}>
+                <button type="button" className="round" style={{ marginRight: 14 }} onClick={() => speakUS(p.original + p.end, 0.8)} aria-label="Nghe câu mẫu"><Volume2 className="h-5 w-5" aria-hidden /></button>
                 <button type="button" className="go" style={{ minWidth: 220 }} onClick={checkAnswer} disabled={!ready}>Kiểm tra</button>
               </div>
             </div>

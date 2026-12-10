@@ -66,8 +66,12 @@ export const Bulbs = ({ total, current, state }: { total: number; current: numbe
 };
 
 /** Các đáp án dạng viên thuốc. reveal = hiện đúng / sai; không reveal = chỉ tô đáp án đã chọn. */
-export const Answers = ({ opts, selected, ans, reveal, onPick, onSpeak }: {
+export const Answers = ({ opts, selected, ans, reveal, onPick, onSpeak, marks, notes }: {
   opts: string[]; selected: number | null; ans: number; reveal: boolean; onPick: (idx: number) => void; onSpeak?: (text: string) => void;
+  /** Đoạn chữ gạch chân của từng đáp án [bắt đầu, kết thúc). */
+  marks?: ([number, number] | undefined)[];
+  /** Dòng nhỏ dưới đáp án, chỉ hiện sau khi chọn (ví dụ phiên âm). */
+  notes?: string[];
 }) => {
   const two = !onSpeak && opts.every((o) => o.length <= 30);
   return (
@@ -84,7 +88,7 @@ export const Answers = ({ opts, selected, ans, reveal, onPick, onSpeak }: {
         const button = (
           <button key={idx} type="button" className={`a ${state} ${opt.length > 46 ? "long" : ""}`} onClick={() => onPick(idx)}>
             <span className={`bb bb--${LETTERS[idx % 4]}`}>{String.fromCharCode(65 + idx)}</span>
-            <span className="lp-opt">{opt}</span>
+            <span className="lp-opt">{marks?.[idx] ? <>{opt.slice(0, marks[idx][0])}<u>{opt.slice(...marks[idx])}</u>{opt.slice(marks[idx][1])}</> : opt}{notes && <small>{selected === null ? "/ ··· /" : notes[idx]}</small>}</span>
             {mark}
           </button>
         );

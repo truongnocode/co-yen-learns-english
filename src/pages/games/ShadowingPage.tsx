@@ -1,18 +1,16 @@
 import { useState, useEffect, useRef } from "react";
 import { useParams } from "react-router-dom";
-import { motion } from "framer-motion";
-import { Play, Mic, Square, SkipForward, Eye, EyeOff, Volume2, Sparkles } from "lucide-react";
+import { ChevronRight, Mic, Sparkles, Square, Volume2 } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
 import type { VocabItem } from "@/data/types";
 import { speakUS } from "@/lib/tts";
 import { startRecording, stopRecording, isRecordingSupported, getAudioUrl } from "@/lib/recorder";
-import PageShell from "@/components/PageShell";
-import PageBack from "@/components/PageBack";
 import { SpeakingFeedback } from "@/components/SpeakingFeedback";
 import { gradeSpeaking, type SpeakingVerdict } from "@/lib/api-client";
 import { useAuth } from "@/contexts/AuthContext";
 import { useToast } from "@/hooks/use-toast";
-
+import { Bear, Say, orn } from "@/noel/ui";
+import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -24,12 +22,12 @@ function shuffle<T>(arr: T[]): T[] {
 }
 
 type Phase = "listen" | "mumble" | "shadow" | "blind" | "record" | "done";
-const PHASES: { key: Phase; label: string; icon: typeof Play; desc: string }[] = [
-  { key: "listen", label: "1. Nghe thấm", icon: Volume2, desc: "Nghe kỹ câu mẫu, không lặp lại" },
-  { key: "mumble", label: "2. Đọc nhẩm", icon: Eye, desc: "Nghe + đọc text, mấp máy môi theo" },
-  { key: "shadow", label: "3. Shadow có text", icon: Play, desc: "Đọc to theo cùng lúc, nhìn text" },
-  { key: "blind", label: "4. Shadow không text", icon: EyeOff, desc: "Đọc theo chỉ bằng tai" },
-  { key: "record", label: "5. Ghi âm", icon: Mic, desc: "Thu âm giọng nói của em" },
+const PHASES: { key: Phase; label: string; desc: string }[] = [
+  { key: "listen", label: "Bước 1 · Nghe", desc: "Nghe kỹ câu mẫu, chưa cần đọc." },
+  { key: "mumble", label: "Bước 2 · Đọc nhẩm", desc: "Vừa nghe vừa mấp máy môi theo." },
+  { key: "shadow", label: "Bước 3 · Nhìn chữ, đọc to", desc: "Đọc to cùng lúc với cô." },
+  { key: "blind", label: "Bước 4 · Không nhìn chữ", desc: "Chỉ nghe rồi đọc theo." },
+  { key: "record", label: "Bước 5 · Thu âm", desc: "Thu giọng của em để nghe lại." },
 ];
 
 const ShadowingPage = () => {
@@ -145,158 +143,73 @@ const ShadowingPage = () => {
 
   const showText = phase === "mumble" || phase === "shadow";
 
-  if (loading) return (
-    <PageShell><div className="flex items-center justify-center pt-40">
-      <motion.div animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-        className="w-8 h-8 border-3 border-primary border-t-transparent rounded-full" />
-    </div></PageShell>
+  if (loading) return <LoadingPage />;
+
+  if (phase === "done") return (
+    <LearnPage title="Luyện nói theo">
+      <EndScreen score={sentences.length} total={sentences.length} big={sentences.length} unit="cụm từ" stars={3} title="Nói hay lắm!" text={`Em đã luyện ${sentences.length} cụm từ`}>
+        <GameActions again="Luyện lại" onAgain={() => { setCurrent(0); setPhase("listen"); setRecordingUrl(null); setRecordingBlob(null); setVerdict(null); }} />
+      </EndScreen>
+    </LearnPage>
   );
 
+  const phaseIdx = PHASES.findIndex((p) => p.key === phase);
+  const step = PHASES[phaseIdx];
+  const recorded = phase === "record" && !recording && !!recordingBlob;
+
   return (
-    <PageShell>
-      <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-        <div className="flex items-center gap-3 mb-6">
-          <PageBack />
-          <span className="ml-auto text-xs bg-primary text-primary-foreground px-3 py-1.5 rounded-full font-bold">
-            {current + 1}/{sentences.length}
-          </span>
+    <LearnPage title="Luyện nói theo">
+      <div className="lp-body lp-body--top">
+        <Bulbs total={sentences.length} current={current} />
+        <div className="lp-steps" aria-hidden="true">
+          {PHASES.map((p, i) => <i key={p.key} className={i === phaseIdx ? "on" : i < phaseIdx ? "ok" : ""} />)}
         </div>
 
-        <h1 className="font-display font-extrabold text-2xl text-foreground mb-1">Luyện Shadowing</h1>
-        <p className="text-muted-foreground text-base mb-6">Nghe và nhại lại theo giọng bản xứ</p>
+        <div className="lp-mid">
+          <div className="lp-guide"><Bear /><Say who={step.label}>{step.desc}</Say></div>
 
-        {phase === "done" ? (
-          <motion.div initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
-            className="bg-card rounded-2xl p-8 text-center shadow-2 border border-border">
-            <span className="text-6xl block mb-4">🎤🎉</span>
-            <h2 className="font-display font-extrabold text-2xl text-foreground mb-2">Hoàn thành!</h2>
-            <p className="text-muted-foreground text-base mb-6">Em đã luyện {sentences.length} cụm từ</p>
-            <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}
-              onClick={() => { setCurrent(0); setPhase("listen"); setRecordingUrl(null); setRecordingBlob(null); setVerdict(null); }}
-              className="bg-primary text-primary-foreground rounded-2xl px-8 py-3 font-display font-extrabold shadow-1 btn-press">
-              Luyện lại
-            </motion.button>
-          </motion.div>
-        ) : (
-          <>
-            {/* Phase indicators */}
-            <div className="flex gap-1 mb-6">
-              {PHASES.map((p) => (
-                <div key={p.key} className={`flex-1 h-1.5 rounded-full transition-colors ${
-                  p.key === phase ? "bg-primary" :
-                  PHASES.findIndex((x) => x.key === p.key) < PHASES.findIndex((x) => x.key === phase) ? "bg-success" :
-                  "bg-muted"
-                }`} />
-              ))}
+          <div className="lp-phrase">
+            {showText || phase === "listen" ? (
+              <>
+                <b>{sentences[current]?.en}</b>
+                {showText && <span>{sentences[current]?.vi}</span>}
+              </>
+            ) : phase === "blind" ? (
+              <span>Chữ đã ẩn. Em nghe và đọc theo nhé.</span>
+            ) : phase === "record" && !recorded ? (
+              <span>{recording ? "Đang thu âm… Chạm lần nữa để dừng." : "Chạm quả châu đỏ để thu âm."}</span>
+            ) : null}
+          </div>
+
+          <div className="lp-ctl">
+            <button type="button" onClick={speak}><span className={orn("ice")}><Volume2 aria-hidden /></span>Nghe</button>
+            {phase === "record"
+              ? <button type="button" onClick={handleRecord} className={recording ? "live" : ""}><span className={orn("red")}>{recording ? <Square aria-hidden /> : <Mic aria-hidden />}</span>{recording ? "Dừng" : "Thu âm"}</button>
+              : <button type="button" onClick={nextPhase}><span className={orn("gold")}><ChevronRight aria-hidden /></span>Bước tiếp</button>}
+          </div>
+
+          {recordingUrl && (
+            <div className="lp-center" style={{ marginBottom: 18 }}>
+              <p className="lp-note" style={{ margin: "0 0 8px" }}>Giọng của em</p>
+              <audio ref={audioRef} src={recordingUrl} controls style={{ width: "100%", height: 48 }} />
             </div>
+          )}
 
-            {/* Current phase info */}
-            <div className="bg-card rounded-2xl p-5 mb-4 shadow-1 border border-border">
-              <div className="flex items-center gap-2 mb-2">
-                {(() => { const P = PHASES.find((p) => p.key === phase); return P ? <P.icon className="h-5 w-5 text-primary" /> : null; })()}
-                <span className="font-display font-extrabold text-sm text-primary">
-                  {PHASES.find((p) => p.key === phase)?.label}
-                </span>
-              </div>
-              <p className="text-xs text-muted-foreground">
-                {PHASES.find((p) => p.key === phase)?.desc}
-              </p>
-            </div>
-
-            {/* Sentence display */}
-            <div className="bg-card rounded-2xl p-6 mb-4 shadow-1 border border-border text-center">
-              {showText || phase === "listen" ? (
-                <>
-                  <p className="font-display font-extrabold text-xl text-foreground mb-2">{sentences[current]?.en}</p>
-                  {showText && <p className="text-sm text-muted-foreground">{sentences[current]?.vi}</p>}
-                </>
-              ) : phase === "blind" ? (
-                <p className="text-muted-foreground text-sm italic">Chỉ nghe, không nhìn text</p>
-              ) : phase === "record" ? (
-                <p className="text-muted-foreground text-sm">{recording ? "Đang ghi âm..." : "Nhấn nút micro để bắt đầu"}</p>
-              ) : null}
-            </div>
-
-            {/* Controls */}
-            <div className="flex items-center justify-center gap-4 mb-6">
-              <motion.button whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}
-                onClick={speak}
-                className="w-14 h-14 rounded-full bg-accent2 text-accent2-foreground flex items-center justify-center shadow-1">
-                <Volume2 className="h-6 w-6" />
-              </motion.button>
-
-              {phase === "record" ? (
-                <motion.button whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}
-                  onClick={handleRecord}
-                  className={`w-16 h-16 rounded-full flex items-center justify-center shadow-1 ${
-                    recording ? "bg-destructive text-destructive-foreground animate-pulse" : "bg-accent text-accent-foreground"
-                  }`}>
-                  {recording ? <Square className="h-6 w-6" /> : <Mic className="h-7 w-7" />}
-                </motion.button>
-              ) : (
-                <motion.button whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}
-                  onClick={nextPhase}
-                  className="w-16 h-16 rounded-full bg-primary text-primary-foreground flex items-center justify-center shadow-1">
-                  <SkipForward className="h-7 w-7" />
-                </motion.button>
+          {phase === "record" && !recording && (
+            <div className="fin__acts" style={{ marginTop: 0 }}>
+              {recorded && !verdict && (
+                <button type="button" className="ghost" style={{ minHeight: 58 }} onClick={handleGradeWithAI} disabled={scoring}>
+                  <Sparkles aria-hidden />{scoring ? "Đang chấm…" : "Nhờ cô AI chấm"}
+                </button>
               )}
+              <button type="button" className="go" onClick={nextSentence}>{current < sentences.length - 1 ? "Câu tiếp" : "Xong rồi"}</button>
             </div>
+          )}
 
-            {/* Recording playback */}
-            {recordingUrl && (
-              <div className="bg-card rounded-2xl p-4 mb-4 shadow-1 border border-border">
-                <p className="text-xs font-bold text-foreground mb-2">Bản ghi âm của em:</p>
-                <audio ref={audioRef} src={recordingUrl} controls className="w-full h-10" />
-              </div>
-            )}
-
-            {/* AI feedback */}
-            {phase === "record" && !recording && recordingBlob && !verdict && (
-              <motion.button
-                initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
-                whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}
-                onClick={handleGradeWithAI}
-                disabled={scoring}
-                className="w-full mb-3 bg-accent2 text-accent2-foreground rounded-2xl py-3 font-display font-extrabold shadow-1 inline-flex items-center justify-center gap-2 disabled:opacity-60"
-              >
-                {scoring ? (
-                  <>
-                    <motion.div
-                      animate={{ rotate: 360 }}
-                      transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-                      className="w-4 h-4 border-2 border-white border-t-transparent rounded-full"
-                    />
-                    Đang chấm…
-                  </>
-                ) : (
-                  <>
-                    <Sparkles className="h-4 w-4" /> Cô AI chấm giúp em
-                  </>
-                )}
-              </motion.button>
-            )}
-
-            {verdict && (
-              <div className="mb-4">
-                <SpeakingFeedback verdict={verdict} />
-              </div>
-            )}
-
-            {/* Next sentence */}
-            {(phase === "record" && !recording) && (
-              <motion.button
-                initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
-                whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}
-                onClick={nextSentence}
-                className="w-full bg-accent text-accent-foreground rounded-2xl py-3.5 font-display font-extrabold shadow-1 btn-press"
-              >
-                {current < sentences.length - 1 ? "Câu tiếp theo" : "Hoàn thành"}
-              </motion.button>
-            )}
-          </>
-        )}
+          {verdict && <SpeakingFeedback verdict={verdict} />}
+        </div>
       </div>
-    </PageShell>
+    </LearnPage>
   );
 };
 

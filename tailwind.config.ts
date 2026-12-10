@@ -16,7 +16,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ["Baloo 2", "system-ui", "cursive"],
+        display: ["Bricolage Grotesque", "Be Vietnam Pro", "system-ui", "sans-serif"],
         body: ["Be Vietnam Pro", "system-ui", "sans-serif"],
         reading: ["Lexend", "system-ui", "sans-serif"],
       },

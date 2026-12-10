@@ -52,13 +52,13 @@ const CountdownTimer = ({ minutes, onTimeUp, started, deadline }: CountdownTimer
 
   return (
     <div
-      className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-sm font-bold transition-colors ${
+      className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-full border-2 px-4 font-display text-base font-extrabold tabular-nums ${
         isUrgent
-          ? "bg-destructive/10 text-destructive border border-destructive/30 animate-pulse"
-          : "bg-card text-foreground border border-border shadow-1"
+          ? "animate-pulse border-destructive bg-destructive/10 text-destructive"
+          : "border-border bg-card text-foreground"
       }`}
     >
-      <Timer className="h-3.5 w-3.5" />
+      <Timer className="h-4 w-4" aria-hidden />
       {String(mm).padStart(2, "0")}:{String(ss).padStart(2, "0")}
     </div>
   );

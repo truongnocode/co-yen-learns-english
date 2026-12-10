@@ -1,102 +1,105 @@
-import { motion } from "framer-motion";
-import { Trophy, BookOpen, Target, ArrowRight } from "lucide-react";
-import { useNavigate } from "react-router-dom";
-import { useAuth } from "@/contexts/AuthContext";
-import { useEffect, useState } from "react";
-import { getProgress, type UserProgress } from "@/lib/progress";
-import PageShell from "@/components/PageShell";
+import { useState, type CSSProperties, type FormEvent } from 'react';
+import { Link } from 'react-router-dom';
+import { useQuery } from '@tanstack/react-query';
+import { PawPrint, Pencil, Trophy } from 'lucide-react';
+import PageShell from '@/components/PageShell';
+import { useAuth } from '@/contexts/AuthContext';
+import { getSpecies } from '@/data/pets';
+import { examRef, loadMyReviews, loadMySubmissions, type MySubmission } from '@/lib/examHistory';
+import { getNextStage, getPetData, getStageLabel, PET_STAGES } from '@/lib/pet';
+import { calcXP, getProgress } from '@/lib/progress';
+import { Emo, ORN_COLORS, Pic, Say, Sheet, Waiting, orn, vnNumber } from '@/noel/ui';
 
-const smooth = { duration: 0.7, ease: [0.22, 1, 0.36, 1] as const };
+const SPOTS = [[38, 40], [61, 40], [26, 58], [50, 60], [74, 58], [15, 77], [33, 80], [50, 81], [67, 80], [85, 77]];
+const day = (at: number) => new Date(at).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' });
+const title = (s: MySubmission) => s.examTitle || 'Bài đã nộp';
 
-const ProgressPage = () => {
+function NameSheet({ onClose }: { onClose: () => void }) {
+  const { profile, completeOnboarding } = useAuth();
+  const [name, setName] = useState(profile?.studentName ?? '');
+  const [state, setState] = useState<'idle' | 'saving' | 'error'>('idle');
+  const save = async (event: FormEvent) => {
+    event.preventDefault();
+    if (!name.trim() || !profile?.grade || !profile.phone) return;
+    setState('saving');
+    try { await completeOnboarding({ studentName: name.trim(), grade: profile.grade, phone: profile.phone }); onClose(); } catch { setState('error'); }
+  };
+  return <Sheet open onOpenChange={open => { if (!open) onClose(); }} title="Tên của em">
+    <form onSubmit={save}>
+      <label className="field">Họ và tên<input value={name} onChange={e => setName(e.target.value)} maxLength={100} autoComplete="name" /></label>
+      {state === 'error' && <p className="onb__err" role="alert">Chưa lưu được. Em thử lại nhé.</p>}
+      <div className="sheet__acts"><button type="submit" className="go go--wide" disabled={!name.trim() || state === 'saving'}>{state === 'saving' ? 'Đang lưu…' : 'Lưu'}</button></div>
+    </form>
+  </Sheet>;
+}
+
+/** «Của em»: cây thông treo điểm các đề đã nộp, nhật ký kèm lời cô, số liệu học và bạn đồng hành. */
+export default function ProgressPage() {
   const { user, profile } = useAuth();
-  const navigate = useNavigate();
-  const [progress, setProgress] = useState<UserProgress | null>(null);
+  const [rename, setRename] = useState(false);
+  const [all, setAll] = useState(false);
+  const progressQuery = useQuery({ queryKey: ['progress', user?.uid], queryFn: () => getProgress(user!.uid), enabled: !!user, staleTime: 60_000 });
+  const subsQuery = useQuery({ queryKey: ['my-submissions', user?.uid], queryFn: () => loadMySubmissions(user!.uid), enabled: !!user, staleTime: 60_000 });
+  const subs = subsQuery.data ?? [];
+  const recent = subs.slice(0, 12);
+  const { data: reviews = {} } = useQuery({ queryKey: ['my-reviews', user?.uid, recent.map(s => s.id).join()], queryFn: () => loadMyReviews(recent.map(s => s.id)), enabled: recent.length > 0, staleTime: 60_000 });
+  const { data: pet } = useQuery({ queryKey: ['pet', user?.uid], queryFn: () => getPetData(user!.uid), enabled: !!user });
+  if (!user || progressQuery.isLoading || subsQuery.isLoading) return <PageShell><Waiting>Đang trang trí cây thông…</Waiting></PageShell>;
 
-  useEffect(() => {
-    if (user) getProgress(user.uid).then(setProgress);
-    else setProgress(null);
-  }, [user]);
+  const progress = progressQuery.data;
+  const name = (profile?.studentName || '').trim().split(/\s+/).pop() || 'em';
+  const graded = subs.filter(s => s.total > 0);
+  const average = graded.length ? graded.reduce((sum, s) => sum + s.score, 0) / graded.length : null;
+  const hung = graded.slice(0, SPOTS.length).reverse();
+  const diary = [
+    ...subs.map(s => ({ key: s.id, at: s.finishedAt, score: s.total > 0 ? vnNumber(s.score) : '–', title: title(s), note: `${day(s.finishedAt)} · ${s.mode === 'test' ? 'Kiểm tra' : 'Luyện tập'}${s.total ? ` · đúng ${s.correct}/${s.total} câu` : ''}`, to: examRef(s.examId)?.to, review: reviews[s.id], waits: s.mode === 'test' && s.manual > 0 })),
+    ...(progress?.quizHistory ?? []).map((q, i) => ({ key: `quiz-${i}`, at: new Date(q.date).getTime(), score: vnNumber(q.total ? q.score / q.total * 10 : 0), title: q.unit === 'dynamic' ? `Đề tự tạo · Lớp ${q.grade}` : `Bài tập Unit ${q.unit} · Lớp ${q.grade}`, note: `${day(new Date(q.date).getTime())} · đúng ${q.score}/${q.total} câu`, to: undefined, review: undefined, waits: false })),
+  ].sort((a, b) => b.at - a.at);
+  const next = pet ? getNextStage(pet.stage) : null;
+  const from = pet ? PET_STAGES.find(s => s.stage === pet.stage)!.threshold : 0;
 
-  const stats = [
-    { icon: BookOpen, label: "Từ đã học", value: progress ? String(progress.wordsLearned.length) : "0", fill: "bg-accent2 text-accent2-foreground" },
-    { icon: Target, label: "Quiz xong", value: progress ? String(progress.quizzesDone) : "0", fill: "bg-success text-success-foreground" },
-    { icon: Trophy, label: "Điểm cao", value: progress ? `${progress.highScore}%` : "—", fill: "bg-accent text-accent-foreground" },
-  ];
-
-  return (
-    <PageShell>
-      <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-        <motion.div initial={{ opacity: 0, y: 20, filter: "blur(6px)" }} animate={{ opacity: 1, y: 0, filter: "blur(0px)" }} transition={smooth}>
-          <h1 className="font-display font-extrabold text-3xl text-foreground mb-2">📊 Tiến trình của em</h1>
-          <p className="text-muted-foreground mb-8">Theo dõi quá trình học tập</p>
-        </motion.div>
-
-        {!user ? (
-          <motion.div initial={{ opacity: 0, y: 20, filter: "blur(6px)" }} animate={{ opacity: 1, y: 0, filter: "blur(0px)" }} transition={{ ...smooth, delay: 0.1 }}
-            className="bg-card border border-border rounded-2xl p-8 shadow-1 text-center">
-            <span className="text-5xl mb-3 block">🚀</span>
-            <h3 className="font-display font-extrabold text-xl text-foreground mb-2">Đang chuẩn bị tiến trình</h3>
-            <p className="text-sm text-muted-foreground">Hệ thống sẽ tự lưu tiến trình trên thiết bị này.</p>
-          </motion.div>
-        ) : (
-          <>
-            <motion.div initial={{ opacity: 0, y: 20, filter: "blur(6px)" }} animate={{ opacity: 1, y: 0, filter: "blur(0px)" }} transition={{ ...smooth, delay: 0.1 }}
-              className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mb-8">
-              {stats.map((s, i) => (
-                <motion.div key={s.label} initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }}
-                  transition={{ ...smooth, delay: 0.15 + i * 0.05 }}
-                  className="bg-card border border-border rounded-2xl p-5 shadow-1 flex flex-col items-center text-center gap-3 transition-all hover:-translate-y-0.5 hover:shadow-2">
-                  <div className={`${s.fill} p-3 rounded-2xl shadow-1`}><s.icon className="h-5 w-5" /></div>
-                  <span className="font-display font-extrabold text-2xl text-foreground">{s.value}</span>
-                  <span className="text-sm text-muted-foreground font-medium">{s.label}</span>
-                </motion.div>
-              ))}
-            </motion.div>
-
-            {progress && progress.quizHistory.length > 0 && (
-              <motion.div initial={{ opacity: 0, y: 20, filter: "blur(6px)" }} animate={{ opacity: 1, y: 0, filter: "blur(0px)" }} transition={{ ...smooth, delay: 0.2 }}
-                className="bg-card border border-border rounded-2xl p-6 shadow-1 mb-8">
-                <h3 className="font-display font-extrabold text-lg text-foreground mb-4">📝 Lịch sử làm bài</h3>
-                <div className="space-y-3">
-                  {progress.quizHistory.slice(-10).reverse().map((h, i) => {
-                    const pct = Math.round((h.score / h.total) * 100);
-                    const isGood = pct >= 70;
-                    return (
-                      <motion.div key={i} initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.04 }}
-                        className="flex items-center justify-between p-3 bg-muted/40 rounded-2xl">
-                        <div className="flex items-center gap-3">
-                          <div className={`w-10 h-10 rounded-xl flex items-center justify-center text-xs font-bold ${isGood ? "bg-success text-success-foreground" : "bg-accent text-accent-foreground"}`}>
-                            {pct}%
-                          </div>
-                          <div>
-                            <p className="text-base font-bold text-foreground">Lớp {h.grade} — Unit {h.unit}</p>
-                            <p className="text-sm text-muted-foreground">{new Date(h.date).toLocaleDateString("vi-VN")}</p>
-                          </div>
-                        </div>
-                        <span className="text-sm font-bold text-muted-foreground">{h.score}/{h.total}</span>
-                      </motion.div>
-                    );
-                  })}
-                </div>
-              </motion.div>
-            )}
-
-            {profile?.grade && (
-              <motion.button
-                initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ ...smooth, delay: 0.3 }}
-                whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}
-                onClick={() => navigate(`/grade/${profile.grade}`)}
-                className="w-full bg-accent2 text-accent2-foreground rounded-2xl py-4 font-display font-extrabold text-center shadow-1 btn-press inline-flex items-center justify-center gap-2"
-              >
-                Tiếp tục học <ArrowRight className="h-5 w-5" />
-              </motion.button>
-            )}
-          </>
-        )}
+  return <PageShell>
+    <main className="nx-top">
+      <div className="head"><h1>Cây thông của <span className="shine">{name}</span></h1></div>
+      <div className="mine">
+        <div>
+          <div className="xtree">
+            <Pic name="tree-bare" className="tree__img" /><Emo name="star" className="tree__star" />
+            {SPOTS.map(([x, y], i) => {
+              const s = hung[i];
+              const style = { '--x': `${x}%`, '--y': `${y}%`, '--dl': `${i * 0.05}s` } as CSSProperties;
+              return s
+                ? <span key={s.id} role="img" aria-label={`${title(s)}: ${vnNumber(s.score)} điểm`} title={title(s)} className={orn(ORN_COLORS[i % ORN_COLORS.length])} style={style}>{vnNumber(s.score)}</span>
+                : <span key={i} className="bb bb--glass" style={style} aria-hidden="true" />;
+            })}
+          </div>
+          <p className="tree__cap">{hung.length >= SPOTS.length ? 'Cây thông đã đầy quả châu!' : hung.length ? 'Nộp thêm đề để treo thêm quả châu.' : 'Mỗi đề em nộp là một quả châu.'}</p>
+        </div>
+        <div>
+          <p className="statline">{subs.length ? <>Em đã nộp <b>{subs.length} đề</b>{average !== null && <>, điểm trung bình <b>{vnNumber(average)}</b></>}. </> : <>Em chưa nộp đề nào. </>}Em biết <b>{progress?.wordsLearned?.length ?? 0} từ</b>, làm <b>{progress?.quizzesDone ?? 0} bài tập</b>, được <b>{progress ? calcXP(progress) : 0} điểm</b>.</p>
+          {subsQuery.isError && <p className="dim mt-3" role="alert">Chưa tải được bài đã nộp. Em mở lại trang nhé.</p>}
+          {diary.length > 0 && <div className="tl">
+            {diary.slice(0, all ? 60 : 5).map(row => <div className="tl__i" key={row.key}>
+              <span className="sc num">{row.score}</span>{row.to ? <Link to={row.to}><b>{row.title}</b></Link> : <b>{row.title}</b>}
+              <small>{row.note}</small>
+              {row.review?.writingScore !== null && row.review?.writingScore !== undefined && <small>Cô chấm phần viết: {vnNumber(row.review.writingScore)} điểm</small>}
+              {row.review?.comment ? <Say who="Cô Yến viết">{row.review.comment}</Say> : row.waits && !row.review && <small>Phần viết đang chờ cô chấm</small>}
+            </div>)}
+          </div>}
+          {diary.length > 5 && !all && <button type="button" className="ghost mb-4" onClick={() => setAll(true)}>Xem thêm</button>}
+          <Link to="/pet" className="petline">
+            <img src={getSpecies(pet?.type ?? 'rabbit').img} alt="" />
+            <span className="min-w-0 flex-1"><b>{pet ? pet.name : 'Chọn bạn đồng hành'}</b><small>{!pet ? 'Bạn nhỏ lớn lên khi em làm bài đúng' : next ? `${getStageLabel(pet.stage)} · thêm ${next.threshold - pet.energy} năng lượng nữa là lớn` : `${getStageLabel(pet.stage)} · cấp cao nhất`}</small>
+              {pet && <span className="bar"><i style={{ width: `${next ? Math.min(100, (pet.energy - from) / (next.threshold - from) * 100) : 100}%` }} /></span>}</span>
+          </Link>
+          <div className="extras extras--l">
+            <Link className="ghost" to={`/leaderboard${profile?.grade ? `?grade=${profile.grade}` : ''}`}><Trophy aria-hidden /> Bảng xếp hạng</Link>
+            <Link className="ghost" to="/pet"><PawPrint aria-hidden /> Bạn đồng hành</Link>
+            {profile?.studentName && <button type="button" className="ghost" onClick={() => setRename(true)}><Pencil aria-hidden /> Sửa tên</button>}
+          </div>
+        </div>
       </div>
-    </PageShell>
-  );
-};
-
-export default ProgressPage;
+    </main>
+    {rename && <NameSheet onClose={() => setRename(false)} />}
+  </PageShell>;
+}

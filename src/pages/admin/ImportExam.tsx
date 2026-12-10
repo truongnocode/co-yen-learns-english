@@ -4,17 +4,9 @@
  */
 
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
-import { Textarea } from "@/components/ui/textarea";
+import { Link } from "react-router-dom";
+import { Upload } from "lucide-react";
+import { TeacherBar } from "@/components/admin/teacherUi";
 import { useToast } from "@/hooks/use-toast";
 import {
   importExam,
@@ -66,11 +58,11 @@ export default function ImportExamPage() {
           attempts: res.attempts,
         });
       }
-      toast({ title: "Trích xuất thành công", description: `Claude attempts: ${preview?.attempts ?? "?"}` });
+      toast({ title: "Đã đọc xong file", description: "Cô xem lại rồi bấm lưu." });
     } catch (e) {
       toast({
         variant: "destructive",
-        title: "Trích xuất lỗi",
+        title: "Chưa đọc được file",
         description: (e as Error).message,
       });
     } finally {
@@ -82,10 +74,9 @@ export default function ImportExamPage() {
     if (!preview) return;
     setSaving(true);
     try {
-      const res = await saveImportResult(preview.result, overwrite);
+      await saveImportResult(preview.result, overwrite);
       toast({
-        title: "Đã lưu",
-        description: `Firestore: ${res.docPath}`,
+        title: "Đã lưu đề",
       });
       setPreview(null);
       setFile(null);
@@ -94,13 +85,13 @@ export default function ImportExamPage() {
       if (err.status === 409) {
         toast({
           variant: "destructive",
-          title: "Đã tồn tại",
-          description: "Bật 'Ghi đè' nếu muốn thay thế bản cũ.",
+          title: "Đề này đã có",
+          description: "Cô đánh dấu «Thay bản cũ» nếu muốn thay.",
         });
       } else {
         toast({
           variant: "destructive",
-          title: "Lưu lỗi",
+          title: "Chưa lưu được",
           description: err.message,
         });
       }
@@ -110,96 +101,66 @@ export default function ImportExamPage() {
   }
 
   return (
-    <div className="max-w-3xl space-y-6">
-      <div>
-        <h2 className="font-display text-2xl font-bold text-foreground">Import nội dung</h2>
-        <p className="text-base text-muted-foreground">
-          Tải lên file PDF hoặc Word (.docx). Claude sẽ phân tích nội dung và
-          tạo JSON theo đúng schema. Duyệt preview rồi lưu vào Firestore.
-        </p>
-      </div>
-
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-        <div className="space-y-2">
-          <Label>Loại nội dung</Label>
-          <Select value={mode} onValueChange={(v) => setMode(v as Mode)}>
-            <SelectTrigger>
-              <SelectValue />
-            </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="exam">Đề thi (MCQ/cloze/reading/writing)</SelectItem>
-              <SelectItem value="sgk_unit">Unit SGK (vocab/grammar/exercises)</SelectItem>
-            </SelectContent>
-          </Select>
-        </div>
-
-        <div className="space-y-2">
-          <Label>Lớp</Label>
-          <Select
-            value={String(grade)}
-            onValueChange={(v) => setGrade(parseInt(v, 10))}
-          >
-            <SelectTrigger>
-              <SelectValue />
-            </SelectTrigger>
-            <SelectContent>
+    <>
+      <TeacherBar title="Thêm đề" sub="từ file PDF hoặc Word">
+        <Link className="ghost adm-btn" to="/admin/exams">Đề đã thêm</Link>
+      </TeacherBar>
+      <div className="adm-page">
+        <div className="adm-fields">
+          <label className="adm-field">
+            Đây là
+            <select className="adm-input" value={mode} onChange={(e) => setMode(e.target.value as Mode)}>
+              <option value="exam">Đề thi</option>
+              <option value="sgk_unit">Bài trong sách giáo khoa</option>
+            </select>
+          </label>
+          <label className="adm-field">
+            Lớp
+            <select className="adm-input" value={grade} onChange={(e) => setGrade(parseInt(e.target.value, 10))}>
               {[3, 4, 5, 6, 7, 8, 9, 10].map((g) => (
-                <SelectItem key={g} value={String(g)}>
-                  Lớp {g}
-                </SelectItem>
+                <option key={g} value={g}>Lớp {g}</option>
               ))}
-            </SelectContent>
-          </Select>
-        </div>
-
-        {mode === "sgk_unit" && (
-          <div className="space-y-2">
-            <Label>Unit key</Label>
-            <Input
-              value={unitKey}
-              onChange={(e) => setUnitKey(e.target.value)}
-              placeholder="e.g. 0, 1, 2"
-            />
-          </div>
-        )}
-
-        <div className="space-y-2 md:col-span-2">
-          <Label>File (PDF/DOCX, tối đa 20MB)</Label>
-          <Input
-            type="file"
-            accept=".pdf,.docx,.doc,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-            onChange={(e) => setFile(e.target.files?.[0] ?? null)}
-          />
-          {file && (
-            <p className="text-sm text-muted-foreground">
-              {file.name} — {(file.size / 1024 / 1024).toFixed(2)} MB
-            </p>
+            </select>
+          </label>
+          {mode === "sgk_unit" && (
+            <label className="adm-field">
+              Số thứ tự bài (Unit)
+              <input className="adm-input" value={unitKey} onChange={(e) => setUnitKey(e.target.value)} placeholder="Ví dụ: 0, 1, 2" />
+            </label>
           )}
         </div>
-      </div>
 
-      <div className="flex items-center gap-3">
-        <Button onClick={onExtract} disabled={!canSubmit}>
-          {busy ? "Đang xử lý…" : "Trích xuất"}
-        </Button>
-        {busy && (
-          <p className="text-sm text-muted-foreground">
-            Claude đang đọc file, có thể mất 30-90 giây…
-          </p>
+        <div>
+          <label className="adm-file">
+            <input
+              type="file"
+              accept=".pdf,.docx,.doc,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+              onChange={(e) => setFile(e.target.files?.[0] ?? null)}
+            />
+            <span className="ghost"><Upload aria-hidden />{file ? "Chọn file khác" : "Chọn file"}</span>
+          </label>
+          <p className="nx-lead adm-pre">{file ? `${file.name} · ${(file.size / 1024 / 1024).toLocaleString("vi-VN", { maximumFractionDigits: 1 })} MB` : "File PDF hoặc Word, tối đa 20 MB."}</p>
+        </div>
+
+        <div>
+          <button type="button" className="go" onClick={onExtract} disabled={!canSubmit}>
+            {busy ? "Đang đọc file…" : "Đọc file"}
+          </button>
+          {busy && <p className="nx-lead" role="status">Máy đang đọc và tách câu hỏi, mất khoảng 30 đến 90 giây.</p>}
+        </div>
+
+        {preview && (
+          <PreviewPanel
+            preview={preview}
+            overwrite={overwrite}
+            setOverwrite={setOverwrite}
+            onSave={onSave}
+            saving={saving}
+            onChange={(result) => setPreview({ ...preview, result })}
+          />
         )}
       </div>
-
-      {preview && (
-        <PreviewPanel
-          preview={preview}
-          overwrite={overwrite}
-          setOverwrite={setOverwrite}
-          onSave={onSave}
-          saving={saving}
-          onChange={(result) => setPreview({ ...preview, result })}
-        />
-      )}
-    </div>
+    </>
   );
 }
 
@@ -239,41 +200,22 @@ function PreviewPanel({
   const summary = summarize(preview.result);
 
   return (
-    <div className="space-y-4 rounded-2xl border border-border bg-card p-4 shadow-1">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
-        <div>
-          <h3 className="font-display font-bold text-foreground">Preview</h3>
-          <p className="text-base text-muted-foreground">
-            {summary} · {preview.attempts} attempt(s)
-          </p>
-        </div>
-        <div className="flex flex-wrap items-center gap-3 text-base">
-          <label className="flex min-h-11 items-center gap-2 text-foreground">
-            <input
-              type="checkbox"
-              checked={overwrite}
-              onChange={(e) => setOverwrite(e.target.checked)}
-            />
-            Ghi đè nếu đã tồn tại
-          </label>
-          <Button onClick={onSave} disabled={saving || !!jsonError}>
-            {saving ? "Đang lưu…" : "Lưu vào Firestore"}
-          </Button>
-        </div>
-      </div>
-
-      <div className="space-y-2">
-        <Label>JSON (có thể chỉnh sửa trước khi lưu)</Label>
-        <Textarea
-          value={jsonText}
-          onChange={(e) => onJsonEdit(e.target.value)}
-          className="font-mono text-sm h-96"
-        />
-        {jsonError && (
-          <p className="text-sm text-destructive">JSON không hợp lệ: {jsonError}</p>
-        )}
-      </div>
-    </div>
+    <section className="adm-set" style={{ paddingTop: 22 }}>
+      <h2>Cô xem lại rồi lưu</h2>
+      <p className="nx-lead">{summary}</p>
+      <label className="mt-4 flex items-center" style={{ minHeight: 44 }}>
+        <input type="checkbox" checked={overwrite} onChange={(e) => setOverwrite(e.target.checked)} style={{ width: 22, height: 22, marginRight: 10 }} />
+        Thay bản cũ nếu đề này đã có
+      </label>
+      <button type="button" className="go mt-4" onClick={onSave} disabled={saving || !!jsonError}>
+        {saving ? "Đang lưu…" : "Lưu đề"}
+      </button>
+      {jsonError && <p role="alert" className="adm-alert">Nội dung sửa tay bị sai chỗ: {jsonError}</p>}
+      <details className="fold">
+        <summary>Xem và sửa chi tiết</summary>
+        <textarea aria-label="Nội dung chi tiết của đề" value={jsonText} onChange={(e) => onJsonEdit(e.target.value)} className="adm-input font-mono" style={{ height: 380, fontWeight: 400 }} />
+      </details>
+    </section>
   );
 }
 
@@ -287,15 +229,15 @@ function summarize(r: ImportResult): string {
       const bRead =
         (e.partB.reading1?.questions.length ?? 0) +
         (e.partB.reading2?.questions.length ?? 0);
-      return `Exam grade ${e.grade} — "${e.title}" · Part A: ${aCount} MCQ · Part B: ${bCloze} cloze / ${bSigns} signs / ${bRead} reading Q`;
+      return `«${e.title}» · lớp ${e.grade} · ${aCount} câu ngữ pháp, ${bCloze} câu điền từ, ${bSigns} câu biển báo, ${bRead} câu đọc hiểu`;
     }
     case "sgk_unit": {
       const u: SgkUnit = r.unit;
-      return `SGK grade ${r.grade} unit ${r.unitKey} — "${u.title}" · ${u.vocabulary.length} vocab · ${u.exercises.length} MCQ`;
+      return `«${u.title}» · lớp ${r.grade}, bài ${r.unitKey} · ${u.vocabulary.length} từ vựng, ${u.exercises.length} câu hỏi`;
     }
     case "grade10_vocab":
-      return `Grade 10 vocab — ${r.topic.name} · ${r.topic.questions.length} Q`;
+      return `Từ vựng lớp 10 · ${r.topic.name} · ${r.topic.questions.length} câu`;
     case "grade10_grammar":
-      return `Grade 10 grammar — ${r.topic.name}`;
+      return `Ngữ pháp lớp 10 · ${r.topic.name}`;
   }
 }

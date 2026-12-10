@@ -6,31 +6,29 @@
  *   3. Sentence arranging      (free answer — type the full sentence)
  *   4. Sentence rewriting      (free answer — complete with given structure)
  *
+ * One question per screen; the pupil moves freely, then submits the whole section.
+ *
  * Free-writing with AI grading is planned but not shipped yet — it will wire
  * into a `/api/grade/writing` Worker endpoint when that exists.
  */
 
-import { useEffect, useMemo, useState } from "react";
-import { motion } from "framer-motion";
-import {
-  CheckCircle2,
-  XCircle,
-  Trophy,
-  Sparkles,
-} from "lucide-react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { ChevronLeft, LayoutGrid } from "lucide-react";
 import PageShell from "@/components/PageShell";
-import PageBack from "@/components/PageBack";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import ReviewAllAnswers from "@/components/ReviewAllAnswers";
+import { ListPage, TopicRow } from "@/components/grade10/lists";
+import { McqView, PlayBar, PlayScreen, QuestionHead } from "@/components/grade10/play";
+import { Result, TextReview } from "@/components/grade10/result";
+import { useScrollTop } from "@/components/grade10/useScrollTop";
 import { loadGrade10Writing } from "@/data/loader";
 import type {
   Grade10WritingArrangeSection,
   Grade10WritingData,
   Grade10WritingFreeAnswerSection,
-  MCQuestion,
 } from "@/data/types";
 import { matchAnswer } from "@/lib/answerMatch";
+import { compactExamInstruction } from "@/lib/compactExamContent";
+import { Sheet, Waiting } from "@/noel/ui";
 
 type SectionKey =
   | "letterArranging"
@@ -38,99 +36,110 @@ type SectionKey =
   | "sentenceArranging"
   | "sentenceRewriting";
 
-const SECTION_META: Record<
-  SectionKey,
-  { label: string; short: string; emoji: string; kind: "mcq" | "free" }
-> = {
-  letterArranging: { label: "Sắp xếp thư/email", short: "Thư", emoji: "✉️", kind: "mcq" },
-  paragraphArranging: { label: "Sắp xếp đoạn văn", short: "Đoạn văn", emoji: "📄", kind: "mcq" },
-  sentenceArranging: { label: "Sắp xếp câu", short: "Câu", emoji: "🧩", kind: "free" },
-  sentenceRewriting: { label: "Viết lại câu", short: "Viết lại", emoji: "✍️", kind: "free" },
+const SECTION_META: Record<SectionKey, { label: string; kind: "mcq" | "free" }> = {
+  letterArranging: { label: "Sắp xếp thư, email", kind: "mcq" },
+  paragraphArranging: { label: "Sắp xếp đoạn văn", kind: "mcq" },
+  sentenceArranging: { label: "Sắp xếp câu", kind: "free" },
+  sentenceRewriting: { label: "Viết lại câu", kind: "free" },
 };
 
 export default function Grade10WritingPage() {
   const [data, setData] = useState<Grade10WritingData | null>(null);
   const [loading, setLoading] = useState(true);
+  const [active, setActive] = useState<SectionKey | null>(null);
 
   useEffect(() => {
     loadGrade10Writing()
       .then(setData)
       .finally(() => setLoading(false));
   }, []);
+  useScrollTop(active);
 
   const availableSections = useMemo<SectionKey[]>(() => {
     if (!data) return [];
     return (Object.keys(SECTION_META) as SectionKey[]).filter((k) => !!data[k]);
   }, [data]);
 
-  if (loading) {
-    return (
-      <PageShell>
-        <div className="flex items-center justify-center py-24 text-sm text-muted-foreground">
-          Đang tải bài tập…
-        </div>
-      </PageShell>
-    );
-  }
+  if (loading) return <PageShell><Waiting>Đang tải bài tập…</Waiting></PageShell>;
+  if (!data || availableSections.length === 0) return <PageShell><Waiting>Chưa có bài viết nào.</Waiting></PageShell>;
 
-  if (!data || availableSections.length === 0) {
-    return (
-      <PageShell>
-        <p className="py-12 text-center text-sm text-muted-foreground">
-          Chưa có dữ liệu writing. Vào trang admin để import.
-        </p>
-      </PageShell>
-    );
+  if (active) {
+    const onExit = () => setActive(null);
+    return SECTION_META[active].kind === "mcq"
+      ? <ArrangeMcqSection key={active} title={SECTION_META[active].label} section={data[active] as Grade10WritingArrangeSection} onExit={onExit} />
+      : <FreeAnswerSection key={active} title={SECTION_META[active].label} section={data[active] as Grade10WritingFreeAnswerSection} onExit={onExit} />;
   }
 
   return (
-    <PageShell>
-      <div className="mx-auto max-w-3xl space-y-6 pb-12">
-        <PageBack className="mb-4" />
-        <h1 className="font-display text-xl font-black">
-          <Sparkles className="mr-1 inline h-5 w-5 text-primary" />
-          Writing — Lớp 10
-        </h1>
-
-        <Tabs defaultValue={availableSections[0]} className="space-y-6">
-          <TabsList className="flex w-full flex-wrap">
-            {availableSections.map((k) => (
-              <TabsTrigger key={k} value={k} className="flex-1">
-                <span className="mr-1">{SECTION_META[k].emoji}</span>
-                <span className="hidden md:inline">{SECTION_META[k].label}</span>
-                <span className="md:hidden">{SECTION_META[k].short}</span>
-              </TabsTrigger>
-            ))}
-          </TabsList>
-
-          {availableSections.map((k) =>
-            SECTION_META[k].kind === "mcq" ? (
-              <TabsContent key={k} value={k}>
-                <ArrangeMcqSection section={data[k] as Grade10WritingArrangeSection} />
-              </TabsContent>
-            ) : (
-              <TabsContent key={k} value={k}>
-                <FreeAnswerSection
-                  section={data[k] as Grade10WritingFreeAnswerSection}
-                />
-              </TabsContent>
-            ),
-          )}
-        </Tabs>
+    <ListPage title="Luyện viết" lead="Chọn một dạng bài để luyện.">
+      <div className="rowlist">
+        {availableSections.map((k, i) => <TopicRow key={k} index={i} name={SECTION_META[k].label} note={`${data[k]!.questions.length} câu`} onClick={() => setActive(k)} />)}
       </div>
-    </PageShell>
+    </ListPage>
   );
 }
 
+// ─── Khung chung: câu trước / câu tiếp / bản đồ / nộp bài ───────────────────
+
+function SectionPlay({ title, onExit, current, setCurrent, done, onSubmit, children }: {
+  title: string; onExit: () => void; current: number; setCurrent: (index: number) => void;
+  /** Câu nào đã có câu trả lời. */
+  done: boolean[]; onSubmit: () => void; children: ReactNode;
+}) {
+  const [sheet, setSheet] = useState<"map" | "submit" | null>(null);
+  const total = done.length;
+  const answered = done.filter(Boolean).length;
+  const last = current === total - 1;
+  useScrollTop(current);
+  return (
+    <PlayScreen title={title} onExit={onExit} exitLabel="Chọn dạng bài khác">
+      <main className="stage">
+        <QuestionHead current={current} total={total} />
+        {children}
+      </main>
+      <PlayBar>
+        <button type="button" className="round" aria-label="Câu trước" disabled={current === 0} onClick={() => setCurrent(current - 1)}><ChevronLeft aria-hidden /></button>
+        {last
+          ? <button type="button" className="go" disabled={answered === 0} onClick={() => setSheet("submit")}>Nộp bài</button>
+          : <button type="button" className="go" onClick={() => setCurrent(current + 1)}>Câu tiếp →</button>}
+        <button type="button" className="round" aria-label="Bản đồ câu hỏi" onClick={() => setSheet("map")}><LayoutGrid aria-hidden /></button>
+      </PlayBar>
+      <Sheet open={sheet === "map"} onOpenChange={(open) => setSheet(open ? "map" : null)} title="Bản đồ câu hỏi">
+        <div className="g10-sheet">
+          <div className="dots">
+            {done.map((ok, i) => <button key={i} type="button" className={i === current ? "now" : ok ? "done" : ""} aria-label={`Câu ${i + 1}, ${ok ? "đã làm" : "chưa làm"}`} onClick={() => { setCurrent(i); setSheet(null); }}>{i + 1}</button>)}
+          </div>
+          <div className="legend"><span><i style={{ "--c": "var(--gold)" } as React.CSSProperties} />đã làm</span><span><i />chưa làm</span></div>
+          <div className="sheet__acts"><button type="button" className="go go--wide" disabled={answered === 0} onClick={() => setSheet("submit")}>Nộp bài</button></div>
+        </div>
+      </Sheet>
+      <Sheet open={sheet === "submit"} onOpenChange={(open) => setSheet(open ? "submit" : null)} title="Nộp bài nhé?">
+        <div className="g10-sheet">
+          <p className="dim">{answered === total ? `Em đã làm đủ ${total} câu.` : `Em đã làm ${answered}/${total} câu. Còn ${total - answered} câu chưa làm.`}</p>
+          <div className="sheet__acts">
+            <button type="button" className="go go--wide" onClick={onSubmit}>Nộp luôn</button>
+            <button type="button" className="ghost" onClick={() => setSheet(null)}>Làm tiếp</button>
+          </div>
+        </div>
+      </Sheet>
+    </PlayScreen>
+  );
+}
+
+const ResultActions = ({ onRetry, onExit }: { onRetry: () => void; onExit: () => void }) => (
+  <div className="fin__acts">
+    <button type="button" className="go" onClick={onRetry}>Làm lại</button>
+    <button type="button" className="ghost" onClick={onExit}>Chọn dạng bài khác</button>
+  </div>
+);
+
 // ─── Arrange (MCQ) ──────────────────────────────────────────────────────────
 
-function ArrangeMcqSection({
-  section,
-}: {
-  section: Grade10WritingArrangeSection;
-}) {
+function ArrangeMcqSection({ section, title, onExit }: { section: Grade10WritingArrangeSection; title: string; onExit: () => void }) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [submitted, setSubmitted] = useState(false);
+  const [current, setCurrent] = useState(0);
+  useScrollTop(submitted);
 
   const score = useMemo(
     () =>
@@ -141,135 +150,36 @@ function ArrangeMcqSection({
   function reset() {
     setAnswers({});
     setSubmitted(false);
+    setCurrent(0);
   }
 
+  if (submitted) {
+    return (
+      <PlayScreen night onExit={onExit}>
+        <Result score={score} total={section.questions.length} note={title}>
+          <ResultActions onRetry={reset} onExit={onExit} />
+          <div className="g10-wide"><ReviewAllAnswers questions={section.questions.map((q, i) => ({ q: q.q, opts: q.opts, ans: q.ans, explain: q.explain, selected: answers[i] ?? null }))} /></div>
+        </Result>
+      </PlayScreen>
+    );
+  }
+
+  const q = section.questions[current];
   return (
-    <div className="space-y-4">
-      <p className="rounded-xl border border-border bg-card p-3 text-base shadow-1">
-        <span className="font-medium">Hướng dẫn: </span>
-        {section.instruction}
-      </p>
-
-      {section.questions.map((q, i) => (
-        <MCQCard
-          key={i}
-          idx={i}
-          q={q}
-          selected={answers[i]}
-          onPick={(optIdx) =>
-            !submitted &&
-            setAnswers((prev) => ({ ...prev, [i]: optIdx }))
-          }
-          showResult={submitted}
-        />
-      ))}
-
-      <div className="sticky bottom-4 flex items-center justify-between rounded-2xl border border-border bg-card p-3 shadow-2">
-        {submitted ? (
-          <>
-            <div className="flex items-center gap-2 text-sm">
-              <Trophy className="h-4 w-4 text-xp" />
-              <span className="font-medium">
-                {score} / {section.questions.length}
-              </span>
-              <span className="text-muted-foreground">
-                ({Math.round((score / section.questions.length) * 100)}%)
-              </span>
-            </div>
-            <Button onClick={reset}>Làm lại</Button>
-          </>
-        ) : (
-          <>
-            <span className="text-xs text-muted-foreground">
-              Đã chọn {Object.keys(answers).length} / {section.questions.length}
-            </span>
-            <Button
-              onClick={() => setSubmitted(true)}
-              disabled={Object.keys(answers).length === 0}
-            >
-              Nộp bài
-            </Button>
-          </>
-        )}
-      </div>
-    </div>
-  );
-}
-
-function MCQCard({
-  idx,
-  q,
-  selected,
-  onPick,
-  showResult,
-}: {
-  idx: number;
-  q: MCQuestion;
-  selected: number | undefined;
-  onPick: (optIdx: number) => void;
-  showResult: boolean;
-}) {
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 8 }}
-      animate={{ opacity: 1, y: 0 }}
-      className="rounded-2xl border border-border bg-card p-4 shadow-1"
-    >
-      <p className="mb-3 text-base">
-        <span className="mr-2 font-semibold">Câu {idx + 1}.</span>
-        {q.q}
-      </p>
-      <div className="grid gap-2">
-        {q.opts.map((opt, i) => {
-          const picked = selected === i;
-          const isCorrect = i === q.ans;
-          const cls = showResult
-            ? isCorrect
-              ? "border-success bg-success/10"
-              : picked
-                ? "border-destructive bg-destructive/10"
-                : "border-border"
-            : picked
-              ? "border-primary bg-primary/10"
-              : "border-border hover:border-primary/50";
-          return (
-            <button
-              key={i}
-              onClick={() => onPick(i)}
-              className={`flex items-start gap-2 rounded-xl border-2 p-3 text-left text-base transition ${cls}`}
-            >
-              <span className="font-semibold">
-                {String.fromCharCode(65 + i)}.
-              </span>
-              <span className="flex-1">{opt}</span>
-              {showResult && isCorrect && (
-                <CheckCircle2 className="h-5 w-5 shrink-0 text-success" />
-              )}
-              {showResult && picked && !isCorrect && (
-                <XCircle className="h-5 w-5 shrink-0 text-destructive" />
-              )}
-            </button>
-          );
-        })}
-      </div>
-      {showResult && q.explain && (
-        <p className="mt-3 rounded-xl bg-muted/40 p-2 text-xs text-muted-foreground">
-          💡 {q.explain}
-        </p>
-      )}
-    </motion.div>
+    <SectionPlay title={title} onExit={onExit} current={current} setCurrent={setCurrent} done={section.questions.map((_, i) => answers[i] !== undefined)} onSubmit={() => setSubmitted(true)}>
+      <McqView q={q.q} instruction={compactExamInstruction(section.instruction)} opts={q.opts} ans={q.ans} selected={answers[current] ?? null} submitted={false} reviewMode="after"
+        onPick={(idx) => setAnswers((prev) => ({ ...prev, [current]: idx }))} />
+    </SectionPlay>
   );
 }
 
 // ─── Free answer (type to match) ────────────────────────────────────────────
 
-function FreeAnswerSection({
-  section,
-}: {
-  section: Grade10WritingFreeAnswerSection;
-}) {
+function FreeAnswerSection({ section, title, onExit }: { section: Grade10WritingFreeAnswerSection; title: string; onExit: () => void }) {
   const [inputs, setInputs] = useState<Record<number, string>>({});
   const [submitted, setSubmitted] = useState(false);
+  const [current, setCurrent] = useState(0);
+  useScrollTop(submitted);
 
   const verdicts = useMemo(
     () =>
@@ -284,97 +194,29 @@ function FreeAnswerSection({
   function reset() {
     setInputs({});
     setSubmitted(false);
+    setCurrent(0);
   }
 
+  if (submitted) {
+    return (
+      <PlayScreen night onExit={onExit}>
+        <Result score={score} total={section.questions.length} note={title}>
+          <ResultActions onRetry={reset} onExit={onExit} />
+          <TextReview rows={section.questions.map((q, i) => ({ q: q.q, input: (inputs[i] ?? "").trim(), correct: verdicts[i] === true, answers: q.answer }))} />
+        </Result>
+      </PlayScreen>
+    );
+  }
+
+  const q = section.questions[current];
   return (
-    <div className="space-y-4">
-      <p className="rounded-xl border border-border bg-card p-3 text-base shadow-1">
-        <span className="font-medium">Hướng dẫn: </span>
-        {section.instruction}
-      </p>
-
-      {section.questions.map((q, i) => {
-        const v = verdicts[i];
-        return (
-          <motion.div
-            key={i}
-            initial={{ opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="rounded-2xl border border-border bg-card p-4 shadow-1"
-          >
-            <p className="mb-3 text-base">
-              <span className="mr-2 font-semibold">Câu {i + 1}.</span>
-              {q.q}
-            </p>
-            <Input
-              value={inputs[i] ?? ""}
-              onChange={(e) =>
-                !submitted &&
-                setInputs((prev) => ({ ...prev, [i]: e.target.value }))
-              }
-              placeholder="Nhập câu trả lời của em…"
-              className={
-                v === true
-                  ? "border-success"
-                  : v === false
-                    ? "border-destructive"
-                    : ""
-              }
-              disabled={submitted}
-            />
-            {submitted && (
-              <div className="mt-2 text-xs">
-                {v ? (
-                  <p className="flex items-center gap-1 text-success">
-                    <CheckCircle2 className="h-4 w-4" /> Đúng rồi!
-                  </p>
-                ) : (
-                  <p className="space-y-1 text-destructive">
-                    <span className="flex items-center gap-1">
-                      <XCircle className="h-4 w-4" /> Chưa đúng. Đáp án gợi ý:
-                    </span>
-                    <ul className="ml-5 mt-1 list-disc text-muted-foreground">
-                      {q.answer.map((a, j) => (
-                        <li key={j}>{a}</li>
-                      ))}
-                    </ul>
-                  </p>
-                )}
-              </div>
-            )}
-          </motion.div>
-        );
-      })}
-
-      <div className="sticky bottom-4 flex items-center justify-between rounded-2xl border border-border bg-card p-3 shadow-2">
-        {submitted ? (
-          <>
-            <div className="flex items-center gap-2 text-sm">
-              <Trophy className="h-4 w-4 text-xp" />
-              <span className="font-medium">
-                {score} / {section.questions.length}
-              </span>
-              <span className="text-muted-foreground">
-                ({Math.round((score / section.questions.length) * 100)}%)
-              </span>
-            </div>
-            <Button onClick={reset}>Làm lại</Button>
-          </>
-        ) : (
-          <>
-            <span className="text-xs text-muted-foreground">
-              Đã điền {Object.values(inputs).filter((v) => v.trim()).length} /{" "}
-              {section.questions.length}
-            </span>
-            <Button
-              onClick={() => setSubmitted(true)}
-              disabled={Object.values(inputs).filter((v) => v.trim()).length === 0}
-            >
-              Nộp bài
-            </Button>
-          </>
-        )}
+    <SectionPlay title={title} onExit={onExit} current={current} setCurrent={setCurrent} done={section.questions.map((_, i) => !!inputs[i]?.trim())} onSubmit={() => setSubmitted(true)}>
+      <div className="g10-q">
+        <h2 className={`ask ${q.q.length > 110 ? "ask--long" : ""}`}><small>{section.instruction}</small>{q.q}</h2>
+        <input className="g10-input" value={inputs[current] ?? ""} aria-label={`Câu ${current + 1}`} placeholder="Gõ câu trả lời…" autoCapitalize="none" autoCorrect="off" spellCheck={false}
+          onChange={(e) => setInputs((prev) => ({ ...prev, [current]: e.target.value }))}
+          onKeyDown={(e) => { if (e.key === "Enter" && current < section.questions.length - 1) setCurrent(current + 1); }} />
       </div>
-    </div>
+    </SectionPlay>
   );
 }

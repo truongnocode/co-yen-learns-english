@@ -1,14 +1,14 @@
 import { useEffect, useRef, useState } from "react";
-import { AlertCircle, CheckCircle2, Loader2, RefreshCw, Upload } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
+import { Loader2, Upload } from "lucide-react";
+import { TeacherBar } from "@/components/admin/teacherUi";
 import { useToast } from "@/hooks/use-toast";
 import { importVideoLesson, listVideoLessons, type VideoLesson } from "@/lib/videoLessons";
 
 function sourceLabel(source: VideoLesson["source"]) {
-  if (source === "caption") return "Sub chuẩn";
-  if (source === "auto_caption") return "Auto-caption";
-  return "AI transcript";
+  if (source === "caption") return "Phụ đề chuẩn";
+  if (source === "auto_caption") return "Phụ đề tự động";
+  return "Máy nghe và chép";
 }
 
 export default function VideoLessonsAdminPage() {
@@ -72,7 +72,7 @@ export default function VideoLessonsAdminPage() {
     } catch (e) {
       toast({
         variant: "destructive",
-        title: "Chưa nhập được JSON",
+        title: "Chưa đọc được file",
         description: (e as Error).message,
       });
     } finally {
@@ -82,98 +82,48 @@ export default function VideoLessonsAdminPage() {
   };
 
   return (
-    <div className="space-y-6">
-      <div>
-        <h2 className="font-display text-2xl font-bold text-foreground">Bài học video</h2>
-        <p className="text-base text-muted-foreground">
-          Nhịp đọc (/ //) được tạo sẵn bằng skill <span className="font-mono">youtube-rhythm</span> (bám giọng đọc thật
-          của video), rồi nhập file JSON vào đây để xuất bản cho học sinh.
-        </p>
-      </div>
-
-      <div className="rounded-2xl border border-border bg-card p-5 shadow-1">
-        <div className="flex flex-wrap items-center gap-3">
-          <input
-            ref={importInputRef}
-            type="file"
-            accept="application/json,.json"
-            className="hidden"
-            onChange={(e) => handleImportFile(e.target.files?.[0])}
-          />
-          <Button disabled={importing} onClick={() => importInputRef.current?.click()} className="min-w-40">
-            {importing ? <Loader2 className="h-4 w-4 animate-spin" /> : <Upload className="h-4 w-4" />}
-            Nhập JSON nhịp
-          </Button>
-          <span className="text-base text-muted-foreground">
-            Chọn file JSON do skill tạo (audio-faithful, <span className="font-mono">caption-audio-v1</span>). Hỗ trợ
-            1 bài hoặc <span className="font-semibold">mảng nhiều bài</span> (nhập cả playlist trong 1 lần). Upsert
-            theo <span className="font-mono">videoId</span>.
-          </span>
-        </div>
-
-        <div className="mt-4 flex items-start gap-2 rounded-xl bg-muted/50 px-3 py-2 text-sm text-muted-foreground">
-          <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
-          <p>
-            Cách tạo file: chạy <span className="font-mono">node scripts/rhythm-from-captions.mjs &lt;url&gt; --grade N --out bai.json</span>
-            {" "}(cần yt-dlp). Không cần GPU/WhisperX/Worker — nhịp tính một lần từ caption + thời điểm từng từ.
-          </p>
-        </div>
-      </div>
-
-      {lastCreatedId && (
-        <div className="flex items-center gap-2 rounded-xl border border-success/30 bg-success/10 px-4 py-3 text-base text-success">
-          <CheckCircle2 className="h-4 w-4" />
-          Bài đã sẵn sàng: <span className="font-mono">{lastCreatedId}</span>
-        </div>
-      )}
-
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+    <>
+      <TeacherBar title="Video bài học" sub={loading ? undefined : `${lessons.length} bài`}>
+        <button type="button" className="ghost adm-btn" onClick={refresh} disabled={loading}>Tải lại</button>
+      </TeacherBar>
+      <div className="adm-page">
         <div>
-          <h3 className="font-display text-lg font-bold text-foreground">Danh sách bài</h3>
-          <p className="text-base text-muted-foreground">{lessons.length} bài học video trong Firestore</p>
+          <input ref={importInputRef} type="file" accept="application/json,.json" className="hidden" aria-label="File bài video" onChange={(e) => handleImportFile(e.target.files?.[0])} />
+          <button type="button" className="go" disabled={importing} onClick={() => importInputRef.current?.click()}>
+            {importing ? <Loader2 className="animate-spin" aria-hidden /> : <Upload aria-hidden />}
+            {importing ? "Đang thêm…" : "Thêm bài từ file"}
+          </button>
+          <details className="adm-ctx">
+            <summary>File lấy ở đâu?</summary>
+            <p>
+              File nhịp đọc (.json) của video YouTube, tạo bằng lệnh <span className="font-mono">node scripts/rhythm-from-captions.mjs &lt;url&gt; --grade N --out bai.json</span>. Một file chứa được một bài hoặc nhiều bài. Bài trùng video thì bản mới thay bản cũ.
+            </p>
+          </details>
+          {lastCreatedId && <p className="st-ok" role="status">Bài đã sẵn sàng cho các bạn học.</p>}
         </div>
-        <Button variant="outline" size="sm" onClick={refresh} disabled={loading}>
-          <RefreshCw className={loading ? "h-4 w-4 animate-spin" : "h-4 w-4"} />
-          Tải lại
-        </Button>
-      </div>
 
-      {loading ? (
-        <p className="text-base text-muted-foreground">Đang tải…</p>
-      ) : lessons.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-border bg-card p-8 text-center text-base text-muted-foreground">
-          Chưa có bài video nào. Nhập JSON nhịp từ skill ở trên để tạo bài đầu tiên.
-        </div>
-      ) : (
-        <div className="grid gap-3">
-          {lessons.map((lesson) => (
-            <div key={lesson.id} className="rounded-2xl border border-border bg-card p-4 shadow-1">
-              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-                <div className="min-w-0">
-                  <h4 className="truncate font-display font-bold text-foreground">{lesson.title}</h4>
-                  <p className="text-sm text-muted-foreground">
+        {loading ? (
+          <p className="nx-lead" role="status">Đang tải…</p>
+        ) : lessons.length === 0 ? (
+          <p className="nx-lead">Chưa có bài video nào.</p>
+        ) : (
+          <div className="rowlist">
+            {lessons.map((lesson) => (
+              <div key={lesson.id} className="adm-video">
+                <span className="grow">
+                  <b>{lesson.title}</b>
+                  <small>
                     {lesson.lines?.length ?? 0} câu · {lesson.grade ? `Lớp ${lesson.grade}` : "Chưa gắn lớp"}
-                    {lesson.topic ? ` · ${lesson.topic}` : ""}
-                  </p>
-                </div>
-                <div className="flex flex-wrap items-center gap-2">
-                  <Badge variant={lesson.source === "caption" ? "default" : "secondary"}>
-                    {sourceLabel(lesson.source)}
-                  </Badge>
-                  <Button asChild variant="secondary" size="sm">
-                    <a href={`/admin/video-lessons/${lesson.id}`}>Xem nhịp</a>
-                  </Button>
-                  <Button asChild variant="outline" size="sm">
-                    <a href={`/video-lessons/${lesson.id}`} target="_blank" rel="noreferrer">
-                      Xem bài
-                    </a>
-                  </Button>
-                </div>
+                    {lesson.topic ? ` · ${lesson.topic}` : ""} · {sourceLabel(lesson.source)}
+                  </small>
+                </span>
+                <Link className="ghost adm-btn" to={`/admin/video-lessons/${lesson.id}`}>Sửa nhịp đọc</Link>
+                <a className="txt adm-see" href={`/video-lessons/${lesson.id}`} target="_blank" rel="noreferrer">Xem bài</a>
               </div>
-            </div>
-          ))}
-        </div>
-      )}
-    </div>
+            ))}
+          </div>
+        )}
+      </div>
+    </>
   );
 }

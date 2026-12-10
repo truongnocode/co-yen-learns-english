@@ -1,33 +1,255 @@
-.exam-source { line-height: 1.65; overflow-wrap: anywhere; }
-.exam-source p { margin: .35rem 0; white-space: normal; tab-size: 2; }
-.exam-source .exam-label-line { white-space: pre-wrap; overflow-x: auto; }
-.exam-source .exam-phrase-label { margin-left: .15rem; margin-right: .3rem; font-weight: 800; color: hsl(var(--primary)); }
-.exam-source .exam-rubric { margin-block: .5rem; font-size: .875rem; }
-.exam-source .exam-rubric summary { cursor: pointer; font-weight: 700; color: hsl(var(--primary)); }
-.exam-source img { display: block; max-width: 100%; width: auto; max-height: 340px; height: auto; object-fit: contain; margin: 1rem 0; }
-.exam-source u { text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
-.exam-source strong { font-weight: 700; }
-.exam-source .exam-table-scroll { max-width: 100%; overflow-x: auto; }
-.exam-source .exam-table-scroll table { min-width: 640px; width: 100%; border-collapse: collapse; overflow-wrap: normal; }
-.exam-source .exam-table-scroll th, .exam-source .exam-table-scroll td { padding: .75rem; border: 1px solid hsl(var(--border)); text-align: left; vertical-align: top; }
-.exam-question { container-type: inline-size; }
-.exam-question > .exam-source { line-height: 1.65; }
-.exam-question > .exam-source p { margin: .25rem 0; }
-.exam-choices { display: grid; gap: .5rem; margin-top: .65rem; }
-.exam-choices-short { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.exam-choices-medium { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.exam-choices-long { grid-template-columns: minmax(0, 1fr); }
-.exam-choice { padding-inline: .65rem; align-content: center; }
-.exam-choice .exam-source { line-height: 1.5; overflow-wrap: break-word; }
-.exam-choice .exam-source p { display: inline; margin: 0; white-space: normal; }
-.exam-choice .exam-source p + p::before { content: ' '; }
-@container (max-width: 32rem) {
-  .exam-choices-short:not(.exam-choices-tiny) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* Đề thi: danh sách đề, làm bài mỗi màn một câu, kết quả. Mọi luật nằm dưới .nx.
+   Tệp này nạp TRƯỚC noel.css, nên muốn đè một luật bản mẫu thì phải thêm một lớp nữa (vd. .nx .exam .kick). */
+
+/* ───────── HTML của đề (đã soạn sẵn) ───────── */
+.nx .exam-source { line-height: 1.65; overflow-wrap: anywhere; word-wrap: break-word; }
+.nx .exam-source p { margin: .35rem 0; white-space: normal; tab-size: 2; }
+.nx .exam-source > :first-child { margin-top: 0; }
+.nx .exam-source > :last-child { margin-bottom: 0; }
+.nx .exam-source .exam-label-line { white-space: pre-wrap; overflow-x: auto; }
+.nx .exam-source .exam-phrase-label { margin-left: .15rem; margin-right: .3rem; font-weight: 800; color: hsl(var(--primary)); }
+.nx .exam-source .exam-rubric { margin: .5rem 0; font-size: .95rem; }
+.nx .exam-source .exam-rubric summary { cursor: pointer; font-weight: 700; color: hsl(var(--primary)); min-height: 44px; }
+.nx .exam-source img { display: block; max-width: 100%; width: auto; max-height: 340px; height: auto; object-fit: contain; margin: .8rem 0; border-radius: 16px; background: #fff; }
+.nx .exam-source u { text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.nx .exam-source strong { font-weight: 700; }
+.nx .exam-source ul, .nx .exam-source ol { padding-left: 1.25rem; margin: .35rem 0; }
+.nx .exam-source ul { list-style: disc; }
+.nx .exam-source ol { list-style: decimal; }
+.nx .exam-source table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border-collapse: collapse; overflow-wrap: normal; margin: .6rem 0; }
+.nx .exam-source th, .nx .exam-source td { padding: .5rem .75rem; border: 1px solid hsl(var(--border)); text-align: left; vertical-align: top; }
+.nx .exam-source .exam-table-scroll { max-width: 100%; overflow-x: auto; }
+.nx .exam-source .exam-table-scroll table { display: table; min-width: 640px; width: 100%; }
+.nx .exam-explanation { line-height: 1.65; overflow-wrap: anywhere; word-wrap: break-word; font-weight: 500; }
+.nx .exam-explanation p { margin: .3rem 0; }
+.nx .exam-explanation ul, .nx .exam-explanation ol { margin: .35rem 0; padding-left: 1.25rem; }
+.nx .exam-explanation ul { list-style: disc; }
+.nx .exam-explanation ol { list-style: decimal; }
+.nx .exam-explanation li { margin: .15rem 0; }
+.nx .exam-explanation strong { font-weight: 700; }
+
+/* ───────── Danh sách đề: quả châu treo lượn sóng ───────── */
+.nx .ex-modes { border: 0; margin: 20px 0 0; padding: 0; min-width: 0; }
+.nx .ex-modes__r { display: flex; flex-wrap: wrap; margin: -5px; }
+.nx .ex-modes .ghost { margin: 5px; cursor: pointer; min-height: 56px; padding: 8px 22px; font-size: 1.06rem; }
+.nx .ex-modes .ghost.on { background: #fff; border-color: #fff; color: #0E1446; }
+.nx .ex-modes .ghost:focus-within { outline: 3px solid #FFC83D; outline-offset: 3px; }
+.nx .ex-modes > p { margin-top: 10px; font-weight: 600; }
+.nx .ex-modes + .go { margin-top: 24px; }
+.nx .ex-orns { display: flex; flex-wrap: wrap; justify-content: center; list-style: none; margin: 18px -8px 0; padding: 0; }
+.nx .ex-orns li { width: 33.33%; padding: 0 2px 18px; }
+.nx .ex-orns a { display: flex; flex-direction: column; align-items: center; text-align: center; color: inherit; text-decoration: none; line-height: 1.25; }
+.nx .ex-orns .bb { --sz: 78px; font-size: 1.9rem; margin: 26px 0 12px; transform-origin: 50% -22%; transition: transform .25s; }
+/* Sợi dây treo */
+.nx .ex-orns .bb::after { content: ''; position: absolute; left: 50%; bottom: 121%; width: 2px; height: 34px; margin-left: -1px; background: rgba(255, 255, 255, .42); border-radius: 2px; }
+.nx .ex-orns__c { position: relative; display: flex; flex-direction: column; align-items: center; padding: 6px 13px 8px; border-radius: 18px; background: rgba(14, 20, 92, .88); }
+.nx .ex-orns b { font-family: var(--f-display); font-weight: 800; font-size: 1.06rem; }
+.nx .ex-orns small { display: inline-flex; align-items: center; color: var(--dim); font-weight: 600; font-size: .86rem; margin-top: 2px; }
+.nx .ex-orns small svg { width: 14px; height: 14px; margin-left: 5px; }
+.nx .ex-orns__s { font-size: .84rem; font-weight: 600; color: #E4E9FF; margin-top: 2px; padding: 0 4px; }
+.nx .ex-orns em { font-style: normal; font-weight: 800; font-size: .78rem; color: #2B1B00; background: var(--gold); border-radius: 99px; padding: 2px 10px; margin-top: -7px; position: relative; }
+.nx .ex-orns em.is-done { background: #C9F5E3; color: #04402B; }
+.nx .ex-orns__ok { position: absolute; right: -5px; bottom: -3px; width: 30px; height: 30px; border-radius: 50%; background: #0A8F60; border: 2.5px solid #fff; color: #fff; display: flex; align-items: center; justify-content: center; }
+.nx .ex-orns__ok svg { width: 16px; height: 16px; stroke-width: 3.5; }
+.nx .ex-orns--wide li { width: 50%; }
+@media (max-width: 480px) { .nx .ex-modes__r { flex-wrap: nowrap; } .nx .ex-modes .ghost { flex: auto; padding: 8px 10px; font-size: 1rem; white-space: nowrap; } .nx .ex-modes .ghost svg { display: none; } }
+@media (hover: hover) { .nx .ex-orns a:hover .bb { transform: rotate(7deg); filter: brightness(1.1); } }
+@media (min-width: 620px) { .nx .ex-orns li { width: 148px; padding-bottom: 24px; } .nx .ex-orns--wide li { width: 190px; } .nx .ex-orns .bb { --sz: 88px; font-size: 2.2rem; } }
+.nx .ex-failed { margin-top: 30px; font-weight: 600; }
+.nx .ex-failed .ghost { margin-top: 12px; }
+
+/* ───────── Em là học sinh nào? ───────── */
+.nx .ex-start { max-width: 560px; margin: 46px auto 0; text-align: left; }
+.nx .ex-start__head { display: flex; align-items: center; margin-bottom: 22px; }
+.nx .ex-start__head .hat { width: 88px; margin-right: 18px; }
+.nx .ex-start__head > div { min-width: 0; }
+.nx .ex-start__head p { font-weight: 700; font-size: .95rem; }
+.nx .ex-start__head h1 { font-size: 1.9rem; margin-top: 4px; }
+@media (min-width: 620px) { .nx .ex-start__head h1 { font-size: 2.6rem; } .nx .ex-start__head .hat { width: 108px; } }
+.nx .ex-start__old { margin-top: 16px; font-weight: 700; color: #FFE08A; }
+.nx .ex-start__check { display: flex; align-items: flex-start; margin-top: 16px; font-weight: 600; min-height: 44px; }
+.nx .ex-start__check input { flex: none; width: 24px; height: 24px; margin: 1px 12px 0 0; }
+.nx .ex-start__note { margin-top: 18px; font-size: .88rem; font-weight: 600; color: #D5DCFF; text-align: center; }
+.nx .ex-start .sheet__acts .ghost { background: rgba(16, 21, 104, .8); }
+.nx .ex-fields { text-align: left; }
+.nx .ex-field { display: block; font-size: .92rem; font-weight: 700; color: hsl(var(--muted-foreground)); }
+.nx .ex-field + .ex-field { margin-top: 12px; }
+.nx .ex-field input { display: block; width: 100%; height: 56px; margin-top: 5px; border-radius: 18px; border: 2px solid hsl(var(--input)); background: hsl(var(--card)); color: hsl(var(--foreground)); padding: 0 16px; font-size: 1.1rem; font-weight: 700; }
+.nx .ex-field input::placeholder { color: hsl(var(--muted-foreground)); font-weight: 500; opacity: .8; }
+.nx .ex-field input:focus { outline: none; border-color: hsl(var(--primary)); }
+.nx .ex-bad { color: hsl(var(--destructive)); font-weight: 700; }
+/* Gửi kết quả cho cô */
+.nx .ex-send { max-width: 560px; margin: 14px auto 0; }
+.nx .ex-send p { margin-top: 8px; font-weight: 600; color: hsl(var(--muted-foreground)); }
+.nx .ex-send p.ex-bad { color: hsl(var(--destructive)); }
+.nx .ex-send .ex-send__ok { color: #6FF0C1; color: hsl(var(--success-deep)); font-weight: 700; }
+.nx .ex-send .ex-more { margin-top: 4px; }
+.nx .ex-send h3 { font-size: 1.3rem; margin-top: 10px; }
+.nx .ex-send fieldset { border: 0; padding: 0; margin: 14px 0 0; min-width: 0; }
+.nx .ex-send .go { margin-top: 16px; }
+
+/* ───────── Làm bài ───────── */
+.nx .exam .play__top { padding-left: 12px; padding-left: calc(12px + env(safe-area-inset-left)); padding-right: 12px; padding-right: calc(12px + env(safe-area-inset-right)); }
+.nx .exam .round { width: 48px; height: 48px; }
+.nx .exam .round:disabled { opacity: .35; }
+.nx .exam .segs { align-items: center; }
+.nx .exam .qseg { height: 46px; padding: 8px 0 0; }
+.nx .exam .qseg span { display: block; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 560px) { .nx .exam .qseg span { opacity: 0; } .nx .exam .qseg.on span { opacity: 1; overflow: visible; } .nx .exam .qseg.on { overflow: visible; } }
+.nx .exam .qseg i u { transition: none; }
+.nx .exam .stage { justify-content: flex-start; padding: 14px 20px 150px; animation: none; }
+.nx .exam .kick { margin-bottom: 16px; }
+.nx .exam .kick > span:first-child { margin-right: 12px; }
+.nx .exam .kick .saved { margin: 2px 0; flex-wrap: wrap; min-height: 20px; }
+.nx .ex-sync::before { content: '·'; margin: 0 6px; }
+.nx .ex-sync .txt { min-height: 0; font-size: inherit; }
+.nx .ex-lead { font-weight: 600; color: var(--dim); font-size: 1rem; line-height: 1.5; margin-bottom: 10px; }
+.nx .ex-sec { font-size: 1.15rem; line-height: 1.4; margin-bottom: 12px; letter-spacing: 0; }
+.nx .ex-note { border-left: 3px solid var(--ice-d); padding-left: 14px; margin-bottom: 16px; font-size: 1.06rem; }
+.nx .ex-note--eg > .exam-source { display: flex; flex-wrap: wrap; align-items: center; }
+.nx .ex-note--eg > .exam-source > * { margin: 0 12px 0 0; }
+.nx .ex-note--eg img { max-height: 68px !important; max-width: 130px !important; margin: 0; } /* đề ghi cỡ ảnh ngay trong thẻ */
+.nx .ex-note--eg td { padding: 4px 10px; text-align: center; }
+.nx .ex-hint { margin-top: 12px; color: var(--dim); font-weight: 600; font-size: .95rem; }
+.nx .ex-q { animation: nx-fade .2s both; }
+.nx .exam .ex-ask { font-size: 1.6rem; margin: 0 0 24px; }
+.nx .exam .ex-ask .exam-source { line-height: 1.32; }
+.nx .exam .ex-ask--md { font-size: 1.3rem; }
+.nx .exam .ex-ask--sm { font-family: var(--f-body); font-weight: 500; font-size: 1.1rem; letter-spacing: 0; }
+.nx .exam .ex-ask--sm .exam-source { line-height: 1.65; }
+@media (min-width: 720px) { .nx .exam .ex-ask { font-size: 2.05rem; } .nx .exam .ex-ask--md { font-size: 1.5rem; } .nx .exam .ex-ask--sm { font-size: 1.16rem; } .nx .exam .read .ex-ask--lg { font-size: 1.7rem; } .nx .exam .read .ex-ask--md { font-size: 1.35rem; } }
+
+/* Đáp án */
+.nx .exam .a { position: relative; cursor: pointer; border-radius: 36px; }
+.nx .exam .a:disabled, .nx .exam .bb:disabled { cursor: default; }
+.nx .exam .a .bb { margin-right: 14px; }
+.nx .exam .ex-a { flex: 1; min-width: 0; }
+.nx .exam .ex-a .exam-source { line-height: 1.4; }
+.nx .exam .ex-a p { display: inline; margin: 0; }
+.nx .exam .ex-a p + p::before { content: ' '; }
+.nx .exam .a.off { opacity: .6; }
+@media (hover: none) { .nx .exam .a:not(.on):not(.right):not(.wrong):hover { background: var(--fill); } }
+.nx .ex-tag { position: absolute; top: -12px; right: 26px; display: inline-flex; align-items: center; background: #0A8F60; color: #fff; border-radius: 99px; padding: 2px 10px 2px 7px; font-family: var(--f-body); font-weight: 800; font-size: .78rem; line-height: 1.4; white-space: nowrap; letter-spacing: 0; }
+.nx .ex-tag svg { width: 14px; height: 14px; stroke-width: 3.5; margin-right: 3px; }
+.nx .ex-tag--no { background: #C9253A; }
+.nx .bb .ex-tag { top: auto; bottom: -13px; left: 50%; right: auto; transform: translateX(-50%); }
+.nx .exam .tf { margin: 10px 0 14px; }
+.nx .exam .tf .bb small { font-family: var(--f-body); font-size: .84rem; font-weight: 700; margin-top: 4px; }
+.nx .exam .bb.off { opacity: .4; }
+.nx .exam .ex-letters { display: flex; flex-wrap: wrap; justify-content: center; margin: 4px -8px; }
+.nx .exam .ex-letters .bb { --sz: 64px; margin: 9px; font-size: 1.5rem; }
+.nx .exam .ex-letters .bb.on { box-shadow: 0 0 0 4px var(--bg), 0 0 0 8px var(--c); }
+.nx .exam .tf .bb.right, .nx .exam .ex-letters .bb.right { box-shadow: 0 0 0 4px var(--bg), 0 0 0 9px #0A8F60; }
+.nx .exam .tf .bb.wrong, .nx .exam .ex-letters .bb.wrong { box-shadow: 0 0 0 4px var(--bg), 0 0 0 9px #C9253A; }
+@media (max-width: 359px) { .nx .exam .tf .bb { --sz: 116px; margin: 0 8px; } }
+.nx .ex-type { display: flex; align-items: center; }
+.nx .ex-type input { flex: 1; min-width: 0; height: 64px; border-radius: 24px; border: 2px solid var(--line); background: var(--fill); color: var(--txt); padding: 0 20px; font-size: 1.2rem; font-weight: 700; }
+.nx .ex-type input::placeholder { color: var(--dim); font-weight: 500; opacity: .8; }
+.nx .ex-type input:focus { outline: none; border-color: var(--hi); }
+.nx .ex-type input.right { background: #D7F7E9; border-color: #0A8F60; color: #053D29; opacity: 1; -webkit-text-fill-color: #053D29; }
+.nx .ex-type input.wrong { background: #FFE1E4; border-color: #C9253A; color: #5E0E18; opacity: 1; -webkit-text-fill-color: #5E0E18; }
+.nx .ex-type .ghost { margin-left: 10px; min-height: 56px; flex: none; }
+.nx .exam .write:disabled { opacity: 1; }
+@media (max-width: 380px) { .nx .ex-type .ghost { padding: 8px 14px; } }
+
+/* Gấu giải thích */
+.nx .exam .ex-why { margin-top: 26px; }
+.nx .exam .ex-why .say { flex: 1; min-width: 0; font-weight: 500; overflow-wrap: anywhere; word-wrap: break-word; }
+.nx .exam .ex-why .say b { font-size: 1.02rem; }
+.nx .exam .ex-why .exam-explanation { margin-top: 8px; }
+.nx .exam .ex-why .exam-explanation > b { font-size: .88rem; }
+.nx .ex-more { margin-top: 10px; }
+.nx .ex-more summary { cursor: pointer; font-weight: 700; color: var(--hi); min-height: 44px; line-height: 44px; }
+.nx .ex-transcript { white-space: pre-line; line-height: 1.7; font-family: 'Lexend', system-ui, sans-serif; max-height: 320px; overflow: auto; }
+
+/* Bài nghe */
+.nx .exam .ex-audio { margin-bottom: 22px; }
+.nx .exam .ex-listen { margin-bottom: 0; }
+.nx .ex-listen__b { flex: 1; min-width: 0; max-width: 460px; }
+.nx .ex-listen audio { display: none; }
+.nx .ex-listen .eq { margin-bottom: 2px; }
+.nx .ex-listen .eq--on i { animation: nx-eq .7s ease-in-out infinite alternate; }
+.nx .ex-listen .eq i { max-height: 26px; }
+.nx .ex-range { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 44px; margin: -4px 0; background: transparent; cursor: pointer; }
+.nx .ex-range::-webkit-slider-runnable-track { height: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--gold) var(--p, 0%), rgba(120, 135, 200, .35) var(--p, 0%)); }
+.nx .ex-range::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; margin-top: -8px; border-radius: 50%; background: #F2A600; border: 3px solid #fff; box-shadow: 0 1px 5px rgba(10, 16, 80, .35); }
+.nx .ex-range::-moz-range-track { height: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--gold) var(--p, 0%), rgba(120, 135, 200, .35) var(--p, 0%)); }
+.nx .ex-range::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: #F2A600; border: 3px solid #fff; }
+.nx .ex-listen__f { display: flex; flex-wrap: wrap; align-items: center; }
+.nx .ex-listen .ex-listen__f > * { margin-right: 14px; font-size: .86rem; line-height: 1.9; min-height: 0; } .nx .ex-listen .ex-listen__f > .txt { position: relative; } .nx .ex-listen .ex-listen__f > .txt::after { content: ""; position: absolute; left: -6px; right: -6px; top: -9px; bottom: -9px; }
+@media (max-width: 480px) { .nx .exam .ex-listen .orb { width: 72px; height: 72px; margin-right: 14px; } .nx .ex-listen .eq { display: none; } }
+
+/* Bài đọc bên cạnh câu hỏi */
+.nx .exam .read { align-items: flex-start; }
+.nx .exam .ex-passage { margin-bottom: 22px; }
+.nx .exam .passage { font-family: 'Lexend', system-ui, sans-serif; font-size: 1.04rem; max-height: 32vh; -webkit-overflow-scrolling: touch; }
+.nx .exam .passage .exam-source { line-height: 1.8; }
+.nx .exam .passage td img { max-width: 84px !important; max-height: 76px !important; margin: 4px auto; }
+.nx .exam .passage td { padding: 4px; min-width: 0 !important; width: auto !important; }
+.nx .exam .ex-passage--open .passage, .nx .exam .ex-passage--full .passage { max-height: none; }
+.nx .exam .ex-passage__t { font-family: var(--f-display); font-weight: 700; margin-bottom: 8px; line-height: 1.4; }
+.nx .exam .ex-passage__more { margin: 4px 0 0 20px; min-height: 44px; }
+@media (min-width: 900px) {
+  .nx .exam .read > * { flex: 1; min-width: 0; }
+  .nx .exam .read > .ex-passage { position: -webkit-sticky; position: sticky; top: 84px; margin: 0 48px 0 0; }
+  .nx .exam .passage { max-height: 64vh; }
+  .nx .exam .ex-passage--open .passage { max-height: 64vh; }
+  .nx .exam .ex-passage__more { display: none; }
 }
-.exam-explanation { line-height: 1.65; overflow-wrap: anywhere; }
-.exam-explanation p { margin: .3rem 0; }
-.exam-explanation ul, .exam-explanation ol { margin: .35rem 0; padding-left: 1.25rem; }
-.exam-explanation ul { list-style: disc; }
-.exam-explanation ol { list-style: decimal; }
-.exam-explanation li { margin: .15rem 0; }
-.exam-explanation strong { font-weight: 700; }
+
+/* Thanh dưới */
+.nx .exam.play--light .play__bot { background: #fff; }
+.nx .exam .play__bot { padding-bottom: 14px; padding-bottom: calc(14px + env(safe-area-inset-bottom)); }
+.nx .exam .play__bot .ghost svg { width: 20px; height: 20px; }
+@media (max-width: 400px) { .nx .exam .play__bot .go svg { display: none; } }
+@media (max-width: 374px) { .nx .exam .play__bot .ex-flag svg { display: none; } }
+/* Bàn phím điện thoại đang mở: nhường chỗ cho ô gõ */
+@media (max-height: 420px) { .nx .exam .play__bot { position: static; } .nx .exam .stage { padding-bottom: 30px; } }
+
+/* Xem cả đề */
+.nx .ex-all { width: 100%; max-width: 820px; margin: 0 auto; padding: 18px 20px 150px; }
+.nx .ex-all > section { scroll-margin-top: 90px; margin-top: 26px; }
+.nx .ex-all__q { display: flex; align-items: flex-start; padding: 22px 0; border-top: 1px solid var(--hair); }
+.nx .ex-all__q > .ex-q { flex: 1; min-width: 0; }
+.nx .ex-all__n { flex: none; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--gold); color: #2B1B00; font-weight: 800; font-size: .9rem; margin-right: 12px; }
+.nx .exam .ex-all .ex-ask { font-size: 1.14rem; font-family: var(--f-body); font-weight: 600; letter-spacing: 0; margin-bottom: 14px; }
+.nx .exam .ex-all .ex-ask .exam-source { line-height: 1.6; }
+.nx .exam .ex-all .tf { justify-content: flex-start; }
+.nx .exam .ex-all .tf .bb { --sz: 92px; font-size: 1.1rem; margin: 0 20px 0 0; }
+.nx .exam .ex-all .tf .bb .ico { width: 24px; height: 24px; margin-bottom: 2px; }
+.nx .exam .ex-all .ex-letters { justify-content: flex-start; }
+
+/* Ngăn kéo của trang đề */
+.nx .sheet .ex-sheet-p { font-weight: 600; margin-top: 6px; }
+.nx .sheet .dots button.ex-wrong { background: var(--red); border-color: var(--red); color: #fff; }
+.nx .sheet .dots button.ex-wait { border-style: dashed; color: #fff; }
+.nx .sheet .dots button.done.flag { background: none; color: var(--pink); border-color: var(--pink); }
+.nx .sheet .dots button.now { box-shadow: 0 0 0 3px #1F2889, 0 0 0 6px #fff; }
+.nx .sheet .dots button.done.now { color: #2B1B00; border-color: var(--gold); }
+.nx .legend .ex-dash { background: none; border: 2px dashed rgba(255, 255, 255, .7); }
+.nx .legend .ex-dash--pink { border-color: var(--pink); }
+.nx .ex-confirm .sheet__head { align-items: flex-start; padding-top: 24px; }
+.nx .ex-confirm .sheet__head .hat { width: 72px; margin: 6px 16px 0 0; }
+.nx .ex-confirm h2 { padding-right: 0; font-size: 1.6rem; }
+.nx .ex-confirm__d { color: var(--dim); font-weight: 600; margin-top: 8px; line-height: 1.5; }
+.nx .ex-confirm__d b { display: block; color: #fff; }
+
+/* ───────── Kết quả ───────── */
+.nx .ex-fin { padding: 26px 0 0; outline: none; }
+.nx .ex-fin .fin__pals { margin-top: 0; }
+.nx .ex-fin > p b { color: #fff; }
+.nx .ex-fin .fin__acts .ghost { background: rgba(16, 21, 104, .82); }
+.nx .ex-fin .beads { padding: 16px 20px; background: rgba(8, 13, 80, .6); border-radius: 30px; max-width: 640px; }
+.nx .ex-fin .bead { margin: 0 -5px; }
+.nx .ex-fin .bead::before { width: 22px; height: 22px; }
+.nx .ex-fin .beads__row > div { padding-left: 5px; }
+.nx .ex-legend { justify-content: center; color: #D5DCFF; }
+.nx .ex-fin__who { min-height: 44px; margin-top: 8px; }
+@media (max-width: 560px) { .nx .ex-fin .beads { padding: 12px 16px; } .nx .ex-fin .beads__row { flex-wrap: wrap; } .nx .ex-fin .beads__row > span:first-child { flex: 1; } .nx .ex-fin .beads__row > div { order: 3; flex: 0 0 100%; padding: 0; margin: 0 -5px; } .nx .ex-fin .fin__acts { margin-top: 18px; } }
+
+@media print {
+  .nx-page .scene, .nx-snow, .nx .exam .play__top, .nx .exam .play__bot, .nx .exam .play__deco, .nx .exam .ex-audio { display: none !important; }
+  .nx-page, .nx .exam.play { background: #fff !important; color: #000; }
+  .nx .ex-all__q { page-break-inside: avoid; }
+  .nx .exam .ex-all { padding-bottom: 0; }
+}

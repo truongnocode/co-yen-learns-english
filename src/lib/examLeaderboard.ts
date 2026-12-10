@@ -3,7 +3,7 @@ import { z } from 'zod';
 // This is the entire public projection. Never add answers, account IDs, or reviews.
 export const leaderboardEntrySchema = z.object({
   version: z.literal(1), studentName: z.string().min(2).max(100), className: z.string().min(1).max(60),
-  grade: z.number().int().min(6).max(10), examId: z.string().max(100), examTitle: z.string().max(1000),
+  grade: z.number().int().min(3).max(10), examId: z.string().max(100), examTitle: z.string().max(1000),
   mode: z.enum(['test', 'practice']), score: z.number().min(0).max(10), finishedAt: z.number().positive(),
 }).strict();
 export type LeaderboardEntry = z.infer<typeof leaderboardEntrySchema>;

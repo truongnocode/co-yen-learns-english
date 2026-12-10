@@ -1,18 +1,9 @@
 /**
- * Admin: teacher analytics dashboard.
- *
- * Reads aggregated data from `lib/analytics.ts` (which in turn reads `users/*`
- * and `progress/*` — schema already shipped). No new Firestore fields needed.
- *
- * Layout:
- *   - Summary row: totals + activity + class average
- *   - 30-day timeline (attempts + avg %)
- *   - Weakest units (ascending avg %, teacher re-teaches these first)
- *   - Student table with per-student drilldown of quiz history
- *   - CSV export of every attempt
+ * Thống kê bài luyện trong sách (từ vựng, ngữ pháp, bài tập), không phải đề thi.
+ * Số liệu tính ở `lib/analytics.ts` từ `users/*` và `progress/*`.
  */
 
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import Papa from "papaparse";
 import {
   Bar,
@@ -26,17 +17,8 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from "@/components/ui/table";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { TeacherBar } from "@/components/admin/teacherUi";
+import { Waiting } from "@/noel/ui";
 import { useToast } from "@/hooks/use-toast";
 import {
   loadAnalytics,
@@ -51,6 +33,8 @@ export default function AnalyticsPage() {
   const [loading, setLoading] = useState(true);
   const [selectedUid, setSelectedUid] = useState<string | null>(null);
   const [filter, setFilter] = useState("");
+  const [allUnits, setAllUnits] = useState(false);
+  const [allStudents, setAllStudents] = useState(false);
 
   useEffect(() => {
     (async () => {
@@ -60,7 +44,7 @@ export default function AnalyticsPage() {
       } catch (e) {
         toast({
           variant: "destructive",
-          title: "Không tải được analytics",
+          title: "Không tải được số liệu",
           description: (e as Error).message,
         });
       } finally {
@@ -108,7 +92,7 @@ export default function AnalyticsPage() {
       })),
     );
     const today = new Date().toISOString().slice(0, 10);
-    const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+    const blob = new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8;" });
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
@@ -119,379 +103,119 @@ export default function AnalyticsPage() {
     URL.revokeObjectURL(url);
   }
 
-  if (loading) {
-    return <p className="text-base text-muted-foreground">Đang tải dữ liệu…</p>;
-  }
+  const bar = (
+    <TeacherBar title="Thống kê" sub="bài luyện trong sách">
+      {bundle && <button type="button" className="ghost adm-btn" onClick={exportCsv}>Tải về Excel</button>}
+    </TeacherBar>
+  );
+  if (loading) return <>{bar}<Waiting>Đang tải số liệu…</Waiting></>;
+  if (!bundle) return <>{bar}<p className="t-say">Chưa tải được số liệu.</p><button type="button" className="go mt-6" onClick={() => window.location.reload()}>Thử lại</button></>;
 
-  if (!bundle) {
-    return (
-      <p className="text-base text-muted-foreground">
-        Chưa có dữ liệu để hiển thị.
-      </p>
-    );
-  }
-
+  const learners = bundle.students.filter((s) => s.attempts > 0).length;
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <h2 className="font-display text-2xl font-bold text-foreground">Analytics</h2>
-          <p className="text-base text-muted-foreground">
-            Tổng quan tiến độ lớp học — cập nhật mỗi lần mở trang.
-          </p>
-        </div>
-        <div className="flex items-center gap-2">
-          <Button variant="outline" size="sm" onClick={exportCsv}>
-            Tải CSV
-          </Button>
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={() => window.location.reload()}
-          >
-            Tải lại
-          </Button>
-        </div>
-      </div>
+    <>
+      {bar}
+      <p className="t-say">
+        {learners > 0 ? (
+          <>
+            <span className="tok">{learners} bạn</span> đã làm bài luyện, <span className="tok tok--cool">{bundle.activeWeek} bạn</span> học trong 7 ngày qua. Trung bình đúng {bundle.classAvgPercent}%.
+          </>
+        ) : (
+          "Chưa thấy bạn nào làm bài luyện trong sách."
+        )}
+      </p>
 
-      {/* Summary cards */}
-      <div className="grid gap-4 md:grid-cols-4">
-        <StatCard
-          label="Học sinh"
-          value={bundle.totalStudents}
-          sub={`${bundle.students.filter((s) => s.attempts > 0).length} đã làm bài`}
-        />
-        <StatCard
-          label="Hoạt động 7 ngày"
-          value={bundle.activeWeek}
-          sub={`${bundle.activeMonth} trong 30 ngày`}
-        />
-        <StatCard
-          label="Điểm TB lớp"
-          value={`${bundle.classAvgPercent}%`}
-          sub={`${bundle.attempts.length} lượt làm bài`}
-        />
-        <StatCard
-          label="Bài học nhiều lỗi"
-          value={bundle.units.length}
-          sub={
-            bundle.units[0]
-              ? `Kém nhất: ${bundle.units[0].unit} (${bundle.units[0].avgPercent}%)`
-              : "Chưa có dữ liệu"
-          }
-        />
-      </div>
-
-      {/* Timeline chart */}
-      <Card>
-        <CardHeader>
-          <CardTitle className="font-display text-lg">Tiến độ 30 ngày</CardTitle>
-        </CardHeader>
-        <CardContent>
+      <div className="adm-page mt-8">
+        <section>
+          <h2>30 ngày qua</h2>
           {bundle.daily.every((d) => d.attempts === 0) ? (
-            <p className="py-8 text-center text-base text-muted-foreground">
-              Chưa có lượt làm bài nào trong 30 ngày qua.
-            </p>
+            <p className="nx-lead">Chưa thấy lượt làm bài nào trong 30 ngày qua.</p>
           ) : (
-            <div className="h-72">
+            <div className="mt-4 h-72">
               <ResponsiveContainer width="100%" height="100%">
-                <LineChart data={bundle.daily}>
-                  <CartesianGrid
-                    strokeDasharray="3 3"
-                    className="stroke-border"
-                  />
-                  <XAxis
-                    dataKey="date"
-                    tickFormatter={(d: string) => d.slice(5)}
-                    className="text-xs"
-                  />
-                  <YAxis yAxisId="left" className="text-xs" />
-                  <YAxis
-                    yAxisId="right"
-                    orientation="right"
-                    domain={[0, 100]}
-                    className="text-xs"
-                  />
-                  <Tooltip
-                    contentStyle={{
-                      backgroundColor: "hsl(var(--background))",
-                      borderColor: "hsl(var(--border))",
-                    }}
-                  />
+                <LineChart data={bundle.daily} margin={{ left: -18, right: -14 }}>
+                  <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,.14)" />
+                  <XAxis dataKey="date" tickFormatter={(d: string) => `${d.slice(8)}/${d.slice(5, 7)}`} tick={TICK} stroke={AXIS} />
+                  <YAxis yAxisId="left" allowDecimals={false} tick={TICK} stroke={AXIS} />
+                  <YAxis yAxisId="right" orientation="right" domain={[0, 100]} tick={TICK} stroke={AXIS} />
+                  <Tooltip contentStyle={TIP} />
                   <Legend />
-                  <Line
-                    yAxisId="left"
-                    type="monotone"
-                    dataKey="attempts"
-                    name="Số lượt"
-                    stroke="hsl(var(--primary))"
-                    strokeWidth={2}
-                    dot={false}
-                  />
-                  <Line
-                    yAxisId="right"
-                    type="monotone"
-                    dataKey="avgPercent"
-                    name="Điểm TB %"
-                    stroke="hsl(var(--success))"
-                    strokeWidth={2}
-                    dot={false}
-                  />
+                  <Line yAxisId="left" type="monotone" dataKey="attempts" name="Số lượt" stroke="#FFC83D" strokeWidth={2} dot={false} />
+                  <Line yAxisId="right" type="monotone" dataKey="avgPercent" name="Đúng trung bình (%)" stroke="#7FE3FF" strokeWidth={2} strokeDasharray="6 4" dot={false} />
                 </LineChart>
               </ResponsiveContainer>
             </div>
           )}
-        </CardContent>
-      </Card>
+        </section>
 
-      {/* Weakest units */}
-      <Card>
-        <CardHeader>
-          <CardTitle className="font-display text-lg">
-            Bài học yếu nhất (điểm TB thấp → cao)
-          </CardTitle>
-        </CardHeader>
-        <CardContent>
-          {bundle.units.length === 0 ? (
-            <p className="text-base text-muted-foreground">
-              Chưa có bài nào được làm.
-            </p>
-          ) : (
-            <>
-              <div className="mb-4 h-56">
-                <ResponsiveContainer width="100%" height="100%">
-                  <BarChart data={bundle.units.slice(0, 10)}>
-                    <CartesianGrid
-                      strokeDasharray="3 3"
-                      className="stroke-border"
-                    />
-                    <XAxis
-                      dataKey="unit"
-                      className="text-xs"
-                      tickFormatter={(u: string) =>
-                        u.length > 14 ? u.slice(0, 12) + "…" : u
-                      }
-                    />
-                    <YAxis domain={[0, 100]} className="text-xs" />
-                    <Tooltip
-                      contentStyle={{
-                        backgroundColor: "hsl(var(--background))",
-                        borderColor: "hsl(var(--border))",
-                      }}
-                    />
-                    <Bar
-                      dataKey="avgPercent"
-                      name="Điểm TB %"
-                      fill="hsl(var(--destructive))"
-                      radius={[4, 4, 0, 0]}
-                    />
-                  </BarChart>
-                </ResponsiveContainer>
-              </div>
-              <Table>
-                <TableHeader>
-                  <TableRow>
-                    <TableHead>Lớp</TableHead>
-                    <TableHead>Unit</TableHead>
-                    <TableHead>Số lượt</TableHead>
-                    <TableHead>Điểm TB</TableHead>
-                    <TableHead>Kém nhất</TableHead>
-                  </TableRow>
-                </TableHeader>
-                <TableBody>
-                  {bundle.units.map((u) => (
-                    <TableRow key={u.key}>
-                      <TableCell>{u.grade}</TableCell>
-                      <TableCell className="font-medium">{u.unit}</TableCell>
-                      <TableCell>{u.attempts}</TableCell>
-                      <TableCell>
-                        <span
-                          className={
-                            u.avgPercent < 50
-                              ? "text-destructive font-semibold"
-                              : u.avgPercent < 70
-                                ? "text-warning"
-                                : "text-foreground"
-                          }
-                        >
-                          {u.avgPercent}%
-                        </span>
-                      </TableCell>
-                      <TableCell className="text-xs text-muted-foreground">
-                        {u.worst
-                          ? `${u.worst.percent}% (${u.worst.date.slice(0, 10)})`
-                          : "—"}
-                      </TableCell>
-                    </TableRow>
+        {bundle.units.length > 0 && (
+          <section>
+            <h2>Bài nhiều bạn làm sai<small>kém nhất trước</small></h2>
+            <div className="mt-4 h-56">
+              <ResponsiveContainer width="100%" height="100%">
+                <BarChart data={bundle.units.slice(0, 10)} margin={{ left: -18 }}>
+                  <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,.14)" vertical={false} />
+                  <XAxis dataKey="unit" tick={TICK} stroke={AXIS} tickFormatter={(u: string) => (u.length > 14 ? u.slice(0, 12) + "…" : u)} />
+                  <YAxis domain={[0, 100]} tick={TICK} stroke={AXIS} />
+                  <Tooltip contentStyle={TIP} cursor={{ fill: "rgba(255,255,255,.08)" }} />
+                  <Bar dataKey="avgPercent" name="Đúng trung bình (%)" fill="#7FE3FF" radius={[4, 4, 0, 0]} />
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+            <div className="adm-table mt-4" tabIndex={0} role="region" aria-label="Bài nhiều bạn làm sai">
+              <table>
+                <thead><tr><th>Bài</th><th>Lớp</th><th>Số lượt</th><th>Đúng</th><th>Thấp nhất</th></tr></thead>
+                <tbody>
+                  {(allUnits ? bundle.units : bundle.units.slice(0, 8)).map((u) => (
+                    <tr key={u.key}>
+                      <td><b>{u.unit}</b></td><td>{u.grade}</td><td>{u.attempts}</td><td><Percent value={u.avgPercent} /></td>
+                      <td className="dim">{u.worst ? `${u.worst.percent}%, ngày ${shortDate(u.worst.date)}` : "–"}</td>
+                    </tr>
                   ))}
-                </TableBody>
-              </Table>
-            </>
-          )}
-        </CardContent>
-      </Card>
+                </tbody>
+              </table>
+            </div>
+            {!allUnits && bundle.units.length > 8 && <button type="button" className="ghost mt-4" onClick={() => setAllUnits(true)}>Xem hết {bundle.units.length} bài</button>}
+          </section>
+        )}
 
-      {/* Students + drilldown */}
-      <Card>
-        <CardHeader>
-          <div className="flex items-center justify-between gap-4">
-            <CardTitle className="font-display text-lg">Học sinh</CardTitle>
-            <Input
-              placeholder="Tìm theo tên hoặc lớp…"
-              value={filter}
-              onChange={(e) => setFilter(e.target.value)}
-              className="max-w-sm"
-            />
-          </div>
-        </CardHeader>
-        <CardContent>
-          <Table>
-            <TableHeader>
-              <TableRow>
-                <TableHead>Tên</TableHead>
-                <TableHead>Lớp</TableHead>
-                <TableHead>Lượt</TableHead>
-                <TableHead>Điểm TB</TableHead>
-                <TableHead>XP</TableHead>
-                <TableHead>Hoạt động gần nhất</TableHead>
-                <TableHead></TableHead>
-              </TableRow>
-            </TableHeader>
-            <TableBody>
-              {filteredStudents.map((s) => (
-                <TableRow
-                  key={s.uid}
-                  className={selectedUid === s.uid ? "bg-muted/40" : ""}
-                >
-                  <TableCell className="font-medium">{s.displayName}</TableCell>
-                  <TableCell>{s.grade ?? "—"}</TableCell>
-                  <TableCell>{s.attempts}</TableCell>
-                  <TableCell>
-                    {s.attempts > 0 ? (
-                      <span
-                        className={
-                          s.avgPercent < 50
-                            ? "text-destructive font-semibold"
-                            : s.avgPercent < 70
-                              ? "text-warning"
-                              : "text-success"
-                        }
-                      >
-                        {s.avgPercent}%
-                      </span>
-                    ) : (
-                      "—"
+        <section>
+          <h2>Học sinh<small>{bundle.totalStudents} tài khoản</small></h2>
+          <input type="search" className="adm-search mt-3" aria-label="Tìm học sinh" placeholder="Tìm theo tên hoặc lớp…" value={filter} onChange={(e) => setFilter(e.target.value)} />
+          <div className="adm-table mt-2" tabIndex={0} role="region" aria-label="Học sinh luyện bài trong sách">
+            <table>
+              <thead><tr><th>Tên</th><th>Lớp</th><th>Lượt</th><th>Đúng</th><th>Điểm thưởng</th><th>Gần nhất</th><th><span className="sr-only">Chi tiết</span></th></tr></thead>
+              <tbody>
+                {(allStudents || filter ? filteredStudents : filteredStudents.slice(0, 20)).map((s) => (
+                  <Fragment key={s.uid}>
+                    <tr>
+                      <td><b>{s.displayName}</b></td><td>{s.grade ?? "–"}</td><td>{s.attempts}</td><td>{s.attempts > 0 ? <Percent value={s.avgPercent} /> : "–"}</td><td>{s.totalXp}</td>
+                      <td className="dim">{s.lastActive ? shortDate(s.lastActive) : "chưa thấy"}</td>
+                      <td>{s.attempts > 0 && <button type="button" className="ghost adm-btn" aria-expanded={selectedUid === s.uid} onClick={() => setSelectedUid(selectedUid === s.uid ? null : s.uid)}>{selectedUid === s.uid ? "Đóng" : "Chi tiết"}</button>}</td>
+                    </tr>
+                    {selectedStudent && selectedUid === s.uid && (
+                      <tr><td colSpan={7}>
+                        <ul className="dim">{selectedAttempts.map((a, i) => <li key={i} style={{ padding: "4px 0" }}>{shortDate(a.date)} · lớp {a.entryGrade} · {a.unit} · {a.score}/{a.total} · <Percent value={a.percent} /></li>)}</ul>
+                      </td></tr>
                     )}
-                  </TableCell>
-                  <TableCell>{s.totalXp}</TableCell>
-                  <TableCell className="text-xs text-muted-foreground">
-                    {s.lastActive ? s.lastActive.slice(0, 10) : "chưa làm"}
-                  </TableCell>
-                  <TableCell>
-                    <Button
-                      size="sm"
-                      variant="ghost"
-                      onClick={() =>
-                        setSelectedUid(selectedUid === s.uid ? null : s.uid)
-                      }
-                      disabled={s.attempts === 0}
-                    >
-                      {selectedUid === s.uid ? "Đóng" : "Chi tiết"}
-                    </Button>
-                  </TableCell>
-                </TableRow>
-              ))}
-              {filteredStudents.length === 0 && (
-                <TableRow>
-                  <TableCell
-                    colSpan={7}
-                    className="text-center text-base text-muted-foreground"
-                  >
-                    Không có học sinh nào khớp.
-                  </TableCell>
-                </TableRow>
-              )}
-            </TableBody>
-          </Table>
-        </CardContent>
-      </Card>
-
-      {/* Per-student drilldown */}
-      {selectedStudent && (
-        <Card>
-          <CardHeader>
-            <CardTitle className="font-display text-lg">
-              Lịch sử làm bài — {selectedStudent.displayName}
-            </CardTitle>
-          </CardHeader>
-          <CardContent>
-            {selectedAttempts.length === 0 ? (
-              <p className="text-base text-muted-foreground">
-                Chưa có lượt làm bài nào.
-              </p>
-            ) : (
-              <Table>
-                <TableHeader>
-                  <TableRow>
-                    <TableHead>Ngày</TableHead>
-                    <TableHead>Lớp</TableHead>
-                    <TableHead>Unit</TableHead>
-                    <TableHead>Điểm</TableHead>
-                    <TableHead>%</TableHead>
-                  </TableRow>
-                </TableHeader>
-                <TableBody>
-                  {selectedAttempts.map((a, i) => (
-                    <TableRow key={i}>
-                      <TableCell className="text-xs">
-                        {a.date.slice(0, 10)}
-                      </TableCell>
-                      <TableCell>{a.entryGrade}</TableCell>
-                      <TableCell>{a.unit}</TableCell>
-                      <TableCell>
-                        {a.score}/{a.total}
-                      </TableCell>
-                      <TableCell>
-                        <span
-                          className={
-                            a.percent < 50
-                              ? "text-destructive font-semibold"
-                              : a.percent < 70
-                                ? "text-warning"
-                                : "text-success"
-                          }
-                        >
-                          {a.percent}%
-                        </span>
-                      </TableCell>
-                    </TableRow>
-                  ))}
-                </TableBody>
-              </Table>
-            )}
-          </CardContent>
-        </Card>
-      )}
-    </div>
+                  </Fragment>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {!allStudents && !filter && filteredStudents.length > 20 && <button type="button" className="ghost mt-4" onClick={() => setAllStudents(true)}>Xem hết {filteredStudents.length} bạn</button>}
+          {filteredStudents.length === 0 && <p className="nx-lead">Không có học sinh nào khớp.</p>}
+        </section>
+      </div>
+    </>
   );
 }
 
-function StatCard({
-  label,
-  value,
-  sub,
-}: {
-  label: string;
-  value: string | number;
-  sub?: string;
-}) {
-  return (
-    <Card>
-      <CardContent className="p-6">
-        <p className="text-base text-muted-foreground">{label}</p>
-        <p className="mt-1 font-display text-3xl font-bold tracking-tight text-foreground">{value}</p>
-        {sub && <p className="mt-1 text-sm text-muted-foreground">{sub}</p>}
-      </CardContent>
-    </Card>
-  );
+const TICK = { fill: "#BCC5F4", fontSize: 14 };
+const AXIS = "rgba(255,255,255,.3)";
+const TIP = { backgroundColor: "#171F78", borderColor: "rgba(255,255,255,.3)", borderRadius: 14, color: "#fff" };
+const shortDate = (date: string) => `${date.slice(8, 10)}/${date.slice(5, 7)}`;
+
+function Percent({ value }: { value: number }) {
+  return <span className={value < 50 ? "st-no" : value < 70 ? "st-me" : "st-ok"}>{value}%</span>;
 }

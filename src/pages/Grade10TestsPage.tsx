@@ -1,8 +1,6 @@
 import { useParams } from "react-router-dom";
-import { useEffect, useState, useCallback, useRef, useMemo, type SetStateAction } from "react";
-import { motion } from "framer-motion";
-import { ArrowLeft, ClipboardList, CheckCircle2, XCircle, ChevronRight, Trophy, Search, X, ChevronLeft } from "lucide-react";
-import ExplanationBox from "@/components/ExplanationBox";
+import { useEffect, useLayoutEffect, useState, useCallback, useRef, useMemo, type ReactNode, type SetStateAction } from "react";
+import { Check, ChevronLeft, ChevronRight, LayoutGrid, Search, X } from "lucide-react";
 import { loadGrade10Tests } from "@/data/loader";
 import {
   type MCQuestion,
@@ -10,24 +8,22 @@ import {
   type Grade10FillIn,
   type Grade10SignQuestion,
 } from "@/data/types";
-import { Progress } from "@/components/ui/progress";
 import PageShell from "@/components/PageShell";
-import PageBack from "@/components/PageBack";
-import QuizSettingsBar from "@/components/QuizSettingsBar";
 import CountdownTimer from "@/components/CountdownTimer";
 import ReviewAllAnswers from "@/components/ReviewAllAnswers";
+import { ListPage } from "@/components/grade10/lists";
+import { McqView, PlayBar, PlayScreen } from "@/components/grade10/play";
+import { Result } from "@/components/grade10/result";
+import { SettingsPills, SettingsSheet } from "@/components/grade10/settings";
+import { useScrollTop } from "@/components/grade10/useScrollTop";
 import { matchAnswer } from "@/lib/answerMatch";
-import SignVisual from "@/components/SignVisual";
 import { compactExamText } from "@/lib/compactExamContent";
-import { examChoiceSize } from "@/lib/examChoiceLayout";
 import ExamSubmission from '@/components/ExamSubmission';
 import ExamProgressSync from '@/components/ExamProgressSync';
 import ExamStudentStart from '@/components/ExamStudentStart';
+import { ORN_COLORS, Sheet, Waiting, orn, ornSize, vnNumber } from '@/noel/ui';
 import { grade10AttemptKey, examSignature, newGrade10Attempt, restoreGrade10Attempt, type Grade10Attempt } from '@/lib/grade10Attempt';
-import { nextExamRevision, studentIdentityKey, submissionSummary, type StudentIdentity, type SubmittedQuestion } from '@/lib/examSubmissions';
-import './grade6-tests.css';
-
-const smooth = { duration: 0.7, ease: [0.22, 1, 0.36, 1] as const };
+import { nextExamRevision, readStudentIdentity, studentIdentityKey, submissionSummary, validIdentity, type StudentIdentity, type SubmittedQuestion } from '@/lib/examSubmissions';
 
 type TestData = Grade10Test;
 
@@ -37,36 +33,71 @@ interface FlatQuestion extends MCQuestion {
   sign?: string;
 }
 
-// Extract a short display label from a verbose Vietnamese exam title.
-// Examples:
-//   "Đề thi tuyển sinh lớp 10 THPT - Trường THCS Chính Lý, Xã Lý Nhân, Tỉnh Ninh Bình (2026-2027)"
-//     → "THCS Chính Lý, Xã Lý Nhân"
-//   "Đề Tuyển Sinh Lớp 10 THPT - Trường THCS Lam Hạ, Phường Hà Nam"
-//     → "THCS Lam Hạ, Phường Hà Nam"
+// Short display label from a verbose Vietnamese exam title:
+//   "Đề thi tuyển sinh lớp 10 THPT - Trường THCS Chính Lý, Xã Lý Nhân, Tỉnh Ninh Bình (2026-2027)" → "THCS Chính Lý, Xã Lý Nhân"
+//   "Đề Dự Đoán Kì Thi Vào Lớp 10 – Năm Học 2026-2027 – Đề Số 02 – Tỉnh Ninh Bình" → "Đề dự đoán số 2"
 const shortTitle = (title: string): string => {
-  // Take the part after the first "—", "–", "-" that follows a chunk containing "THPT" / "Tiếng Anh" / "Lớp 10".
-  // Otherwise, take from "THCS" onwards. Otherwise, fall back to the original.
-  const afterDash = title.split(/[-–—]/).slice(1).join(" ").trim();
-  const base = afterDash || title;
-  // Drop leading "Trường " and trailing "(Năm học ...)", "(2025-2026)", "(Tỉnh Ninh Bình)" noise.
-  return base
-    .replace(/^Trường\s+/, "")
-    .replace(/\s*\((Năm\s+học|Tỉnh|Sở|20\d{2}).*?\)\s*$/i, "")
-    .replace(/\s*,\s*Tỉnh\s+[^,]+$/i, "")
-    .replace(/\s*–\s*Năm\s+Học\s+.*$/i, "")
+  const guess = title.match(/Dự\s+đoán.*?đề\s+số\s*0*(\d+)/i);
+  if (guess) return `Đề dự đoán số ${guess[1]}`;
+  const school = title.match(/(?:TH\s*[&-]\s*)?THC?S\s/);
+  let base = school ? title.slice(school.index) : title.replace(/^.*(?:Lớp\s+10|THPT|Tiếng Anh)\s*(?:[-–—]\s*)?/i, "");
+  base = base
+    .replace(/\s*[-–—,]?\s*\(?(?:Năm\s+học\s+)?20\d{2}\s*[-–—]\s*20\d{2}\)?/gi, "")
+    .replace(/\s*\((?:Năm học|Tỉnh|Sở|Đề Ôn|Ninh Bình)[^)]*\)/gi, "")
+    .replace(/,\s*(?:Tỉnh\s+)?Ninh Bình\s*$/i, "")
+    .replace(/\s*[-–—,]+\s*$/, "")
     .trim();
+  const open = base.split("(").length - base.split(")").length;
+  if (open > 0) base = `${base.replace(/[\s,]+$/, "")})`;
+  if (open < 0) base = base.replace(/\)\s*$/, "");
+  return base || title;
 };
-
-const PAGE_SIZE = 24;
 
 // Curated collections of test keys grouped by source/publisher.
 const COLLECTIONS: Record<string, { title: string; subtitle: string; keys: string[] }> = {
   "du-doan-ninh-binh": {
-    title: "25 Đề Dự Đoán Vào 10 Ninh Bình",
+    title: "Dự đoán vào 10 Ninh Bình",
     subtitle: "Ms Mai Phương · 2026-2027",
     keys: Array.from({ length: 17 }, (_, i) => `test${601 + i}`),
   },
 };
+const GUESSES = COLLECTIONS["du-doan-ninh-binh"].keys;
+
+type TestState = "done" | "doing";
+const STATE_LABEL: Record<TestState, string> = { done: "đã nộp", doing: "đang làm dở" };
+
+interface TestItem { key: string; title: string; num: string; group: string; state?: TestState }
+
+/** Xếp đề vào nhóm và đặt số cho quả tròn. */
+function testGroup(key: string, title: string): { group: string; num: string } {
+  const guess = GUESSES.indexOf(key);
+  if (guess >= 0) return { group: "Đề dự đoán Ninh Bình", num: String(guess + 1) };
+  const n = parseInt(key.replace(/^test/, ""), 10);
+  if (isNaN(n)) return { group: "Đề cô thêm", num: "" };
+  if (/^practice test/i.test(title)) return { group: "Đề luyện", num: String(n) };
+  const from = Math.floor((n - 1) / 100) * 100 + 1;
+  return { group: `Đề các trường · ${from}–${from + 99}`, num: String(n) };
+}
+
+/** Đề nào em (đang ghi tên trên máy này) đã nộp hoặc làm dở. Chỉ đọc bản lưu trên máy. */
+function savedStates(keys: string[]): Map<string, TestState> {
+  const states = new Map<string, TestState>();
+  const identity = readStudentIdentity();
+  if (!validIdentity(identity)) return states;
+  keys.forEach(key => {
+    try {
+      const raw = localStorage.getItem(grade10AttemptKey(key, identity));
+      const saved: Grade10Attempt | undefined = raw ? JSON.parse(raw)?.attempt : undefined;
+      if (!saved) return;
+      if (saved.finishedAt) states.set(key, "done");
+      else if (saved.userAnswers?.some(a => a !== null) || saved.partCAnswers?.some(a => a.trim())) states.set(key, "doing");
+    } catch { /* Bản lưu hỏng thì coi như chưa làm. */ }
+  });
+  return states;
+}
+
+const SEARCH_STEP = 30;
+const NEXT_NAME: Record<string, string> = { "Đề dự đoán Ninh Bình": "đề dự đoán", "Đề luyện": "đề luyện" };
 
 const Grade10TestsPage = () => {
   const { collection } = useParams<{ collection?: string }>();
@@ -75,18 +106,26 @@ const Grade10TestsPage = () => {
   const [loading, setLoading] = useState(true);
   const [selectedTest, setSelectedTest] = useState<string | null>(null);
   const [query, setQuery] = useState("");
-  const [page, setPage] = useState(1);
+  const [filter, setFilter] = useState<"all" | "todo" | TestState>("all");
+  const [shown, setShown] = useState(SEARCH_STEP);
+  const listScroll = useRef(0);
 
   useEffect(() => {
     loadGrade10Tests().then(d => setData(d as Record<string, TestData>)).finally(() => setLoading(false));
   }, []);
 
+  // Vào đề thì lên đầu trang; quay lại danh sách thì về đúng chỗ vừa chọn.
+  useLayoutEffect(() => {
+    const top = selectedTest ? 0 : listScroll.current;
+    if (Math.abs(window.scrollY - top) > 1) window.scrollTo(0, top);
+  }, [selectedTest]);
+
   // Normalize a string for accent-insensitive Vietnamese search.
   const normalize = useCallback((s: string) =>
-    s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d"), []);
+    s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d"), []);
 
   const allTests = useMemo(() => {
-    if (!data) return [] as [string, TestData][];
+    if (!data) return [] as TestItem[];
     const entries = activeCollection
       ? activeCollection.keys
           .filter((k) => data[k])
@@ -100,170 +139,90 @@ const Grade10TestsPage = () => {
       if (isNaN(na)) return 1;
       if (isNaN(nb)) return -1;
       return na - nb;
-    });
+    }).map(([key, test]): TestItem => ({ key, title: test.title || key, ...testGroup(key, test.title || key) }));
   }, [data, activeCollection]);
 
+  // selectedTest: đọc lại trạng thái mỗi lần quay về danh sách.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const states = useMemo(() => savedStates(allTests.map(t => t.key)), [allTests, selectedTest]);
+
   const filtered = useMemo(() => {
-    if (!query.trim()) return allTests;
     const q = normalize(query.trim());
-    return allTests.filter(([key, t]) =>
-      normalize(t.title).includes(q) || key.toLowerCase().includes(q.toLowerCase()),
+    return allTests.filter(({ key, title }) =>
+      (filter === "all" || (states.get(key) ?? "todo") === filter) &&
+      (!q || normalize(title).includes(q) || key.toLowerCase().includes(query.trim().toLowerCase())),
     );
-  }, [allTests, query, normalize]);
+  }, [allTests, query, normalize, filter, states]);
 
-  // Reset to page 1 whenever the search query changes.
-  useEffect(() => { setPage(1); }, [query]);
+  if (loading) return <PageShell><Waiting /></PageShell>;
+  if (!data) return <PageShell><Waiting>Không có dữ liệu.</Waiting></PageShell>;
 
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-  const pageSafe = Math.min(page, totalPages);
-  const visible = useMemo(
-    () => filtered.slice((pageSafe - 1) * PAGE_SIZE, pageSafe * PAGE_SIZE),
-    [filtered, pageSafe],
-  );
+  if (selectedTest) return <TestExamGate key={selectedTest} examId={selectedTest} test={data[selectedTest]} onBack={() => setSelectedTest(null)} />;
 
-  if (loading) return <PageShell><div className="flex items-center justify-center pt-40 text-muted-foreground">Đang tải...</div></PageShell>;
-  if (!data) return <PageShell><div className="flex items-center justify-center pt-40 text-muted-foreground">Không có dữ liệu.</div></PageShell>;
+  const open = (key: string) => { listScroll.current = window.scrollY; setSelectedTest(key); };
+  const count = (state: "todo" | TestState) => allTests.filter(t => (states.get(t.key) ?? "todo") === state).length;
+  const next = allTests.find(t => states.get(t.key) === "doing") ?? allTests.find(t => !states.has(t.key));
+  const label = (t: TestItem) => t.num ? `Đề ${t.num}` : "Đề";
+  const groups: { name: string; tests: TestItem[] }[] = [];
+  filtered.forEach(t => {
+    const group = groups.find(g => g.name === t.group);
+    if (group) group.tests.push(t); else groups.push({ name: t.group, tests: [t] });
+  });
+  // Đề dự đoán lên đầu, rồi đề luyện, rồi đề các trường theo số.
+  const rank = (name: string) => name.startsWith("Đề dự đoán") ? 0 : name === "Đề luyện" ? 1 : name === "Đề cô thêm" ? 3 : 2;
+  groups.sort((a, b) => rank(a.name) - rank(b.name));
+  const filters = ([["all", `Tất cả ${allTests.length}`], ["doing", `Đang dở ${count("doing")}`], ["done", `Đã nộp ${count("done")}`], ["todo", `Chưa làm ${count("todo")}`]] as const)
+    .filter(([key]) => key === "all" || key === "todo" || count(key) > 0);
 
-  if (!selectedTest) {
-    return (
-      <PageShell>
-        <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-          <PageBack className="mb-4" />
-          <div className="mb-6">
-            <p className="font-display font-extrabold text-sm text-foreground">Ôn thi vào lớp 10</p>
-            <p className="text-xs text-muted-foreground">{activeCollection ? activeCollection.title : "Đề thi thử"}</p>
-          </div>
+  return (
+    <ListPage title={activeCollection ? activeCollection.title : "Đề thi thử vào 10"}
+      lead={activeCollection ? `${activeCollection.subtitle} · ${allTests.length} đề` : `${allTests.length} đề. Chạm một số để mở đề, hoặc gõ tên trường để tìm.`}>
+      {next && !query && filter === "all" && <div className="g10-next">
+        <button type="button" className="go" onClick={() => open(next.key)}>{states.get(next.key) === "doing" ? "Làm tiếp " : "Làm "}{next.num ? `${NEXT_NAME[next.group] ?? "đề"} ${next.num}` : "đề mới"}</button>
+      </div>}
+      <div className="g10-find">
+        <Search aria-hidden />
+        <input type="text" value={query} onChange={(e) => { setQuery(e.target.value); setShown(SEARCH_STEP); }}
+          aria-label="Tìm đề" placeholder={activeCollection ? "Tìm đề…" : "Tên trường, xã, phường…"} />
+        {query && <button type="button" onClick={() => setQuery("")} aria-label="Xóa tìm kiếm"><X aria-hidden /></button>}
+      </div>
+      {states.size > 0 && <div className="pills" role="group" aria-label="Lọc đề">
+        {filters.map(([key, text]) => <button key={key} type="button" className={`pill ${filter === key ? "on" : ""}`} aria-pressed={filter === key} onClick={() => setFilter(key)}>{text}</button>)}
+      </div>}
 
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={smooth}
-            className="bg-accent text-accent-foreground rounded-2xl p-6 mb-6 relative overflow-hidden shadow-2">
-            <ClipboardList className="h-8 w-8 mb-2 opacity-80 relative z-10" />
-            <h1 className="font-display font-extrabold text-2xl relative z-10">{activeCollection ? activeCollection.title : "Đề thi thử vào 10"}</h1>
-            <p className="text-accent-foreground/80 text-sm relative z-10">
-              {activeCollection
-                ? `${activeCollection.subtitle} · ${allTests.length} đề`
-                : `${allTests.length} đề thi từ các trường THCS`}
-            </p>
-          </motion.div>
+      {filtered.length === 0 && <p className="nx-lead" role="status">Không có đề phù hợp{query && ` với «${query}»`}.</p>}
 
-          {/* Search bar */}
-          <div className="relative mb-5">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground pointer-events-none" />
-            <input
-              type="text"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Tìm theo tên trường, xã, phường, hoặc mã đề..."
-              className="w-full bg-card border border-border rounded-2xl pl-11 pr-11 py-3 text-base text-foreground shadow-1 focus:outline-none focus:border-primary transition-colors"
-            />
-            {query && (
-              <button
-                type="button"
-                onClick={() => setQuery("")}
-                className="absolute right-3 top-1/2 -translate-y-1/2 p-1 rounded-full hover:bg-muted transition-colors"
-                aria-label="Xóa tìm kiếm"
-              >
-                <X className="h-4 w-4 text-muted-foreground" />
-              </button>
-            )}
-          </div>
-
-          {/* Result count / pagination summary */}
-          <div className="flex items-center justify-between mb-3 px-1">
-            <p className="text-xs text-muted-foreground">
-              {filtered.length === 0
-                ? "Không tìm thấy đề phù hợp"
-                : `Hiển thị ${(pageSafe - 1) * PAGE_SIZE + 1}–${Math.min(pageSafe * PAGE_SIZE, filtered.length)} trên ${filtered.length} đề`}
-            </p>
-            {totalPages > 1 && (
-              <p className="text-xs text-muted-foreground">Trang {pageSafe}/{totalPages}</p>
-            )}
-          </div>
-
-          {/* Compact grid */}
-          {visible.length === 0 ? (
-            <div className="text-center py-16 text-muted-foreground text-sm">
-              Không có đề phù hợp với từ khóa "{query}".
-            </div>
-          ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {visible.map(([key, test]) => {
-                // Test number badge: "test002" → "002", "test12" → "12"
-                const num = key.replace(/^test/, "");
-                return (
-                  <motion.button
-                    key={key}
-                    whileHover={{ scale: 1.02, y: -2 }}
-                    whileTap={{ scale: 0.98 }}
-                    onClick={() => setSelectedTest(key)}
-                    className="bg-card rounded-2xl p-4 text-left border border-border shadow-1 transition-all hover:-translate-y-0.5 hover:shadow-2 hover:border-primary/30 flex items-start gap-3"
-                  >
-                    <div className="shrink-0 w-11 h-11 rounded-xl bg-accent text-accent-foreground flex items-center justify-center font-display font-extrabold text-xs">
-                      #{num}
-                    </div>
-                    <div className="flex-1 min-w-0">
-                      <h3 className="font-display font-bold text-foreground text-sm leading-snug line-clamp-2">
-                        {shortTitle(test.title)}
-                      </h3>
-                      <p className="text-[11px] text-muted-foreground mt-1">3 phần · Part A, B, C</p>
-                    </div>
-                    <ChevronRight className="h-4 w-4 text-muted-foreground shrink-0 mt-2" />
-                  </motion.button>
-                );
-              })}
-            </div>
-          )}
-
-          {/* Pagination */}
-          {totalPages > 1 && (
-            <div className="flex items-center justify-center gap-1 sm:gap-2 mt-6">
-              <motion.button
-                whileTap={{ scale: 0.95 }}
-                onClick={() => setPage((p) => Math.max(1, p - 1))}
-                disabled={pageSafe === 1}
-                className="p-2 rounded-xl bg-card shadow-1 border border-border disabled:opacity-40 disabled:cursor-not-allowed"
-                aria-label="Trang trước"
-              >
-                <ChevronLeft className="h-4 w-4 text-foreground" />
-              </motion.button>
-
-              {/* Page number buttons: first, current ± 1, last */}
-              {Array.from({ length: totalPages }, (_, i) => i + 1)
-                .filter((n) => n === 1 || n === totalPages || Math.abs(n - pageSafe) <= 1)
-                .map((n, i, arr) => (
-                  <div key={n} className="flex items-center gap-2">
-                    {i > 0 && arr[i - 1] !== n - 1 && <span className="text-muted-foreground text-xs px-1">…</span>}
-                    <motion.button
-                      whileTap={{ scale: 0.95 }}
-                      onClick={() => setPage(n)}
-                      className={`min-w-[1.75rem] h-8 px-2 text-xs sm:min-w-[2.25rem] sm:h-9 sm:px-3 sm:text-sm rounded-xl shadow-1 border font-display font-bold transition-colors ${
-                        n === pageSafe
-                          ? "bg-primary text-primary-foreground border-transparent"
-                          : "bg-card border-border text-foreground hover:border-primary/30"
-                      }`}
-                    >
-                      {n}
-                    </motion.button>
-                  </div>
-                ))}
-
-              <motion.button
-                whileTap={{ scale: 0.95 }}
-                onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-                disabled={pageSafe === totalPages}
-                className="p-2 rounded-xl bg-card shadow-1 border border-border disabled:opacity-40 disabled:cursor-not-allowed"
-                aria-label="Trang sau"
-              >
-                <ChevronRight className="h-4 w-4 text-foreground" />
-              </motion.button>
-            </div>
-          )}
+      {query.trim() ? <>
+        <div className="rowlist">
+          {filtered.slice(0, shown).map((t, i) => <TestRow key={t.key} test={t} color={i} state={states.get(t.key)} onClick={() => open(t.key)} />)}
         </div>
-      </PageShell>
-    );
-  }
+        {filtered.length > shown && <div className="g10-next"><button type="button" className="ghost" onClick={() => setShown(n => n + SEARCH_STEP)}>Xem thêm {filtered.length - shown} đề</button></div>}
+      </> : groups.map(group => <section key={group.name}>
+        {(groups.length > 1 || !activeCollection) && <h2 className="part">{group.name}<small>{group.tests.length} đề</small></h2>}
+        {group.name === "Đề cô thêm"
+          ? <div className="rowlist">{group.tests.map((t, i) => <TestRow key={t.key} test={t} color={i} state={states.get(t.key)} onClick={() => open(t.key)} />)}</div>
+          : <div className="dots">{group.tests.map(t => {
+              const state = states.get(t.key);
+              return <button key={t.key} type="button" className={state ?? ""} title={t.title} aria-label={`${label(t)}: ${t.title}${state ? `, ${STATE_LABEL[state]}` : ""}`} onClick={() => open(t.key)}>{t.num}</button>;
+            })}</div>}
+      </section>)}
 
-  return <TestExamGate key={selectedTest} examId={selectedTest} test={data[selectedTest]} onBack={() => setSelectedTest(null)} />;
+      {states.size > 0 && !query.trim() && <div className="legend">
+        <span><i style={{ "--c": "var(--gold)" } as React.CSSProperties} />đã nộp</span>
+        <span><i style={{ "--c": "transparent", boxShadow: "inset 0 0 0 2px #fff" } as React.CSSProperties} />đang dở</span>
+        <span><i />chưa làm</span>
+      </div>}
+    </ListPage>
+  );
 };
+
+const TestRow = ({ test, color, state, onClick }: { test: TestItem; color: number; state?: TestState; onClick: () => void }) => (
+  <button type="button" onClick={onClick}>
+    <span className={orn(ORN_COLORS[color % ORN_COLORS.length])} style={ornSize(46)} aria-hidden>{test.num}</span>
+    <span className="grow"><b>{shortTitle(test.title)}</b>{state ? <small>{STATE_LABEL[state]}</small> : test.num && <small>Đề {test.num}</small>}</span>
+    <ChevronRight className="ico" aria-hidden />
+  </button>
+);
 
 function flattenQuestions(test: TestData) {
   const result: FlatQuestion[] = [];
@@ -281,7 +240,7 @@ function TestExamGate({ test, examId, onBack }: { test: TestData; examId: string
   const [restart, setRestart] = useState(false);
   const signature = useMemo(() => examSignature(test), [test]);
   const options = useMemo(() => flattenQuestions(test).map(q => q.opts), [test]);
-  if (!identity) return <PageShell><main className="mx-auto max-w-3xl px-5 pb-20 pt-28"><button className="font-bold text-primary" onClick={onBack}>← Chọn đề khác</button><ExamStudentStart title={test.title} saved={student => { const saved = restoreGrade10Attempt(grade10AttemptKey(examId, student), signature, options, test.partC?.fill_in?.length || 0); return saved ? { answered: saved.userAnswers.filter(a => a !== null).length + saved.partCAnswers.filter(a => a.trim()).length, submitted: !!saved.finishedAt } : null; }} onStart={(student, _unnamed, fresh) => { setRestart(fresh); setIdentity(student); }} /></main></PageShell>;
+  if (!identity) return <PageShell><main className="nx-wrap g10"><button type="button" className="nx-back" onClick={onBack}><ChevronLeft aria-hidden /> Chọn đề khác</button><ExamStudentStart title={test.title} saved={student => { const saved = restoreGrade10Attempt(grade10AttemptKey(examId, student), signature, options, test.partC?.fill_in?.length || 0); return saved ? { answered: saved.userAnswers.filter(a => a !== null).length + saved.partCAnswers.filter(a => a.trim()).length, submitted: !!saved.finishedAt } : null; }} onStart={(student, _unnamed, fresh) => { setRestart(fresh); setIdentity(student); }} /></main></PageShell>;
   return <TestExam key={studentIdentityKey(identity)} test={test} examId={examId} student={identity} restart={restart} onBack={onBack} onChangeStudent={() => setIdentity(null)} />;
 }
 const TestExam = ({ test, examId, student, restart = false, onBack, onChangeStudent }: { test: TestData; examId: string; student: StudentIdentity; restart?: boolean; onBack: () => void; onChangeStudent: () => void }) => {
@@ -306,8 +265,6 @@ const TestExam = ({ test, examId, student, restart = false, onBack, onChangeStud
   const autoAdvanceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const totalMCQ = allQuestions.length;
   const q = allQuestions[current];
-  const choiceLayout = examChoiceSize(q?.opts.map(compactExamText) ?? []);
-  const progress = ((current + 1) / totalMCQ) * 100;
   const partCQuestions = useMemo(() => test.partC?.fill_in || [], [test]);
   const complete = partCSubmitted || finished && partCQuestions.length === 0;
   useEffect(() => { if (complete && !finishedAt) setFinishedAt(Date.now()); }, [complete, finishedAt, setFinishedAt]);
@@ -317,8 +274,16 @@ const TestExam = ({ test, examId, student, restart = false, onBack, onChangeStud
   ], [allQuestions, partCQuestions, userAnswers, partCAnswers, totalMCQ]);
   const submissionValue = useMemo(() => ({ version: 1 as const, grade: 10, examId, examTitle: test.title, mode: reviewMode === 'instant' ? 'practice' as const : 'test' as const, startedAt: attempt.startedAt, finishedAt: finishedAt || attempt.revision, state: complete ? 'submitted' as const : 'in_progress' as const, revision: attempt.revision, answered: submissionQuestions.filter(q => q.answer.trim()).length, ...submissionSummary(submissionQuestions), questions: submissionQuestions }), [attempt, complete, examId, test.title, reviewMode, finishedAt, submissionQuestions]);
   const submissionPanel = complete && finishedAt ? <ExamSubmission id={attempt.id} identity={attempt.identity} autoSend value={submissionValue} /> : null;
-  const progressPanel = <div className="mb-4 rounded-xl border border-border bg-card p-3 text-left"><div className="flex flex-wrap justify-between gap-2 text-sm"><strong>{attempt.identity.studentName} · {attempt.identity.className}</strong><button onClick={onChangeStudent} className="font-bold text-primary">Đổi học sinh</button></div><p className="mt-1 text-xs text-muted-foreground">{storageError ? 'Không lưu được trên máy này' : 'Đã lưu bài trên máy này'}</p>{!complete && <ExamProgressSync id={attempt.id} value={submissionValue} identity={attempt.identity} />}</div>;
+  const progressPanel = <div className="g10-who">
+    <strong>{attempt.identity.studentName} · {attempt.identity.className}</strong>
+    <button type="button" onClick={onChangeStudent} className="txt">Đổi học sinh</button>
+    <p>{storageError ? 'Không lưu được trên máy này' : 'Đã lưu bài trên máy này'}</p>
+    {!complete && <ExamProgressSync id={attempt.id} value={submissionValue} identity={attempt.identity} />}
+  </div>;
 
+  const [sheet, setSheet] = useState<'map' | 'settings' | 'submit' | null>(null);
+  const [reviewing, setReviewing] = useState<number | null>(null);
+  useScrollTop(`${current}:${finished}:${showPartC}:${partCSubmitted}`);
 
   const handleTimeUp = useCallback(() => {
     // Calculate score from answered questions
@@ -343,7 +308,7 @@ const TestExam = ({ test, examId, student, restart = false, onBack, onChangeStud
     autoAdvanceRef.current = setTimeout(() => {
       if (current < totalMCQ - 1) {
         setCurrent(c => c + 1);
-        setSelected(null);
+        setSelected(userAnswers[current + 1] ?? null);
       } else {
         // Calculate score
         const updatedAnswers = [...userAnswers];
@@ -363,250 +328,207 @@ const TestExam = ({ test, examId, student, restart = false, onBack, onChangeStud
     return () => { if (autoAdvanceRef.current) clearTimeout(autoAdvanceRef.current); };
   }, []);
 
+  // Câu đã chốt = đã trả lời (xem đáp án khi xong) hoặc đã bấm «Kiểm tra» (xem từng câu).
+  // Bài đi lần lượt nên mọi câu khác câu đang mở mà có đáp án đều đã chốt; em chỉ lùi lại được trong các câu đó.
+  const settled = (i: number) => userAnswers[i] !== null && (i !== current || reviewMode === 'after' || submitted);
+  const firstOpen = userAnswers.findIndex((_, i) => !settled(i));
+  const frontier = firstOpen < 0 ? totalMCQ - 1 : firstOpen;
+  const goTo = (i: number) => {
+    setSheet(null);
+    if (i === current || i < 0 || i > frontier) return;
+    if (autoAdvanceRef.current) clearTimeout(autoAdvanceRef.current);
+    // Đang chọn dở mà chưa kiểm tra thì bỏ lựa chọn đó, để lúc quay lại em vẫn kiểm tra được.
+    if (!settled(current)) setUserAnswers(prev => { const n = [...prev]; n[current] = null; return n; });
+    setCurrent(i);
+    setSelected(userAnswers[i]);
+    setSubmitted(reviewMode === 'instant' && userAnswers[i] !== null);
+  };
+
+  const partACount = test.partA.questions.length;
+  const parts = [
+    { name: 'Phần A', note: 'Ngữ pháp, từ vựng', start: 0, count: partACount },
+    { name: 'Phần B', note: 'Đọc hiểu', start: partACount, count: totalMCQ - partACount },
+    { name: 'Phần C', note: 'Viết', start: totalMCQ, count: partCQuestions.length },
+  ].filter(part => part.count > 0);
+  const answeredAt = (i: number) => i < totalMCQ ? settled(i) : !!partCAnswers[i - totalMCQ]?.trim();
+  const here = showPartC ? totalMCQ : current;
+  const segs = <div className="segs">{parts.map(part => {
+    const done = Array.from({ length: part.count }, (_, i) => part.start + i).filter(answeredAt).length;
+    return <button key={part.name} type="button" className={`qseg ${here >= part.start && here < part.start + part.count ? 'on' : ''}`} style={{ '--w': part.count } as React.CSSProperties} onClick={() => setSheet('map')} aria-label={`${part.name}: làm ${done}/${part.count} câu. Mở bản đồ câu hỏi`}>
+      <i><u style={{ width: `${(done / part.count) * 100}%` }} /></i><span>{part.name}</span>
+    </button>;
+  })}</div>;
+
+  const mapSheet = <Sheet open={sheet === 'map'} onOpenChange={open => setSheet(open ? 'map' : null)} title="Bản đồ câu hỏi">
+    <div className="g10-sheet">
+      {parts.map(part => <div key={part.name}>
+        <p className="part">{part.name} · {part.note}</p>
+        <div className="dots">{Array.from({ length: part.count }, (_, k) => part.start + k).map(i => {
+          const now = i === current && !showPartC;
+          return <button key={i} type="button" className={now ? 'now' : answeredAt(i) ? 'done' : ''} disabled={showPartC || i >= totalMCQ || (i > frontier && !now)} aria-current={now || undefined}
+            aria-label={`Câu ${i + 1}, ${now ? 'đang làm' : answeredAt(i) ? 'đã làm' : 'chưa làm'}`} onClick={() => goTo(i)}>{i + 1}</button>;
+        })}</div>
+      </div>)}
+      <div className="legend"><span><i style={{ '--c': 'var(--gold)' } as React.CSSProperties} />đã làm</span><span><i style={{ '--c': 'transparent', boxShadow: 'inset 0 0 0 2px #fff' } as React.CSSProperties} />đang làm</span><span><i />chưa làm</span></div>
+    </div>
+  </Sheet>;
+
+  const reviewList = reviewMode === "after" && (
+    <div className="g10-wide"><ReviewAllAnswers
+      questions={allQuestions.map((aq, i) => ({
+        q: compactExamText(aq.q),
+        opts: aq.opts.map(compactExamText),
+        ans: aq.ans,
+        explain: aq.explain,
+        selected: userAnswers[i],
+        sign: aq.sign,
+      }))}
+    /></div>
+  );
+
+  // Hạt đèn từng câu theo phần; chạm hạt chưa đúng để xem lại.
+  const beads = <>
+    <div className="beads">{parts.filter(part => part.start < totalMCQ || partCSubmitted).map(part => {
+      const rows = submissionQuestions.slice(part.start, part.start + part.count);
+      return <div key={part.name} className="beads__row"><span>{part.name}</span><div>{rows.map((row, k) => row.status === 'correct'
+        ? <span key={row.id} className="bead" />
+        : <button key={row.id} type="button" className={`bead ${row.answer.trim() && row.status === 'incorrect' ? 'bad' : 'wait'}`} aria-label={`Xem lại câu ${row.number}`} onClick={() => setReviewing(part.start + k)} />)}</div>
+        <span className="num">{rows.filter(row => row.status === 'correct').length}/{part.count}</span></div>;
+    })}</div>
+    <div className="legend"><span><i style={{ '--c': 'var(--gold)' } as React.CSSProperties} />đúng</span><span><i style={{ '--c': 'var(--red)' } as React.CSSProperties} />sai, chạm để xem</span><span><i style={{ '--c': 'transparent', boxShadow: 'inset 0 0 0 2px rgba(255,255,255,.6)' } as React.CSSProperties} />chưa làm</span></div>
+    {reviewing !== null && <ReviewSheet row={submissionQuestions[reviewing]} explain={allQuestions[reviewing]?.explain} onClose={() => setReviewing(null)} />}
+  </>;
+
+  const firstName = attempt.identity.studentName.trim().split(/\s+/).pop();
+  const mark = (right: number, all: number) => `${vnNumber((right / all) * 10)}/10 điểm`;
+
   if (finished && !showPartC && partCQuestions.length > 0) {
     return (
-      <PageShell>
-        <div className="max-w-3xl mx-auto px-5 pt-28 pb-20 text-center">
-          {progressPanel}
-          <motion.div initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
-            className="bg-card rounded-2xl p-8 shadow-2 border border-border">
-            <h2 className="font-display font-extrabold text-2xl text-foreground mb-2">Part A & B hoàn thành!</h2>
-            <p className="text-4xl font-display font-bold text-primary my-4">{score}/{totalMCQ}</p>
-            {reviewMode === "after" && (
-              <ReviewAllAnswers
-                questions={allQuestions.map((aq, i) => ({
-                  q: compactExamText(aq.q),
-                  opts: aq.opts.map(compactExamText),
-                  ans: aq.ans,
-                  explain: aq.explain,
-                  selected: userAnswers[i],
-                  sign: aq.sign,
-                }))}
-              />
-            )}
-            <p className="text-muted-foreground text-sm mb-6 mt-4">Tiếp tục với Part C (Viết)</p>
-            <motion.button whileTap={{ scale: 0.95 }} onClick={() => { setShowPartC(true); setPartCAnswers(new Array(partCQuestions.length).fill("")); }}
-              className="bg-accent text-accent-foreground px-8 py-3 rounded-2xl font-display font-extrabold">Làm Part C →</motion.button>
-          </motion.div>
-        </div>
-      </PageShell>
-    );
-  }
-
-  if (showPartC) {
-    return (
-      <PageShell>
-        <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-          {progressPanel}
-          <div className="flex items-center gap-3 mb-5">
-            <motion.button whileTap={{ scale: 0.9 }} onClick={onBack}
-              className="p-2.5 rounded-xl bg-card shadow-1 text-foreground border border-border">
-              <ArrowLeft className="h-5 w-5" />
-            </motion.button>
-            <p className="font-display font-extrabold text-sm text-foreground flex-1">Part C: Viết</p>
+      <PlayScreen night onExit={onBack}>
+        <Result score={score} total={totalMCQ} showTotal headline="Xong phần A và B" note={`Còn ${partCQuestions.length} câu viết. Làm xong Part C thì bài mới tới cô.`}>
+          <div className="fin__acts">
+            <button type="button" className="go" onClick={() => { setShowPartC(true); setPartCAnswers(new Array(partCQuestions.length).fill("")); }}>Làm Part C →</button>
           </div>
-          {partCSubmitted ? (
-            <motion.div initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
-              className="bg-card rounded-2xl p-8 shadow-2 border border-border text-center">
-              <div className="text-5xl mb-3">📝</div>
-              <h3 className="font-display font-extrabold text-2xl text-foreground mb-4">Kết quả tổng hợp</h3>
-              <p className="text-muted-foreground text-sm">Trắc nghiệm: <span className="font-bold text-foreground">{score}/{totalMCQ}</span></p>
-              <p className="text-muted-foreground text-sm">Tự luận: <span className="font-bold text-foreground">{partCScore}/{partCQuestions.length}</span></p>
-              <p className="text-4xl font-display font-bold text-primary my-4">{score + partCScore}/{totalMCQ + partCQuestions.length}</p>
-              {submissionPanel}
-              <div className="flex items-center justify-center gap-2 bg-energy/10 border border-energy/20 rounded-2xl p-3 mb-4 max-w-xs mx-auto">
-                <Trophy className="h-5 w-5 text-energy" />
-                <span className="font-display font-extrabold text-lg text-energy">Điểm: {(((score + partCScore) / (totalMCQ + partCQuestions.length)) * 10).toFixed(1)}/10</span>
-              </div>
-              <motion.button whileTap={{ scale: 0.95 }} onClick={onBack}
-                className="bg-primary text-primary-foreground px-8 py-3 rounded-2xl font-display font-extrabold">Chọn đề khác</motion.button>
-            </motion.div>
-          ) : (
-            <div className="flex flex-col gap-4">
-              {partCQuestions.map((pq: Grade10FillIn, i: number) => (
-                <div key={i} className="bg-card rounded-2xl p-5 shadow-1 border border-border">
-                  <p className="font-medium text-foreground text-base mb-3 whitespace-pre-line">{compactExamText(pq.q)}</p>
-                  <input maxLength={10000} value={partCAnswers[i] || ""} onChange={e => { const a = [...partCAnswers]; a[i] = e.target.value; setPartCAnswers(a); }}
-                    placeholder="Nhập đáp án..."
-                    className="w-full bg-card border-2 border-border rounded-xl px-4 py-3 text-foreground text-base focus:outline-none focus:border-primary transition-colors" />
-                </div>
-              ))}
-              <motion.button whileTap={{ scale: 0.95 }} onClick={() => {
-                let s = 0;
-                partCQuestions.forEach((pq: Grade10FillIn, i: number) => {
-                  if (pq.answer?.some((a: string) => matchAnswer(partCAnswers[i] || "", [a]))) s++;
-                });
-                setPartCScore(s); setPartCSubmitted(true);
-              }} className="bg-primary text-primary-foreground py-3.5 rounded-2xl font-display font-extrabold text-sm btn-press">Nộp bài</motion.button>
-            </div>
-          )}
-        </div>
-      </PageShell>
+          {reviewMode === 'after' ? <>{beads}{reviewList}</> : beads}
+          {progressPanel}
+        </Result>
+      </PlayScreen>
     );
   }
 
-  if (finished) {
-    const pct = Math.round((score / totalMCQ) * 100);
+  if (showPartC && !partCSubmitted) {
+    const submitPartC = () => {
+      let s = 0;
+      partCQuestions.forEach((pq: Grade10FillIn, i: number) => {
+        if (pq.answer?.some((a: string) => matchAnswer(partCAnswers[i] || "", [a]))) s++;
+      });
+      setPartCScore(s); setPartCSubmitted(true);
+    };
+    const blank = partCQuestions.filter((_, i) => !partCAnswers[i]?.trim()).length;
     return (
-      <PageShell>
-        <div className="max-w-3xl mx-auto px-5 pt-28 pb-20 text-center">
-          {progressPanel}
-          <motion.div initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
-            className="bg-card rounded-2xl p-8 shadow-2 border border-border">
-            <div className="text-5xl mb-3">{pct >= 80 ? "🎉" : pct >= 50 ? "👍" : "💪"}</div>
-            <h2 className="font-display font-extrabold text-2xl text-foreground mb-2">{test.title}</h2>
-            {submissionPanel}
-            <p className="text-4xl font-display font-bold text-primary my-4">{score}/{totalMCQ}</p>
-            <div className="flex items-center justify-center gap-2 bg-energy/10 border border-energy/20 rounded-2xl p-3 mb-6 max-w-xs mx-auto">
-              <Trophy className="h-5 w-5 text-energy" />
-              <span className="font-display font-extrabold text-lg text-energy">Điểm: {((score / totalMCQ) * 10).toFixed(1)}/10</span>
+      <PlayScreen onExit={onBack} exitLabel="Thoát, bài đã lưu" top={segs}>
+        <main className="stage">
+          <p className="kick">Part C: Viết</p>
+          {partCQuestions.map((pq: Grade10FillIn, i: number) => (
+            <div key={i} className="g10-write">
+              <span className="num">Câu {totalMCQ + i + 1}</span>
+              <p>{compactExamText(pq.q)}</p>
+              <input maxLength={10000} value={partCAnswers[i] || ""} onChange={e => { const a = [...partCAnswers]; a[i] = e.target.value; setPartCAnswers(a); }}
+                aria-label={`Câu ${totalMCQ + i + 1}`} placeholder="Gõ câu trả lời…" className="g10-input" autoCapitalize="none" autoCorrect="off" spellCheck={false} />
             </div>
-            {reviewMode === "after" && (
-              <ReviewAllAnswers
-                questions={allQuestions.map((aq, i) => ({
-                  q: compactExamText(aq.q),
-                  opts: aq.opts.map(compactExamText),
-                  ans: aq.ans,
-                  explain: aq.explain,
-                  selected: userAnswers[i],
-                  sign: aq.sign,
-                }))}
-              />
-            )}
-            <motion.button whileTap={{ scale: 0.95 }} onClick={onBack}
-              className="bg-primary text-primary-foreground px-8 py-3 rounded-2xl font-display font-extrabold mt-4">Chọn đề khác</motion.button>
-          </motion.div>
-        </div>
-      </PageShell>
+          ))}
+          {progressPanel}
+        </main>
+        <PlayBar><button type="button" className="go" onClick={() => { if (blank) setSheet('submit'); else submitPartC(); }}>Nộp bài</button></PlayBar>
+        {mapSheet}
+        <Sheet open={sheet === 'submit'} onOpenChange={open => setSheet(open ? 'submit' : null)} title="Nộp bài cho cô nhé?">
+          <div className="g10-sheet">
+            <p className="dim">Còn {blank} câu em chưa viết.</p>
+            <div className="sheet__acts">
+              <button type="button" className="go go--wide" onClick={() => { setSheet(null); submitPartC(); }}>Nộp luôn</button>
+              <button type="button" className="ghost" onClick={() => setSheet(null)}>Viết tiếp</button>
+            </div>
+          </div>
+        </Sheet>
+      </PlayScreen>
     );
   }
+
+  if (showPartC || finished) {
+    const right = showPartC ? score + partCScore : score;
+    const all = showPartC ? totalMCQ + partCQuestions.length : totalMCQ;
+    return (
+      <PlayScreen night onExit={onBack}>
+        <Result score={right} total={all} showTotal name={firstName} note={`${mark(right, all)} · ${shortTitle(test.title)}`}>
+          <div className="g10-wide g10-sent">{submissionPanel}</div>
+          <div className="fin__acts">
+            <button type="button" className="go" onClick={onBack}>Chọn đề khác</button>
+          </div>
+          {beads}
+          {reviewList}
+          {progressPanel}
+        </Result>
+      </PlayScreen>
+    );
+  }
+
+  const passage = q.passage ? compactExamText(q.passage) : undefined;
+  // "Part B: Đọc hiểu · FAMILY…" → dạng bài ở dòng trên, tên bài ở đầu bài đọc.
+  const [topic, passageTitle] = q.context.replace(/^Part [A-C]: /, '').split(' · ');
+  const last = current === totalMCQ - 1;
+  const action: ReactNode = reviewMode === 'instant'
+    ? !submitted
+      ? <button type="button" className="go" disabled={selected === null} onClick={() => {
+          if (selected === null) return;
+          setSubmitted(true);
+          if (!timerStarted) setTimerStarted(true);
+          setUserAnswers(prev => { const n = [...prev]; n[current] = selected; return n; });
+          if (selected === q.ans) setScore(s => s + 1);
+        }}>Kiểm tra</button>
+      : <button type="button" className="go" onClick={() => { if (!last) goTo(current + 1); else setFinished(true); }}>{last ? "Hoàn thành" : "Câu tiếp →"}</button>
+    : <button type="button" className="go" disabled={userAnswers[current] === null} onClick={() => { if (!last) goTo(current + 1); else { if (autoAdvanceRef.current) clearTimeout(autoAdvanceRef.current); handleTimeUp(); } }}>{last ? "Hoàn thành" : "Câu tiếp →"}</button>;
 
   return (
-    <PageShell>
-      <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-          {progressPanel}
-        <div className="flex items-center gap-3 mb-5">
-          <motion.button whileTap={{ scale: 0.9 }} onClick={onBack}
-            className="p-2.5 rounded-xl bg-card shadow-1 text-foreground border border-border">
-            <ArrowLeft className="h-5 w-5" />
-          </motion.button>
-          <div className="flex-1">
-            <p className="font-display font-extrabold text-sm text-foreground">{test.title}</p>
-            <p className="text-xs text-muted-foreground">{q.context}</p>
-          </div>
-          {timeLimit > 0 && (
-            <CountdownTimer minutes={timeLimit} onTimeUp={handleTimeUp} started={timerStarted} deadline={attempt.timerStartedAt && timeLimit > 0 ? attempt.timerStartedAt + timeLimit * 60000 : undefined} />
-          )}
-        </div>
-
-        {/* Settings bar: show only before first question and not yet submitted */}
-        {current === 0 && !submitted && !timerStarted && (
-          <QuizSettingsBar
-            reviewMode={reviewMode}
-            onReviewModeChange={setReviewMode}
-            timeLimit={timeLimit}
-            onTimeLimitChange={setTimeLimit}
-          />
-        )}
-
-        <Progress value={progress} className="h-2 rounded-full mb-1" />
-        <p className="text-xs text-muted-foreground text-right mb-4">Câu {current + 1}/{totalMCQ}</p>
-
-        {q.passage && (
-          <div className="bg-card rounded-2xl p-4 mb-4 text-base text-foreground leading-relaxed max-h-64 overflow-y-auto border border-border shadow-1 whitespace-pre-line">
-            {(() => {
-              // Check if question references a word in the passage (e.g., 'The word "their" refers to...')
-              const refMatch = q.q.match(/[Tt]he\s+word\s+"([^"]+)"/);
-              const passage = compactExamText(q.passage);
-              if (!refMatch) return passage;
-              const refWord = refMatch[1];
-              // Highlight all occurrences of the referenced word in passage
-              const regex = new RegExp(`\\b(${refWord})\\b`, "gi");
-              const parts = passage.split(regex);
-              return parts.map((part, i) =>
-                regex.test(part) ? (
-                  <span key={i} className="underline decoration-2 decoration-primary font-bold text-primary">{part}</span>
-                ) : part
-              );
-            })()}
-          </div>
-        )}
-
-        {q.sign && <SignVisual sign={q.sign} />}
-
-        <motion.div key={current} initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }}
-          className="exam-question bg-card rounded-2xl p-4 shadow-2 border border-border">
-          <p className="font-display font-bold text-foreground text-lg mb-4 leading-relaxed">{compactExamText(q.q)}</p>
-          <div className={`exam-choices exam-choices-${choiceLayout.size}${choiceLayout.tiny ? ' exam-choices-tiny' : ''}`}>
-            {q.opts.map((opt, idx) => {
-              let cls = "bg-secondary/50 border-2 border-transparent text-foreground hover:border-primary/30";
-              if (reviewMode === "after") {
-                // "after" mode: just highlight selected in primary color
-                if (selected === idx) cls = "bg-primary/10 border-2 border-primary text-primary shadow-1";
-              } else {
-                // "instant" mode: show correct/incorrect after submit
-                if (submitted) {
-                  if (idx === q.ans) cls = "bg-success/10 border-2 border-success text-success";
-                  else if (idx === selected && idx !== q.ans) cls = "bg-destructive/10 border-2 border-destructive text-destructive";
-                  else cls = "bg-secondary/30 border-2 border-transparent text-muted-foreground opacity-50";
-                } else if (selected === idx) cls = "bg-primary/10 border-2 border-primary text-primary shadow-1";
-              }
-              return (
-                <button key={idx} onClick={() => {
-                  if (reviewMode === "after") {
-                    handleAfterModeSelect(idx);
-                  } else {
-                    if (!submitted) { setSelected(idx); setUserAnswers(previous => { const answers = [...previous]; answers[current] = idx; return answers; }); }
-                  }
-                }} className={`min-h-11 px-3 py-2.5 rounded-xl text-left font-medium transition-all ${cls}`}>
-                  <span className="font-bold mr-2">{String.fromCharCode(65 + idx)}.</span>{compactExamText(opt)}
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Instant mode buttons */}
-          {reviewMode === "instant" && (
-            <div className="mt-6">
-              {!submitted ? (
-                <button onClick={() => {
-                  if (selected === null) return;
-                  setSubmitted(true);
-                  if (!timerStarted) setTimerStarted(true);
-                  setUserAnswers(prev => { const n = [...prev]; n[current] = selected; return n; });
-                  if (selected === q.ans) setScore(s => s + 1);
-                }} disabled={selected === null}
-                  className={`w-full py-3.5 rounded-2xl font-display font-extrabold text-sm transition-all ${selected === null ? "bg-muted text-muted-foreground" : "bg-primary text-primary-foreground"}`}>Kiểm tra</button>
-              ) : (
-                <button onClick={() => { if (current < totalMCQ - 1) { setCurrent(c => c + 1); setSelected(null); setSubmitted(false); } else setFinished(true); }}
-                  className="w-full py-3.5 rounded-2xl font-display font-extrabold text-sm bg-accent text-accent-foreground">
-                  {current < totalMCQ - 1 ? "Câu tiếp →" : "Hoàn thành"}
-                </button>
-              )}
-            </div>
-          )}
-
-          {/* Instant mode feedback */}
-          {reviewMode === "instant" && submitted && (
-            <>
-              <div className={`mt-4 flex items-center gap-2 text-sm font-medium ${selected === q.ans ? "text-success" : "text-destructive"}`}>
-                {selected === q.ans ? <CheckCircle2 className="h-4 w-4" /> : <XCircle className="h-4 w-4" />}
-                {selected === q.ans ? "Chính xác!" : `Đáp án: ${String.fromCharCode(65 + q.ans)}. ${q.opts[q.ans]}`}
-              </div>
-              <ExplanationBox
-                explain={q.explain}
-                isCorrect={selected === q.ans}
-                correctAnswer={q.opts[q.ans]}
-                correctIndex={q.ans}
-                opts={q.opts}
-                selectedIndex={selected}
-              />
-            </>
-          )}
-        </motion.div>
-      </div>
-    </PageShell>
+    <PlayScreen onExit={onBack} exitLabel="Thoát, bài đã lưu" top={segs}
+      timer={timeLimit > 0 ? <CountdownTimer minutes={timeLimit} onTimeUp={handleTimeUp} started={timerStarted} deadline={attempt.timerStartedAt && timeLimit > 0 ? attempt.timerStartedAt + timeLimit * 60000 : undefined} /> : undefined}>
+      <main className={`stage ${passage ? 'stage--read' : ''}`}>
+        <p className="kick"><span className="num">Câu {current + 1}/{totalMCQ}</span><span className="g10-ctx">{topic}</span>{!storageError && <span className="saved"><Check aria-hidden className="ico" />Đã lưu</span>}</p>
+        <McqView q={compactExamText(q.q)} opts={q.opts.map(compactExamText)} ans={q.ans} explain={q.explain} sign={q.sign} passage={passage} passageTitle={passageTitle}
+          selected={selected} submitted={submitted} reviewMode={reviewMode}
+          onPick={idx => {
+            if (reviewMode === "after") {
+              handleAfterModeSelect(idx);
+            } else {
+              if (!submitted) { setSelected(idx); setUserAnswers(previous => { const answers = [...previous]; answers[current] = idx; return answers; }); }
+            }
+          }} />
+        {/* Cách làm bài: chỉ đổi được trước câu đầu tiên. */}
+        {current === 0 && !submitted && !timerStarted && <SettingsPills reviewMode={reviewMode} timeLimit={timeLimit} onOpen={() => setSheet('settings')} />}
+        {progressPanel}
+      </main>
+      <PlayBar>
+        <button type="button" className="round" aria-label="Câu trước" disabled={current === 0} onClick={() => goTo(current - 1)}><ChevronLeft aria-hidden /></button>
+        {action}
+        <button type="button" className="round" aria-label="Bản đồ câu hỏi" onClick={() => setSheet('map')}><LayoutGrid aria-hidden /></button>
+      </PlayBar>
+      {mapSheet}
+      <SettingsSheet open={sheet === 'settings'} onOpenChange={open => setSheet(open ? 'settings' : null)} reviewMode={reviewMode} onReviewModeChange={setReviewMode} timeLimit={timeLimit} onTimeLimitChange={setTimeLimit} />
+    </PlayScreen>
   );
 };
+
+/** Xem lại một câu chưa đúng sau khi nộp. */
+const ReviewSheet = ({ row, explain, onClose }: { row: SubmittedQuestion; explain?: string; onClose: () => void }) => (
+  <Sheet open onOpenChange={open => { if (!open) onClose(); }} title={`Câu ${row.number}`}>
+    <div className="g10-sheet">
+      <p className="g10-sheet__q">{row.prompt}</p>
+      {row.context && <details><summary>Xem bài đọc</summary><p>{row.context}</p></details>}
+      <div className="rowlist">
+        <div><span className="bb bb--red" style={ornSize(44)} aria-hidden><X /></span><span className="grow"><small>Em trả lời</small><b>{row.answer.trim() || 'Chưa làm'}</b></span></div>
+        <div><span className="bb bb--pine" style={ornSize(44)} aria-hidden><Check /></span><span className="grow"><small>Đáp án</small><b>{row.expected.length ? row.expected.join(' / ') : 'Cô sẽ chấm'}</b>{explain && <small>{explain}</small>}</span></div>
+      </div>
+    </div>
+  </Sheet>
+);
 
 export default Grade10TestsPage;

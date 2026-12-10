@@ -44,6 +44,12 @@ import ExamListPage from "./pages/admin/ExamList";
 import AnalyticsPage from "./pages/admin/Analytics";
 import VideoLessonsAdminPage from "./pages/admin/VideoLessons";
 import VideoLessonReviewPage from "./pages/admin/VideoLessonReview";
+import TeacherToday from './pages/admin/TeacherToday';
+import TeacherGrading from './pages/admin/TeacherGrading';
+import TeacherScores from './pages/admin/TeacherScores';
+import TeacherStudents from './pages/admin/TeacherStudents';
+import TeacherStudent from './pages/admin/TeacherStudent';
+import TeacherLibrary from './pages/admin/TeacherLibrary';
 import StudentResults, { StudentResultDetail } from './pages/admin/StudentResults';
 import { PendingExamSubmissions } from './components/ExamSubmission';
 import { RouteErrorBoundary } from './components/ErrorBoundary';
@@ -129,7 +135,12 @@ const App = () => (
               </RequireAdmin>
             }
           >
-            <Route index element={<ImportExamPage />} />
+            <Route index element={<TeacherToday />} />
+            <Route path="grading" element={<TeacherGrading />} />
+            <Route path="scores" element={<TeacherScores />} />
+            <Route path="students" element={<TeacherStudents />} />
+            <Route path="students/:key" element={<TeacherStudent />} />
+            <Route path="library" element={<TeacherLibrary />} />
             <Route path="import" element={<ImportExamPage />} />
             <Route path="exams" element={<ExamListPage />} />
             <Route path="results" element={<StudentResults />} />

@@ -1,5 +1,7 @@
 import { Component, type ErrorInfo, type ReactNode } from 'react';
 import { useLocation } from 'react-router-dom';
+import { Bear } from '@/noel/ui';
+import '@/pages/learn.css';
 
 interface Props { children: ReactNode; resetKey?: string }
 interface State { error: Error | null }
@@ -20,13 +22,12 @@ export class ErrorBoundary extends Component<Props, State> {
   render() {
     if (!this.state.error) return this.props.children;
     return (
-      <div role="alert" className="flex min-h-screen items-center justify-center bg-background px-5">
-        <div className="max-w-md text-center">
-          <p className="mb-6 text-lg font-semibold text-foreground">Có lỗi xảy ra, vui lòng tải lại trang</p>
-          <button type="button" onClick={() => window.location.reload()}
-            className="rounded-xl bg-primary px-6 py-3 font-semibold text-primary-foreground shadow-sm hover:bg-primary/90">
-            Tải lại
-          </button>
+      <div role="alert" className="nx nx-page" data-scene="dim">
+        <div className="scene" aria-hidden="true" />
+        <div className="nx-body lp-lost">
+          <Bear />
+          <h1>Có lỗi xảy ra, vui lòng tải lại trang</h1>
+          <button type="button" className="go" onClick={() => window.location.reload()}>Tải lại</button>
         </div>
       </div>
     );

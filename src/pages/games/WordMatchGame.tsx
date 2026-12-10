@@ -1,12 +1,9 @@
 import { useState, useEffect, useCallback } from "react";
 import { useParams } from "react-router-dom";
-import { motion } from "framer-motion";
-import { Timer, RotateCcw } from "lucide-react";
+import { Check, Timer } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
 import type { VocabItem } from "@/data/types";
-import PageShell from "@/components/PageShell";
-import PageBack from "@/components/PageBack";
-
+import { EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -86,88 +83,46 @@ const WordMatchGame = () => {
     setViOrder(shuffle([0, 1, 2, 3, 4, 5]));
   };
 
-  if (loading) return (
-    <PageShell>
-      <div className="flex items-center justify-center pt-40">
-        <motion.div animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-          className="w-8 h-8 border-3 border-primary border-t-transparent rounded-full" />
-      </div>
-    </PageShell>
+  if (loading) return <LoadingPage />;
+
+  const clock = <span className="lp-num"><Timer aria-hidden />{timer} giây</span>;
+
+  if (finished) return (
+    <LearnPage title="Nối từ">
+      <EndScreen score={words.length} total={words.length} big={timer} unit="giây" stars={timer <= 30 ? 3 : timer <= 60 ? 2 : 1} title="Nối đủ rồi!" text={`Em ghép đúng ${words.length} cặp từ`}>
+        <GameActions onAgain={restart} />
+      </EndScreen>
+    </LearnPage>
   );
 
+  const tile = (idx: number, on: boolean, bad: boolean, color: string) =>
+    `lp-tile ${color} ${matched.has(idx) ? "ok" : bad ? "bad" : on ? "on" : ""}`;
+
   return (
-    <PageShell>
-      <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-        <div className="flex items-center gap-3 mb-6">
-          <PageBack />
-          <div className="ml-auto flex items-center gap-1.5 bg-card rounded-xl px-3 py-1.5 border border-border shadow-1">
-            <Timer className="h-4 w-4 text-primary" />
-            <span className="font-display font-extrabold text-sm text-foreground">{timer}s</span>
+    <LearnPage title="Nối từ" sub="Chọn hai ô cùng nghĩa" right={clock}>
+      <div className="lp-body">
+        <div className="lp-pairs">
+          <div>
+            <h2>Tiếng Anh</h2>
+            {enOrder.map((idx) => (
+              <button key={`en-${idx}`} type="button" onClick={() => handleEnClick(idx)} disabled={matched.has(idx)}
+                className={tile(idx, selectedEn === idx, wrong?.[0] === idx, "")}>
+                {matched.has(idx) && <Check aria-hidden />}{words[idx]?.en}
+              </button>
+            ))}
+          </div>
+          <div>
+            <h2>Tiếng Việt</h2>
+            {viOrder.map((idx) => (
+              <button key={`vi-${idx}`} type="button" onClick={() => handleViClick(idx)} disabled={matched.has(idx)}
+                className={tile(idx, selectedVi === idx, wrong?.[1] === idx, "lp-tile--pink")}>
+                {matched.has(idx) && <Check aria-hidden />}{words[idx]?.vi}
+              </button>
+            ))}
           </div>
         </div>
-
-        <h1 className="font-display font-extrabold text-2xl text-foreground mb-1">Nối từ</h1>
-        <p className="text-muted-foreground text-base mb-6">Chọn 1 từ English, 1 từ Tiếng Việt tương ứng</p>
-
-        {finished ? (
-          <motion.div initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
-            className="bg-card rounded-2xl p-8 text-center shadow-2 border border-border">
-            <span className="text-6xl block mb-4">🎉</span>
-            <h2 className="font-display font-extrabold text-2xl text-foreground mb-2">Hoàn thành!</h2>
-            <p className="text-muted-foreground text-base mb-1">Thời gian: <strong className="text-primary">{timer} giây</strong></p>
-            <p className="text-muted-foreground text-sm mb-6">Ghép {words.length}/{words.length} cặp từ</p>
-            <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} onClick={restart}
-              className="bg-primary text-primary-foreground rounded-2xl px-8 py-3 font-display font-extrabold inline-flex items-center gap-2 btn-press">
-              <RotateCcw className="h-4 w-4" /> Chơi lại
-            </motion.button>
-          </motion.div>
-        ) : (
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
-            {/* English column */}
-            <div className="space-y-2.5">
-              <div className="text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">English</div>
-              {enOrder.map((idx) => (
-                <motion.button
-                  key={`en-${idx}`}
-                  whileTap={{ scale: 0.95 }}
-                  onClick={() => handleEnClick(idx)}
-                  disabled={matched.has(idx)}
-                  className={`w-full py-3 px-4 rounded-2xl font-bold text-base break-words transition-all border ${
-                    matched.has(idx) ? "bg-success/10 border-success text-success opacity-60" :
-                    wrong?.[0] === idx ? "bg-destructive/10 border-destructive text-destructive animate-pulse" :
-                    selectedEn === idx ? "bg-primary text-primary-foreground border-transparent shadow-2" :
-                    "bg-card border-border text-foreground hover:border-primary/40"
-                  }`}
-                >
-                  {words[idx]?.en}
-                </motion.button>
-              ))}
-            </div>
-
-            {/* Vietnamese column */}
-            <div className="space-y-2.5">
-              <div className="text-xs font-bold text-muted-foreground uppercase tracking-wider mb-2">Tiếng Việt</div>
-              {viOrder.map((idx) => (
-                <motion.button
-                  key={`vi-${idx}`}
-                  whileTap={{ scale: 0.95 }}
-                  onClick={() => handleViClick(idx)}
-                  disabled={matched.has(idx)}
-                  className={`w-full py-3 px-4 rounded-2xl font-bold text-base break-words transition-all border ${
-                    matched.has(idx) ? "bg-success/10 border-success text-success opacity-60" :
-                    wrong?.[1] === idx ? "bg-destructive/10 border-destructive text-destructive animate-pulse" :
-                    selectedVi === idx ? "bg-accent text-accent-foreground border-transparent shadow-2" :
-                    "bg-card border-border text-foreground hover:border-accent/40"
-                  }`}
-                >
-                  {words[idx]?.vi}
-                </motion.button>
-              ))}
-            </div>
-          </div>
-        )}
       </div>
-    </PageShell>
+    </LearnPage>
   );
 };
 

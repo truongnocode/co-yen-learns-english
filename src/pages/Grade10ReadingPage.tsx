@@ -1,19 +1,18 @@
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
-import { ArrowLeft, FileText, CheckCircle2, XCircle, BookOpen, Eye, PenTool, Send, Trophy } from "lucide-react";
-import ExplanationBox from "@/components/ExplanationBox";
 import { loadGrade10Reading, loadGrade10Writing } from "@/data/loader";
 import { type MCQuestion, type Grade10WritingData } from "@/data/types";
-import { Progress } from "@/components/ui/progress";
 import PageShell from "@/components/PageShell";
-import PageBack from "@/components/PageBack";
-import QuizSettingsBar, { type ReviewMode } from "@/components/QuizSettingsBar";
+import { type ReviewMode } from "@/components/QuizSettingsBar";
 import CountdownTimer from "@/components/CountdownTimer";
 import ReviewAllAnswers from "@/components/ReviewAllAnswers";
+import { ListPage, TopicRow } from "@/components/grade10/lists";
+import { McqView, PlayBar, PlayScreen, QuestionHead, TextView } from "@/components/grade10/play";
+import { Result, TextReview } from "@/components/grade10/result";
+import { SettingsSheet, type QuizSettings } from "@/components/grade10/settings";
+import { useScrollTop } from "@/components/grade10/useScrollTop";
 import { matchAnswer } from "@/lib/answerMatch";
-import SignVisual from "@/components/SignVisual";
-
-const smooth = { duration: 0.7, ease: [0.22, 1, 0.36, 1] as const };
+import { compactExamInstruction } from "@/lib/compactExamContent";
+import { Waiting } from "@/noel/ui";
 
 // Shape of public/data/grade10_reading.json (loader returns it untyped).
 interface ReadingExerciseItem {
@@ -28,40 +27,15 @@ interface Grade10ReadingData {
   comprehension?: ReadingExerciseItem[];
 }
 
-// Shared result
-const ResultCard = ({ score, total, onRetry }: { score: number; total: number; onRetry: () => void }) => {
-  const pct = Math.round((score / total) * 100);
-  return (
-    <motion.div initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
-      className="bg-card rounded-2xl p-8 shadow-2 border border-border text-center">
-      <div className="text-5xl mb-3">{pct >= 80 ? "🎉" : pct >= 50 ? "👍" : "💪"}</div>
-      <div className="grid grid-cols-2 gap-3 mb-4 max-w-xs mx-auto">
-        <div className="bg-success/10 border border-success/20 rounded-2xl p-3 text-center">
-          <span className="font-display font-extrabold text-2xl text-success">{score}</span>
-          <span className="text-xs font-bold text-success block">Đúng</span>
-        </div>
-        <div className="bg-destructive/10 border border-destructive/20 rounded-2xl p-3 text-center">
-          <span className="font-display font-extrabold text-2xl text-destructive">{total - score}</span>
-          <span className="text-xs font-bold text-destructive block">Sai</span>
-        </div>
-      </div>
-      <div className="flex items-center justify-center gap-2 bg-xp/10 border border-xp/20 rounded-2xl p-3 mb-6 max-w-xs mx-auto">
-        <Trophy className="h-5 w-5 text-xp" />
-        <span className="font-display font-extrabold text-lg text-xp">+{score * 10} XP</span>
-      </div>
-      <motion.button whileTap={{ scale: 0.95 }} onClick={onRetry}
-        className="bg-primary text-primary-foreground px-6 py-3 rounded-2xl font-display font-extrabold text-sm">Làm lại</motion.button>
-    </motion.div>
-  );
-};
+interface QuizProps {
+  title: string;
+  instruction?: string;
+  onExit: () => void;
+  settings: QuizSettings;
+}
 
-const MCQQuiz = ({ questions, reviewMode = "instant", timeLimit = 0, onTimeUp }: {
-  questions: MCQuestion[];
-  title?: string;
-  reviewMode?: ReviewMode;
-  timeLimit?: number;
-  onTimeUp?: () => void;
-}) => {
+const MCQQuiz = ({ questions, passage, title, instruction, onExit, settings }: QuizProps & { questions: MCQuestion[]; passage?: string }) => {
+  const { reviewMode, timeLimit } = settings;
   const [current, setCurrent] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [submitted, setSubmitted] = useState(false);
@@ -69,7 +43,9 @@ const MCQQuiz = ({ questions, reviewMode = "instant", timeLimit = 0, onTimeUp }:
   const [finished, setFinished] = useState(false);
   const [answers, setAnswers] = useState<(number | null)[]>(new Array(questions.length).fill(null));
   const [quizStarted, setQuizStarted] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const q = questions[current];
+  useScrollTop(`${current}:${finished}`);
 
   const computeScoreFromAnswers = (ans: (number | null)[]) => {
     return ans.reduce((s, a, i) => s + (a === questions[i]?.ans ? 1 : 0), 0);
@@ -79,7 +55,6 @@ const MCQQuiz = ({ questions, reviewMode = "instant", timeLimit = 0, onTimeUp }:
     const finalScore = computeScoreFromAnswers(answers);
     setScore(finalScore);
     setFinished(true);
-    onTimeUp?.();
   };
 
   const handleRetry = () => {
@@ -98,10 +73,12 @@ const MCQQuiz = ({ questions, reviewMode = "instant", timeLimit = 0, onTimeUp }:
     })) : [];
 
     return (
-      <div>
-        <ResultCard score={score} total={questions.length} onRetry={handleRetry} />
-        {reviewMode === "after" && <ReviewAllAnswers questions={reviewQuestions} />}
-      </div>
+      <PlayScreen night onExit={onExit}>
+        <Result score={score} total={questions.length} note={title}>
+          <ResultActions onRetry={handleRetry} onExit={onExit} />
+          {reviewMode === "after" && <div className="g10-wide"><ReviewAllAnswers questions={reviewQuestions} /></div>}
+        </Result>
+      </PlayScreen>
     );
   }
 
@@ -129,84 +106,46 @@ const MCQQuiz = ({ questions, reviewMode = "instant", timeLimit = 0, onTimeUp }:
   };
 
   return (
-    <div>
-      <div className="flex items-center justify-between mb-1.5">
-        <span className="text-xs font-bold text-muted-foreground">Câu {current + 1} / {questions.length}</span>
-        {timeLimit > 0 && quizStarted && (
-          <CountdownTimer minutes={timeLimit} onTimeUp={handleTimeUp} started={quizStarted} />
+    <PlayScreen title={title} onExit={onExit} onSettings={() => setSettingsOpen(true)}
+      timer={timeLimit > 0 && quizStarted ? <CountdownTimer minutes={timeLimit} onTimeUp={handleTimeUp} started={quizStarted} /> : undefined}>
+      <main className={`stage ${passage ? "stage--read" : ""}`}>
+        <QuestionHead current={current} total={questions.length} />
+        <McqView q={q.q || "Chọn từ đúng cho chỗ trống này."} instruction={instruction && compactExamInstruction(instruction)} opts={q.opts} ans={q.ans} explain={q.explain} sign={q.sign}
+          passage={passage} passageTitle={title} selected={selected} submitted={submitted} reviewMode={reviewMode} onPick={handleSelect} />
+      </main>
+      {reviewMode === "instant" && <PlayBar>
+        {!submitted ? (
+          <button type="button" className="go" disabled={selected === null} onClick={() => { if (selected === null) return; if (!quizStarted) setQuizStarted(true); setSubmitted(true); const newAnswers = [...answers]; newAnswers[current] = selected; setAnswers(newAnswers); if (selected === q.ans) setScore(s => s + 1); }}>Kiểm tra</button>
+        ) : (
+          <button type="button" className="go" onClick={() => { if (current < questions.length - 1) { setCurrent(c => c + 1); setSelected(null); setSubmitted(false); } else setFinished(true); }}>
+            {current < questions.length - 1 ? "Câu tiếp →" : "Xem kết quả"}
+          </button>
         )}
-      </div>
-      <Progress value={((current + 1) / questions.length) * 100} className="h-2 rounded-full mb-5" />
-      <motion.div key={current} initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }}
-        className="bg-card rounded-2xl p-6 shadow-1 border border-border">
-        {q.sign && <SignVisual sign={q.sign} />}
-        <p className="font-display font-bold text-foreground text-lg mb-5 leading-relaxed">{q.q}</p>
-        <div className="flex flex-col gap-2.5">
-          {q.opts.map((opt, idx) => {
-            let cls = "bg-secondary/50 border-2 border-transparent text-foreground hover:border-primary/30";
-            if (reviewMode === "instant") {
-              if (submitted) {
-                if (idx === q.ans) cls = "bg-success/10 border-2 border-success text-success";
-                else if (idx === selected && idx !== q.ans) cls = "bg-destructive/10 border-2 border-destructive text-destructive";
-                else cls = "bg-secondary/30 border-2 border-transparent text-muted-foreground opacity-50";
-              } else if (selected === idx) cls = "bg-primary/10 border-2 border-primary text-primary shadow-1";
-            } else {
-              if (selected === idx) cls = "bg-primary/10 border-2 border-primary text-primary shadow-1";
-            }
-            return (
-              <button key={idx} onClick={() => handleSelect(idx)} className={`p-4 rounded-2xl text-left font-medium transition-all ${cls}`}>
-                <span className="font-bold mr-2">{String.fromCharCode(65 + idx)}.</span>{opt}
-              </button>
-            );
-          })}
-        </div>
-        {reviewMode === "instant" && (
-          <div className="mt-6">
-            {!submitted ? (
-              <button onClick={() => { if (selected === null) return; if (!quizStarted) setQuizStarted(true); setSubmitted(true); const newAnswers = [...answers]; newAnswers[current] = selected; setAnswers(newAnswers); if (selected === q.ans) setScore(s => s + 1); }} disabled={selected === null}
-                className={`w-full py-3.5 rounded-2xl font-display font-extrabold text-sm transition-all ${selected === null ? "bg-muted text-muted-foreground" : "bg-primary text-primary-foreground"}`}>Kiểm tra</button>
-            ) : (
-              <button onClick={() => { if (current < questions.length - 1) { setCurrent(c => c + 1); setSelected(null); setSubmitted(false); } else setFinished(true); }}
-                className="w-full py-3.5 rounded-2xl font-display font-extrabold text-sm bg-accent text-accent-foreground">
-                {current < questions.length - 1 ? "Câu tiếp →" : "Xem kết quả"}
-              </button>
-            )}
-          </div>
-        )}
-        {reviewMode === "instant" && submitted && (
-          <>
-            <div className={`mt-4 flex items-center gap-2 text-sm font-medium ${selected === q.ans ? "text-success" : "text-destructive"}`}>
-              {selected === q.ans ? <CheckCircle2 className="h-4 w-4" /> : <XCircle className="h-4 w-4" />}
-              {selected === q.ans ? "Chính xác!" : `Đáp án: ${String.fromCharCode(65 + q.ans)}. ${q.opts[q.ans]}`}
-            </div>
-            <ExplanationBox
-              explain={q.explain}
-              isCorrect={selected === q.ans}
-              correctAnswer={q.opts[q.ans]}
-              correctIndex={q.ans}
-              opts={q.opts}
-              selectedIndex={selected}
-            />
-          </>
-        )}
-      </motion.div>
-    </div>
+      </PlayBar>}
+      <SettingsSheet open={settingsOpen} onOpenChange={setSettingsOpen} {...settings} />
+    </PlayScreen>
   );
 };
 
-const TextInputExercise = ({ questions, instruction, reviewMode = "instant" }: {
-  questions: { q: string; answer: string[] }[];
-  instruction: string;
-  reviewMode?: ReviewMode;
-}) => {
+const ResultActions = ({ onRetry, onExit }: { onRetry: () => void; onExit: () => void }) => (
+  <div className="fin__acts">
+    <button type="button" className="go" onClick={onRetry}>Làm lại</button>
+    <button type="button" className="ghost" onClick={onExit}>Chọn bài khác</button>
+  </div>
+);
+
+const TextInputExercise = ({ questions, title, instruction = "", onExit, settings }: QuizProps & { questions: { q: string; answer: string[] }[] }) => {
+  const { reviewMode } = settings;
   const [current, setCurrent] = useState(0);
   const [input, setInput] = useState("");
   const [submitted, setSubmitted] = useState(false);
   const [score, setScore] = useState(0);
   const [finished, setFinished] = useState(false);
   const [userAnswers, setUserAnswers] = useState<string[]>(new Array(questions.length).fill(""));
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const q = questions[current];
   const isCorrect = q.answer.some(a => matchAnswer(input, [a]));
+  useScrollTop(`${current}:${finished}`);
 
   const handleSubmitAnswer = () => {
     if (!input.trim()) return;
@@ -237,80 +176,29 @@ const TextInputExercise = ({ questions, instruction, reviewMode = "instant" }: {
 
   if (finished) {
     return (
-      <div>
-        <ResultCard score={score} total={questions.length} onRetry={handleRetry} />
-        {reviewMode === "after" && (
-          <div className="mt-4">
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              className="bg-card border border-border shadow-1 rounded-2xl overflow-hidden"
-            >
-              <div className="px-5 py-3.5 font-display font-bold text-sm text-foreground border-b border-border">
-                Xem lại đáp án
-              </div>
-              <div className="flex flex-col gap-2 p-4">
-                {questions.map((question, i) => {
-                  const userAns = userAnswers[i] || "";
-                  const correct = question.answer.some(a => matchAnswer(userAns, [a]));
-                  return (
-                    <div key={i} className={`rounded-xl p-3 border ${correct ? "border-success/30 bg-success/10" : "border-destructive/30 bg-destructive/10"}`}>
-                      <div className="flex items-start gap-2 mb-1">
-                        <span className="text-xs font-bold text-muted-foreground">Câu {i + 1}</span>
-                        {correct ? <CheckCircle2 className="h-3.5 w-3.5 text-success" /> : <XCircle className="h-3.5 w-3.5 text-destructive" />}
-                      </div>
-                      <p className="text-xs text-foreground mb-1">{question.q}</p>
-                      {!correct && <p className="text-xs text-muted-foreground">Bạn trả lời: <span className="line-through text-destructive">{userAns || "(bỏ trống)"}</span></p>}
-                      <p className="text-xs font-bold text-success">Đáp án: {question.answer[0]}</p>
-                    </div>
-                  );
-                })}
-              </div>
-            </motion.div>
-          </div>
-        )}
-      </div>
+      <PlayScreen night onExit={onExit}>
+        <Result score={score} total={questions.length} note={title}>
+          <ResultActions onRetry={handleRetry} onExit={onExit} />
+          {reviewMode === "after" && <TextReview rows={questions.map((question, i) => {
+            const userAns = userAnswers[i] || "";
+            return { q: question.q, input: userAns, correct: question.answer.some(a => matchAnswer(userAns, [a])), answers: question.answer.slice(0, 1) };
+          })} />}
+        </Result>
+      </PlayScreen>
     );
   }
 
   return (
-    <div>
-      <p className="text-xs text-muted-foreground italic mb-3">{instruction}</p>
-      <div className="flex items-center justify-between mb-1.5">
-        <span className="text-xs font-bold text-muted-foreground">Câu {current + 1} / {questions.length}</span>
-      </div>
-      <Progress value={((current + 1) / questions.length) * 100} className="h-2 rounded-full mb-5" />
-      <motion.div key={current} initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }}
-        className="bg-card rounded-2xl p-6 shadow-1 border border-border">
-        <p className="font-display font-bold text-foreground text-lg mb-5 leading-relaxed whitespace-pre-line">{q.q}</p>
-        <div className="flex gap-2">
-          <input value={input} onChange={e => !submitted && setInput(e.target.value)}
-            onKeyDown={e => { if (e.key === "Enter" && !submitted && input.trim()) handleSubmitAnswer(); }}
-            placeholder="Nhập câu trả lời..." disabled={submitted}
-            className="flex-1 bg-card border-2 border-border rounded-2xl px-4 py-3 text-foreground font-medium focus:outline-none focus:border-primary transition-colors" />
-          {!submitted && <button onClick={handleSubmitAnswer}
-            className="bg-primary text-primary-foreground px-4 py-3 rounded-2xl"><Send className="h-5 w-5" /></button>}
-        </div>
-        {!submitted && input.trim() && instruction.toLowerCase().includes("no more than") && (
-          <p className={`text-[11px] font-bold mt-1.5 ml-1 ${input.trim().split(/\s+/).length > 5 ? "text-destructive" : "text-muted-foreground"}`}>
-            {input.trim().split(/\s+/).length}/5 từ
-          </p>
-        )}
-        {reviewMode === "instant" && submitted && (
-          <div className="mt-4">
-            <div className={`flex items-center gap-2 text-sm font-medium ${isCorrect ? "text-success" : "text-destructive"}`}>
-              {isCorrect ? <CheckCircle2 className="h-4 w-4" /> : <XCircle className="h-4 w-4" />}
-              {isCorrect ? "Chính xác!" : "Chưa đúng"}
-            </div>
-            {!isCorrect && <p className="text-sm text-muted-foreground mt-1">Đáp án: <span className="font-bold text-foreground">{q.answer[0]}</span></p>}
-            <button onClick={() => { if (current < questions.length - 1) { setCurrent(c => c + 1); setInput(""); setSubmitted(false); } else setFinished(true); }}
-              className="mt-4 w-full py-3.5 rounded-2xl font-display font-extrabold text-sm bg-accent text-accent-foreground">
-              {current < questions.length - 1 ? "Câu tiếp →" : "Xem kết quả"}
-            </button>
-          </div>
-        )}
-      </motion.div>
-    </div>
+    <PlayScreen title={title} onExit={onExit} onSettings={() => setSettingsOpen(true)}>
+      <main className="stage">
+        <QuestionHead current={current} total={questions.length} />
+        <TextView q={q.q} instruction={instruction} value={input} onChange={setInput} onSubmit={handleSubmitAnswer} submitted={submitted}
+          reveal={reviewMode === "instant" && submitted} isCorrect={isCorrect} answer={q.answer[0]}
+          nextLabel={current < questions.length - 1 ? "Câu tiếp →" : "Xem kết quả"}
+          onNext={() => { if (current < questions.length - 1) { setCurrent(c => c + 1); setInput(""); setSubmitted(false); } else setFinished(true); }} />
+      </main>
+      <SettingsSheet open={settingsOpen} onOpenChange={setSettingsOpen} {...settings} />
+    </PlayScreen>
   );
 };
 
@@ -319,7 +207,8 @@ const Grade10ReadingPage = () => {
   const [writingData, setWritingData] = useState<Grade10WritingData | null>(null);
   const [loading, setLoading] = useState(true);
   const [activeSection, setActiveSection] = useState<string | null>(null);
-  const [activeSubIdx, setActiveSubIdx] = useState(0);
+  // null = đang ở danh sách bài của dạng này.
+  const [activeSubIdx, setActiveSubIdx] = useState<number | null>(null);
   const [reviewMode, setReviewMode] = useState<ReviewMode>("instant");
   const [timeLimit, setTimeLimit] = useState(0);
 
@@ -328,149 +217,63 @@ const Grade10ReadingPage = () => {
       .then(([r, w]) => { setReadingData(r as Grade10ReadingData); setWritingData(w); })
       .finally(() => setLoading(false));
   }, []);
+  useScrollTop(`${activeSection}:${activeSubIdx}`);
 
-  if (loading) return <PageShell><div className="flex items-center justify-center pt-40 text-muted-foreground">Đang tải...</div></PageShell>;
+  if (loading) return <PageShell><Waiting /></PageShell>;
 
+  const signs = Object.values(readingData?.signs ?? {});
   const sections = [
-    { key: "signs", label: "Đọc biển báo", icon: Eye, desc: `${readingData?.signs ? Object.values(readingData.signs).reduce((sum, ex) => sum + (ex.questions?.length || 0), 0) : 0} câu`, color: "bg-primary text-primary-foreground" },
-    { key: "cloze", label: "Điền từ vào đoạn văn", icon: BookOpen, desc: `${readingData?.cloze?.length || 0} đoạn`, color: "bg-accent text-accent-foreground" },
-    { key: "comprehension", label: "Đọc hiểu", icon: FileText, desc: `${readingData?.comprehension?.length || 0} bài`, color: "bg-accent2 text-accent2-foreground" },
-    { key: "letterArranging", label: "Sắp xếp thư/email", icon: PenTool, desc: `${writingData?.letterArranging?.questions?.length || 0} câu`, color: "bg-success text-success-foreground" },
-    { key: "paragraphArranging", label: "Sắp xếp đoạn văn", icon: PenTool, desc: `${writingData?.paragraphArranging?.questions?.length || 0} câu`, color: "bg-accent text-accent-foreground" },
-    { key: "sentenceArranging", label: "Sắp xếp câu", icon: PenTool, desc: `${writingData?.sentenceArranging?.questions?.length || 0} câu`, color: "bg-primary text-primary-foreground" },
-    { key: "sentenceRewriting", label: "Viết lại câu", icon: PenTool, desc: `${writingData?.sentenceRewriting?.questions?.length || 0} câu`, color: "bg-accent2 text-accent2-foreground" },
+    { key: "signs", label: "Đọc biển báo", desc: `${signs.reduce((sum, ex) => sum + (ex.questions?.length || 0), 0)} câu` },
+    { key: "cloze", label: "Điền từ vào đoạn văn", desc: `${readingData?.cloze?.length || 0} đoạn` },
+    { key: "comprehension", label: "Đọc hiểu", desc: `${readingData?.comprehension?.length || 0} bài` },
+    { key: "letterArranging", label: "Sắp xếp thư, email", desc: `${writingData?.letterArranging?.questions?.length || 0} câu` },
+    { key: "paragraphArranging", label: "Sắp xếp đoạn văn", desc: `${writingData?.paragraphArranging?.questions?.length || 0} câu` },
+    { key: "sentenceArranging", label: "Sắp xếp câu", desc: `${writingData?.sentenceArranging?.questions?.length || 0} câu` },
+    { key: "sentenceRewriting", label: "Viết lại câu", desc: `${writingData?.sentenceRewriting?.questions?.length || 0} câu` },
   ];
 
   if (!activeSection) {
     return (
-      <PageShell>
-        <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-          <PageBack className="mb-4" />
-          <div className="mb-6">
-            <p className="font-display font-extrabold text-sm text-foreground">Ôn thi vào lớp 10</p>
-            <p className="text-xs text-muted-foreground">Đọc hiểu & Viết</p>
-          </div>
-
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={smooth}
-            className="bg-accent text-accent-foreground rounded-2xl p-6 mb-6 shadow-2">
-            <FileText className="h-8 w-8 mb-2 opacity-80" />
-            <h1 className="font-display font-extrabold text-2xl">Đọc hiểu & Viết</h1>
-            <p className="text-accent-foreground/80 text-sm">Luyện các kỹ năng đọc và viết</p>
-          </motion.div>
-
-          <div className="flex flex-col gap-3">
-            {sections.map((sec, i) => (
-              <motion.button key={sec.key}
-                initial={{ opacity: 0, y: 20, filter: "blur(6px)" }}
-                animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                transition={{ ...smooth, delay: i * 0.04 }}
-                whileHover={{ scale: 1.02, y: -2 }} whileTap={{ scale: 0.98 }}
-                onClick={() => { setActiveSection(sec.key); setActiveSubIdx(0); }}
-                className="bg-card rounded-2xl p-5 text-left border border-border shadow-1 transition-all hover:-translate-y-0.5 hover:shadow-2"
-              >
-                <div className="flex items-center gap-3">
-                  <div className={`${sec.color} p-2.5 rounded-xl`}><sec.icon className="h-5 w-5" /></div>
-                  <div>
-                    <h3 className="font-display font-bold text-foreground">{sec.label}</h3>
-                    <p className="text-xs text-muted-foreground">{sec.desc}</p>
-                  </div>
-                </div>
-              </motion.button>
-            ))}
-          </div>
+      <ListPage title="Đọc và viết" lead="Chọn một dạng bài để luyện.">
+        <div className="rowlist">
+          {sections.map((sec, i) => <TopicRow key={sec.key} index={i} name={sec.label} note={sec.desc} onClick={() => { setActiveSection(sec.key); setActiveSubIdx(null); }} />)}
         </div>
-      </PageShell>
+      </ListPage>
     );
   }
 
-  const renderContent = () => {
-    if (activeSection === "signs") {
-      const exercises = readingData.signs;
-      const exKeys = Object.keys(exercises);
-      const exData = exercises[exKeys[activeSubIdx]];
-      return (
-        <div>
-          {exKeys.length > 1 && (
-            <div className="flex gap-2 mb-4 flex-wrap">
-              {exKeys.map((k, i) => (
-                <button key={k} onClick={() => setActiveSubIdx(i)} className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${i === activeSubIdx ? "bg-primary text-primary-foreground" : "bg-card border border-border text-muted-foreground"}`}>Phần {i + 1}</button>
-              ))}
-            </div>
-          )}
-          <MCQQuiz key={`${activeSubIdx}-${reviewMode}`} questions={exData.questions} title={exData.instruction} reviewMode={reviewMode} timeLimit={timeLimit} />
-        </div>
-      );
-    }
-    if (activeSection === "cloze") {
-      const items = readingData.cloze;
-      const item = items[activeSubIdx];
-      return (
-        <div>
-          {items.length > 1 && (
-            <div className="flex gap-2 mb-4 flex-wrap">
-              {items.map((it, i) => (
-                <button key={i} onClick={() => setActiveSubIdx(i)} className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${i === activeSubIdx ? "bg-primary text-primary-foreground" : "bg-card border border-border text-muted-foreground"}`}>{it.title?.substring(0, 20) || `Bài ${i + 1}`}</button>
-              ))}
-            </div>
-          )}
-          {item.title && <h3 className="font-display font-bold text-foreground mb-2">{item.title}</h3>}
-          {item.instruction && <div className="bg-card shadow-1 rounded-2xl p-4 mb-4 text-sm text-foreground leading-relaxed border border-border italic">{item.instruction}</div>}
-          {item.passage && <div className="bg-card shadow-1 rounded-2xl p-4 mb-4 text-base text-foreground leading-relaxed max-h-48 sm:max-h-64 overflow-y-auto border border-border whitespace-pre-line">{item.passage}</div>}
-          <MCQQuiz key={`${activeSubIdx}-${reviewMode}`} questions={item.questions} reviewMode={reviewMode} timeLimit={timeLimit} />
-        </div>
-      );
-    }
-    if (activeSection === "comprehension") {
-      const items = readingData.comprehension;
-      const item = items[activeSubIdx];
-      return (
-        <div>
-          {items.length > 1 && (
-            <div className="flex gap-2 mb-4 flex-wrap">
-              {items.map((it, i) => (
-                <button key={i} onClick={() => setActiveSubIdx(i)} className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${i === activeSubIdx ? "bg-primary text-primary-foreground" : "bg-card border border-border text-muted-foreground"}`}>{it.title?.substring(0, 25) || `Bài ${i + 1}`}</button>
-              ))}
-            </div>
-          )}
-          {item.title && <h3 className="font-display font-bold text-foreground mb-2">{item.title}</h3>}
-          {item.passage && <div className="bg-card shadow-1 rounded-2xl p-4 mb-4 text-base text-foreground leading-relaxed max-h-48 sm:max-h-60 overflow-y-auto border border-border">{item.passage}</div>}
-          <MCQQuiz key={`${activeSubIdx}-${reviewMode}`} questions={item.questions} reviewMode={reviewMode} timeLimit={timeLimit} />
-        </div>
-      );
-    }
-    if (activeSection === "letterArranging" || activeSection === "paragraphArranging") {
-      const sec = writingData[activeSection];
-      return <MCQQuiz key={reviewMode} questions={sec.questions} title={sec.instruction} reviewMode={reviewMode} timeLimit={timeLimit} />;
-    }
-    if (activeSection === "sentenceArranging" || activeSection === "sentenceRewriting") {
-      const sec = writingData[activeSection];
-      return <TextInputExercise key={reviewMode} questions={sec.questions} instruction={sec.instruction} reviewMode={reviewMode} />;
-    }
-    return null;
-  };
+  const label = sections.find(s => s.key === activeSection)?.label || "";
+  const settings: QuizSettings = { reviewMode, onReviewModeChange: setReviewMode, timeLimit, onTimeLimitChange: setTimeLimit };
+  const toSections = () => setActiveSection(null);
 
-  const currentLabel = sections.find(s => s.key === activeSection)?.label || "";
+  // Dạng đọc có nhiều bài: chọn bài trước rồi mới làm.
+  const items: ReadingExerciseItem[] | null = activeSection === "signs" ? signs : activeSection === "cloze" ? readingData?.cloze ?? [] : activeSection === "comprehension" ? readingData?.comprehension ?? [] : null;
+  if (items) {
+    const index = items.length === 1 ? 0 : activeSubIdx;
+    const item = index === null ? undefined : items[index];
+    if (index === null || !item) {
+      return (
+        <ListPage title={label} lead={items.length ? "Chọn một bài." : "Chưa có bài nào."} onBack={toSections}>
+          <div className="rowlist">
+            {items.map((it, i) => <TopicRow key={i} index={i} name={it.title || `${activeSection === "signs" ? "Phần" : "Bài"} ${i + 1}`} note={`${it.questions.length} câu`} onClick={() => setActiveSubIdx(i)} />)}
+          </div>
+        </ListPage>
+      );
+    }
+    return <MCQQuiz key={`${index}-${reviewMode}`} title={item.title || (activeSection === "signs" ? `${label} · Phần ${index + 1}` : `${label} · Bài ${index + 1}`)}
+      instruction={item.passage ? item.instruction : undefined} passage={item.passage} questions={item.questions} settings={settings}
+      onExit={() => { if (items.length === 1) toSections(); else setActiveSubIdx(null); }} />;
+  }
 
-  return (
-    <PageShell>
-      <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-        <div className="flex items-center gap-3 mb-5">
-          <motion.button whileTap={{ scale: 0.9 }} onClick={() => setActiveSection(null)}
-            className="p-2.5 rounded-xl bg-card shadow-1 text-foreground border border-border">
-            <ArrowLeft className="h-5 w-5" />
-          </motion.button>
-          <p className="font-display font-extrabold text-sm text-foreground flex-1">{currentLabel}</p>
-        </div>
-        <QuizSettingsBar
-          reviewMode={reviewMode}
-          onReviewModeChange={setReviewMode}
-          timeLimit={timeLimit}
-          onTimeLimitChange={setTimeLimit}
-        />
-        {renderContent()}
-      </div>
-    </PageShell>
-  );
+  if (activeSection === "letterArranging" || activeSection === "paragraphArranging") {
+    const sec = writingData?.[activeSection];
+    if (sec) return <MCQQuiz key={reviewMode} title={label} instruction={sec.instruction} questions={sec.questions} settings={settings} onExit={toSections} />;
+  }
+  if (activeSection === "sentenceArranging" || activeSection === "sentenceRewriting") {
+    const sec = writingData?.[activeSection];
+    if (sec) return <TextInputExercise key={reviewMode} title={label} instruction={sec.instruction} questions={sec.questions} settings={settings} onExit={toSections} />;
+  }
+  return <ListPage title={label} lead="Chưa có bài nào." onBack={toSections}>{null}</ListPage>;
 };
 
 export default Grade10ReadingPage;

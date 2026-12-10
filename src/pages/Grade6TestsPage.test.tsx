@@ -22,6 +22,15 @@ function mount(mode = 'practice') {
 const student = { studentName: 'Test Student', className: '6A Test' };
 const studentKey = (id: string, mode: 'test' | 'practice') => studentAttemptKey(attemptKey(id, mode), student);
 async function enter() { fireEvent.click(await screen.findByRole('button', { name: /^(Bắt đầu làm bài|Tiếp tục làm bài|Xem bài đã nộp)$/ })); }
+// Mỗi màn một câu: các câu khác mở qua «Bản đồ câu hỏi».
+const click = (name: string | RegExp) => fireEvent.click(screen.getByRole('button', { name }));
+const openMap = () => click('Bản đồ câu hỏi');
+const openQuestion = (no: number) => { openMap(); click(new RegExp(`^Câu ${no}, `)); };
+const seeAll = () => { openMap(); click('Xem cả đề'); };
+const close = () => click('Đóng');
+const progress = (text: string) => { openMap(); expect(screen.getByText(text)).toBeInTheDocument(); close(); };
+const changeStudent = () => { click('Thoát, bài đã được lưu'); click('Đổi học sinh'); };
+const submit = () => { openMap(); click('Nộp bài'); click('Nộp bài'); };
 beforeEach(() => {
   localStorage.clear();
   localStorage.setItem('coyen:exam-student', JSON.stringify({ studentName: 'Test Student', className: '6A Test' }));
@@ -41,16 +50,17 @@ describe('exam modes', () => {
     fireEvent.change(screen.getByRole('textbox', { name: 'Lớp / nhóm học' }), { target: { value: '6A1' } });
     fireEvent.click(start);
     fireEvent.click(within(screen.getByRole('article', { name: 'Câu 1' })).getByRole('button', { name: 'T · Đúng' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Đổi học sinh' }));
+    changeStudent();
     fireEvent.change(screen.getByRole('textbox', { name: 'Họ và tên học sinh' }), { target: { value: 'Hoàng Nam' } });
     fireEvent.click(screen.getByRole('button', { name: 'Bắt đầu làm bài' }));
-    expect(screen.getByText('Đã làm 0/3 câu / bài')).toBeInTheDocument();
+    progress('Đã làm 0/3 câu / bài');
     fireEvent.click(within(screen.getByRole('article', { name: 'Câu 1' })).getByRole('button', { name: 'F · Sai' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Đổi học sinh' }));
+    changeStudent();
     fireEvent.change(screen.getByRole('textbox', { name: 'Họ và tên học sinh' }), { target: { value: 'Minh Anh' } });
     fireEvent.click(screen.getByRole('button', { name: 'Tiếp tục làm bài' }));
+    openQuestion(1);
     expect(within(screen.getByRole('article', { name: 'Câu 1' })).getByRole('button', { name: 'T · Đúng' })).toHaveAttribute('aria-pressed', 'true');
-    expect(screen.getByText('Đã làm 1/3 câu / bài')).toBeInTheDocument();
+    progress('Đã làm 1/3 câu / bài');
   });
   it('lets a student with a saved attempt start over from the first screen', async () => {
     localStorage.setItem(studentKey('vedec-2026-01', 'practice'), JSON.stringify({ answers: { q1: 'T' }, checked: ['q1'], submitted: false, startedAt: 1 }));
@@ -58,7 +68,7 @@ describe('exam modes', () => {
     expect(await screen.findByText('Có bài đang làm: đã trả lời 1 câu. Em có thể tiếp tục hoặc làm lại từ đầu.')).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Làm lại từ đầu' }));
     fireEvent.click(within(screen.getByRole('alertdialog')).getByRole('button', { name: 'Làm lại từ đầu' }));
-    expect(screen.getByText('Đã làm 0/3 câu / bài')).toBeInTheDocument();
+    progress('Đã làm 0/3 câu / bài');
     expect(within(screen.getByRole('article', { name: 'Câu 1' })).getByRole('button', { name: 'T · Đúng' })).toHaveAttribute('aria-pressed', 'false');
     expect(JSON.parse(localStorage.getItem(studentKey('vedec-2026-01', 'practice'))!).answers).toEqual({});
   });
@@ -72,19 +82,22 @@ describe('exam modes', () => {
     const article = await screen.findByRole('article', { name: 'Câu 33' });
     expect(within(article).getByText('=> Our garden ____.')).toBeInTheDocument();
     expect(within(article).queryByText(/cách nhau bằng dấu/)).not.toBeInTheDocument();
-    expect(within(screen.getByRole('article', { name: 'Câu 34' })).getByText(/cách nhau bằng dấu/)).toBeInTheDocument();
     fireEvent.change(within(article).getByRole('textbox', { name: 'Câu trả lời của em' }), { target: { value: 'has many flowers' } });
     fireEvent.click(within(article).getByRole('button', { name: 'Kiểm tra câu này' }));
     expect(within(article).getByText('✓ Chính xác!')).toBeInTheDocument();
     expect(localStorage.getItem(studentKey(fixture.id, 'practice'))).toContain('has many flowers');
+    click('Câu tiếp');
+    expect(within(screen.getByRole('article', { name: 'Câu 34' })).getByText(/cách nhau bằng dấu/)).toBeInTheDocument();
   });
   it('makes the full reflowed option clickable without duplicating its text or changing grading', async () => {
     const compact = { ...fixture, sections: [{ ...fixture.sections[0], questions: [{ id: 'q1', number: '1', kind: 'choice', html: '<p>Choose the answer.</p><p>A. first</p><p>B. second</p><p>C. third</p><p>D. fourth</p>', answers: ['B'], options: ['A', 'B', 'C', 'D'] }] }] };
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, headers: { get: () => 'application/json' }, json: async () => compact }));
     mount(); await enter();
     const article = await screen.findByRole('article', { name: 'Câu 1' });
-    expect(within(article).getAllByText('B. second')).toHaveLength(1);
-    fireEvent.click(within(article).getByText('B. second'));
+    // The printed «B.» is dropped because the letter is already on the ornament.
+    expect(within(article).getAllByText('second')).toHaveLength(1);
+    expect(within(article).queryByText('B. second')).not.toBeInTheDocument();
+    fireEvent.click(within(article).getByText('second'));
     expect(within(article).getByRole('button', { name: 'B' })).toHaveAttribute('aria-pressed', 'true');
     expect(within(article).getByText('✓ Chính xác!')).toBeInTheDocument();
   });
@@ -93,8 +106,7 @@ describe('exam modes', () => {
     await screen.findByRole('article', { name: 'Câu 1' });
     vi.useFakeTimers();
     try {
-      fireEvent.click(screen.getByRole('button', { name: 'Nộp bài và xem kết quả' }));
-      fireEvent.click(screen.getByRole('button', { name: /^Nộp bài$/ }));
+      submit();
       view.unmount();
       const lookup = vi.spyOn(document, 'getElementById');
       vi.advanceTimersByTime(100);
@@ -106,13 +118,15 @@ describe('exam modes', () => {
     const fetchMock = vi.fn().mockResolvedValue({ ok: true, headers: { get: () => 'application/json' }, json: async () => grade8 });
     vi.stubGlobal('fetch', fetchMock);
     render(<MemoryRouter initialEntries={[`/grade/${grade}/tests/vedec-g${grade}-2026-${last}?mode=test`]}><Routes><Route path="/grade/:grade/tests/:examId" element={<Grade6TestsPage grade={grade} />} /></Routes></MemoryRouter>); await enter();
-    expect(await screen.findByText(`Tiếng Anh ${grade}`)).toBeInTheDocument();
+    click('Thoát, bài đã được lưu');
+    expect(screen.getByText(`Tiếng Anh ${grade}`)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Chọn đề khác' })).toHaveAttribute('href', `/grade/${grade}/tests`);
+    click('Làm tiếp');
     expect(fetchMock.mock.calls[0][0]).toBe(`/data/grade${grade}-midterm/vedec-g${grade}-2026-${last}.json`);
     expect(fetchMock.mock.calls[0][1].cache).toBe('no-cache');
     const first = screen.getByRole('article', { name: 'Câu 1' });
     fireEvent.click(within(first).getByRole('button', { name: 'T · Đúng' }));
     expect(screen.queryByText('✓ Chính xác!')).not.toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Chọn đề khác' })).toHaveAttribute('href', `/grade/${grade}/tests`);
     expect(localStorage.getItem(studentKey(grade8.id, 'test'))).toContain('"q1":"T"');
     expect(localStorage.getItem(studentKey(grade8.id, 'practice'))).toBeNull();
   });
@@ -125,9 +139,11 @@ describe('exam modes', () => {
     const fetchMock = vi.fn().mockResolvedValue({ ok: true, headers: { get: () => 'application/json' }, json: async () => grade7 });
     vi.stubGlobal('fetch', fetchMock);
     render(<MemoryRouter initialEntries={['/grade/7/tests/vedec-g7-2026-01?mode=practice']}><Routes><Route path="/grade/7/tests/:examId" element={<Grade6TestsPage grade={7} />} /></Routes></MemoryRouter>); await enter();
-    expect(await screen.findByText('Tiếng Anh 7')).toBeInTheDocument();
+    click('Thoát, bài đã được lưu');
+    expect(screen.getByText('Tiếng Anh 7')).toBeInTheDocument();
     expect(fetchMock.mock.calls[0][0]).toBe('/data/grade7-midterm/vedec-g7-2026-01.json');
     expect(screen.getByRole('link', { name: 'Chọn đề khác' })).toHaveAttribute('href', '/grade/7/tests');
+    click('Làm tiếp');
     const audio = document.querySelector('audio')!;
     fireEvent.loadedMetadata(audio);
     expect(audio.currentTime).toBe(173);
@@ -151,7 +167,8 @@ describe('exam modes', () => {
     };
     vi.stubGlobal('fetch', vi.fn().mockImplementation(async () => ({ ok: true, headers: { get: () => 'application/json' }, json: async () => listening })));
     const view = mount(); await enter();
-    const progress = await screen.findByText('Đã làm 0/3 câu / bài');
+    seeAll();
+    const progress = screen.getByText(/Đã làm 0\/3 câu \/ bài/);
     const first = document.querySelector('#s1 audio')!;
     expect(first).toHaveAttribute('src', '/first.mp3');
     expect(document.querySelector('#s2 audio')).toHaveAttribute('src', '/second.mp3');
@@ -160,6 +177,7 @@ describe('exam modes', () => {
     view.unmount();
     listening.audio = [listening.audio[0]];
     mount(); await enter();
+    seeAll();
     await screen.findByText('Listening II');
     expect(document.querySelector('#s1 audio')).toHaveAttribute('src', '/first.mp3');
     expect(document.querySelector('#s2 audio')).toHaveAttribute('src', '/first.mp3');
@@ -171,12 +189,16 @@ describe('exam modes', () => {
     fireEvent.click(within(first).getByRole('button', { name: 'T · Đúng' }));
     expect(within(first).getByText('✓ Chính xác!')).toBeInTheDocument();
     expect(within(first).getByRole('button', { name: 'F · Sai' })).toBeDisabled();
+    click('Câu tiếp');
     const second = screen.getByRole('article', { name: 'Câu 2' });
     fireEvent.change(within(second).getByRole('textbox'), { target: { value: "aren't" } });
     expect(within(second).queryByText('✓ Chính xác!')).not.toBeInTheDocument();
     fireEvent.click(within(second).getByRole('button', { name: 'Kiểm tra câu này' }));
     expect(within(second).getByText('✓ Chính xác!')).toBeInTheDocument();
     view.unmount(); mount(); await enter();
+    // Vào lại là đứng ở câu đầu tiên chưa làm.
+    expect(await screen.findByRole('article', { name: 'Câu 3' })).toBeInTheDocument();
+    seeAll();
     expect(await screen.findAllByText('✓ Chính xác!')).toHaveLength(2);
   });
   it('hides feedback until confirmed submission, allows changes, and separates mode progress', async () => {
@@ -187,13 +209,81 @@ describe('exam modes', () => {
     fireEvent.click(within(first).getByRole('button', { name: 'T · Đúng' }));
     expect(screen.queryByText(/Đáp án:/)).not.toBeInTheDocument();
     expect(screen.queryByText('✓ Chính xác!')).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Nộp bài và xem kết quả' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Quay lại' }));
-    expect(screen.queryByText('Em đã hoàn thành!')).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Nộp bài và xem kết quả' }));
-    fireEvent.click(screen.getByRole('button', { name: /^Nộp bài$/ }));
-    expect(await screen.findByText('Đúng 1/2 câu chấm tự động')).toBeInTheDocument();
-    expect(screen.getByText('1 câu / bài cần tự đối chiếu hoặc nhờ cô chấm, không tính trong điểm trên. Đây là kết quả phần tự động, chưa phải điểm toàn bộ đề gốc.')).toBeInTheDocument();
+    openMap(); click('Nộp bài'); click('Quay lại');
+    expect(screen.queryByRole('region', { name: 'Kết quả bài làm' })).not.toBeInTheDocument();
+    submit();
+    const result = within(await screen.findByRole('region', { name: 'Kết quả bài làm' }));
+    expect(result.getByRole('heading', { level: 1 })).toHaveTextContent('Làm tốt lắm, Student!');
+    expect(result.getByText('đúng trên 2 câu').previousSibling).toHaveTextContent('1');
+    expect(result.getByText('Phần máy chấm:')).toHaveTextContent('Phần máy chấm: 5 điểm');
+    expect(result.getByText('Còn 1 câu cô chấm, chưa tính vào điểm này.')).toBeInTheDocument();
+  });
+});
+
+describe('one question per screen', () => {
+  const choice = (id: string, number: string, answer: string) => ({ id, number, kind: 'tf' as const, html: `<p>Statement ${id}.</p>`, answers: [answer], options: ['T', 'F'] });
+  const paper: Grade6Exam = { ...fixture, audio: [{ title: 'Bài nghe', src: '/one.mp3', duration: 60, sourceName: 'one.mp3', sectionIds: ['s1', 's2'] }], sections: [
+    { ...fixture.sections[0], questions: [choice('q1', '1', 'T'), choice('q2', '2', 'T')] },
+    { ...fixture.sections[0], id: 's2', title: 'LISTENING 2', questions: [choice('q3', '1', 'T')] },
+    { ...fixture.sections[0], id: 's3', title: 'WRITING', part: 'WRITING', questions: [{ id: 'q4', number: '1', kind: 'manual', html: '<p>Write.</p>', answers: [] }] },
+  ] };
+  beforeEach(() => { vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, headers: { get: () => 'application/json' }, json: async () => paper })); });
+  const current = () => document.querySelector('article')!.id;
+  const answer = (name: string) => fireEvent.click(within(screen.getByRole('article')).getByRole('button', { name }));
+
+  it('moves with the buttons, the arrow keys and the map, one question at a time', async () => {
+    mount('test'); await enter();
+    expect(screen.getAllByRole('article')).toHaveLength(1); expect(current()).toBe('q1');
+    expect(screen.getByRole('button', { name: 'Câu trước' })).toBeDisabled();
+    click('Câu tiếp'); expect(current()).toBe('q2');
+    fireEvent.keyDown(document.body, { key: 'ArrowRight' }); expect(current()).toBe('q3');
+    fireEvent.keyDown(document.body, { key: 'ArrowLeft' }); expect(current()).toBe('q2');
+    click('Câu trước'); expect(current()).toBe('q1');
+    openQuestion(4); expect(current()).toBe('q4');
+    // Đang gõ bài viết thì phím mũi tên không được nhảy câu.
+    fireEvent.keyDown(screen.getByRole('textbox'), { key: 'ArrowLeft' }); expect(current()).toBe('q4');
+    expect(screen.queryByRole('button', { name: 'Câu tiếp' })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Nộp bài' })).toBeInTheDocument();
+  });
+  it('keeps the same audio element playing across questions and sections that share the file', async () => {
+    mount('test'); await enter();
+    const audio = document.querySelector('audio');
+    click('Câu tiếp'); expect(document.querySelector('audio')).toBe(audio);
+    click('Câu tiếp'); expect(current()).toBe('q3'); expect(document.querySelector('audio')).toBe(audio);
+    click('Câu tiếp'); expect(document.querySelector('audio')).toBeNull();
+  });
+  it('flags a question for later and shows it on the map', async () => {
+    mount('test'); await enter();
+    click('Để sau'); expect(screen.getByRole('button', { name: 'Để sau' })).toHaveAttribute('aria-pressed', 'true');
+    click('Câu tiếp'); expect(screen.getByRole('button', { name: 'Để sau' })).toHaveAttribute('aria-pressed', 'false');
+    answer('T · Đúng'); openMap();
+    expect(screen.getByRole('button', { name: 'Câu 1, để sau' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Câu 2, đã làm' })).toHaveAttribute('aria-current', 'true');
+    expect(screen.getByRole('button', { name: 'Câu 3, chưa làm' })).toBeInTheDocument();
+    click('Câu 1, để sau'); click('Để sau'); openMap();
+    expect(screen.getByRole('button', { name: 'Câu 1, chưa làm' })).toBeInTheDocument();
+  });
+  it('reviews only the wrong answers after submitting, or one chosen question', async () => {
+    mount('test'); await enter();
+    answer('T · Đúng'); click('Câu tiếp'); answer('F · Sai'); click('Câu tiếp'); answer('F · Sai'); submit();
+    expect(await screen.findByRole('heading', { level: 1 })).toHaveTextContent('Cố lên, Student!');
+    click('Xem 2 câu sai');
+    expect(current()).toBe('q2'); expect(screen.getByText(/Câu sai 1\/2/)).toBeInTheDocument();
+    answer('T · Đúng'); expect(within(screen.getByRole('article')).getByRole('button', { name: 'F · Sai' })).toHaveAttribute('aria-pressed', 'true');
+    click('Câu tiếp'); expect(current()).toBe('q3');
+    click('Xem kết quả'); click('Câu 4: cô chấm. Xem lại'); expect(current()).toBe('q4');
+    click('Về kết quả'); click('Xem lại cả bài'); expect(current()).toBe('q1');
+  });
+  it('marks each paper in the catalog as in progress or submitted', async () => {
+    localStorage.setItem(studentKey('vedec-2026-01', 'practice'), JSON.stringify({ answers: { q1: 'T' }, checked: [], submitted: false, startedAt: 1 }));
+    localStorage.setItem(studentKey('vedec-2026-02', 'test'), JSON.stringify({ answers: {}, checked: [], submitted: true, startedAt: 1 }));
+    const index = [1, 2, 3].map(number => ({ id: `vedec-2026-0${number}`, number, title: `Đề 0${number}`, subtitle: '', questionCount: 40, audioCount: 0 }));
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, headers: { get: () => 'application/json' }, json: async () => index }));
+    render(<MemoryRouter initialEntries={['/grade/6/tests']}><Grade6TestsPage /></MemoryRouter>);
+    expect(await screen.findByRole('link', { name: /Đề 01.*làm dở/ })).toHaveAttribute('href', '/grade/6/tests/vedec-2026-01?mode=practice');
+    fireEvent.click(screen.getByRole('radio', { name: 'Làm bài kiểm tra' }));
+    expect(screen.getByRole('link', { name: /Đề 02.*đã nộp/ })).toHaveAttribute('href', '/grade/6/tests/vedec-2026-02?mode=test');
+    expect(screen.getByRole('link', { name: /Đề 03/ })).not.toHaveTextContent(/làm dở|đã nộp/);
   });
 });
 
@@ -214,13 +304,16 @@ describe('November 2026 collection', () => {
     open('practice'); await enter();
     expect(fetchMock.mock.calls[0][0]).toBe('/data/grade8-ck1-2026/ck1-g8-2026-03.json');
     expect(await screen.findByRole('heading', { name: 'Đề 03 · Cuối kỳ I' })).toBeInTheDocument();
+    click('Thoát, bài đã được lưu');
     expect(screen.getByRole('link', { name: 'Chọn đề khác' })).toHaveAttribute('href', '/grade/8/de-thang-11-2026');
     expect(screen.getByText('Nội dung kiểm tra của đề')).toBeInTheDocument();
+    click('Làm tiếp');
     expect(screen.queryByText('Giải thích')).not.toBeInTheDocument();
     expect(screen.queryByText('Xem lời bài nghe')).not.toBeInTheDocument();
     fireEvent.click(within(screen.getByRole('article', { name: 'Câu 1' })).getByRole('button', { name: 'T · Đúng' }));
     expect(within(screen.getByRole('article', { name: 'Câu 1' })).getByText('Giải thích')).toBeInTheDocument();
     expect(screen.queryByText('Xem lời bài nghe')).not.toBeInTheDocument();
+    click('Câu tiếp');
     const second = screen.getByRole('article', { name: 'Câu 2' });
     fireEvent.change(within(second).getByRole('textbox'), { target: { value: 'are not' } });
     fireEvent.click(within(second).getByRole('button', { name: 'Kiểm tra câu này' }));
@@ -238,8 +331,8 @@ describe('November 2026 collection', () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, headers: { get: () => 'application/json' }, json: async () => nov }));
     open('test'); await enter();
     await screen.findByRole('article', { name: 'Câu 1' });
-    fireEvent.click(screen.getByRole('button', { name: 'Nộp bài và xem kết quả' }));
-    fireEvent.click(screen.getByRole('button', { name: /^Nộp bài$/ }));
+    submit();
+    click('Xem lại cả bài');
     expect(await screen.findByText('Xem lời bài nghe')).toBeInTheDocument();
     await vi.waitFor(() => expect(sendExamSubmission).toHaveBeenCalled());
     expect(vi.mocked(sendExamSubmission).mock.calls.at(-1)![1]).toMatchObject({ examId: 'ck1-g8-2026-03', examTitle: 'Tháng 11/2026 · Đề 03', grade: 8 });

@@ -1,19 +1,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { motion } from "framer-motion";
-import { useNavigate, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import {
   Check,
   ChevronLeft,
   ChevronRight,
+  CircleHelp,
   EyeOff,
   Gauge,
   Play,
   Repeat,
   Square,
 } from "lucide-react";
-import PageShell from "@/components/PageShell";
-import PageBack from "@/components/PageBack";
-import { Button } from "@/components/ui/button";
 import YouTubeSegmentPlayer, { type YouTubeSegmentPlayerHandle } from "@/components/YouTubeSegmentPlayer";
 import { useAuth } from "@/contexts/AuthContext";
 import { useToast } from "@/hooks/use-toast";
@@ -26,9 +23,10 @@ import {
   type VideoLessonRhythmChunk,
   type VideoLessonProgress,
 } from "@/lib/videoLessons";
+import { Sheet } from "@/noel/ui";
+import { LearnPage, LoadingPage, LostPage } from "./learnParts";
 
 const hideLabels = ["Hiện đủ chữ", "Che vài từ", "Gợi ý chữ đầu", "Ẩn hết"];
-const smooth = { duration: 0.5, ease: [0.22, 1, 0.36, 1] as const };
 const playbackRates = [1, 0.75, 0.5] as const;
 
 type DisplayRhythmChunk = VideoLessonRhythmChunk & {
@@ -47,7 +45,6 @@ function defaultVideoProgress(lessonId: string): VideoLessonProgress {
 
 const VideoLessonPage = () => {
   const { lessonId } = useParams<{ lessonId: string }>();
-  const navigate = useNavigate();
   const { user, loading: authLoading } = useAuth();
   const { toast } = useToast();
   const playerRef = useRef<YouTubeSegmentPlayerHandle | null>(null);
@@ -62,6 +59,7 @@ const VideoLessonPage = () => {
   const [looping, setLooping] = useState(false);
   const [linePlaying, setLinePlaying] = useState(false);
   const [playbackRateIndex, setPlaybackRateIndex] = useState(0);
+  const [helpOpen, setHelpOpen] = useState(false);
 
   useEffect(() => {
     if (!lessonId) {
@@ -137,7 +135,7 @@ const VideoLessonPage = () => {
       // On mobile the line list sits in normal page flow, so scrollIntoView would
       // yank the whole page down (away from the video + controls). Only auto-follow
       // inside the desktop sidebar, which has its own internal scroll container.
-      if (typeof window !== "undefined" && !window.matchMedia("(min-width: 1024px)").matches) return;
+      if (typeof window !== "undefined" && !window.matchMedia("(min-width: 1000px)").matches) return;
       window.requestAnimationFrame(() => {
         lineButtonRefs.current.get(line.id)?.scrollIntoView({ block: "nearest", behavior: "smooth" });
       });
@@ -197,7 +195,7 @@ const VideoLessonPage = () => {
     playerRef.current?.playSegment(currentLine, rate, loop);
     if (!loop) {
       const durationMs = ((currentLine.end - currentLine.start) / Math.max(rate, 0.25)) * 1000 + 650;
-      lineStopTimerRef.current = window.setTimeout(() => setLinePlaying(false), durationMs);
+      lineStopTimerRef.current = setTimeout(() => setLinePlaying(false), durationMs);
     }
   };
 
@@ -220,7 +218,7 @@ const VideoLessonPage = () => {
     blockLines.forEach((line, i) => {
       const index = blockStart + i;
       const delay = Math.max(0, ((line.start - blockLines[0].start) / playbackRate) * 1000);
-      const timer = window.setTimeout(() => {
+      const timer = setTimeout(() => {
         setCurrentIndex(index);
         scrollLineIntoView(index);
       }, delay);
@@ -274,249 +272,110 @@ const VideoLessonPage = () => {
     setCurrentIndex(nextIndex);
   };
 
-  if (loading || (!user && authLoading)) {
-    return (
-      <PageShell>
-        <div className="flex items-center justify-center pt-40 text-sm font-bold text-muted-foreground">
-          Đang tải bài học…
-        </div>
-      </PageShell>
-    );
-  }
-
-  if (!lesson || !currentLine) {
-    return (
-      <PageShell>
-        <div className="mx-auto max-w-lg px-5 pt-32 text-center">
-          <div className="rounded-2xl border border-border bg-card p-8 shadow-1">
-            <p className="font-display text-2xl font-bold text-foreground">Không tìm thấy bài video</p>
-            <Button onClick={() => navigate("/video-lessons")} className="mt-5">
-              Quay lại danh sách
-            </Button>
-          </div>
-        </div>
-      </PageShell>
-    );
-  }
+  if (loading || (!user && authLoading)) return <LoadingPage />;
+  if (!lesson || !currentLine) return <LostPage title="Không tìm thấy bài video" />;
 
   return (
-    <PageShell>
-      <div className="mx-auto flex min-h-svh max-w-6xl flex-col overflow-x-hidden px-4 pb-8 pt-24 sm:px-5 sm:pt-28 lg:box-border lg:h-screen lg:min-h-0 lg:overflow-hidden lg:pb-4 lg:pt-20 xl:max-w-7xl">
-        <div className="shrink-0 lg:hidden">
-          <PageBack className="mb-3" />
-        </div>
+    <LearnPage
+      wide
+      title={lesson.title}
+      sub={`Câu ${currentIndex + 1}/${lines.length} · ${hideLabels[hideLevel]} · thuộc ${percent}%`}
+      right={<button type="button" className="round" onClick={() => setHelpOpen(true)} aria-label="Cách học"><CircleHelp className="h-5 w-5" aria-hidden /></button>}
+    >
+      <div className="lp-v">
+        <div className="lp-v__l">
+          <div className="lp-ytw"><YouTubeSegmentPlayer ref={playerRef} videoId={lesson.videoId} /></div>
 
-        <div className="grid min-h-0 flex-1 gap-3 lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,1fr)_350px]">
-          <div className="space-y-3 lg:flex lg:min-h-0 lg:flex-col lg:overflow-hidden">
-            <YouTubeSegmentPlayer
-              ref={playerRef}
-              videoId={lesson.videoId}
-              className="lg:shrink-0 lg:max-h-[calc(100vh-22rem)]"
-            />
-
-            <motion.div
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={smooth}
-              className="rounded-2xl border border-border bg-card p-3 shadow-1 lg:min-h-[230px] lg:shrink-0"
-            >
-              <h1 className="sr-only">{lesson.title}</h1>
-
-              <div className="mb-2 flex min-h-[92px] flex-col items-center justify-center gap-1.5 overflow-hidden rounded-2xl bg-secondary/60 px-2.5 py-2 sm:min-h-[104px] sm:px-3 lg:min-h-[112px]">
-                <p className={`flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 text-center font-display font-extrabold text-foreground sm:gap-x-2 ${dialogueTextClass}`}>
-                  {currentRhythmChunks.map((chunk, index) => (
-                    <span key={`${chunk.start}-${chunk.text}-${index}`} className="inline-flex items-center gap-1.5 sm:gap-2">
-                      <span className="rounded-xl px-1.5 py-0.5">
-                        {maskText(chunk.text, hideLevel)}
-                      </span>
-                      {index < currentRhythmChunks.length - 1 && (
-                        <span className="font-display text-2xl font-black leading-none text-primary sm:text-4xl">
-                          {boundaryMark(chunk)}
-                        </span>
-                      )}
-                    </span>
-                  ))}
-                </p>
-              </div>
-
-              <div className="grid gap-2 sm:grid-cols-[1fr_1.4fr_1fr]">
-                <Button
-                  className="h-12 border-primary/20 bg-primary/10 font-extrabold text-primary hover:bg-primary/15"
-                  variant="outline"
-                  onClick={() => updateCurrentIndex(currentIndex - 1)}
-                  disabled={currentIndex === 0}
-                >
-                  <ChevronLeft className="h-4 w-4" />
-                  Câu trước
-                </Button>
-                <Button
-                  className="h-12 text-base font-extrabold shadow-1"
-                  onClick={linePlaying ? stopPlayback : () => playLine(playbackRate, false)}
-                  variant={linePlaying ? "destructive" : "default"}
-                >
-                  {linePlaying ? <Square className="h-5 w-5" /> : <Play className="h-5 w-5" />}
-                  {linePlaying ? "Dừng" : "Nghe"}
-                </Button>
-                <Button
-                  className="h-12 border-primary/20 bg-primary/10 font-extrabold text-primary hover:bg-primary/15"
-                  variant="outline"
-                  onClick={() => updateCurrentIndex(currentIndex + 1)}
-                  disabled={currentIndex >= lines.length - 1}
-                >
-                  Câu sau
-                  <ChevronRight className="h-4 w-4" />
-                </Button>
-              </div>
-
-              <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4">
-                <Button className="h-10 gap-1 px-2 text-xs sm:gap-2 sm:px-3 sm:text-sm" variant="outline" onClick={cyclePlaybackRate}>
-                  <Gauge className="h-4 w-4" />
-                  Tốc độ {playbackRateLabel}
-                </Button>
-                <Button
-                  className="h-10 gap-1 px-2 text-xs sm:gap-2 sm:px-3 sm:text-sm"
-                  variant={looping ? "destructive" : "outline"}
-                  onClick={() => {
-                    if (looping) {
-                      setLooping(false);
-                      playerRef.current?.stop();
-                    } else {
-                      playLine(playbackRate, true);
-                    }
-                  }}
-                >
-                  {looping ? <Square className="h-4 w-4" /> : <Repeat className="h-4 w-4" />}
-                  {looping ? "Dừng" : "Lặp câu"}
-                </Button>
-                <Button className="h-10 gap-1 px-2 text-xs sm:gap-2 sm:px-3 sm:text-sm" variant="outline" onClick={hideLevel >= 3 ? resetHideLevel : increaseHideLevel}>
-                  <EyeOff className="h-4 w-4" />
-                  {hideLevel >= 3 ? "Hiện lại" : "Che chữ"}
-                </Button>
-                <Button className="h-10 gap-1 px-2 text-xs font-extrabold sm:gap-2 sm:px-3 sm:text-sm bg-success text-success-foreground hover:bg-success/90" onClick={markLearned}>
-                  <Check className="h-4 w-4" />
-                  Đã thuộc
-                </Button>
-              </div>
-            </motion.div>
+          <div className="lp-line2">
+            <p className={dialogueTextClass}>
+              {currentRhythmChunks.map((chunk, index) => (
+                <span key={`${chunk.start}-${chunk.text}-${index}`}>
+                  {maskText(chunk.text, hideLevel)}
+                  {index < currentRhythmChunks.length - 1 && <em>{boundaryMark(chunk)}</em>}
+                </span>
+              ))}
+            </p>
           </div>
 
-          <aside className="space-y-3 lg:flex lg:min-h-0 lg:flex-col lg:overflow-hidden">
-            <div className="rounded-2xl border border-border bg-card p-4 shadow-1 lg:shrink-0">
-              <h2 className="font-display text-xl font-extrabold text-foreground">Cách học</h2>
-              {canUseStoredRhythm && (
-                <p className="mt-2 text-sm font-semibold text-muted-foreground">
-                  Dấu <span className="font-display text-xl font-black leading-none text-primary">/</span> ngắt ngắn,{" "}
-                  <span className="font-display text-xl font-black leading-none text-primary">//</span> ngắt dài — đọc theo đúng nhịp.
-                </p>
-              )}
-              <ul className="mt-3 space-y-2 text-sm font-semibold text-muted-foreground">
-                <li className="flex items-center gap-2">
-                  <Play className="h-4 w-4 shrink-0 text-primary" />
-                  <span><b className="font-extrabold text-foreground">Nghe</b> — nghe cả câu</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Gauge className="h-4 w-4 shrink-0 text-primary" />
-                  <span><b className="font-extrabold text-foreground">Tốc độ</b> — đọc nhanh hay chậm (1x · 0.75x · 0.5x)</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Repeat className="h-4 w-4 shrink-0 text-primary" />
-                  <span><b className="font-extrabold text-foreground">Lặp câu</b> — nghe lại nhiều lần</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <span className="flex shrink-0 items-center text-primary">
-                    <ChevronLeft className="h-4 w-4" />
-                    <ChevronRight className="h-4 w-4" />
-                  </span>
-                  <span><b className="font-extrabold text-foreground">Câu trước / Câu sau</b> — chuyển câu</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <EyeOff className="h-4 w-4 shrink-0 text-primary" />
-                  <span><b className="font-extrabold text-foreground">Che chữ</b> — ẩn bớt chữ để tập đọc thuộc</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check className="h-4 w-4 shrink-0 text-primary" />
-                  <span><b className="font-extrabold text-foreground">Đã thuộc</b> — đánh dấu đã học xong</span>
-                </li>
-              </ul>
-            </div>
+          <div className="lp-play">
+            <button type="button" className="round" onClick={() => updateCurrentIndex(currentIndex - 1)} disabled={currentIndex === 0} aria-label="Câu trước"><ChevronLeft aria-hidden /></button>
+            <button type="button" className={`go ${linePlaying ? "stop" : ""}`} onClick={linePlaying ? stopPlayback : () => playLine(playbackRate, false)}>
+              {linePlaying ? <Square aria-hidden /> : <Play aria-hidden />}{linePlaying ? "Dừng" : "Nghe"}
+            </button>
+            <button type="button" className="round" onClick={() => updateCurrentIndex(currentIndex + 1)} disabled={currentIndex >= lines.length - 1} aria-label="Câu sau"><ChevronRight aria-hidden /></button>
+          </div>
 
-            <div className="rounded-2xl border border-border bg-card p-4 shadow-1 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col">
-              <div className="mb-3 shrink-0">
-                <div className="mb-3 grid grid-cols-[1fr_auto] items-center gap-3 rounded-2xl bg-secondary/45 px-3 py-2">
-                  <div className="min-w-0">
-                    <p className="font-display text-sm font-extrabold text-foreground">
-                      Câu {currentIndex + 1}/{lines.length} · {hideLabels[hideLevel]}
-                    </p>
-                    <p className="mt-0.5 line-clamp-1 text-[11px] font-bold text-muted-foreground">
-                      {canUseStoredRhythm ? "Luyện nhịp bằng dấu / · nghe câu · đọc thuộc" : "Luyện nghe · che chữ · đọc thuộc"}
-                    </p>
-                  </div>
-                  <div className="rounded-full bg-success/10 px-3 py-1 text-center">
-                    <span className="font-display text-base font-extrabold text-success">{percent}%</span>
-                    <span className="ml-1 text-[10px] font-bold uppercase text-success/75">thuộc</span>
-                  </div>
-                </div>
-                <div className="flex items-center justify-between gap-3">
-                  <div>
-                    <h2 className="font-display text-xl font-extrabold text-foreground">Luyện cả đoạn</h2>
-                    <p className="text-xs font-semibold text-muted-foreground">
-                      {lines.length} câu trong bài · tự kéo về câu đang nghe.
-                    </p>
-                  </div>
-                  <Button size="sm" onClick={playBlock}>
-                    <Play className="h-4 w-4" />
-                    Phát đoạn
-                  </Button>
-                </div>
-              </div>
-              <div className="min-h-0 flex-1 space-y-2 overflow-y-auto pr-1">
-                {lines.map((line, index) => {
-                  const active = index === currentIndex;
-                  const done = completed.has(line.id);
-                  const chunks = lineRhythmChunks[index];
-                  const showMarks = chunks.length > 1 && chunks.some((chunk) => chunk.reliable);
-                  return (
-                    <button
-                      key={line.id}
-                      ref={(element) => {
-                        if (element) lineButtonRefs.current.set(line.id, element);
-                        else lineButtonRefs.current.delete(line.id);
-                      }}
-                      onClick={() => updateCurrentIndex(index)}
-                      className={`w-full rounded-2xl border p-3 text-left text-sm transition-all ${
-                        active
-                          ? "border-primary bg-primary/10 text-primary"
-                          : done
-                            ? "border-success bg-success/10 text-success"
-                            : "border-border bg-secondary/40 text-foreground hover:border-primary/40"
-                      }`}
-                    >
-                      <div className="mb-1 flex items-center justify-between gap-2">
-                        <span className="font-display font-extrabold">Câu {index + 1}</span>
-                        {done && <Check className="h-4 w-4" />}
-                      </div>
-                      <p className="line-clamp-2">
-                        {showMarks
-                          ? chunks.map((chunk, chunkIndex) => (
-                              <span key={`${chunk.start}-${chunkIndex}`}>
-                                {chunk.text}
-                                {chunkIndex < chunks.length - 1 && (
-                                  <span className="px-1 font-display font-black text-primary">{boundaryMark(chunk)}</span>
-                                )}
-                                {chunkIndex < chunks.length - 1 ? " " : ""}
-                              </span>
-                            ))
-                          : line.text}
-                      </p>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          </aside>
+          <div className="lp-tools">
+            <button type="button" className="ghost" onClick={cyclePlaybackRate}><Gauge aria-hidden />Tốc độ {playbackRateLabel}</button>
+            <button type="button" className={`ghost ${looping ? "on" : ""}`} aria-pressed={looping}
+              onClick={() => {
+                if (looping) {
+                  setLooping(false);
+                  playerRef.current?.stop();
+                } else {
+                  playLine(playbackRate, true);
+                }
+              }}>
+              {looping ? <Square aria-hidden /> : <Repeat aria-hidden />}{looping ? "Dừng lặp" : "Lặp câu"}
+            </button>
+            <button type="button" className="ghost" onClick={hideLevel >= 3 ? resetHideLevel : increaseHideLevel}><EyeOff aria-hidden />{hideLevel >= 3 ? "Hiện lại" : "Che chữ"}</button>
+            <button type="button" className="ghost good" onClick={markLearned}><Check aria-hidden />Đã thuộc</button>
+          </div>
         </div>
+
+        <aside className="lp-v__r">
+          <div className="lp-vhead">
+            <div><h2>Cả bài</h2><small>{completedCount}/{lines.length} câu đã thuộc</small></div>
+            <button type="button" className="ghost" onClick={playBlock}><Play aria-hidden />Phát đoạn</button>
+          </div>
+          <div className="rowlist lp-lines">
+            {lines.map((line, index) => {
+              const active = index === currentIndex;
+              const done = completed.has(line.id);
+              const chunks = lineRhythmChunks[index];
+              const showMarks = chunks.length > 1 && chunks.some((chunk) => chunk.reliable);
+              return (
+                <button
+                  key={line.id}
+                  type="button"
+                  ref={(element) => {
+                    if (element) lineButtonRefs.current.set(line.id, element);
+                    else lineButtonRefs.current.delete(line.id);
+                  }}
+                  onClick={() => updateCurrentIndex(index)}
+                  className={active ? "now" : ""}
+                  aria-current={active}
+                >
+                  <i>{index + 1}</i>
+                  <span>
+                    {showMarks
+                      ? chunks.map((chunk, chunkIndex) => (
+                          <span key={`${chunk.start}-${chunkIndex}`}>
+                            {chunk.text}
+                            {chunkIndex < chunks.length - 1 && <em> {boundaryMark(chunk)} </em>}
+                          </span>
+                        ))
+                      : line.text}
+                  </span>
+                  {done && <Check aria-label="đã thuộc" />}
+                </button>
+              );
+            })}
+          </div>
+        </aside>
       </div>
-    </PageShell>
+
+      <Sheet open={helpOpen} onOpenChange={setHelpOpen} title="Cách học">
+        <ul className="lp-how mt-3">
+          <li><Play aria-hidden /><span><b>Nghe</b>: nghe cả câu</span></li>
+          <li><Gauge aria-hidden /><span><b>Tốc độ</b>: 1x, 0.75x hoặc 0.5x</span></li>
+          <li><Repeat aria-hidden /><span><b>Lặp câu</b>: nghe lại nhiều lần</span></li>
+          <li><EyeOff aria-hidden /><span><b>Che chữ</b>: giấu bớt chữ để đọc thuộc</span></li>
+          <li><Check aria-hidden /><span><b>Đã thuộc</b>: xong câu này, sang câu sau</span></li>
+        </ul>
+        {canUseStoredRhythm && <p className="note">Dấu / là ngắt ngắn, // là ngắt dài. Em đọc theo đúng nhịp nhé.</p>}
+      </Sheet>
+    </LearnPage>
   );
 };
 
@@ -559,7 +418,7 @@ function normalizeStoredRhythmChunks(line: VideoLessonLine, trustStoredRhythm: b
         reliable: true,
       };
     })
-    .filter((chunk): chunk is DisplayRhythmChunk => Boolean(chunk));
+    .filter(Boolean) as DisplayRhythmChunk[];
 
   return normalized.length > 1 ? normalized : [];
 }

@@ -1,14 +1,9 @@
 import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
-import { motion } from "framer-motion";
-import { Volume2, RotateCcw } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
 import type { VocabItem } from "@/data/types";
 import { speakUS } from "@/lib/tts";
-import PageShell from "@/components/PageShell";
-import PageBack from "@/components/PageBack";
-import { Progress } from "@/components/ui/progress";
-
+import { Answers, EndScreen, LearnPage, LoadingPage, LostPage, QuizScreen } from "./learnParts";
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -102,85 +97,25 @@ const PhoneticsPage = () => {
     }, 1200);
   };
 
-  if (loading) return (
-    <PageShell><div className="flex items-center justify-center pt-40">
-      <motion.div animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-        className="w-8 h-8 border-3 border-primary border-t-transparent rounded-full" />
-    </div></PageShell>
-  );
+  if (loading) return <LoadingPage />;
 
   const q = questions[current];
 
+  if (finished) {
+    return (
+      <LearnPage title="Luyện ngữ âm">
+        <EndScreen score={score} total={questions.length} title={score >= questions.length * 0.7 ? "Giỏi lắm!" : "Cố thêm chút nữa nhé!"}>
+          <button type="button" className="go" onClick={() => { setCurrent(0); setSelected(null); setScore(0); setFinished(false); }}>Luyện lại</button>
+        </EndScreen>
+      </LearnPage>
+    );
+  }
+  if (!q) return <LostPage title="Chưa có bài ngữ âm" />;
+
   return (
-    <PageShell>
-      <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-        <PageBack className="mb-4" />
-
-        {!finished && (
-          <div className="flex mb-6">
-            <span className="ml-auto text-xs bg-primary text-primary-foreground px-3 py-1.5 rounded-full font-bold">
-              {current + 1}/{questions.length}
-            </span>
-          </div>
-        )}
-
-        <h1 className="font-display font-extrabold text-2xl text-foreground mb-1">Luyện Ngữ âm</h1>
-        <p className="text-muted-foreground text-sm mb-6">Chọn từ có cách phát âm/trọng âm khác</p>
-
-        {!finished && <Progress value={((current + 1) / questions.length) * 100} className="h-2 mb-6 rounded-full" />}
-
-        {finished ? (
-          <motion.div initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
-            className="bg-card rounded-2xl p-8 text-center shadow-2 border border-border">
-            <span className="text-6xl block mb-4">{score >= questions.length * 0.7 ? "🔊🎉" : "🔊📝"}</span>
-            <h2 className="font-display font-extrabold text-2xl text-foreground mb-2">{score}/{questions.length} đúng</h2>
-            <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}
-              onClick={() => { setCurrent(0); setSelected(null); setScore(0); setFinished(false); }}
-              className="btn-press bg-primary text-primary-foreground rounded-2xl px-8 py-3 font-display font-extrabold inline-flex items-center gap-2 shadow-1 mt-4">
-              <RotateCcw className="h-4 w-4" /> Luyện lại
-            </motion.button>
-          </motion.div>
-        ) : q ? (
-          <div>
-            <div className="bg-card rounded-2xl p-4 mb-4 shadow-1 border border-border">
-              <span className="text-xs text-primary font-bold uppercase tracking-wider">
-                {q.type === "stress" ? "Chọn từ có trọng âm khác" : "Chọn từ có âm đọc khác"}
-              </span>
-            </div>
-
-            <div className="grid grid-cols-2 gap-3">
-              {q.words.map((word, i) => {
-                const isCorrect = i === q.differentIdx;
-                const isSelected = selected === i;
-                return (
-                  <motion.button
-                    key={i}
-                    whileTap={{ scale: 0.95 }}
-                    onClick={() => handleSelect(i)}
-                    className={`rounded-2xl p-3 sm:p-4 font-bold text-center border transition-all ${
-                      selected !== null
-                        ? isCorrect ? "bg-success/10 border-success/40 text-success" :
-                          isSelected ? "bg-destructive/10 border-destructive/40 text-destructive" :
-                          "bg-card border-border text-muted-foreground"
-                        : "bg-card border-border text-foreground hover:border-primary/40 hover:shadow-2"
-                    }`}
-                  >
-                    <span className="text-xs text-muted-foreground block mb-1">{String.fromCharCode(65 + i)}.</span>
-                    <span className="text-base sm:text-lg block mb-2">{word}</span>
-                    <button
-                      onClick={(e) => { e.stopPropagation(); speakUS(word); }}
-                      className="mx-auto w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary/20 transition-colors"
-                    >
-                      <Volume2 className="h-3.5 w-3.5 text-primary" />
-                    </button>
-                  </motion.button>
-                );
-              })}
-            </div>
-          </div>
-        ) : null}
-      </div>
-    </PageShell>
+    <QuizScreen kick="Luyện ngữ âm" index={current} total={questions.length} ask={q.type === "stress" ? "Chọn từ có trọng âm khác" : "Chọn từ có âm đọc khác"}>
+      <Answers opts={q.words} selected={selected} ans={q.differentIdx} reveal onPick={handleSelect} onSpeak={speakUS} />
+    </QuizScreen>
   );
 };
 

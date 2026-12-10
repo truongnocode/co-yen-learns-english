@@ -1,23 +1,16 @@
 import { useParams, useNavigate } from "react-router-dom";
-import { useEffect, useState, useCallback } from "react";
-import { motion } from "framer-motion";
-import { Volume2 } from "lucide-react";
+import { useEffect, useMemo, useState, useCallback } from "react";
 import { loadSGKData } from "@/data/loader";
 import { type SGKUnit } from "@/data/types";
-import { Progress } from "@/components/ui/progress";
 import { useAuth } from "@/contexts/AuthContext";
 import { saveQuizResult, getProgress } from "@/lib/progress";
 import { completeDailyTask } from "@/lib/daily";
-import PageShell from "@/components/PageShell";
-import PageBack from "@/components/PageBack";
-import Breadcrumb from "@/components/Breadcrumb";
 import { speakUS } from "@/lib/tts";
 import ExplanationBox from "@/components/ExplanationBox";
 import QuizSettingsBar, { type ReviewMode } from "@/components/QuizSettingsBar";
 import CountdownTimer from "@/components/CountdownTimer";
 import ReviewAllAnswers from "@/components/ReviewAllAnswers";
-
-const smooth = { duration: 0.7, ease: [0.22, 1, 0.36, 1] as const };
+import { Answers, EndScreen, LearnPage, LoadingPage, LostPage, QuizScreen, SettingsButton } from "./learnParts";
 
 const ExercisesPage = () => {
   const { gradeId, unitKey } = useParams();
@@ -40,7 +33,7 @@ const ExercisesPage = () => {
     }).finally(() => setLoading(false));
   }, [grade, unitKey]);
 
-  const exercises = unit?.exercises || [];
+  const exercises = useMemo(() => unit?.exercises || [], [unit]);
   const q = exercises[current];
 
   // Auto-read the question
@@ -67,22 +60,9 @@ const ExercisesPage = () => {
     }
   }, [user, answers, exercises, grade, unitKey]);
 
-  if (loading) return (
-    <PageShell withNavbar={false}>
-      <div className="flex items-center justify-center pt-40">
-        <motion.div animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-          className="w-8 h-8 border-3 border-primary border-t-transparent rounded-full" />
-      </div>
-    </PageShell>
-  );
+  if (loading) return <LoadingPage />;
+  if (!unit) return <LostPage title="Không tìm thấy bài học" />;
 
-  if (!unit) return (
-    <PageShell withNavbar={false}>
-      <div className="flex items-center justify-center pt-40 text-muted-foreground">Không tìm thấy bài học.</div>
-    </PageShell>
-  );
-
-  const progress = ((current + 1) / exercises.length) * 100;
   const score = answers.filter((a, i) => a === exercises[i].ans).length;
 
   const handleSelect = (idx: number) => {
@@ -114,134 +94,60 @@ const ExercisesPage = () => {
   if (finished) {
     const isGood = score >= exercises.length * 0.7;
     return (
-      <PageShell withNavbar={false}>
-        <div className="flex items-center justify-center min-h-screen px-5">
-          <motion.div initial={{ opacity: 0, scale: 0.9, filter: "blur(8px)" }} animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
-            transition={smooth} className="text-center">
-            <span className="text-6xl mb-4 block">{isGood ? "🎉" : "💪"}</span>
-            <h3 className="font-display font-extrabold text-2xl text-foreground mb-2">Kết quả</h3>
-            <p className="text-muted-foreground mb-2">Unit {unitKey}: {unit.title}</p>
-            <p className="font-display font-extrabold text-4xl text-primary mb-6">{score}/{exercises.length}</p>
-            <div className="flex gap-3 justify-center">
-              <motion.button whileTap={{ scale: 0.95 }}
-                onClick={() => { setCurrent(0); setSelected(null); setAnswers(new Array(exercises.length).fill(null)); setFinished(false); }}
-                className="border-2 border-border bg-card text-foreground px-6 py-3 rounded-2xl font-bold shadow-1">
-                Làm lại
-              </motion.button>
-              <motion.button whileTap={{ scale: 0.95 }} onClick={() => navigate(-1)}
-                className="bg-primary text-primary-foreground px-6 py-3 rounded-2xl font-bold shadow-1">
-                Quay lại
-              </motion.button>
-            </div>
-            {reviewMode === "after" && (
-              <div className="mt-6 text-left">
-                <ReviewAllAnswers
-                  questions={exercises.map((ex, i) => ({
-                    q: ex.q,
-                    opts: ex.opts,
-                    ans: ex.ans,
-                    explain: ex.explain,
-                    selected: answers[i],
-                  }))}
-                />
-              </div>
-            )}
-          </motion.div>
-        </div>
-      </PageShell>
+      <LearnPage title="Bài tập" sub={`Unit ${unitKey} · ${unit.title}`}>
+        <EndScreen score={score} total={exercises.length} title={isGood ? "Giỏi lắm!" : "Cố thêm chút nữa nhé!"}>
+          <button type="button" className="go" onClick={() => { setCurrent(0); setSelected(null); setAnswers(new Array(exercises.length).fill(null)); setFinished(false); }}>Làm lại</button>
+          <button type="button" className="ghost" onClick={() => navigate(-1)}>Quay lại</button>
+        </EndScreen>
+        {reviewMode === "after" && (
+          <ReviewAllAnswers
+            questions={exercises.map((ex, i) => ({
+              q: ex.q,
+              opts: ex.opts,
+              ans: ex.ans,
+              explain: ex.explain,
+              selected: answers[i],
+            }))}
+          />
+        )}
+      </LearnPage>
     );
   }
 
+  const instant = reviewMode === "instant";
   return (
-    <PageShell withNavbar={false}>
-      <div className="max-w-3xl mx-auto w-full px-5 pt-12 pb-20">
-        <PageBack className="mb-4" />
-        <div className="flex items-center gap-3 mb-6">
-          <div className="flex-1">
-            <p className="font-display font-extrabold text-sm text-foreground">Unit {unitKey} — Bài tập</p>
-            <p className="text-xs text-muted-foreground">{unit.title}</p>
-          </div>
-          <span className="text-xs bg-primary text-primary-foreground px-3 py-1.5 rounded-full font-bold">{current + 1}/{exercises.length}</span>
-          {timeLimit > 0 && (
-            <CountdownTimer minutes={timeLimit} onTimeUp={handleTimeUp} started={!finished} />
-          )}
-        </div>
-        <Breadcrumb />
-
-        <Progress value={progress} className="h-2.5 rounded-full mb-8" />
-
+    <QuizScreen
+      kick={`Unit ${unitKey} · ${unit.title}`}
+      index={current}
+      total={exercises.length}
+      ask={q.q}
+      onSpeak={() => speakUS(q.q)}
+      top={<>
+        {timeLimit > 0 && <CountdownTimer minutes={timeLimit} onTimeUp={handleTimeUp} started={!finished} />}
         {current === 0 && selected === null && (
-          <QuizSettingsBar
-            reviewMode={reviewMode}
-            onReviewModeChange={setReviewMode}
-            timeLimit={timeLimit}
-            onTimeLimitChange={setTimeLimit}
-          />
+          <SettingsButton>
+            <QuizSettingsBar reviewMode={reviewMode} onReviewModeChange={setReviewMode} timeLimit={timeLimit} onTimeLimitChange={setTimeLimit} />
+          </SettingsButton>
         )}
-
-        <motion.div
-          key={current}
-          initial={{ opacity: 0, x: 20, filter: "blur(6px)" }}
-          animate={{ opacity: 1, x: 0, filter: "blur(0px)" }}
-          transition={smooth}
-          className="bg-card rounded-2xl p-6 border border-border shadow-1 mb-6"
-        >
-          <div className="flex items-start justify-between gap-3">
-            <p className="font-display font-extrabold text-lg text-foreground leading-relaxed flex-1">{q.q}</p>
-            <motion.button
-              whileTap={{ scale: 0.9 }}
-              onClick={() => speakUS(q.q)}
-              className="p-2.5 rounded-full bg-primary/10 hover:bg-primary/20 transition-colors shrink-0"
-              title="Nghe câu hỏi"
-            >
-              <Volume2 className="h-5 w-5 text-primary" />
-            </motion.button>
-          </div>
-        </motion.div>
-
-        <div className="flex flex-col gap-3">
-          {q.opts.map((opt, idx) => {
-            let style = "bg-card border-border text-foreground hover:bg-muted/50";
-            if (selected !== null) {
-              if (reviewMode === "after") {
-                if (idx === selected) style = "bg-primary/10 border-primary text-primary";
-                else style = "bg-card border-border text-muted-foreground opacity-50";
-              } else {
-                if (idx === q.ans) style = "bg-success/10 border-success/40 text-success";
-                else if (idx === selected) style = "bg-destructive/10 border-destructive/40 text-destructive";
-                else style = "bg-card border-border text-muted-foreground opacity-50";
-              }
-            }
-            return (
-              <motion.button key={idx} whileTap={{ scale: 0.97 }} onClick={() => handleSelect(idx)}
-                className={`p-4 rounded-2xl border text-left font-bold text-base transition-all break-words ${style}`}>
-                <span className="text-muted-foreground/50 mr-2">{String.fromCharCode(65 + idx)}.</span> {opt}
-              </motion.button>
-            );
-          })}
-        </div>
-
-        {selected !== null && reviewMode === "instant" && (
-          <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3 }}>
-            <div className={`mt-4 flex items-center gap-2 text-sm font-medium ${selected === q.ans ? "text-success" : "text-destructive"}`}>
-              {selected === q.ans ? "Chính xác!" : `Đáp án: ${String.fromCharCode(65 + q.ans)}. ${q.opts[q.ans]}`}
-            </div>
-            <ExplanationBox
-              explain={q.explain}
-              isCorrect={selected === q.ans}
-              correctAnswer={q.opts[q.ans]}
-              correctIndex={q.ans}
-              opts={q.opts}
-              selectedIndex={selected}
-            />
-            <motion.button whileTap={{ scale: 0.95 }} onClick={handleNext}
-              className="w-full mt-4 btn-press bg-primary text-primary-foreground py-3 rounded-2xl font-display font-extrabold text-sm">
-              {current < exercises.length - 1 ? "Câu tiếp theo" : "Xem kết quả"}
-            </motion.button>
-          </motion.div>
-        )}
-      </div>
-    </PageShell>
+      </>}
+      bottom={instant && (
+        <button type="button" className="go" onClick={handleNext} disabled={selected === null}>
+          {selected === null ? "Em chọn một đáp án" : current < exercises.length - 1 ? "Câu tiếp" : "Xem kết quả"}
+        </button>
+      )}
+    >
+      <Answers opts={q.opts} selected={selected} ans={q.ans} reveal={instant} onPick={handleSelect} />
+      {selected !== null && instant && (
+        <ExplanationBox
+          explain={q.explain}
+          isCorrect={selected === q.ans}
+          correctAnswer={q.opts[q.ans]}
+          correctIndex={q.ans}
+          opts={q.opts}
+          selectedIndex={selected}
+        />
+      )}
+    </QuizScreen>
   );
 };
 

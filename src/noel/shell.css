@@ -1,0 +1,139 @@
+/* «Đêm tuyết» trên trang thật: khung trang, thanh dưới, ngăn kéo, và các chỗ khác bản mẫu. Nạp SAU noel.css, TRƯỚC kiểu riêng của từng trang (xem main.tsx). */
+.nx-page { position: relative; min-height: 100vh; background: linear-gradient(180deg, #03063E 0%, #070E52 55%, #111A78 100%); background-attachment: scroll; color: var(--txt); }
+.nx-page > .scene { z-index: 0; }
+.nx-body { position: relative; z-index: 1; animation: nx-fade .3s both; }
+.nx-body--nav { padding-bottom: 130px; }
+.nx-top { padding-top: 84px; }
+/* Trang cũ chừa pt-28 cho thanh trên; thanh mới thấp hơn nhưng giữ nguyên để không phải dò từng trang. */
+.nx-snow { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.nx-snow i { position: absolute; top: -14px; width: var(--s); height: var(--s); border-radius: 50%; background: #fff; opacity: .8; animation: nx-snowfall var(--d) linear infinite; }
+:focus-visible { outline: 3px solid #FFC83D; outline-offset: 3px; }
+.nx-light :focus-visible, .play--light :focus-visible { outline-color: #2B35A1; }
+
+/* Góc trên: nổi cố định, chỉ các nút nhận chạm */
+.nx .hud { position: fixed; top: 0; left: 0; right: 0; max-width: 1240px; margin: 0 auto; }
+.nx .hud .me { max-width: 60vw; }
+.nx .hud .me span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nx .hud .chip { text-decoration: none; }
+.nx .dock a, .nx .dock button { position: relative; width: 78px; height: 64px; border-radius: 23px; color: var(--dim); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: .74rem; font-weight: 700; white-space: nowrap; text-decoration: none; }
+.nx .dock a img { width: 34px; height: 34px; object-fit: contain; }
+.nx .dock a.on { background: linear-gradient(#FFDD6E, #FFB800); color: #2B1B00; }
+.nx .dock a.on img { transform: translateY(-2px) scale(1.12); }
+.nx .dock a .ico, .nx .dock a svg { width: 24px; height: 24px; }
+.nx .dock { bottom: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 40; }
+/* Khi bàn phím điện thoại mở thì thanh dưới lùi đi, không che ô gõ. */
+@media (max-height: 420px) { .nx .dock--s { display: none; } }
+
+/* Ngăn kéo (Radix Dialog) */
+.nx .sheet-bg { position: fixed; z-index: 60; }
+.nx .sheet { position: relative; outline: none; padding-bottom: calc(28px + env(safe-area-inset-bottom)); -webkit-overflow-scrolling: touch; }
+.nx .sheet__x { position: absolute; right: 16px; top: 16px; width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.1); color: #fff; }
+.nx .sheet h2 { padding-right: 52px; }
+@media (min-width: 760px) { .nx .sheet-bg { align-items: center; } .nx .sheet { border-radius: 36px; border-bottom: 1.5px solid var(--line); } .nx .sheet::before { display: none; } }
+.nx .rowlist > a { display: flex; align-items: center; width: 100%; border-top: 1px solid var(--hair); color: inherit; padding: 14px 0; min-height: 60px; text-decoration: none; }
+.nx .rowlist > a > * + * { margin-left: 14px; }
+.nx .rowlist > a:first-child { border-top: 0; }
+.nx a.go, .nx a.ghost, .nx a.txt { text-decoration: none; }
+.nx a.txt { text-decoration: underline; }
+.nx .go:disabled, .nx .ghost:disabled { opacity: .45; cursor: not-allowed; }
+.nx .go svg, .nx .ghost svg { width: 1.25em; height: 1.25em; flex: none; }
+.nx img { display: block; }
+
+/* Trang con kiểu chung: đầu trang + thân, không hộp */
+.nx-wrap { max-width: 860px; margin: 0 auto; padding: 88px 20px 20px; }
+.nx-wrap--wide { max-width: 1160px; }
+.nx-back { display: inline-flex; align-items: center; min-height: 44px; color: var(--dim); font-weight: 700; }
+.nx-back svg { width: 20px; height: 20px; margin-right: 4px; }
+.nx-back:hover { color: #fff; }
+.nx-title { font-size: 2.3rem; line-height: 1.08; }
+.nx-lead { color: var(--dim); font-weight: 600; margin-top: 8px; }
+@media (min-width: 720px) { .nx-title { font-size: 3.2rem; } }
+.nx-hr { border-top: 1px solid var(--hair); margin: 26px 0; }
+/* Mảng nền: chỉ dùng khi phải tách chữ dài khỏi cảnh nền (bài đọc, bảng). Không viền, không bóng. */
+.nx-panel { background: rgba(16, 21, 104, .9); border-radius: 30px; padding: 22px; }
+@media (max-width: 480px) { .nx-panel { border-radius: 24px; padding: 18px 16px; } }
+
+/* Cổng vào */
+.nx .page.gate { animation: none; }
+.nx .gate__tree .bb { text-decoration: none; cursor: pointer; }
+.nx .gate__addr { margin-top: 4px; }
+.nx .gate__addr a { color: #FFE08A; font-weight: 800; white-space: nowrap; }
+.no-webp .nx .orn::before { background-image: url('@/assets/noel/orn-red.png'); }
+.no-webp .nx .orn.bb--gold::before { background-image: url('@/assets/noel/orn-gold.png'); }
+.no-webp .nx .orn.bb--pine::before { background-image: url('@/assets/noel/orn-green.png'); }
+.no-webp .nx .orn.bb--ice::before { background-image: url('@/assets/noel/orn-blue.png'); }
+.no-webp .nx .orn.bb--pink::before { background-image: url('@/assets/noel/orn-pink.png'); }
+.no-webp .nx .orn.bb--violet::before { background-image: url('@/assets/noel/orn-violet.png'); }
+.no-webp .nx .globe { background-image: url('@/assets/noel/snow-globe.png'); }
+.no-webp .nx .moon { background-image: url('@/assets/noel/moon.png'); }
+
+/* Đường đi */
+.nx .hero { margin-top: 0; padding-top: 78px; }
+.nx .land { margin-bottom: -130px; }
+.nx a.stop, .nx a.gm, .nx .steps3 a { text-decoration: none; }
+.nx a.gm { color: inherit; }
+.nx a.bb { color: #fff; } .nx a.bb--gold { color: #2B1B00; } .nx a.bb--pine { color: #04281B; } .nx a.bb--ice { color: #06283A; }
+.nx .steps3 a { position: relative; width: 124px; color: inherit; display: flex; flex-direction: column; align-items: center; font-weight: 700; font-size: .95rem; text-align: center; }
+.nx .steps3 a .bb::after { pointer-events: none; }
+.nx .stop { text-align: center; }
+.nx .go { line-height: 1.15; white-space: normal; }
+
+/* Chờ tải */
+.nx-wait { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 60vh; color: var(--dim); font-weight: 700; text-align: center; padding: 20px; }
+.nx-wait img { width: 96px; animation: nx-bob 1.2s ease-in-out infinite alternate; margin-bottom: 10px; }
+
+@media (prefers-reduced-motion: reduce) { .nx-page *, .nx-page *::before, .nx-page *::after { animation: none !important; transition: none !important; } .nx-snow { display: none; } }
+.nx .hud .snowbtn { display: none; }
+@media (min-width: 640px) { .nx .hud .snowbtn { display: inline-flex; } }
+.nx .pond { height: 880px; }
+@media (min-width: 900px) { .nx .pond { height: 540px; } }
+.nx .exam10 { width: 150px; margin: 14px 10px; display: flex; flex-direction: column; align-items: center; text-align: center; color: inherit; text-decoration: none; }
+.nx .exam10 b { font-family: var(--f-display); font-weight: 800; font-size: 1.1rem; margin-top: 12px; }
+.nx .exam10 small { color: var(--dim); font-weight: 600; }
+
+/* Ghi tên lần đầu, chọn lớp, chọn bạn đồng hành */
+.nx .onb { max-width: 560px; padding-top: 34px; }
+.nx .onb .guide { justify-content: center; }
+.nx .onb__dots { display: flex; justify-content: center; margin: 14px 0 6px; }
+.nx .onb__dots i { width: 14px; height: 14px; border-radius: 50%; background: rgba(255,255,255,.2); margin: 0 5px; }
+.nx .onb__dots i.on { background: var(--gold); }
+.nx .onb fieldset { border: 0; margin: 18px 0 0; padding: 0; }
+.nx .onb__g { display: flex; flex-wrap: wrap; justify-content: center; margin: 8px 0; }
+.nx .onb__g .bb { margin: 10px 8px; flex: none; }
+.nx .onb__g .bb b { font-size: 1.5rem; }
+.nx .onb__g .bb.on { box-shadow: 0 0 0 5px var(--gold); }
+.nx .onb__g--sm .bb { margin: 8px 6px; } .nx .onb__g--sm .bb b { font-size: 1.15rem; }
+.nx .onb__ok { display: flex; align-items: center; min-height: 56px; margin: 14px 0 4px; font-weight: 700; }
+.nx .onb__ok input { width: 28px; height: 28px; margin-right: 12px; flex: none; accent-color: #FFC83D; }
+.nx .onb__err { min-height: 1.6em; margin: 10px 0 6px; color: #FFB3BA; font-weight: 700; }
+.nx .onb__acts { display: flex; align-items: center; }
+.nx .onb__acts > * + * { margin-left: 12px; }
+.nx .onb__acts .go { flex: 1; }
+.nx .pets { display: flex; flex-wrap: wrap; justify-content: center; margin: 0 -4px; }
+.nx .pets button { width: 25%; min-width: 78px; max-width: 110px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; color: var(--dim); font-weight: 700; font-size: .9rem; }
+.nx .pets span { width: 68px; height: 68px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 4px; border: 3px solid transparent; }
+.nx .pets img { width: 52px; height: 52px; }
+.nx .pets .on { color: var(--gold); } .nx .pets .on span { border-color: var(--gold); background: rgba(255,200,61,.16); }
+.nx .petpage__me { text-align: center; }
+.nx .petpage__me .say { display: inline-block; }
+.nx .petpage__me img { width: 190px; margin: 18px auto 10px; animation: nx-bob 1.8s ease-in-out infinite alternate; }
+.nx .petpage__me .bar { margin: 16px auto 0; height: 14px; max-width: 340px; }
+.nx .petpage__st { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; list-style: none; padding: 0; margin: 34px 0 0; }
+.nx .petpage__st li { width: 112px; margin: 8px 0; display: flex; flex-direction: column; align-items: center; color: var(--dim); font-weight: 700; font-size: .9rem; }
+.nx .petpage__st li.on { color: #fff; } .nx .petpage__st .bb { margin-bottom: 8px; font-size: .82rem; }
+.nx .extras--l { justify-content: flex-start; padding-left: 0; padding-right: 0; }
+.nx a.petline { color: inherit; text-decoration: none; }
+.nx .petline .bar { display: block; }
+.nx .lane__n b { font-weight: 800; }
+.nx .lane__n { overflow: hidden; text-overflow: ellipsis; }
+.nx .race__f { display: flex; margin-bottom: 18px; position: relative; z-index: 1; }
+.nx .race__f input, .nx .race__f select { min-width: 0; flex: 1; height: 48px; border-radius: 99px; border: 1.5px solid var(--line); background: #1B2280; color: #fff; padding: 0 18px; font-weight: 600; font-size: 1rem; margin-right: 8px; }
+.nx .race__f .round { flex: none; }
+.nx .racewrap .race { margin-top: 18px; }
+.nx .racewrap .finish { display: none; }
+.nx .race__how { margin-top: 26px; color: var(--dim); font-weight: 600; }
+.nx .race__how summary { min-height: 44px; display: inline-flex; align-items: center; cursor: pointer; text-decoration: underline; }
+.nx .race__how p { margin-top: 6px; max-width: 46em; }
+@media (min-width: 760px) { .nx .sheet { padding-top: 30px; } }
+/* «Đổi lớp» có thanh trên cùng: chừa chỗ cho mũ của Gấu. */
+@media (max-width: 899px) { .nx .page.gate.nx-top .guide { margin-top: 104px; } }

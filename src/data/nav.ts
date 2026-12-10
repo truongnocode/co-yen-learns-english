@@ -1,28 +1,30 @@
-import { BookOpen, Dumbbell, TrendingUp, Trophy, type LucideIcon } from "lucide-react";
-import { routes } from "./routes";
+import { routes } from './routes';
+import type { EmojiPic, NoelPic } from '@/noel/pics';
 
-// The top-level hubs — the ONLY primary destinations (see docs/IA-PLAN.md §3).
-// One config consumed by both the desktop top bar and the mobile bottom bar so
-// the menu can never drift between them again. "Luyện đọc" (video) sống TRONG
-// Luyện tập, không còn là hub riêng.
+// Bốn khu của học sinh — nơi DUY NHẤT khai báo thanh điều hướng (AppNav).
 export interface NavHub {
   key: string;
   label: string;
-  icon: LucideIcon;
-  to: string; // default destination
-  match: string[]; // path prefixes that mark this hub active
+  noel?: NoelPic;
+  emoji?: EmojiPic;
+  to: string;
+  match: string[];
 }
 
 export const HUBS: NavHub[] = [
-  { key: "hoc", label: "Học", icon: BookOpen, to: routes.grades, match: ["/grades", "/grade", "/phonetics"] },
-  { key: "luyen", label: "Luyện tập", icon: Dumbbell, to: routes.practice, match: ["/practice", "/tests", "/test", "/video-lessons"] },
-  { key: "tien", label: "Tiến trình", icon: TrendingUp, to: routes.progress, match: ["/progress", "/pet"] },
-  { key: "hang", label: "Xếp hạng", icon: Trophy, to: routes.leaderboard, match: ["/leaderboard"] },
+  { key: 'duong', label: 'Đường đi', noel: 'sleigh', to: routes.dashboard, match: ['/dashboard'] },
+  { key: 'sach', label: 'Sách', emoji: 'books', to: routes.grades, match: ['/grades', '/grade', '/phonetics'] },
+  { key: 'choi', label: 'Chơi', emoji: 'joystick', to: routes.practice, match: ['/practice', '/test', '/video-lessons'] },
+  { key: 'cuaem', label: 'Của em', noel: 'tree', to: routes.progress, match: ['/progress', '/pet', '/leaderboard'] },
 ];
 
+/** Trang đề thi mở từ «Đường đi» nên sáng mục đó, dù đường dẫn nằm dưới /grade. */
+const EXAM_PATH = /^\/grade\/\d+\/(tests|de-thang-11-2026|cki-ninh-binh)(\/|$)/;
+
 export function activeHubKey(pathname: string): string | null {
+  if (EXAM_PATH.test(pathname)) return 'duong';
   for (const h of HUBS) {
-    if (h.match.some((m) => pathname === m || pathname.startsWith(m + "/"))) return h.key;
+    if (h.match.some((m) => pathname === m || pathname.startsWith(m + '/'))) return h.key;
   }
   return null;
 }

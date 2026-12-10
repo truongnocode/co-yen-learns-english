@@ -1,8 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { ArrowLeft, CheckCircle2, Loader2, Save, Trash2 } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { ChevronLeft, Trash2 } from "lucide-react";
+import { TeacherBar } from "@/components/admin/teacherUi";
 import { useToast } from "@/hooks/use-toast";
 import {
   getVideoLesson,
@@ -34,7 +33,7 @@ export default function VideoLessonReviewPage() {
       .catch((error) => {
         toast({
           variant: "destructive",
-          title: "Khong tai duoc bai video",
+          title: "Không tải được bài video",
           description: (error as Error).message,
         });
       })
@@ -105,13 +104,13 @@ export default function VideoLessonReviewPage() {
       });
       setDirty(false);
       toast({
-        title: "Da luu review",
-        description: `${lines.length} cau da duoc cap nhat.`,
+        title: "Đã lưu",
+        description: `${lines.length} câu đã được cập nhật.`,
       });
     } catch (error) {
       toast({
         variant: "destructive",
-        title: "Chua luu duoc",
+        title: "Chưa lưu được",
         description: (error as Error).message,
       });
     } finally {
@@ -119,115 +118,58 @@ export default function VideoLessonReviewPage() {
     }
   };
 
-  if (loading) {
-    return (
-      <div className="flex items-center gap-2 text-base text-muted-foreground">
-        <Loader2 className="h-4 w-4 animate-spin" />
-        Dang tai bai video...
-      </div>
-    );
-  }
-
-  if (!lesson) {
-    return (
-      <div className="rounded-2xl border border-dashed border-border bg-card p-8 text-center shadow-1">
-        <p className="font-display font-bold text-foreground">Khong tim thay bai video.</p>
-        <Button className="mt-4" variant="outline" onClick={() => navigate("/admin/video-lessons")}>
-          Quay lai
-        </Button>
-      </div>
-    );
-  }
+  const bar = <TeacherBar heading={false} title={<button type="button" className="nx-back" onClick={() => navigate("/admin/video-lessons")}><ChevronLeft aria-hidden />Video bài học</button>} />;
+  if (loading) return <>{bar}<p className="nx-lead" role="status">Đang tải bài video…</p></>;
+  if (!lesson) return <>{bar}<p className="t-say">Không tìm thấy bài video.</p></>;
 
   return (
-    <div className="space-y-5">
-      <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
-        <div className="min-w-0">
-          <Button variant="ghost" size="sm" className="mb-2 px-0" onClick={() => navigate("/admin/video-lessons")}>
-            <ArrowLeft className="h-4 w-4" />
-            Danh sach video
-          </Button>
-          <h2 className="truncate font-display text-2xl font-bold text-foreground">{lesson.title}</h2>
-          <p className="text-base text-muted-foreground">
-            {lesson.videoId} · {lesson.rhythmSource ?? "none"}
-          </p>
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <Badge variant={stats.lowConfidence > 0 ? "destructive" : "secondary"}>
-            {stats.lowConfidence} can xem
-          </Badge>
-          <Badge variant="outline">{stats.boundaries} dau ngat</Badge>
-          <Badge variant="outline">{stats.major} ngat dai</Badge>
-          <Button onClick={save} disabled={saving || !dirty}>
-            {saving ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
-            Luu review
-          </Button>
-        </div>
-      </div>
+    <>
+      {bar}
+      <h1 className="t-name">{lesson.title}</h1>
+      <p className="nx-lead">
+        {stats.lines} câu · {stats.boundaries} chỗ ngắt ({stats.major} ngắt dài){stats.lowConfidence > 0 ? ` · ${stats.lowConfidence} chỗ máy chưa chắc, viền đỏ` : ""}
+      </p>
+      <p className="nx-lead">Bấm «/» để đổi thành ngắt dài «//», bấm thùng rác để nối liền hai cụm.</p>
 
-      <div className="grid gap-3">
+      <div className="mt-4">
         {lines.map((line, lineIndex) => (
-          <section key={line.id} className="rounded-2xl border border-border bg-card p-4 shadow-1">
-            <div className="mb-3 flex items-center justify-between gap-3">
-              <div>
-                <h3 className="font-display font-bold text-foreground">Cau {lineIndex + 1}</h3>
-                <p className="text-sm text-muted-foreground">
-                  {formatTime(line.start)} - {formatTime(line.end)}
-                </p>
-              </div>
-              <Badge variant={line.rhythmChunks?.some((chunk) => (chunk.boundaryAfter?.confidence ?? 1) < 0.5) ? "destructive" : "secondary"}>
-                {line.rhythmChunks?.length ?? 1} cum
-              </Badge>
-            </div>
-
-            <div className="mb-3 flex flex-wrap items-center gap-2 rounded-xl bg-secondary p-3">
-              {(line.rhythmChunks && line.rhythmChunks.length > 1 ? line.rhythmChunks : [{ text: line.text, start: line.start, end: line.end }]).map(
+          <section key={line.id} className="adm-q1" aria-label={`Câu ${lineIndex + 1}`}>
+            <div className="adm-q1__h"><strong>Câu {lineIndex + 1}</strong><span className="dim">{formatTime(line.start)} – {formatTime(line.end)}</span></div>
+            <p>
+              {(line.rhythmChunks && line.rhythmChunks.length > 1 ? line.rhythmChunks : [{ text: line.text, start: line.start, end: line.end } as VideoLessonRhythmChunk]).map(
                 (chunk, chunkIndex, chunks) => (
-                  <span key={`${line.id}-${chunkIndex}`} className="inline-flex items-center gap-2">
-                    <span className="rounded-lg border border-border bg-card px-2 py-1 text-base text-foreground">{chunk.text}</span>
+                  <span key={`${line.id}-${chunkIndex}`}>
+                    <span className="adm-chunk">{chunk.text}</span>
                     {chunkIndex < chunks.length - 1 && (
-                      <span className="inline-flex items-center gap-1">
-                        <Button
+                      <>
+                        <button
                           type="button"
-                          variant={boundaryVariant(chunk.boundaryAfter)}
-                          size="sm"
-                          className="h-8 min-w-10 px-2 font-mono text-base font-bold"
+                          className={`adm-cut ${chunk.boundaryAfter?.type === "major" ? "long" : ""} ${chunk.boundaryAfter && chunk.boundaryAfter.confidence < 0.5 ? "unsure" : ""}`}
                           onClick={() => toggleBoundary(lineIndex, chunkIndex)}
+                          aria-label={chunk.boundaryAfter?.type === "major" ? "Đang ngắt dài, bấm để ngắt ngắn" : "Đang ngắt ngắn, bấm để ngắt dài"}
                           title={boundaryTitle(chunk.boundaryAfter)}
                         >
                           {chunk.boundaryAfter?.type === "major" ? "//" : "/"}
-                        </Button>
-                        <Button
-                          type="button"
-                          variant="ghost"
-                          size="sm"
-                          className="h-8 px-2 text-muted-foreground"
-                          onClick={() => removeBoundary(lineIndex, chunkIndex)}
-                          title="Xoa dau ngat nay"
-                        >
-                          <Trash2 className="h-3.5 w-3.5" />
-                        </Button>
-                      </span>
+                        </button>
+                        <button type="button" className="adm-cut" onClick={() => removeBoundary(lineIndex, chunkIndex)} aria-label="Xóa chỗ ngắt này" title="Xóa chỗ ngắt này">
+                          <Trash2 aria-hidden />
+                        </button>
+                      </>
                     )}
                   </span>
                 ),
               )}
-            </div>
-
-            <div className="rounded-xl border border-border bg-background p-3 text-base leading-relaxed text-foreground">{line.text}</div>
+            </p>
           </section>
         ))}
       </div>
 
-      {dirty && (
-        <div className="sticky bottom-4 flex justify-end">
-          <Button onClick={save} disabled={saving} className="shadow-2">
-            {saving ? <Loader2 className="h-4 w-4 animate-spin" /> : <CheckCircle2 className="h-4 w-4" />}
-            Luu thay doi
-          </Button>
-        </div>
-      )}
-    </div>
+      <div className="adm-save">
+        <button type="button" className="go" onClick={save} disabled={saving || !dirty}>
+          {saving ? "Đang lưu…" : dirty ? "Lưu thay đổi" : "Đã lưu"}
+        </button>
+      </div>
+    </>
   );
 }
 
@@ -259,17 +201,9 @@ function createBoundary(current: VideoLessonRhythmChunk, next: VideoLessonRhythm
   };
 }
 
-function boundaryVariant(boundary?: VideoLessonRhythmBoundary): "default" | "secondary" | "destructive" | "outline" {
-  if (!boundary) return "outline";
-  if (boundary.confidence < 0.5) return "destructive";
-  if (boundary.type === "major") return "default";
-  return "secondary";
-}
-
 function boundaryTitle(boundary?: VideoLessonRhythmBoundary): string {
-  if (!boundary) return "Khong co metadata";
-  const sources = boundary.sources.length ? boundary.sources.join(", ") : "unknown";
-  return `${boundary.type} · pause ${boundary.pauseMs}ms · confidence ${Math.round(boundary.confidence * 100)}% · ${sources}`;
+  if (!boundary) return "Chưa có số liệu";
+  return `${boundary.type === "major" ? "Ngắt dài" : "Ngắt ngắn"} · nghỉ ${(boundary.pauseMs / 1000).toLocaleString("vi-VN", { maximumFractionDigits: 2 })} giây · máy chắc ${Math.round(boundary.confidence * 100)}%`;
 }
 
 function formatTime(value: number): string {

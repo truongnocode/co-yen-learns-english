@@ -1,92 +1,11 @@
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { gradeConfig, SUPPORTED_GRADES } from "@/data/types";
-import {
-  Dialog,
-  DialogContent,
-  DialogHeader,
-  DialogTitle,
-  DialogDescription,
-} from "@/components/ui/dialog";
+import { SUPPORTED_GRADES } from '@/data/types';
+import { ORN_COLORS, Sheet, orn, ornSize } from '@/noel/ui';
 
-interface GradeSelectDialogProps {
-  open: boolean;
-  onSelect: (grade: number) => void;
-}
-
-const GradeSelectDialog = ({ open, onSelect }: GradeSelectDialogProps) => {
-  const [selected, setSelected] = useState<number | null>(null);
-
-  return (
-    <Dialog open={open}>
-      <DialogContent className="max-w-[92vw] sm:max-w-md border border-border bg-card shadow-2 rounded-2xl p-0 overflow-hidden">
-        <div className="bg-accent2 text-accent2-foreground p-6 pb-8 text-center">
-          <motion.div
-            initial={{ scale: 0 }}
-            animate={{ scale: 1 }}
-            transition={{ type: "spring", delay: 0.1 }}
-            className="text-3xl sm:text-5xl mb-1 sm:mb-3"
-          >
-            🎒
-          </motion.div>
-          <DialogHeader>
-            <DialogTitle className="text-white font-display font-extrabold text-lg sm:text-2xl">
-              Chào mừng em!
-            </DialogTitle>
-            <DialogDescription className="text-white/80 font-medium mt-1">
-              Em đang học lớp mấy? Chọn lớp để cô tạo lộ trình học phù hợp nhé!
-            </DialogDescription>
-          </DialogHeader>
-        </div>
-
-        <div className="p-6">
-          <div className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5 sm:gap-3 mb-6">
-            {SUPPORTED_GRADES.map((grade, i) => {
-              const cfg = gradeConfig[grade];
-              const isSelected = selected === grade;
-              return (
-                <motion.button
-                  key={grade}
-                  initial={{ opacity: 0, scale: 0.8 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ delay: 0.2 + i * 0.05 }}
-                  whileHover={{ scale: 1.08 }}
-                  whileTap={{ scale: 0.92 }}
-                  onClick={() => setSelected(grade)}
-                  className={`flex flex-col items-center gap-1.5 p-3 rounded-xl transition-all border-2 ${
-                    isSelected
-                      ? "border-primary bg-primary/10 shadow-1"
-                      : "border-border bg-card hover:bg-muted"
-                  }`}
-                >
-                  <span className="text-2xl">{cfg.emoji}</span>
-                  <span className={`text-xs font-bold font-display ${isSelected ? "text-primary" : "text-muted-foreground"}`}>
-                    {cfg.label}
-                  </span>
-                </motion.button>
-              );
-            })}
-          </div>
-
-          <AnimatePresence>
-            {selected && (
-              <motion.button
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: 10 }}
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.97 }}
-                onClick={() => onSelect(selected)}
-                className="w-full bg-primary text-primary-foreground rounded-2xl py-4 font-display font-extrabold text-lg btn-press"
-              >
-                ✨ Bắt đầu học {gradeConfig[selected].label}
-              </motion.button>
-            )}
-          </AnimatePresence>
-        </div>
-      </DialogContent>
-    </Dialog>
-  );
-};
+/** Bắt chọn lớp khi hồ sơ chưa có lớp. Chạm quả châu là xong; không đóng được khi chưa chọn. */
+const GradeSelectDialog = ({ open, onSelect }: { open: boolean; onSelect: (grade: number) => void }) => (
+  <Sheet open={open} onOpenChange={() => {}} title="Em học lớp mấy?" locked>
+    <div className="onb__g">{SUPPORTED_GRADES.map((g, i) => <button key={g} type="button" aria-label={g === 10 ? 'Ôn thi vào 10' : `Lớp ${g}`} onClick={() => onSelect(g)} className={orn(ORN_COLORS[i % ORN_COLORS.length])} style={ornSize(70)}><b>{g}</b></button>)}</div>
+  </Sheet>
+);
 
 export default GradeSelectDialog;

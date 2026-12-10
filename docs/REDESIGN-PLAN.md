@@ -1,3 +1,5 @@
+> **Đã thay 10/12/2026.** Giao diện và cấu trúc hiện hành là «Đêm tuyết»: xem [`docs/DESIGN-SYSTEM.md`](DESIGN-SYSTEM.md). Tài liệu này chỉ giữ làm lịch sử.
+
 # Kế hoạch tinh gọn & thiết kế lại "Học cùng cô Yến"
 
 > Tài liệu duyệt TRƯỚC khi code. Mục tiêu: cắt phình, sửa nút hỏng, làm app đơn giản — đến mức cô Yến tự dùng được mà không lạc.

@@ -1,3 +1,5 @@
+import "@/pages/learn.css";
+
 /**
  * SignVisual - renders a real sign image for quiz questions.
  * Maps sign text to SVG image files in /images/signs/.
@@ -132,13 +134,14 @@ export default function SignVisual({ sign, className = "" }: SignVisualProps) {
   if (imageId) {
     const ext = SIGN_EXT[imageId] || "svg";
     return (
-      <div className={`rounded-2xl p-4 mb-4 text-center bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/50 ${className}`}>
-        <img
-          src={`/images/signs/${imageId}.${ext}`}
-          alt={sign.replace(/<[^>]*>/g, "").replace(/[\u{1F000}-\u{1FFFF}]/gu, "").trim()}
-          className="mx-auto max-h-52 w-auto object-contain"
-          loading="lazy"
-        />
+      <div className={`nx mb-4 text-center ${className}`}>
+        <span className="lp-sign">
+          <img
+            src={`/images/signs/${imageId}.${ext}`}
+            alt={sign.replace(/<[^>]*>/g, "").replace(/[\u{1F000}-\u{1FFFF}]/gu, "").trim()}
+            loading="lazy"
+          />
+        </span>
       </div>
     );
   }
@@ -146,8 +149,8 @@ export default function SignVisual({ sign, className = "" }: SignVisualProps) {
   // Fallback: styled text card for unmapped signs
   const cleanText = sign.replace(/<[^>]*>/g, "").replace(/[\u{1F000}-\u{1FFFF}]/gu, "").trim();
   return (
-    <div className={`bg-amber-50 dark:bg-amber-950/30 border-2 border-amber-300 dark:border-amber-700/50 rounded-2xl p-5 mb-4 text-center ${className}`}>
-      <p className="font-extrabold text-lg text-amber-800 dark:text-amber-300">{cleanText}</p>
+    <div className={`nx mb-4 text-center ${className}`}>
+      <span className="lp-sign lp-sign--txt">{cleanText}</span>
     </div>
   );
 }

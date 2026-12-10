@@ -1,5 +1,6 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
+import "@/pages/learn.css";
 
 interface Segment {
   start: number;
@@ -96,7 +97,7 @@ const YouTubeSegmentPlayer = forwardRef<YouTubeSegmentPlayerHandle, YouTubeSegme
   ({ videoId, className }, ref) => {
     const hostRef = useRef<HTMLDivElement | null>(null);
     const playerRef = useRef<YTPlayer | null>(null);
-    const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const timerRef = useRef<ReturnType<typeof setInterval> | number | null>(null);
     const [ready, setReady] = useState(false);
 
     const clearTimer = () => {
@@ -211,15 +212,11 @@ const YouTubeSegmentPlayer = forwardRef<YouTubeSegmentPlayerHandle, YouTubeSegme
     }));
 
     return (
-      <div className={cn("relative aspect-video w-full overflow-hidden rounded-2xl bg-black shadow-lg", className)}>
-        {!ready && (
-          <div className="absolute inset-0 flex items-center justify-center text-sm font-bold text-white/70">
-            Đang tải video…
-          </div>
-        )}
-        <div className="h-full w-full pointer-events-none">
-          <div ref={hostRef} className="h-full w-full" />
+      <div className={cn("lp-yt", className)}>
+        <div className="pointer-events-none">
+          <div ref={hostRef} style={{ width: "100%", height: "100%" }} />
         </div>
+        {!ready && <div className="lp-yt__wait">Đang tải video…</div>}
       </div>
     );
   },

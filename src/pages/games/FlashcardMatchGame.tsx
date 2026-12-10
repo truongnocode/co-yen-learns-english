@@ -1,13 +1,15 @@
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, type CSSProperties } from "react";
 import { useParams } from "react-router-dom";
-import { motion } from "framer-motion";
-import { Timer, RotateCcw, MousePointerClick } from "lucide-react";
+import { Timer } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
 import type { VocabItem } from "@/data/types";
 import { filterWithEmoji } from "@/data/emojiMap";
-import PageShell from "@/components/PageShell";
-import PageBack from "@/components/PageBack";
+import { Pic } from "@/noel/ui";
+import { EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
 
+/** Màu lưng thẻ. */
+const BACKS = [["#FF6B7A", "#C9253A"], ["#FFD45E", "#D48E00"], ["#B79BFF", "#6E4CE0"], ["#7FE3FF", "#2AA7CC"]]
+  .map(([c, d]) => ({ "--c": c, "--cd": d }) as CSSProperties);
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -123,24 +125,7 @@ const FlashcardMatchGame = () => {
     setCards((prev) => shuffle([...prev]));
   };
 
-  if (loading)
-    return (
-      <PageShell>
-        <div className="flex items-center justify-center pt-40">
-          <motion.div
-            animate={{ rotate: 360 }}
-            transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-            className="w-8 h-8 border-3 border-primary border-t-transparent rounded-full"
-          />
-        </div>
-      </PageShell>
-    );
-
-  const getFeedbackEmoji = () => {
-    if (flips <= 14) return "🌟";
-    if (flips <= 20) return "🎉";
-    return "👏";
-  };
+  if (loading) return <LoadingPage />;
 
   const getFeedbackText = () => {
     if (flips <= 14) return "Trí nhớ siêu đẳng!";
@@ -148,111 +133,34 @@ const FlashcardMatchGame = () => {
     return "Hoàn thành tốt!";
   };
 
+  if (finished) return (
+    <LearnPage title="Lật thẻ nhớ">
+      <EndScreen score={cards.length / 2} total={cards.length / 2} big={flips} unit="lần lật" stars={flips <= 14 ? 3 : flips <= 20 ? 2 : 1} title={getFeedbackText()} text={<>Hết <b>{timer} giây</b></>}>
+        <GameActions onAgain={restart} />
+      </EndScreen>
+    </LearnPage>
+  );
+
   return (
-    <PageShell>
-      <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-        {/* Header */}
-        <div className="flex items-center gap-3 mb-6">
-          <PageBack />
-          <div className="ml-auto flex items-center gap-3">
-            <div className="flex items-center gap-1.5 bg-card rounded-full px-3 py-1.5 border border-border shadow-1">
-              <MousePointerClick className="h-4 w-4 text-accent" />
-              <span className="font-display font-extrabold text-sm text-foreground">{flips}</span>
-            </div>
-            <div className="flex items-center gap-1.5 bg-card rounded-full px-3 py-1.5 border border-border shadow-1">
-              <Timer className="h-4 w-4 text-primary" />
-              <span className="font-display font-extrabold text-sm text-foreground">{timer}s</span>
-            </div>
-          </div>
+    <LearnPage title="Lật thẻ nhớ" sub="Tìm hai thẻ giống nhau" right={<><span className="lp-num">{flips} lần</span><span className="lp-num"><Timer aria-hidden />{timer}s</span></>}>
+      <div className="lp-body">
+        <div className="lp-mem">
+          {cards.map((card, i) => {
+            const isMatched = matched.has(card.id);
+            const isFlipped = flipped.has(card.id) || isMatched;
+            return (
+              <button key={card.id} type="button" className={`${isFlipped ? "up" : ""} ${isMatched ? "ok" : ""}`} onClick={() => handleFlip(card.id)}
+                aria-label={isFlipped ? (card.type === "word" ? card.display : `Tranh ${card.word}`) : `Thẻ ${i + 1}, đang úp`}>
+                <span className="in">
+                  <span className="f bk" style={BACKS[i % BACKS.length]}><Pic name="bell" /></span>
+                  <span className={`f ft ${card.type === "emoji" ? "pic" : card.display.length > 8 ? "long" : ""}`}>{card.display}</span>
+                </span>
+              </button>
+            );
+          })}
         </div>
-
-        <h1 className="font-display font-extrabold text-2xl text-foreground mb-1">Lật thẻ nhớ</h1>
-        <p className="text-muted-foreground text-base mb-6">Tìm cặp emoji và từ tiếng Anh tương ứng</p>
-
-        {finished ? (
-          <motion.div
-            initial={{ scale: 0.8, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            className="bg-card rounded-2xl p-8 text-center shadow-2 border border-border"
-          >
-            <span className="text-6xl block mb-4">{getFeedbackEmoji()}</span>
-            <h2 className="font-display font-extrabold text-2xl text-foreground mb-2">{getFeedbackText()}</h2>
-            <p className="text-muted-foreground text-base mb-1">
-              Thời gian: <strong className="text-primary">{timer} giây</strong>
-            </p>
-            <p className="text-muted-foreground text-base mb-6">
-              Số lần lật: <strong className="text-accent">{flips} lần</strong>
-            </p>
-            <motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              onClick={restart}
-              className="bg-primary text-primary-foreground rounded-2xl px-8 py-3 font-display font-extrabold inline-flex items-center gap-2 shadow-1 btn-press"
-            >
-              <RotateCcw className="h-4 w-4" /> Chơi lại
-            </motion.button>
-          </motion.div>
-        ) : (
-          <div className="grid grid-cols-3 gap-3 sm:grid-cols-4">
-            {cards.map((card) => {
-              const isFlipped = flipped.has(card.id) || matched.has(card.id);
-              const isMatched = matched.has(card.id);
-
-              return (
-                <motion.div
-                  key={card.id}
-                  whileTap={!isFlipped ? { scale: 0.95 } : undefined}
-                  onClick={() => handleFlip(card.id)}
-                  className="aspect-square cursor-pointer"
-                  style={{ perspective: 600 }}
-                >
-                  <div
-                    className="relative w-full h-full transition-transform duration-500"
-                    style={{
-                      transformStyle: "preserve-3d",
-                      transform: isFlipped ? "rotateY(180deg)" : "rotateY(0deg)",
-                    }}
-                  >
-                    {/* Back face (face down) */}
-                    <div
-                      className={`absolute inset-0 rounded-2xl flex items-center justify-center border ${
-                        isMatched
-                          ? "bg-success/10 border-success"
-                          : "bg-primary border-primary shadow-1"
-                      }`}
-                      style={{ backfaceVisibility: "hidden" }}
-                    >
-                      <span className="text-3xl text-primary-foreground font-bold select-none">?</span>
-                    </div>
-
-                    {/* Front face */}
-                    <div
-                      className={`absolute inset-0 rounded-2xl flex items-center justify-center border bg-card ${
-                        isMatched
-                          ? "border-success opacity-70"
-                          : "border-border shadow-1"
-                      }`}
-                      style={{
-                        backfaceVisibility: "hidden",
-                        transform: "rotateY(180deg)",
-                      }}
-                    >
-                      {card.type === "emoji" ? (
-                        <span className="text-5xl select-none">{card.display}</span>
-                      ) : (
-                        <span className="font-bold text-lg text-foreground text-center px-1 leading-tight select-none">
-                          {card.display}
-                        </span>
-                      )}
-                    </div>
-                  </div>
-                </motion.div>
-              );
-            })}
-          </div>
-        )}
       </div>
-    </PageShell>
+    </LearnPage>
   );
 };
 

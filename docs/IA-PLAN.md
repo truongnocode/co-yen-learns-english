@@ -1,3 +1,5 @@
+> **Đã thay 10/12/2026.** Giao diện và cấu trúc hiện hành là «Đêm tuyết»: xem [`docs/DESIGN-SYSTEM.md`](DESIGN-SYSTEM.md). Tài liệu này chỉ giữ làm lịch sử.
+
 # Information Architecture Plan — "Học cùng cô Yến"
 
 > **Status:** Master plan for reorganizing the whole app. Drives the rollout. Pairs with `docs/DESIGN-SYSTEM.md` ("Sân trường" visual system) — that doc owns *how it looks*, this doc owns *how it's structured and navigated*.

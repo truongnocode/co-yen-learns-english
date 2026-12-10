@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, ChevronUp, CheckCircle2, XCircle } from "lucide-react";
 import ExplanationBox from "./ExplanationBox";
 import SignVisual from "./SignVisual";
@@ -25,103 +24,71 @@ const ReviewAllAnswers = ({ questions }: ReviewAllAnswersProps) => {
   const correctCount = questions.filter((q) => q.selected === q.ans).length;
 
   return (
-    <div className="mt-4">
-      <motion.button
-        whileTap={{ scale: 0.97 }}
+    <div className="mt-4 text-left">
+      <button
+        type="button"
+        aria-expanded={expanded}
         onClick={() => setExpanded(!expanded)}
-        className="w-full bg-card border border-border shadow-1 rounded-2xl px-5 py-3.5 font-display font-bold text-sm text-foreground flex items-center justify-between"
+        className="flex min-h-[54px] w-full items-center justify-between rounded-full border-2 border-border bg-transparent px-6 font-display text-base font-bold text-foreground hover:bg-muted/50"
       >
         <span>Xem lại đáp án ({correctCount}/{questions.length} đúng)</span>
-        {expanded ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
-      </motion.button>
+        {expanded ? <ChevronUp className="h-5 w-5 shrink-0" aria-hidden /> : <ChevronDown className="h-5 w-5 shrink-0" aria-hidden />}
+      </button>
 
-      <AnimatePresence>
-        {expanded && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.3 }}
-            className="overflow-hidden"
-          >
-            <div className="flex flex-col gap-3 mt-3">
-              {questions.map((q, i) => {
-                const isCorrect = q.selected === q.ans;
-                const isUnanswered = q.selected === null;
+      {expanded && (
+        <div className="mt-2 animate-in fade-in-0">
+          {questions.map((q, i) => {
+            const isCorrect = q.selected === q.ans;
+            const isUnanswered = q.selected === null;
 
-                return (
-                  <div
-                    key={i}
-                    className={`bg-card rounded-2xl p-4 border shadow-1 ${
-                      isUnanswered
-                        ? "border-warning/40"
-                        : isCorrect
-                        ? "border-success/40"
-                        : "border-destructive/40"
-                    }`}
-                  >
-                    {/* Header */}
-                    <div className="flex items-start gap-2 mb-2">
-                      <span className="text-xs font-bold text-muted-foreground shrink-0 mt-0.5">
-                        Câu {i + 1}
-                      </span>
-                      {isUnanswered ? (
-                        <span className="text-xs bg-warning/15 text-warning px-2 py-0.5 rounded-full font-bold">
-                          Chưa trả lời
-                        </span>
-                      ) : isCorrect ? (
-                        <CheckCircle2 className="h-4 w-4 text-success shrink-0 mt-0.5" />
-                      ) : (
-                        <XCircle className="h-4 w-4 text-destructive shrink-0 mt-0.5" />
-                      )}
+            return (
+              <div key={i} className={`py-5 ${i ? "border-t border-border" : ""}`}>
+                <div className="mb-1 flex items-center text-sm font-bold">
+                  <span className="mr-2 text-muted-foreground">Câu {i + 1}</span>
+                  {isUnanswered ? (
+                    <span className="text-warning">Chưa trả lời</span>
+                  ) : isCorrect ? (
+                    <span className="inline-flex items-center text-success"><CheckCircle2 className="mr-1 h-4 w-4" aria-hidden />Đúng</span>
+                  ) : (
+                    <span className="inline-flex items-center text-destructive"><XCircle className="mr-1 h-4 w-4" aria-hidden />Chưa đúng</span>
+                  )}
+                </div>
+
+                {q.sign && <SignVisual sign={q.sign} className="mb-2" />}
+
+                <p className="mb-2 text-base font-semibold leading-relaxed text-foreground">{q.q}</p>
+
+                <div>
+                  {q.opts.map((opt, j) => (
+                    <div
+                      key={j}
+                      className={`break-words py-1 text-base ${
+                        j === q.ans ? "font-bold text-success" : j === q.selected ? "text-destructive line-through" : "text-muted-foreground"
+                      }`}
+                    >
+                      <span className="mr-1 font-bold">{String.fromCharCode(65 + j)}.</span>
+                      {opt}
+                      {j === q.ans && " ✓"}
+                      {j === q.selected && j !== q.ans && " ✗"}
                     </div>
+                  ))}
+                </div>
 
-                    {/* Sign visual */}
-                    {q.sign && <SignVisual sign={q.sign} className="mb-2" />}
-
-                    {/* Question */}
-                    <p className="text-sm font-medium text-foreground mb-2 leading-relaxed">{q.q}</p>
-
-                    {/* Options */}
-                    <div className="flex flex-col gap-1 mb-2">
-                      {q.opts.map((opt, j) => {
-                        let cls = "text-xs px-3 py-1.5 rounded-lg break-words ";
-                        if (j === q.ans) {
-                          cls += "bg-success/10 text-success font-bold";
-                        } else if (j === q.selected && j !== q.ans) {
-                          cls += "bg-destructive/10 text-destructive line-through";
-                        } else {
-                          cls += "text-muted-foreground";
-                        }
-                        return (
-                          <div key={j} className={cls}>
-                            <span className="font-bold mr-1">{String.fromCharCode(65 + j)}.</span>
-                            {opt}
-                            {j === q.ans && " ✓"}
-                            {j === q.selected && j !== q.ans && " ✗"}
-                          </div>
-                        );
-                      })}
-                    </div>
-
-                    {/* Explanation */}
-                    {q.explain && (
-                      <ExplanationBox
-                        explain={q.explain}
-                        isCorrect={isCorrect}
-                        correctAnswer={q.opts[q.ans]}
-                        correctIndex={q.ans}
-                        opts={q.opts}
-                        selectedIndex={q.selected}
-                      />
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+                {q.explain && (
+                  <ExplanationBox
+                    explain={q.explain}
+                    isCorrect={isCorrect}
+                    correctAnswer={q.opts[q.ans]}
+                    correctIndex={q.ans}
+                    opts={q.opts}
+                    selectedIndex={q.selected}
+                  />
+                )}
+              </div>
+            );
+          })}
+        </div>
+      )}
     </div>
   );
 };

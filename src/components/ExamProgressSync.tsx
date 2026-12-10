@@ -17,5 +17,5 @@ export default function ExamProgressSync({ id, value, identity }: { id: string; 
     window.addEventListener('exam-progress-saved', receive);
     return () => { active = false; window.clearTimeout(timer); window.removeEventListener('exam-progress-saved', receive); };
   }, [id, value, identity, user, retry]);
-  return <p className="mt-2 text-xs text-muted-foreground" role="status">{status === 'saved' ? '✓ Cô đã nhận tiến trình mới nhất' : status === 'conflict' ? 'Có phiên mới hơn hoặc bài đã nộp. Em hãy mở lại đề để kiểm tra.' : status === 'error' ? <>Chưa đồng bộ được cho cô. <button onClick={() => setRetry(x => x + 1)} className="font-bold text-primary underline">Thử lại</button></> : 'Đang đồng bộ tiến trình cho cô…'}</p>;
+  return <span className="ex-sync" role="status">{status === 'saved' ? '✓ Cô đã nhận tiến trình mới nhất' : status === 'conflict' ? 'Có phiên mới hơn hoặc bài đã nộp. Em hãy mở lại đề để kiểm tra.' : status === 'error' ? <>Chưa gửi được cho cô. <button type="button" onClick={() => setRetry(x => x + 1)} className="txt">Thử lại</button></> : 'Đang gửi tiến trình cho cô…'}</span>;
 }

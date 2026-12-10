@@ -112,8 +112,8 @@ D:\co-yen-learns-english\
 │   ├── components/
 │   │   ├── ui/                 # shadcn/ui primitives
 │   │   ├── admin/              # RequireAdmin (gate), AdminLayout
-│   │   ├── dashboard/          # Widget bảng tiến độ
-│   │   ├── Navbar.tsx, ExamReport.tsx, SpeakingFeedback.tsx, ...
+│   │   ├── AppNav.tsx, PageShell.tsx  # Khung trang + thanh điều hướng học sinh (hệ «Đêm tuyết», xem DESIGN-SYSTEM.md)
+│   │   ├── ExamReport.tsx, SpeakingFeedback.tsx, ...
 │   ├── contexts/
 │   │   └── AuthContext.tsx     # Quản lý phiên đăng nhập + profile
 │   ├── data/
@@ -195,7 +195,7 @@ D:\co-yen-learns-english\
 - Học theo lớp: `/grades`, `/grade/:gradeId`, và route riêng cho lớp 10 (`/grade/10/vocab|grammar|tests|writing|exercises`).
 - Luyện tập / game: `/practice`, `/practice/word-match/:gradeId`, `/practice/shadowing/:gradeId`, ...
 - Cá nhân: `/dashboard`, `/progress`, `/pet`, `/phonetics/:gradeId`.
-- Admin: `/admin` (và con `import`, `exams`, `analytics`) — bọc bằng `<RequireAdmin>`.
+- Cô giáo: `/admin` (Hôm nay) và con `grading`, `scores`, `students`, `library`, `results`, `import`, `exams`, `analytics`, `video-lessons`; bọc bằng `<RequireAdmin>`.
 
 ### Build cho GitHub Pages
 `bun run build` chạy `vite build` rồi **copy `dist/index.html` → `dist/404.html`**. Vì GitHub Pages không hiểu client-side routing, file `404.html` trùng nội dung `index.html` cho phép SPA tự xử lý mọi đường dẫn sâu (deep link) mà không 404.
@@ -383,7 +383,7 @@ Khai báo trong `.env.local` (dev, gitignored) và **repo secrets GitHub** (prod
 | `/phonetics/:gradeId` | PhoneticsPage |
 | `/pet` | VirtualPetPage |
 | `/test/custom` | DynamicTestPage |
-| `/admin` (+ `import`, `exams`, `analytics`) | Trang admin (gate `RequireAdmin`) |
+| `/admin` (+ `grading`, `scores`, `students`, `library`, `results`, `import`, `exams`, `analytics`, `video-lessons`) | Khu cô giáo (gate `RequireAdmin`) |
 | `*` | NotFound |
 
 ### Endpoint Worker (`workers/content-importer/src/index.ts`)

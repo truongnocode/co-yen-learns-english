@@ -1,0 +1,635 @@
+/* «Đêm tuyết» — kiểu dáng gốc lấy từ bản mẫu owner duyệt 10/12/2026. Mọi luật nằm dưới .nx để không đụng Tailwind.
+   Chỉ chuyển động bằng transform / opacity, không làm mờ nền (máy iPad cũ). Chỉnh thêm cho trang thật: shell.css. */
+:root {
+  --n0: #070B2A; --n1: #0E1446; --n2: #1B2478;
+  --txt: #F5F7FF; --dim: #BCC5F4; --hair: rgba(255, 255, 255, .14); --line: rgba(255, 255, 255, .22);
+  --fill: rgba(255, 255, 255, .08); --fill2: rgba(255, 255, 255, .15); --panel: #1A2180; --hi: #FFC83D; --on-bg: #fff; --on-fg: #0E1446;
+  --gold: #FFC83D; --gold-d: #D48E00; --red: #FF4D5E; --red-d: #C9253A; --pine: #19CF8F; --pine-d: #0A8F60;
+  --ice: #7FE3FF; --ice-d: #2AA7CC; --pink: #FF6FB1; --pink-d: #D9408A; --violet: #9D7BFF; --violet-d: #6E4CE0;
+  --f-display: 'Bricolage Grotesque', 'Be Vietnam Pro', system-ui, sans-serif;
+  --f-body: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+.nx .ico { width: 1.3em; height: 1.3em; flex: none; stroke: currentColor; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.nx .num { font-variant-numeric: tabular-nums; }
+.nx .dim { color: var(--dim); }
+.nx .em { font-style: normal; line-height: 1; }
+.nx .shine { color: var(--gold); }
+@supports (-webkit-background-clip: text) { .nx .shine { background: linear-gradient(92deg, #FFD964, #FF9D6B 55%, #FF6FB1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; } }
+@keyframes nx-drift { to { transform: translate(8vw, 5vh) scale(1.15); } }
+@keyframes nx-bob { from { transform: translateY(0); } to { transform: translateY(-9px); } }
+@keyframes nx-sway { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+@keyframes nx-pulse { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(1.7); opacity: 0; } }
+@keyframes nx-rise { from { transform: translateY(22px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes nx-pop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes nx-up { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes nx-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes nx-twinkle { from { opacity: .35; } to { opacity: 1; } }
+@keyframes nx-snowfall { to { transform: translate(50px, 110vh); } }
+@keyframes nx-spin { to { transform: rotate(360deg); } }
+@keyframes nx-eq { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
+
+/* ───────── Thanh duyệt (chỉ có trong bản demo) ───────── */
+
+/* ───────── Cảnh nền: trời đêm, cực quang, sao, tuyết, đồi ───────── */
+.nx .page { min-height: 100vh; padding-bottom: 150px; animation: nx-fade .3s both; }
+
+/* ───────── Quả châu (hình dùng lại ở mọi nơi) ───────── */
+.nx .bb { --sz: 72px; --c: var(--red); --cd: var(--red-d); position: relative; flex: none; width: var(--sz); height: var(--sz); border-radius: 50%; border: 0; padding: 0; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #fff; font-family: var(--f-display); font-weight: 800; line-height: 1;
+  background: radial-gradient(circle at 31% 26%, rgba(255,255,255,.95) 0, rgba(255,255,255,.95) 5%, rgba(255,255,255,.3) 6%, rgba(255,255,255,.3) 17%, rgba(255,255,255,0) 34%), radial-gradient(circle at 50% 45%, var(--c) 0, var(--c) 55%, var(--cd) 100%);
+  box-shadow: inset -6px -9px 16px rgba(0, 0, 0, .26), 0 0 24px -4px var(--c); }
+.nx .bb--gold { --c: var(--gold); --cd: var(--gold-d); color: #2B1B00; } .nx .bb--pine { --c: var(--pine); --cd: var(--pine-d); color: #04281B; } .nx .bb--ice { --c: var(--ice); --cd: var(--ice-d); color: #06283A; }
+.nx .bb--pink { --c: var(--pink); --cd: var(--pink-d); } .nx .bb--violet { --c: var(--violet); --cd: var(--violet-d); } .nx .bb--red { --c: var(--red); --cd: var(--red-d); }
+.nx .bb--glass { background: var(--fill); box-shadow: inset 0 0 0 2px var(--line); color: var(--txt); }
+.nx .hat { position: relative; display: block; flex: none; }
+.nx .hat > img { width: 100%; }
+.nx .hat > svg { position: absolute; left: 13%; top: -31%; width: 72%; height: auto; transform: rotate(-11deg); pointer-events: none; z-index: 1; }
+
+/* ───────── Nút ───────── */
+.nx .go { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 58px; padding: 10px 28px; border: 0; border-radius: 99px; background: linear-gradient(#FFDD6E, #FFB800); color: #2B1B00; font-family: var(--f-display); font-weight: 800; font-size: 1.15rem; box-shadow: 0 6px 0 #B97800, 0 18px 34px -10px rgba(255, 190, 40, .7); transition: transform .08s, box-shadow .08s; }
+.nx .go:active { transform: translateY(5px); box-shadow: 0 1px 0 #B97800; }
+.nx .go .ico { fill: currentColor; stroke: none; }
+.nx .go--wide { width: 100%; }
+.nx .ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 8px 20px; border-radius: 99px; border: 1.5px solid var(--line); background: var(--fill); color: var(--txt); font-family: var(--f-display); font-weight: 700; font-size: 1rem; }
+.nx .ghost:hover { background: var(--fill2); }
+.nx .round { width: 50px; height: 50px; flex: none; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; border: 1.5px solid var(--line); background: var(--fill); color: var(--txt); padding: 0; }
+.nx .round.on { background: var(--gold); color: #2B1B00; border-color: var(--gold); }
+.nx .txt { border: 0; background: none; padding: 0; color: var(--hi); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.nx .pills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.nx .pill { border: 1.5px solid var(--line); background: var(--fill); color: var(--dim); border-radius: 99px; padding: 8px 16px; font-weight: 700; font-size: .92rem; min-height: 44px; }
+.nx .pill.on { background: #fff; color: var(--n1); border-color: #fff; }
+
+/* ───────── Góc trên + thanh dưới ───────── */
+.nx .hud { position: sticky; top: 0px; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 12px 4px; pointer-events: none; }
+.nx .hud > * { pointer-events: auto; }
+.nx .me { display: flex; align-items: center; gap: 9px; border: 1.5px solid var(--line); background: var(--panel); border-radius: 99px; padding: 4px 15px 4px 4px; color: var(--txt); font-family: var(--f-display); font-weight: 800; text-align: left; line-height: 1.15; min-width: 0; }
+.nx .me img { width: 42px; height: 42px; border-radius: 50%; background: radial-gradient(circle at 30% 25%, #FFE8A6, #FFC83D); padding: 4px; flex: none; }
+.nx .me small { display: block; font-family: var(--f-body); font-weight: 600; font-size: .74rem; color: var(--dim); white-space: nowrap; }
+.nx .hud__r { display: flex; gap: 7px; }
+.nx .chip { display: inline-flex; align-items: center; gap: 5px; border: 1.5px solid var(--line); background: var(--panel); border-radius: 99px; padding: 0 13px 0 9px; height: 50px; color: var(--txt); font-family: var(--f-display); font-weight: 800; font-size: 1.05rem; }
+.nx .chip img { width: 26px; height: 26px; }
+.nx .chip .em { font-size: 1.25rem; }
+.nx .hud .round { background: var(--panel); }
+.nx .dock { position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); z-index: 40; display: flex; gap: 2px; padding: 7px; border-radius: 30px; background: #151B74; border: 1.5px solid var(--line); box-shadow: 0 24px 46px -12px rgba(0, 0, 0, .75); }
+.nx .dock button { position: relative; width: 74px; height: 58px; border: 0; border-radius: 23px; background: none; color: var(--dim); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: .7rem; font-weight: 700; padding: 0; white-space: nowrap; }
+.nx .dock button .ico { width: 24px; height: 24px; }
+.nx .dock button:hover { color: #fff; }
+.nx .dock button.on { background: linear-gradient(#FFDD6E, #FFB800); color: #2B1B00; box-shadow: 0 0 26px -2px rgba(255, 200, 61, .8); }
+.nx .dock .dot { position: absolute; top: 3px; right: 12px; min-width: 19px; height: 19px; border-radius: 99px; background: var(--red); color: #fff; font-size: .7rem; display: flex; align-items: center; justify-content: center; padding: 0 4px; }
+@media (max-width: 400px) { .nx .dock--t button { width: 66px; } }
+
+/* ───────── Lời nói ───────── */
+.nx .say { position: relative; background: var(--panel); border: 1.5px solid var(--line); border-radius: 8px 24px 24px 24px; padding: 11px 16px; text-align: left; font-weight: 600; line-height: 1.45; }
+.nx .say b { display: block; font-family: var(--f-display); font-size: .84rem; font-weight: 700; color: var(--hi); margin-bottom: 1px; }
+
+/* ───────── 1. Cổng vào ───────── */
+.nx .gate { display: flex; flex-direction: column; align-items: center; padding: 18px 16px 60px; text-align: center; }
+.nx .guide { display: flex; align-items: flex-end; gap: 12px; margin-top: 30px; max-width: 520px; }
+.nx .guide .hat { width: 108px; animation: nx-bob 2.6s ease-in-out infinite alternate; }
+.nx .guide .say { font-size: 1.12rem; animation: nx-pop .4s .2s both; transform-origin: 0 100%; }
+.nx .gate h1 { font-size: 2.7rem; margin-top: 20px; }
+.nx .branch { position: relative; width: 100%; max-width: 620px; display: flex; justify-content: center; margin-top: 62px; border-top: 3px solid rgba(255, 255, 255, .34); }
+.nx .branch > * + * { margin-left: 3.4%; }
+.nx .branch::before { content: attr(data-label); position: absolute; left: 0; top: -30px; font-family: var(--f-display); font-weight: 700; font-size: .92rem; color: var(--dim); }
+.nx .branch .bb { --sz: 78px; margin-top: var(--drop); transform-origin: 50% -30px; animation: nx-sway var(--sw, 4s) ease-in-out infinite alternate; }
+.nx .branch .bb::before { content: ''; position: absolute; left: 50%; bottom: 100%; width: 2px; height: var(--drop); margin-left: -1px; background: rgba(255,255,255,.5); }
+.nx .branch .bb::after { content: ''; position: absolute; left: 50%; top: -7px; width: 22px; height: 12px; margin-left: -11px; border-radius: 5px 5px 2px 2px; background: linear-gradient(#FFE9A6, #C98A00); }
+.nx .branch .bb small { font-size: .62rem; letter-spacing: .1em; font-weight: 700; opacity: .92; }
+.nx .branch .bb b { font-size: 2.1rem; font-weight: 800; }
+.nx .branch .bb:hover { filter: brightness(1.15); }
+.nx .branch .bb--wide { --sz: 118px; }
+.nx .branch .bb--wide b { font-size: 1.25rem; }
+.nx .gate__foot { margin-top: 50px; color: var(--dim); font-size: .92rem; font-weight: 600; }
+.nx .gate__foot .txt { display: block; margin: 10px auto 0; min-height: 44px; }
+@media (min-width: 620px) { .nx .gate h1 { font-size: 4.2rem; } .nx .branch .bb { --sz: 104px; } .nx .branch .bb b { font-size: 3rem; } .nx .branch .bb--wide { --sz: 136px; } .nx .branch .bb--wide b { font-size: 1.45rem; } }
+
+/* ───────── 2. Đường đi ───────── */
+.nx .hello { text-align: center; padding: 4px 18px 0; max-width: 640px; margin: 0 auto; }
+.nx .moon { width: 88px; height: 88px; margin: 0 auto 12px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; color: #3A2A00; font-family: var(--f-display); font-weight: 800;
+  background: radial-gradient(circle at 34% 30%, #FFFBE6 0, #FFFBE6 30%, #FFE08A 70%, #F2B93B 100%); box-shadow: 0 0 0 10px rgba(255, 224, 138, .12), 0 0 60px 6px rgba(255, 214, 102, .5); }
+.nx .moon b { font-size: 2.1rem; } .nx .moon small { font-size: .64rem; font-family: var(--f-body); font-weight: 800; }
+.nx .hello h1 { font-size: 2.9rem; }
+.nx .hello > p { font-size: 1.06rem; font-weight: 600; color: var(--dim); margin-top: 8px; }
+.nx .whisper { display: flex; align-items: flex-start; max-width: 470px; margin: 18px auto 0; animation: nx-rise .5s .15s both; }
+.nx .whisper > img { flex: none; width: 46px; height: 46px; border-radius: 50%; background: radial-gradient(circle at 30% 25%, #FFE8A6, #FFC83D); padding: 7px; margin-right: 10px; }
+.nx .hello .go { margin-top: 22px; }
+.nx .hello .txt { display: block; margin: 16px auto 0; min-height: 44px; }
+@media (min-width: 620px) { .nx .hello h1 { font-size: 4.2rem; } }
+.nx .trail { position: relative; width: 100%; max-width: 640px; margin: 10px auto 0; }
+.nx .trail > svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; }
+.nx .trail .road { fill: none; stroke: rgba(255, 255, 255, .1); stroke-width: 40; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.nx .trail .lights { fill: none; stroke: rgba(255, 255, 255, .5); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 1 15; vector-effect: non-scaling-stroke; }
+.nx .trail .lights--done { stroke: var(--gold); }
+.nx .stop { position: absolute; left: var(--x); top: var(--y); width: 180px; margin: -40px 0 0 -90px; display: flex; flex-direction: column; align-items: center; border: 0; background: none; color: inherit; padding: 0; animation: nx-pop .5s both; animation-delay: var(--dl, 0s); }
+.nx .stop .bb { --sz: 80px; }
+.nx .stop:hover .bb { filter: brightness(1.15); }
+.nx .stop .bb b { font-size: 1.55rem; } .nx .stop .bb .ico { width: 30px; height: 30px; }
+.nx .stop__cap { margin-top: 7px; font-size: .9rem; font-weight: 700; color: var(--txt); white-space: nowrap; line-height: 1.25; background: rgba(12, 17, 78, .9); border-radius: 14px; padding: 5px 12px 6px; }
+.nx .stop__cap small { display: block; font-weight: 600; font-size: .78rem; color: var(--dim); }
+.nx .stop--todo .bb { filter: saturate(.55) brightness(.72); } .nx .stop--todo .stop__cap { color: var(--dim); }
+.nx .stop--now { margin-top: -56px; }
+.nx .stop--now .bb { --sz: 112px; }
+.nx .stop--now .bb .ico { width: 44px; height: 44px; }
+.nx .stop--now .bb::after { content: ''; position: absolute; top: -6px; right: -6px; bottom: -6px; left: -6px; border-radius: 50%; border: 3px solid var(--gold); animation: nx-pulse 1.8s ease-out infinite; }
+.nx .stop--now .stop__cap { font-family: var(--f-display); font-weight: 800; font-size: 1.15rem; }
+.nx .stop--now .stop__cap small { color: var(--gold); font-size: .88rem; font-family: var(--f-body); font-weight: 700; }
+.nx .rider { position: absolute; left: 50%; top: -64px; width: 76px; margin-left: -38px; pointer-events: none; animation: nx-bob 1.6s ease-in-out infinite alternate; z-index: 2; }
+.nx .prop { position: absolute; left: var(--x); top: var(--y); margin: -30px 0 0 -30px; font-size: var(--fs, 56px); line-height: 1; pointer-events: none; }
+.nx .goal { text-align: center; padding: 0 18px; }
+.nx .goal .em { display: block; font-size: 130px; }
+.nx .goal h2 { font-size: 1.7rem; margin-top: 6px; }
+.nx .goal p { color: var(--dim); font-weight: 600; margin: 4px 0 0; }
+
+/* ───────── Ngăn kéo ───────── */
+.nx .sheet-bg { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 60; background: rgba(3, 5, 28, .66); display: flex; align-items: flex-end; justify-content: center; animation: nx-fade .2s both; }
+.nx .sheet { width: 100%; max-width: 580px; max-height: 86vh; overflow: auto; background: linear-gradient(180deg, #2A34A8, #141A70); border: 1.5px solid var(--line); border-bottom: 0; border-radius: 36px 36px 0 0; padding: 10px 22px 28px; animation: nx-up .32s cubic-bezier(.2, 1, .3, 1) both; box-shadow: 0 -30px 80px rgba(0, 0, 0, .5); color: #F5F7FF;
+  --txt: #F5F7FF; --dim: #BCC5F4; --hair: rgba(255,255,255,.14); --line: rgba(255,255,255,.22); --fill: rgba(255,255,255,.08); --fill2: rgba(255,255,255,.15); --hi: #FFC83D; }
+.nx .sheet::before { content: ''; display: block; width: 46px; height: 5px; border-radius: 99px; background: rgba(255,255,255,.35); margin: 0 auto 18px; }
+.nx .sheet h2 { font-size: 1.9rem; }
+.nx .sheet .meta { display: flex; flex-wrap: wrap; color: var(--dim); font-weight: 600; margin: 8px 0 0; }
+.nx .sheet .meta span { display: inline-flex; align-items: center; margin-right: 16px; }
+.nx .sheet .meta .ico { width: 17px; height: 17px; margin-right: 5px; }
+.nx .sheet__head { display: flex; align-items: center; }
+.nx .sheet__head > .bb { margin-right: 16px; }
+.nx .who-line { display: flex; align-items: center; margin: 18px 0; padding: 12px 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); font-weight: 600; }
+.nx .who-line img { width: 44px; height: 44px; border-radius: 50%; background: radial-gradient(circle at 30% 25%, #FFE8A6, #FFC83D); padding: 4px; margin-right: 10px; }
+.nx .who-line b { font-family: var(--f-display); font-weight: 800; font-size: 1.08rem; display: block; line-height: 1.2; }
+.nx .who-line small { color: var(--dim); }
+.nx .who-line .txt { margin-left: auto; font-size: .88rem; min-height: 44px; }
+.nx .field { display: block; margin-top: 12px; font-size: .86rem; font-weight: 700; color: var(--dim); }
+.nx .field input { display: block; width: 100%; margin-top: 4px; height: 54px; border-radius: 18px; border: 2px solid var(--line); background: var(--fill); padding: 0 16px; font-size: 1.1rem; font-weight: 700; color: #fff; }
+.nx .field input:focus { outline: none; border-color: var(--gold); }
+.nx .sheet__acts { margin-top: 18px; }
+.nx .sheet__acts > * + * { margin-top: 12px; }
+.nx .sheet__acts .ghost { width: 100%; }
+.nx .sheet .note { color: var(--dim); font-size: .86rem; font-weight: 600; margin-top: 14px; text-align: center; }
+.nx .rowlist > button, .nx .rowlist > div { display: flex; align-items: center; width: 100%; text-align: left; border: 0; border-top: 1px solid var(--hair); background: none; color: inherit; padding: 14px 0; min-height: 60px; }
+.nx .rowlist > :first-child { border-top: 0; }
+.nx .rowlist > * > * + * { margin-left: 14px; }
+.nx .rowlist b { font-family: var(--f-display); font-weight: 800; font-size: 1.1rem; display: block; line-height: 1.2; }
+.nx .rowlist small { color: var(--dim); font-weight: 600; }
+.nx .rowlist .grow { flex: 1; min-width: 0; }
+.nx .rowlist .ico { color: var(--dim); }
+.nx .pring { --p: 40; --sz: 50px; width: var(--sz); height: var(--sz); flex: none; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .74rem; font-weight: 800; background: radial-gradient(closest-side, #1C2488 76%, transparent 78%), conic-gradient(var(--gold) calc(var(--p) * 1%), rgba(255,255,255,.16) 0); }
+
+/* ───────── 3. Làm bài: mỗi màn một câu ───────── */
+.nx .play { position: relative; min-height: 100vh; display: flex; flex-direction: column; --bg: #0A0F3C; background: var(--bg); color: var(--txt); }
+.nx .play--light { --bg: #F3F6FF; --txt: #101650; --dim: #55608F; --hair: rgba(16, 22, 80, .12); --line: rgba(16, 22, 80, .2); --fill: #fff; --fill2: #E6ECFF; --panel: #fff; --hi: #B45309; --on-bg: #101650; --on-fg: #fff; }
+.nx .play__top { position: sticky; top: 0px; z-index: 30; display: flex; align-items: center; padding: 12px 12px 10px; background: var(--bg); }
+.nx .play__top > * + * { margin-left: 10px; }
+.nx .play__top .round { width: 46px; height: 46px; }
+.nx .segs { flex: 1; display: flex; min-width: 0; }
+.nx .qseg { flex: var(--w, 1); min-width: 0; margin-right: 5px; border: 0; background: none; color: var(--dim); font-size: .72rem; font-weight: 700; text-align: left; padding: 0; white-space: nowrap; overflow: hidden; }
+.nx .qseg i { display: block; height: 8px; border-radius: 99px; background: var(--fill2); overflow: hidden; margin-bottom: 4px; }
+.nx .play:not(.play--light) .qseg i { background: rgba(255,255,255,.16); }
+.nx .qseg i u { display: block; height: 100%; border-radius: 99px; background: var(--gold); }
+.nx .qseg.on { color: var(--txt); }
+.nx .timer { display: inline-flex; align-items: center; height: 46px; padding: 0 13px; border-radius: 99px; border: 1.5px solid var(--line); background: var(--fill); font-family: var(--f-display); font-weight: 800; font-size: 1.05rem; }
+.nx .timer .ico { width: 18px; height: 18px; margin-right: 5px; }
+.nx .stage { flex: 1; width: 100%; max-width: 780px; margin: 0 auto; padding: 18px 20px 150px; display: flex; flex-direction: column; justify-content: center; animation: nx-rise .3s both; }
+.nx .stage--read { max-width: 1140px; }
+.nx .kick { font-family: var(--f-display); font-weight: 700; font-size: .98rem; color: var(--hi); display: flex; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+.nx .kick .saved { margin-left: 12px; color: var(--dim); font-family: var(--f-body); font-weight: 600; font-size: .8rem; display: inline-flex; align-items: center; }
+.nx .kick .saved .ico { width: 15px; height: 15px; margin-right: 4px; }
+.nx .ask { font-family: var(--f-display); font-weight: 700; font-size: 1.6rem; line-height: 1.3; letter-spacing: -.02em; margin: 0 0 26px; }
+.nx .ask small { display: block; font-family: var(--f-body); font-size: 1rem; font-weight: 600; color: var(--dim); letter-spacing: 0; margin-bottom: 8px; }
+@media (min-width: 720px) { .nx .ask { font-size: 2.2rem; } }
+.nx .ans > * + * { margin-top: 12px; }
+@media (min-width: 720px) { .nx .ans--2 { display: flex; flex-wrap: wrap; margin: -6px; } .nx .ans--2 > .a { width: calc(50% - 12px); margin: 6px; } }
+.nx .a { display: flex; align-items: center; width: 100%; min-height: 68px; padding: 8px 20px 8px 9px; border-radius: 99px; border: 2px solid var(--line); background: var(--fill); color: var(--txt); font-weight: 700; font-size: 1.12rem; text-align: left; }
+.nx .a .bb { --sz: 48px; font-size: 1.15rem; margin-right: 14px; }
+.nx .a:hover { background: var(--fill2); }
+.nx .a.on { background: var(--on-bg); color: var(--on-fg); border-color: var(--on-bg); }
+.nx .a.right { background: #D7F7E9; border-color: #0A8F60; color: #053D29; }
+.nx .a.wrong { background: #FFE1E4; border-color: #C9253A; color: #5E0E18; }
+.nx .a .mark { margin-left: auto; padding-left: 10px; font-size: .84rem; font-weight: 800; white-space: nowrap; display: inline-flex; align-items: center; }
+.nx .pic { font-size: 120px; line-height: 1; text-align: center; margin: 0 0 12px; }
+.nx .tf { display: flex; justify-content: center; }
+.nx .tf .bb { --sz: 132px; font-size: 1.45rem; margin: 0 14px; }
+.nx .tf .bb .ico { width: 36px; height: 36px; margin-bottom: 6px; }
+.nx .tf .bb.on { box-shadow: inset -6px -9px 16px rgba(0,0,0,.26), 0 0 0 5px var(--bg), 0 0 0 10px var(--c); }
+@media (min-width: 720px) { .nx .tf .bb { --sz: 168px; margin: 0 26px; } }
+.nx .fill { display: inline-block; width: 190px; max-width: 62vw; height: 1.5em; border: 0; border-bottom: 3px solid var(--hi); background: var(--fill2); border-radius: 12px 12px 0 0; padding: 0 10px; font: inherit; color: var(--hi); text-align: center; vertical-align: baseline; }
+.nx .fill:focus { outline: none; background: var(--fill); }
+.nx .write { display: block; width: 100%; min-height: 230px; border-radius: 26px; border: 2px solid var(--line); background: var(--fill); padding: 16px 18px; font-size: 1.12rem; line-height: 1.7; color: var(--txt); resize: vertical; }
+.nx .write:focus { outline: none; border-color: var(--hi); }
+.nx .under { display: flex; justify-content: space-between; flex-wrap: wrap; color: var(--dim); font-weight: 600; font-size: .9rem; margin-top: 10px; }
+.nx .listen { display: flex; align-items: center; margin-bottom: 26px; }
+.nx .orb { position: relative; width: 92px; height: 92px; flex: none; border-radius: 50%; border: 0; display: flex; align-items: center; justify-content: center; color: #2B1B00; margin-right: 18px; background: radial-gradient(circle at 32% 28%, #FFF6CF 0, #FFF6CF 12%, #FFD964 40%, #F2A600 100%); box-shadow: 0 10px 30px -6px rgba(242, 166, 0, .7); }
+.nx .orb .ico { width: 34px; height: 34px; fill: currentColor; stroke: none; }
+.nx .listen b { font-family: var(--f-display); font-weight: 800; font-size: 1.1rem; display: block; }
+.nx .listen small { display: block; color: var(--dim); font-weight: 600; }
+.nx .eq { display: flex; align-items: flex-end; height: 26px; margin-bottom: 6px; }
+.nx .eq i { width: 5px; height: 100%; margin-right: 4px; border-radius: 3px; background: var(--hi); transform-origin: 50% 100%; transform: scaleY(var(--h, .5)); }
+.nx .read > .passage { margin-bottom: 24px; }
+.nx .passage { font-size: 1.06rem; line-height: 1.8; max-height: 34vh; overflow: auto; padding: 0 14px 0 18px; border-left: 3px solid var(--ice-d); }
+.nx .passage h3 { font-size: 1.2rem; margin-bottom: 8px; }
+.nx .passage mark { background: #FFE7A3; color: #2B1B00; border-radius: 4px; padding: 0 2px; }
+.nx .passage .tip { display: block; color: var(--dim); font-size: .84rem; font-weight: 600; margin-top: 10px; }
+@media (min-width: 900px) { .nx .read { display: flex; align-items: center; } .nx .read > * { flex: 1; min-width: 0; } .nx .read > .passage { margin: 0 44px 0 0; max-height: 62vh; } }
+.nx .why { margin-top: 18px; display: flex; align-items: flex-start; animation: nx-rise .3s both; }
+.nx .why > img { flex: none; width: 46px; margin-right: 10px; }
+.nx .play__bot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: flex; align-items: center; justify-content: center; padding: 12px 12px 14px; background: var(--bg); border-top: 1px solid var(--hair); }
+.nx .play__bot > * + * { margin-left: 10px; }
+.nx .play__bot .go { flex: 1; max-width: 300px; padding: 10px 14px; }
+.nx .play__bot .ghost { padding: 8px 15px; }
+.nx .play__bot .ghost.on { background: #FFE1EE; border-color: var(--pink-d); color: #8A1552; }
+.nx .dots { display: flex; flex-wrap: wrap; margin: 6px -4px 0; }
+.nx .dots button { width: 44px; height: 44px; margin: 4px; border-radius: 50%; border: 2px solid var(--line); background: var(--fill); color: var(--dim); font-weight: 800; font-size: .86rem; padding: 0; }
+.nx .dots button.done { background: var(--gold); border-color: var(--gold); color: #2B1B00; }
+.nx .dots button.flag { border-color: var(--pink); color: var(--pink); border-style: dashed; }
+.nx .dots button.now { border-color: #fff; color: #fff; box-shadow: 0 0 0 4px rgba(255,255,255,.2); }
+.nx .legend { display: flex; flex-wrap: wrap; font-size: .84rem; font-weight: 600; color: var(--dim); margin-top: 14px; }
+.nx .legend span { margin: 0 16px 6px 0; display: inline-flex; align-items: center; }
+.nx .legend i { display: inline-block; width: 14px; height: 14px; border-radius: 50%; margin-right: 6px; background: var(--c, rgba(255,255,255,.2)); }
+.nx .part { font-family: var(--f-display); font-weight: 700; font-size: .92rem; color: var(--dim); margin: 16px 0 0; }
+
+/* ───────── 4. Kết quả ───────── */
+.nx .fin { text-align: center; max-width: 780px; margin: 0 auto; padding: 6px 20px 0; }
+.nx .fin__pals { display: flex; justify-content: center; align-items: flex-end; height: 100px; }
+.nx .fin__pals > * { width: 76px; animation: nx-bob 1.5s ease-in-out infinite alternate; } .nx .fin__pals > :nth-child(2) { width: 100px; margin: 0 -6px; animation-duration: 1.9s; z-index: 1; } .nx .fin__pals > :nth-child(3) { animation-duration: 1.3s; }
+.nx .burst { position: relative; width: 220px; height: 220px; margin: 4px auto 0; animation: nx-pop .6s both; }
+.nx .burst::before { content: ''; position: absolute; top: -44px; right: -44px; bottom: -44px; left: -44px; border-radius: 50%; background: repeating-conic-gradient(rgba(255, 214, 102, .2) 0deg, rgba(255, 214, 102, .2) 8deg, rgba(255, 214, 102, 0) 8deg, rgba(255, 214, 102, 0) 20deg); -webkit-mask: radial-gradient(closest-side, transparent 57%, #000 59%, transparent 100%); mask: radial-gradient(closest-side, transparent 57%, #000 59%, transparent 100%); }
+.nx .burst__ring { --p: 85; position: relative; width: 100%; height: 100%; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; background: radial-gradient(closest-side, #131A6C 80%, transparent 81%), conic-gradient(var(--gold) calc(var(--p) * 1%), rgba(255,255,255,.14) 0); box-shadow: 0 0 60px -8px rgba(255, 200, 61, .7); }
+.nx .burst b { font-family: var(--f-display); font-weight: 800; font-size: 5rem; letter-spacing: -.04em; }
+.nx .burst small { font-weight: 700; color: var(--dim); margin-top: 4px; }
+.nx .fin h1 { font-size: 2.4rem; margin-top: 26px; }
+.nx .fin > p { color: var(--dim); font-weight: 600; margin-top: 8px; }
+@media (min-width: 620px) { .nx .fin h1 { font-size: 3.4rem; } }
+.nx .beads { max-width: 580px; margin: 30px auto 0; text-align: left; }
+.nx .beads__row { display: flex; align-items: center; font-weight: 700; padding: 3px 0; }
+.nx .beads__row > span:first-child { width: 92px; flex: none; }
+.nx .beads__row > div { flex: 1; display: flex; flex-wrap: wrap; }
+.nx .beads__row > span:last-child { width: 56px; flex: none; text-align: right; }
+.nx .bead { width: 44px; height: 44px; margin: 0 -9px; border: 0; padding: 0; background: none; display: inline-flex; align-items: center; justify-content: center; }
+.nx .bead::before { content: ''; width: 20px; height: 20px; border-radius: 50%; background: var(--gold); }
+.nx .bead.bad::before { background: var(--red); box-shadow: 0 0 0 3px rgba(255, 77, 94, .3); } .nx .bead.wait::before { background: none; border: 2px dashed rgba(255,255,255,.5); }
+.nx .fin__acts { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 30px; }
+.nx .fin__acts > * { margin: 6px; }
+
+/* ───────── 5. Sách: quả cầu tuyết ───────── */
+.nx .head { text-align: center; padding: 8px 18px 0; }
+.nx .head h1 { font-size: 2.4rem; }
+.nx .head p { color: var(--dim); font-weight: 600; margin-top: 6px; }
+.nx .head .pills { margin-top: 14px; }
+@media (min-width: 620px) { .nx .head h1 { font-size: 3.4rem; } }
+.nx .shelf { display: flex; overflow-x: auto; -webkit-scroll-snap-type: x mandatory; scroll-snap-type: x mandatory; padding: 30px 0 16px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.nx .shelf::before, .nx .shelf::after { content: ''; flex: none; width: calc(50% - 105px); }
+.nx .shelf::-webkit-scrollbar { display: none; }
+.nx .globe { flex: none; scroll-snap-align: center; width: 210px; border: 0; background: none; color: inherit; display: flex; flex-direction: column; align-items: center; opacity: .5; transform: scale(.8); transition: transform .3s, opacity .3s; padding: 0; }
+.nx .globe.on { opacity: 1; transform: scale(1); }
+.nx .globe__glass { position: relative; width: 196px; height: 196px; border-radius: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; font-size: 86px; line-height: 1; border: 2.5px solid rgba(255, 255, 255, .45);
+  background: radial-gradient(circle at 30% 24%, rgba(255,255,255,.7) 0, rgba(255,255,255,.7) 4%, rgba(255,255,255,.14) 5%, rgba(255,255,255,.14) 26%, rgba(255,255,255,0) 46%), radial-gradient(ellipse 80% 34% at 50% 104%, #fff 0, #fff 60%, rgba(255,255,255,0) 62%), linear-gradient(#4553D8, #1B2380);
+  box-shadow: inset 0 -18px 40px rgba(0, 0, 0, .28), 0 0 40px -8px rgba(127, 227, 255, .7); }
+.nx .globe__glass::before { content: ''; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: radial-gradient(2.5px 2.5px at 22% 30%, #fff, transparent 70%), radial-gradient(2px 2px at 70% 22%, #fff, transparent 70%), radial-gradient(3px 3px at 82% 52%, #fff, transparent 70%), radial-gradient(2px 2px at 14% 60%, #fff, transparent 70%), radial-gradient(2.5px 2.5px at 56% 14%, #fff, transparent 70%), radial-gradient(2px 2px at 40% 40%, #fff, transparent 70%); }
+.nx .globe__glass .em { position: relative; margin-top: -8px; }
+.nx .globe__base { width: 134px; height: 38px; margin-top: -12px; border-radius: 12px 12px 20px 20px; display: flex; align-items: center; justify-content: center; font-family: var(--f-display); font-weight: 800; font-size: .92rem; letter-spacing: .04em; background: linear-gradient(#FF6877, #C1273A); box-shadow: inset 0 -5px 0 rgba(0,0,0,.2); position: relative; z-index: 1; }
+.nx .globe.done .globe__base { background: linear-gradient(#FFDD6E, #E0A000); color: #2B1B00; }
+.nx .unit-d { text-align: center; max-width: 600px; margin: 0 auto; padding: 4px 20px 0; animation: nx-rise .3s both; }
+.nx .unit-d h2 { font-size: 1.8rem; }
+.nx .unit-d p { color: var(--dim); font-weight: 600; margin-top: 4px; }
+.nx .steps3 { position: relative; display: flex; justify-content: center; margin: 26px 0 0; }
+.nx .steps3::before { content: ''; position: absolute; top: 38px; left: 50%; width: 220px; margin-left: -110px; height: 0; border-top: 4px dotted rgba(255, 255, 255, .4); }
+.nx .steps3 button { position: relative; width: 110px; border: 0; background: none; color: inherit; display: flex; flex-direction: column; align-items: center; font-weight: 700; font-size: .95rem; padding: 0; }
+.nx .steps3 .bb { --sz: 78px; margin-bottom: 8px; }
+.nx .steps3 .bb .ico { width: 32px; height: 32px; }
+.nx .steps3 small { color: var(--dim); font-weight: 600; font-size: .78rem; }
+.nx .steps3 .now .bb::after { content: ''; position: absolute; top: -6px; right: -6px; bottom: -6px; left: -6px; border-radius: 50%; border: 3px solid var(--gold); animation: nx-pulse 1.8s ease-out infinite; }
+.nx .extras { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 28px; }
+.nx .extras > * { margin: 5px; }
+
+/* ───────── 6. Thẻ từ ───────── */
+.nx .fc { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 12px 20px 0; max-width: 640px; margin: 0 auto; }
+.nx .fc__top { width: 100%; display: flex; align-items: center; }
+.nx .fc__top > * + * { margin-left: 12px; }
+.nx .bulbs { flex: 1; display: flex; justify-content: space-between; border-top: 2px solid rgba(255,255,255,.3); padding-top: 3px; }
+.nx .bulbs i { width: 10px; height: 14px; border-radius: 50% 50% 50% 50% / 38% 38% 62% 62%; background: rgba(255,255,255,.22); }
+.nx .bulbs i.ok { background: var(--gold); box-shadow: 0 0 10px 1px var(--gold); } .nx .bulbs i.now { background: #fff; box-shadow: 0 0 12px 2px #fff; animation: nx-twinkle .8s ease-in-out infinite alternate; }
+.nx .fc__pic { font-size: 124px; line-height: 1; margin-top: 30px; animation: nx-bob 2.4s ease-in-out infinite alternate; }
+.nx .fc__word { font-family: var(--f-display); font-weight: 800; font-size: 3.6rem; letter-spacing: -.03em; line-height: 1; margin-top: 12px; }
+.nx .fc__ipa { font-size: 1.3rem; color: var(--dim); margin-top: 8px; }
+.nx .fc__vi { font-family: var(--f-display); font-weight: 800; font-size: 2rem; margin-top: 16px; min-height: 58px; display: flex; align-items: center; }
+.nx .fc__acts { display: flex; justify-content: center; margin-top: 22px; }
+.nx .fc__acts button { width: 104px; border: 0; background: none; color: inherit; display: flex; flex-direction: column; align-items: center; font-weight: 700; font-size: .92rem; padding: 0; }
+.nx .fc__acts .bb { --sz: 76px; margin-bottom: 6px; }
+.nx .fc__acts .bb .ico { width: 30px; height: 30px; }
+@media (min-width: 620px) { .nx .fc__word { font-size: 5.4rem; } }
+
+/* ───────── 7. Trò chơi: chùm bong bóng ───────── */
+.nx .pond { position: relative; height: 720px; max-width: 1000px; margin: 10px auto 0; }
+.nx .gm { position: absolute; left: var(--mx); top: var(--my); --sz: var(--ms); margin: calc(var(--sz) / -2) 0 0 calc(var(--sz) / -2); animation: nx-bob var(--d, 3s) ease-in-out infinite alternate; padding: 0 10px; }
+.nx .gm img { width: 40%; margin-bottom: 4px; }
+.nx .gm b { font-size: .92rem; line-height: 1.1; }
+.nx .gm:hover { filter: brightness(1.12); z-index: 2; }
+@media (min-width: 900px) { .nx .pond { height: 540px; } .nx .gm { left: var(--dx); top: var(--dy); --sz: var(--ds); } .nx .gm b { font-size: 1.12rem; } }
+
+/* ───────── 8. Đường đua ───────── */
+.nx .race { max-width: 860px; margin: 22px auto 0; padding: 0 20px; }
+.nx .lane { display: flex; align-items: flex-end; padding: 8px 0; animation: nx-rise .5s both; animation-delay: var(--dl); }
+.nx .lane__r { width: 34px; flex: none; font-family: var(--f-display); font-weight: 800; font-size: 1.3rem; color: var(--dim); line-height: 1; }
+.nx .lane__m { flex: 1; min-width: 0; padding-right: 26px; }
+.nx .lane__n { font-weight: 700; font-size: .95rem; margin-bottom: 26px; white-space: nowrap; }
+.nx .lane__n small { color: var(--dim); font-weight: 600; margin-left: 6px; }
+.nx .track { position: relative; height: 12px; border-radius: 99px; background: rgba(255, 255, 255, .1); }
+.nx .track u { position: absolute; left: 0; top: 0; bottom: 0; width: var(--p); border-radius: 99px; background: var(--c); opacity: .85; }
+.nx .track img { position: absolute; left: var(--p); bottom: -2px; width: 44px; margin-left: -26px; }
+.nx .lane__s { width: 62px; flex: none; font-family: var(--f-display); font-weight: 800; font-size: 1.35rem; text-align: right; line-height: 1; }
+.nx .lane--me .lane__n, .nx .lane--me .lane__s, .nx .lane--me .lane__r { color: var(--gold); } .nx .lane--me .track { height: 16px; }
+.nx .finish { text-align: right; max-width: 860px; margin: 0 auto; padding: 0 86px 0 20px; font-size: 46px; line-height: 1; }
+
+/* ───────── 9. Của em ───────── */
+.nx .mine { max-width: 1000px; margin: 14px auto 0; padding: 0 20px; }
+.nx .mine > * + * { margin-top: 34px; }
+@media (min-width: 900px) { .nx .mine { display: flex; align-items: flex-start; } .nx .mine > * { flex: 1; min-width: 0; } .nx .mine > * + * { margin: 0 0 0 50px; } }
+.nx .xtree { position: relative; width: 100%; max-width: 380px; margin: 0 auto; }
+.nx .xtree svg { display: block; width: 100%; height: auto; }
+.nx .xtree .bb { position: absolute; left: var(--x); top: var(--y); --sz: 46px; margin: -23px 0 0 -23px; font-size: .9rem; animation: nx-pop .5s both; animation-delay: var(--dl); }
+.nx .xtree .bb:hover { filter: brightness(1.15); }
+.nx .tree__star { position: absolute; left: 50%; top: -3%; width: 76px; margin-left: -38px; animation: nx-bob 2s ease-in-out infinite alternate; }
+.nx .tree__cap { text-align: center; color: var(--dim); font-weight: 600; margin-top: 8px; }
+.nx .statline { font-family: var(--f-display); font-weight: 700; font-size: 1.45rem; line-height: 1.4; letter-spacing: -.01em; }
+.nx .statline b { color: var(--gold); font-weight: 800; }
+.nx .tl { position: relative; padding-left: 34px; margin-top: 22px; }
+.nx .tl::before { content: ''; position: absolute; left: 9px; top: 8px; bottom: 8px; width: 0; border-left: 3px dotted rgba(255, 255, 255, .3); }
+.nx .tl__i { position: relative; padding-bottom: 20px; }
+.nx .tl__i::before { content: ''; position: absolute; left: -34px; top: 6px; width: 20px; height: 20px; border-radius: 50%; background: var(--c, var(--gold)); }
+.nx .tl__i b { font-family: var(--f-display); font-weight: 800; font-size: 1.1rem; }
+.nx .tl__i .sc { font-family: var(--f-display); font-weight: 800; font-size: 1.5rem; margin-right: 8px; }
+.nx .tl__i small { display: block; color: var(--dim); font-weight: 600; }
+.nx .tl__i .say { margin-top: 8px; font-size: .95rem; }
+.nx .petline { display: flex; align-items: center; margin-top: 8px; }
+.nx .petline img { width: 84px; margin-right: 14px; animation: nx-bob 1.8s ease-in-out infinite alternate; }
+.nx .petline b { font-family: var(--f-display); font-size: 1.15rem; }
+.nx .petline small { display: block; color: var(--dim); font-weight: 600; }
+.nx .bar { height: 10px; border-radius: 99px; background: rgba(255,255,255,.14); overflow: hidden; margin-top: 8px; max-width: 260px; }
+.nx .bar i { display: block; height: 100%; border-radius: 99px; background: var(--pine); }
+
+/* ═════════ PHẦN CÔ GIÁO ═════════ */
+.nx .t { min-height: 100vh; padding: 0 0 130px; animation: nx-fade .3s both; }
+.nx .t-wrap { max-width: 1240px; margin: 0 auto; padding: 18px 18px 0; }
+.nx .t-bar { display: flex; align-items: center; flex-wrap: wrap; margin-bottom: 22px; color: var(--dim); font-weight: 600; font-size: .92rem; }
+.nx .t-bar b { color: var(--txt); font-family: var(--f-display); font-size: 1.05rem; margin-right: 10px; }
+.nx .t-bar .sp { flex: 1; }
+.nx .t-bar .pills { justify-content: flex-start; margin: 8px 0 0; width: 100%; }
+.nx .t-say { font-family: var(--f-display); font-weight: 700; font-size: 1.55rem; line-height: 1.42; letter-spacing: -.02em; max-width: 24em; }
+.nx .tok { display: inline; border: 0; font: inherit; font-weight: 800; color: #2B1B00; background: var(--gold); border-radius: .36em; padding: 0 .28em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.nx .tok--hot { background: var(--red); color: #fff; } .nx .tok--cool { background: var(--ice); color: #06283A; }
+.nx .t-say + .go { margin-top: 24px; }
+.nx .t-two { margin-top: 40px; }
+.nx .t-two > * + * { margin-top: 40px; }
+.nx .t h2 { font-size: 1.3rem; display: flex; align-items: baseline; flex-wrap: wrap; }
+.nx .t h2 small { font-family: var(--f-body); font-weight: 600; font-size: .86rem; color: var(--dim); letter-spacing: 0; margin-left: 10px; }
+.nx .t h2 + .legend { margin-top: 10px; }
+.nx .clusters { display: flex; flex-wrap: wrap; margin-top: 4px; }
+.nx .cluster { position: relative; height: 250px; width: 50%; min-width: 250px; flex: 1 1 250px; }
+.nx .cluster > span { position: absolute; left: 0; right: 0; top: 50%; margin-top: -3rem; text-align: center; font-family: var(--f-display); font-weight: 800; font-size: 5rem; line-height: 6rem; color: rgba(255, 255, 255, .08); pointer-events: none; }
+.nx .sb { position: absolute; left: calc(50% + var(--x)); top: calc(50% + var(--y)); --sz: 44px; margin: -22px 0 0 -22px; font-family: var(--f-body); font-size: .74rem; font-weight: 800; }
+.nx .sb:hover { filter: brightness(1.15); z-index: 2; }
+.nx .sb.need::after { content: ''; position: absolute; top: -5px; right: -5px; bottom: -5px; left: -5px; border-radius: 50%; border: 2.5px solid #fff; }
+.nx .sb.sel { box-shadow: inset -6px -9px 16px rgba(0,0,0,.26), 0 0 0 4px #fff; z-index: 3; }
+.nx .lv-a { --c: var(--pine); --cd: var(--pine-d); color: #04281B; } .nx .lv-b { --c: var(--ice); --cd: var(--ice-d); color: #06283A; } .nx .lv-c { --c: var(--gold); --cd: var(--gold-d); color: #2B1B00; } .nx .lv-d { --c: var(--red); --cd: var(--red-d); color: #fff; }
+.nx .bb.lv-0 { background: rgba(255,255,255,.07); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.3); color: var(--dim); }
+.nx .pickline { display: flex; flex-wrap: wrap; align-items: center; margin-top: 4px; min-height: 60px; font-weight: 600; color: var(--dim); }
+.nx .pickline b { font-family: var(--f-display); font-weight: 800; font-size: 1.25rem; color: var(--txt); margin-right: 12px; }
+.nx .pickline .ghost { margin-left: auto; min-height: 44px; }
+@media (min-width: 1000px) { .nx .t-two { display: flex; align-items: flex-start; } .nx .t-two > :first-child { flex: 1.35; min-width: 0; } .nx .t-two > :last-child { flex: 1; min-width: 0; margin: 0 0 0 60px; } .nx .t-wrap { padding: 30px 40px 0 130px; } .nx .t-say { font-size: 2.5rem; } .nx .dock--t { left: 20px; top: 50%; bottom: auto; transform: translateY(-50%); flex-direction: column; } .nx .t { padding-bottom: 60px; } }
+.nx .qdots { display: flex; align-items: center; }
+.nx .qdots i { width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,.22); margin-right: 8px; }
+.nx .qdots i.on { width: 34px; border-radius: 99px; background: var(--gold); } .nx .qdots i.ok { background: var(--pine); }
+.nx .t-name { font-size: 2.3rem; margin-top: 4px; }
+.nx .essay { font-size: 1.2rem; line-height: 1.9; padding-left: 20px; border-left: 3px solid var(--gold); margin-top: 16px; }
+.nx .essay u { text-decoration: underline wavy #FF8A96; text-underline-offset: 5px; }
+.nx .prompt { color: var(--dim); font-weight: 600; margin-top: 12px; }
+.nx .readout { font-family: var(--f-display); font-weight: 800; font-size: 4.6rem; line-height: 1; letter-spacing: -.04em; color: var(--gold); }
+.nx .readout small { font-size: 1.2rem; color: var(--dim); letter-spacing: 0; margin-left: 6px; }
+.nx .pad { display: flex; flex-wrap: wrap; margin: 10px -4px 0; }
+.nx .pad button { width: 50px; height: 50px; margin: 4px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--fill); color: var(--txt); font-family: var(--f-display); font-weight: 800; font-size: 1.1rem; padding: 0; }
+.nx .pad button.on { background: var(--gold); border-color: var(--gold); color: #2B1B00; }
+.nx .pad button.half { width: auto; padding: 0 16px; border-radius: 99px; font-size: .95rem; }
+.nx .memo { display: block; width: 100%; min-height: 110px; margin-top: 10px; border-radius: 22px; border: 2px solid var(--line); background: var(--fill); padding: 12px 16px; font-size: 1.05rem; color: #fff; }
+.nx .quick { display: flex; flex-wrap: wrap; margin: 12px -3px 0; }
+.nx .quick button { margin: 3px; border: 1.5px dashed var(--line); background: none; color: var(--dim); border-radius: 99px; padding: 5px 14px; min-height: 44px; font-weight: 600; font-size: .9rem; }
+.nx .quick button:hover { color: #fff; border-color: #fff; }
+.nx .t-acts { display: flex; flex-wrap: wrap; align-items: center; margin-top: 20px; }
+.nx .t-acts > * { margin: 0 12px 10px 0; }
+.nx .fold { margin-top: 26px; border-top: 1px solid var(--hair); padding-top: 14px; }
+.nx .fold summary { cursor: pointer; font-weight: 700; color: var(--dim); min-height: 44px; }
+.nx .heat { overflow-x: auto; margin-top: 14px; padding-bottom: 6px; }
+.nx .heat table { border-collapse: separate; border-spacing: 6px 5px; font-variant-numeric: tabular-nums; }
+.nx .heat th { font-size: .8rem; font-weight: 700; color: var(--dim); white-space: nowrap; padding: 0 2px 4px; }
+.nx .heat td.nm, .nx .heat th.nm { position: sticky; left: 0; z-index: 1; text-align: left; white-space: nowrap; padding-right: 14px; background: #121964; font-weight: 700; }
+.nx .heat td.nm small { display: block; color: #FF9BC8; font-weight: 600; font-size: .74rem; }
+.nx .heat td.nm button { border: 0; background: none; color: inherit; font: inherit; padding: 0; text-align: left; min-height: 44px; }
+.nx .heat .bb { --sz: 44px; font-family: var(--f-body); font-size: .88rem; font-weight: 800; box-shadow: inset -4px -6px 10px rgba(0, 0, 0, .22); }
+.nx .heat .bb.doing { background: repeating-linear-gradient(135deg, rgba(255,255,255,.22) 0, rgba(255,255,255,.22) 5px, rgba(255,255,255,.06) 5px, rgba(255,255,255,.06) 10px); box-shadow: none; color: var(--txt); font-size: .7rem; }
+.nx .heat .bb.need { box-shadow: inset -4px -6px 10px rgba(0,0,0,.22), 0 0 0 3px #fff; }
+.nx .heat .avg { font-family: var(--f-display); font-weight: 800; font-size: 1.15rem; padding-left: 10px; }
+.nx .heat tfoot td { font-weight: 700; color: var(--dim); text-align: center; font-size: .9rem; padding-top: 6px; }
+.nx .stu-list { display: none; }
+@media (max-width: 760px) { .nx .heat { display: none; } .nx .stu-list { display: block; margin-top: 8px; } .nx .stu-list .cells { display: flex; flex-wrap: wrap; margin-top: 6px; } .nx .stu-list .bb { --sz: 30px; margin: 0 4px 4px 0; font-size: .66rem; font-family: var(--f-body); box-shadow: inset -3px -4px 8px rgba(0,0,0,.22); } .nx .stu-list .bb.doing { background: rgba(255,255,255,.2); } }
+.nx .chart { display: block; width: 100%; height: auto; margin-top: 12px; overflow: visible; }
+.nx .chart text { fill: var(--dim); font-size: 12px; font-weight: 600; font-family: var(--f-body); }
+.nx .chart text.v { fill: var(--txt); font-weight: 800; font-size: 13px; }
+.nx .skill { display: flex; align-items: center; padding: 9px 0; font-weight: 700; }
+.nx .skill > span:first-child { width: 96px; flex: none; }
+.nx .skill > i { flex: 1; height: 10px; border-radius: 99px; background: rgba(255,255,255,.12); overflow: hidden; }
+.nx .skill > i u { display: block; height: 100%; width: var(--p); border-radius: 0 4px 4px 0; background: var(--ice); }
+.nx .skill.low > i u { background: var(--red); }
+.nx .skill > span:last-child { width: 86px; flex: none; text-align: right; font-variant-numeric: tabular-nums; }
+.nx .exrow { display: flex; flex-wrap: wrap; align-items: center; padding: 16px 0; border-top: 1px solid var(--hair); }
+.nx .exrow:first-child { border-top: 0; }
+.nx .exrow__n { flex: 1 1 240px; min-width: 0; }
+.nx .exrow b { font-family: var(--f-display); font-weight: 800; font-size: 1.2rem; }
+.nx .exrow small { display: block; color: var(--dim); font-weight: 600; }
+.nx .exrow__d { display: flex; align-items: center; margin: 8px 20px 8px 0; }
+.nx .hist { display: flex; align-items: flex-end; height: 38px; margin-right: 14px; border-bottom: 1px solid var(--line); }
+.nx .hist i { width: 9px; margin-right: 2px; border-radius: 4px 4px 0 0; background: var(--ice); height: var(--h); min-height: 2px; }
+.nx .bigsc { font-family: var(--f-display); font-weight: 800; font-size: 1.6rem; width: 56px; }
+.nx .bigsc small { font-family: var(--f-body); font-size: .72rem; }
+
+/* ───────── Chỉnh sau khi soát ảnh chụp ───────── */
+.nx .go { white-space: nowrap; }
+.nx .who-line > div { flex: 1; min-width: 0; }
+.nx .who-line .txt { white-space: nowrap; margin-left: 10px; }
+.nx .fin { padding-top: 46px; }
+.nx .gm b { max-width: 86%; }
+@media (max-width: 480px) { .nx .play__bot .go { font-size: 1.05rem; padding: 10px 8px; } .nx .play__bot .ghost { padding: 8px 12px; font-size: .95rem; } .nx .play__bot > * + * { margin-left: 8px; } }
+.nx .cluster { height: 290px; }
+.nx .cluster > span { top: 0; margin-top: 0; font-size: 1rem; line-height: 1.4; color: var(--dim); font-family: var(--f-display); font-weight: 700; }
+.nx .sb { top: calc(56% + var(--y)); }
+@media (min-width: 1100px) { .nx .heat td.nm, .nx .heat th.nm { background: none; } }
+.nx .heat .bb.lv-0 { box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.22); }
+.nx .sb.need::after { top: -4px; right: -4px; bottom: -4px; left: -4px; border-width: 2px; }
+
+/* ═════════ v5: bộ hình 3D do Codex tạo (thay biểu tượng của máy và hình vẽ bằng mã) ═════════ */
+/* Cảnh nền: thung lũng tuyết 3D. data-scene = full (cổng vào) | dim (các màn khác của học sinh) | none (làm bài, cô giáo, đường đi tự có cảnh riêng). */
+.nx .scene { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 0; pointer-events: none; background: url('@/assets/noel/scene.jpg') 50% 100% / cover no-repeat; }
+.nx .scene::after { content: ''; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: linear-gradient(rgba(3, 6, 62, .5), rgba(6, 10, 74, .66)); opacity: 0; }
+.nx[data-scene='dim'] .scene::after { opacity: 1; }
+.nx[data-scene='none'] .scene { display: none; }
+@media (max-width: 760px) { .nx .scene, .nx .hero__bg { background-position: 84% 100% !important; } }
+
+/* Quả châu */
+.nx .bb { background: radial-gradient(ellipse 30% 17% at 33% 19%, rgba(255,255,255,.8), rgba(255,255,255,0) 100%), radial-gradient(circle at 36% 28%, rgba(255,255,255,.28), rgba(255,255,255,0) 58%), radial-gradient(circle at 46% 40%, var(--c) 0, var(--c) 52%, var(--cd) 108%); box-shadow: inset -3px -5px 10px rgba(0, 0, 0, .16), inset 2px 3px 6px rgba(255, 255, 255, .25); }
+.nx .bb--glass { background: rgba(255,255,255,.12); box-shadow: inset 0 0 0 2px rgba(255,255,255,.4); }
+.nx .orn { z-index: 0; background: none !important; box-shadow: none; text-shadow: 0 2px 5px rgba(0, 0, 0, .22); }
+.nx .orn.bb--gold, .nx .orn.bb--pine, .nx .orn.bb--ice { text-shadow: none; }
+.nx .orn::before { content: '' !important; position: absolute; z-index: -1; left: -18.6%; top: -30.5%; width: 138.3%; height: 138.3%; background: url('@/assets/noel/orn-red.webp') center / 100% 100% no-repeat; }
+.nx .orn.bb--gold::before { background-image: url('@/assets/noel/orn-gold.webp'); } .nx .orn.bb--pine::before { background-image: url('@/assets/noel/orn-green.webp'); } .nx .orn.bb--ice::before { background-image: url('@/assets/noel/orn-blue.webp'); }
+.nx .orn.bb--pink::before { background-image: url('@/assets/noel/orn-pink.webp'); } .nx .orn.bb--violet::before { background-image: url('@/assets/noel/orn-violet.webp'); }
+.nx .pic3 { width: 46%; filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .28)); }
+.nx .chip img { width: 30px; height: 30px; }
+.nx .mini { width: 24px; }
+
+/* Mũ Noel trên đầu Gấu */
+.nx .hat > .hat__h { position: absolute; left: 5%; top: -60%; width: 106%; max-width: none; transform: rotate(-5deg); pointer-events: none; z-index: 1; }
+
+/* Thanh dưới: hình 3D */
+.nx .dock { background: rgba(13, 18, 96, .96); border-color: rgba(255, 255, 255, .16); }
+.nx .dock button { height: 64px; }
+.nx .dock button img { width: 34px; height: 34px; object-fit: contain; }
+.nx .dock button.on img { transform: translateY(-2px) scale(1.12); }
+
+/* 1. Cổng vào: cây thông lớn */
+.nx .page.gate { display: block; position: relative; max-width: 1160px; margin: 0 auto; padding: 14px 16px 40px; text-align: center; }
+.nx .gate__l { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; }
+.nx .gate .guide { margin-top: 44px; align-items: center; }
+.nx .gate .guide .hat { width: 92px; }
+.nx .gate h1 { margin-top: 18px; font-size: 2.6rem; }
+.nx .gate__tree { position: relative; width: 100%; max-width: 440px; margin: -22px auto -20px; }
+.nx .gate__tree .tree__img, .nx .tree__img { width: 100%; }
+.nx .gate__tree .tree__star { top: 6.5%; width: 23%; margin-left: -11.5%; }
+.nx .gate__tree i { position: absolute; left: 0; right: 0; top: var(--y); font-style: normal; font-family: var(--f-display); font-weight: 800; font-size: 1.02rem; line-height: 1; color: #3B3F9E; text-align: center; transform: translateY(-50%); }
+.nx .gate__tree .bb { --sz: 58px; position: absolute; left: var(--x); top: var(--y); margin: calc(var(--sz) / -2) 0 0 calc(var(--sz) / -2); transform-origin: 50% -22%; animation: nx-sway var(--sw) ease-in-out infinite alternate; }
+.nx .gate__tree .bb small { font-size: .56rem; letter-spacing: .08em; font-weight: 800; } .nx .gate__tree .bb b { font-size: 1.8rem; }
+.nx .gate__tree .bb--wide { --sz: 84px; } .nx .gate__tree .bb--wide b { font-size: 1.15rem; margin-top: 2px; }
+.nx .gate__tree .bb:hover { filter: brightness(1.12); }
+.nx .gate__foot { display: inline-block; margin: 0 auto; padding: 12px 22px 4px; border-radius: 26px; background: rgba(8, 13, 80, .86); color: #E4E9FF; position: relative; z-index: 2; }
+.nx .gate__foot .txt { margin-top: 2px; }
+@media (min-width: 900px) {
+  .nx .page.gate { display: grid; grid-template-columns: 1fr 1.05fr; grid-template-rows: 1fr auto; column-gap: 30px; align-items: center; text-align: left; padding: 0 30px; min-height: 100vh; }
+  .nx .gate__l { align-items: flex-start; align-self: end; }
+  .nx .gate .guide .hat { width: 136px; } .nx .gate .guide .say { font-size: 1.22rem; }
+  .nx .gate h1 { font-size: 5.4rem; line-height: .98; margin-top: 26px; }
+  .nx .gate__tree { grid-column: 2; grid-row: 1 / 3; max-width: 620px; max-width: min(620px, calc(100vh * .74)); margin: 0 auto; }
+  .nx .gate__tree i { font-size: 1.3rem; }
+  .nx .gate__tree .bb { --sz: 88px; } .nx .gate__tree .bb b { font-size: 2.7rem; } .nx .gate__tree .bb small { font-size: .68rem; }
+  .nx .gate__tree .bb--wide { --sz: 122px; } .nx .gate__tree .bb--wide b { font-size: 1.6rem; }
+  .nx .gate__foot { grid-column: 1; align-self: start; justify-self: start; margin-top: 30px; max-width: 420px; }
+}
+
+/* 2. Đường đi: cảnh đêm ở trên, cánh đồng tuyết ở dưới */
+.nx .hero { position: relative; min-height: 100vh; margin-top: -66px; padding: 66px 0 0; display: flex; flex-direction: column; overflow: hidden; }
+.nx .hero__bg { position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: linear-gradient(rgba(127, 140, 236, 0) 88%, #7F8CEC 100%), url('@/assets/noel/scene.jpg') 50% 100% / cover no-repeat; }
+.nx .hero .hello { position: relative; z-index: 1; padding-top: 12px; }
+.nx .hero .hello > p { color: #DCE3FF; }
+.nx .moon { width: 124px; height: 124px; margin-bottom: 2px; border-radius: 0; background: url('@/assets/noel/moon.webp') center / contain no-repeat; box-shadow: none; color: #6B4300; }
+.nx .moon b { font-size: 2.5rem; } .nx .moon small { font-size: .7rem; }
+.nx .hello h1 { text-shadow: 0 4px 24px rgba(3, 6, 62, .6); }
+.nx .hello .shine { text-shadow: none; }
+.nx .hello .whisper { max-width: 440px; }
+.nx .hello .txt { color: #FFE08A; text-shadow: 0 1px 8px rgba(3, 6, 62, .9); }
+.nx .crew { position: relative; z-index: 1; margin: auto auto 0; padding: 40px 0 0; display: flex; align-items: flex-end; justify-content: center; width: 100%; max-width: 760px; }
+.nx .crew > * { flex: none; }
+.nx .crew__a { width: 180px; margin-bottom: 18px; } .nx .crew__b { width: 124px; margin: 0 14px 26px; animation: nx-bob 2.2s ease-in-out infinite alternate; } .nx .crew__c { width: 96px; margin: 0 8px 16px 0; } .nx .crew__d { width: 190px; }
+@media (max-width: 620px) { .nx .moon { width: 104px; height: 104px; } .nx .crew__a { width: 104px; margin-left: -10px; } .nx .crew__b { width: 84px; margin: 0 8px 12px; } .nx .crew__c { width: 62px; margin: 0 2px 8px 0; } .nx .crew__d { width: 112px; margin-right: -10px; } }
+.nx .land { position: relative; padding: 26px 0 170px; margin-bottom: -150px; overflow: hidden; background:
+  radial-gradient(ellipse 70% 300px at 8% 300px, rgba(255,255,255,.2), rgba(255,255,255,0) 100%), radial-gradient(ellipse 60% 340px at 96% 760px, rgba(255,255,255,.17), rgba(255,255,255,0) 100%), radial-gradient(ellipse 70% 320px at 4% 1120px, rgba(255,255,255,.14), rgba(255,255,255,0) 100%),
+  linear-gradient(180deg, #7F8CEC 0, #6C7AE2 22%, #4C5AC9 52%, #2B37A0 78%, #131B70 100%); }
+.nx .land .trail { max-width: 720px; margin-top: 0; }
+.nx .trail .road { stroke: rgba(255, 255, 255, .3); stroke-width: 58; }
+.nx .trail .lights { stroke: rgba(255, 255, 255, .95); stroke-width: 8; stroke-dasharray: 1 20; }
+.nx .trail .lights--done { stroke: #FFD75E; stroke-width: 11; }
+.nx .stop .bb { --sz: 86px; }
+.nx .stop--now .bb { --sz: 120px; }
+.nx .stop--now { margin-top: -60px; }
+.nx .stop .pic3 { width: 52%; }
+.nx .stop--todo .bb { filter: none; }
+.nx .stop--todo .stop__cap { color: #fff; }
+.nx .stop__cap { background: #141B74; padding: 7px 15px 8px; border-radius: 18px; position: relative; z-index: 1; }
+.nx .stop__cap small { color: #C9D2FF; }
+.nx .rider { top: -76px; width: 84px; margin-left: -42px; }
+.nx .prop { width: var(--w); margin: calc(var(--w) / -2) 0 0 calc(var(--w) / -2); }
+@media (max-width: 620px) { .nx .prop { width: calc(var(--w) * .66); margin: calc(var(--w) * -.33) 0 0 calc(var(--w) * -.33); } }
+.nx .goal { position: relative; padding-top: 20px; }
+.nx .goal img { position: relative; width: 420px; max-width: 78vw; margin: 0 auto; }
+.nx .goal::before { content: ''; position: absolute; left: 50%; top: 20px; width: 720px; max-width: 100%; height: 640px; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(255, 220, 120, .34), rgba(255, 220, 120, 0)); }
+.nx .goal h2 { position: relative; font-size: 2.2rem; }
+.nx .goal p { position: relative; color: #DCE3FF; }
+
+/* 3. Hình trong bài */
+.nx .pic img { width: 170px; margin: 0 auto; }
+.nx .fc__pic { margin-top: 18px; }
+.nx .fc__pic img { width: 290px; max-width: 70vw; margin: 0 auto; }
+
+/* 5. Sách: quả cầu tuyết */
+.nx .shelf { padding: 22px 0 6px; }
+.nx .globe { position: relative; width: 250px; height: 250px; display: block; background: url('@/assets/noel/snow-globe.webp') center / 100% 100% no-repeat; }
+.nx .shelf::before, .nx .shelf::after { width: calc(50% - 125px); }
+.nx .globe__glass { position: absolute; left: 31%; top: 17.5%; width: 36%; height: 42%; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; align-items: flex-end; }
+.nx .globe__glass::before { display: none; }
+.nx .globe__glass img { width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 6px 8px rgba(10, 16, 80, .35)); }
+.nx .globe__base, .nx .globe.done .globe__base { position: absolute; left: 20%; right: 22%; top: 76.5%; width: auto; height: 11%; margin: 0; background: none; box-shadow: none; color: #fff; font-size: 1rem; white-space: nowrap; }
+.nx .globe { opacity: .72; transform: scale(.78); }
+.nx .steps3 { margin-top: 44px; }
+.nx .steps3 button { width: 124px; }
+.nx .steps3 .bb { --sz: 84px; margin-bottom: 10px; }
+.nx .steps3::before { top: 42px; }
+
+/* 7. Trò chơi */
+.nx .gm { justify-content: center; }
+.nx .gm img { width: 44%; filter: drop-shadow(0 4px 5px rgba(0, 0, 0, .26)); }
+.nx .pond { margin-top: 34px; }
+.nx .fin__pals { margin-top: 18px; }
+
+/* 8. Đường đua */
+.nx .finish { padding: 0 60px 0 20px; margin-top: -30px; margin-bottom: -34px; }
+.nx .finish img { width: 110px; margin-left: auto; }
+.nx .track { height: 16px; background: rgba(255, 255, 255, .2); } .nx .lane--me .track { height: 20px; }
+.nx .track u { opacity: 1; }
+.nx .track img { width: 52px; }
+
+/* 9. Cây thông của em */
+.nx .xtree { max-width: 430px; margin: -34px auto -18px; }
+.nx .xtree .bb { --sz: 54px; margin: -27px 0 0 -27px; font-size: 1.02rem; }
+.nx .xtree .bb--glass { background: rgba(255,255,255,.16); border: 2px dashed rgba(255,255,255,.75); box-shadow: none; }
+.nx .tree__star { top: 8%; width: 23%; margin-left: -11.5%; }
+.nx .hat > .hat__h { left: 9%; top: -50%; width: 94%; }
+.nx .hello .whisper { max-width: 520px; }
+.nx .fin__acts { margin-top: 18px; }
+.nx .finish { margin-top: -54px; margin-bottom: -76px; position: relative; }
+@media (min-width: 900px) {
+  .nx .page.gate { grid-template-rows: auto 1fr; }
+  .nx .gate__l { align-self: start; padding-top: 5vh; }
+  .nx .gate h1 { font-size: 4.5rem; white-space: nowrap; }
+  .nx .gate .guide { margin-top: 84px; }
+  .nx .gate__foot { margin-top: 26px; text-align: left; }
+  .nx .gate__foot .txt { margin-left: 0; }
+}
+@media (min-width: 621px) { .nx .crew { max-width: 940px; } .nx .crew__b { margin: 0 350px 52px 6px; } .nx .crew__c { margin: 0 4px 34px 0; } }
+@media (max-width: 620px) { .nx .crew { padding: 26px 0 92px; } }
+@media (min-width: 900px) { .nx .gate__foot { margin-left: 0; } }
+@media (min-height: 1200px) { .nx .hero { min-height: 960px; } }
+.nx .hud .round.on { background: var(--gold); }
+/* Làm bài nền sáng: trời tuyết nhạt, đồi tuyết và hai bạn đứng ở góc (chỉ màn rộng, không chen vào câu hỏi) */
+.nx .play--light { --bg: #EEF3FF; background: linear-gradient(#E3EBFF 0, #F6F9FF 60%, #FFFFFF 100%); }
+.nx .play--light .play__top { background: #E3EBFF; }
+.nx .play--light .play__bot { background: rgba(255, 255, 255, .96); }
+.nx .play { overflow-x: clip; }
+.nx .play__deco { display: none; }
+@media (min-width: 1080px) and (min-height: 640px) {
+  .nx .play__deco { display: block; position: fixed; left: 0; right: 0; bottom: 84px; height: 230px; pointer-events: none; background: radial-gradient(ellipse 30% 120px at 6% 100%, #D3DEFF 0, #D3DEFF 99%, rgba(211,222,255,0) 100%), radial-gradient(ellipse 28% 104px at 95% 100%, #DCE5FF 0, #DCE5FF 99%, rgba(220,229,255,0) 100%); }
+  .nx .play:not(.play--light) .play__deco { background: none; }
+  .nx .play__deco img { position: absolute; bottom: 34px; }
+  .nx .play__deco img:nth-child(1) { left: 2.2%; width: 132px; } .nx .play__deco img:nth-child(2) { right: 2.6%; width: 146px; }
+  .nx .stage--read ~ .play__deco { display: none; }
+  .nx .stage { position: relative; z-index: 1; }
+}
+/* Cô giáo: dải cảnh tuyết ở đầu trang, tan dần vào nền để số liệu phía dưới vẫn sạch */
+.nx .t { position: relative; }
+.nx .t::before { content: ''; position: absolute; z-index: -1; left: 0; right: 0; top: 0; height: 470px; background: linear-gradient(rgba(4, 8, 66, .35), rgba(4, 8, 66, .55) 60%, #060C4C 100%), linear-gradient(90deg, rgba(4, 8, 66, .75), rgba(4, 8, 66, .1) 85%), url('@/assets/noel/scene.jpg') 50% 100% / cover no-repeat; }
+.nx[data-role='gv'] .sky { background: linear-gradient(#060C4C, #0B1260); }
+.nx .play--light .qseg i { background: #C9D6FB; }
+@media (min-width: 1080px) and (min-height: 640px) {
+  .nx .play--light .play__deco { height: 200px; background: radial-gradient(ellipse 62% 96px at 12% 100%, #D9E3FF 0, #E6EDFF 99%, rgba(230,237,255,0) 100%), radial-gradient(ellipse 70% 130px at 92% 100%, #E3EAFF 0, #EFF3FF 99%, rgba(239,243,255,0) 100%); }
+}
+.nx:not([data-screen='homnay']) .t::before { display: none; }

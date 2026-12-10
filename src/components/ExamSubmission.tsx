@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
 import { hasSubmissionReceipt, readStudentIdentity, rememberStudentIdentity, resendPendingSubmissions, sendExamSubmission, validIdentity, type ExamSubmission as Submission, type StudentIdentity } from '@/lib/examSubmissions';
+import '@/pages/grade6-tests.css';
 
 export function StudentIdentityFields({ value, onChange }: { value: StudentIdentity; onChange: (value: StudentIdentity) => void }) {
-  return <div className="grid gap-3 text-left sm:grid-cols-2">
-    <label className="text-sm font-bold">Họ và tên học sinh<input required autoComplete="name" maxLength={100} value={value.studentName} onChange={e => onChange({ ...value, studentName: e.target.value })} className="mt-1 block w-full rounded-xl border-2 border-border bg-background px-3 py-2.5 font-normal" placeholder="Ví dụ: Nguyễn Minh Anh" /></label>
-    <label className="text-sm font-bold">Lớp / nhóm học<input required maxLength={60} value={value.className} onChange={e => onChange({ ...value, className: e.target.value })} className="mt-1 block w-full rounded-xl border-2 border-border bg-background px-3 py-2.5 font-normal" placeholder="Ví dụ: 6A1 hoặc nhóm cô Yến" /></label>
+  return <div className="ex-fields">
+    <label className="ex-field">Họ và tên học sinh<input required autoComplete="name" maxLength={100} value={value.studentName} onChange={e => onChange({ ...value, studentName: e.target.value })} placeholder="Ví dụ: Nguyễn Minh Anh" /></label>
+    <label className="ex-field">Lớp / nhóm học<input required maxLength={60} value={value.className} onChange={e => onChange({ ...value, className: e.target.value })} placeholder="Ví dụ: 6A1 hoặc nhóm cô Yến" /></label>
   </div>;
 }
 
@@ -43,15 +44,19 @@ export default function ExamSubmission({ id, value, identity: initialIdentity, a
     window.addEventListener('exam-submission-sent', receive);
     return () => window.removeEventListener('exam-submission-sent', receive);
   }, [id]);
-  return <section className="my-4 rounded-2xl border border-border bg-card p-4 text-left" aria-label="Gửi kết quả cho giáo viên">
-    {status === 'sent' ? <p role="status" className="font-bold text-primary">✓ Đã gửi kết quả cho cô · {identity.studentName} · {identity.className}</p> : <>
-      <h3 className="mb-2 font-display text-lg font-extrabold">Nộp kết quả cho cô</h3>
-      <p className="mb-3 text-sm text-muted-foreground">Cô sẽ xem được điểm, từng câu trả lời và phần viết của em.</p>
-      <fieldset disabled={status === 'sending'}><StudentIdentityFields value={identity} onChange={setIdentity} /></fieldset>
-      {error && <p role="alert" className="mt-3 text-sm text-destructive">{error}</p>}
-      {!loading && !user && <p role="alert" className="mt-3 text-sm text-destructive">Chưa kết nối được phiên học sinh. Em hãy tải lại trang để thử lại.</p>}
-      <button type="button" onClick={() => void send()} disabled={loading || !user || !validIdentity(identity) || status === 'sending'} className="mt-3 min-h-11 rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground disabled:opacity-50">{status === 'sending' ? 'Đang gửi…' : status === 'error' ? 'Gửi lại kết quả' : 'Gửi kết quả cho cô'}</button>
-      <p className="mt-2 text-xs text-muted-foreground">Chỉ khi hiện “Đã gửi kết quả cho cô” thì cô mới nhận được bài.</p>
+  // Bài tự gửi: học sinh đã khai tên từ đầu, nên lúc chờ chỉ cần một dòng, có lỗi mới hiện nút.
+  const automatic = autoSend && !!initialIdentity && validIdentity(initialIdentity);
+  const waiting = automatic && status !== 'error' && (loading || !!user);
+  return <section className="ex-send" aria-label="Gửi kết quả cho giáo viên">
+    {status === 'sent' ? <p role="status" className="ex-send__ok">✓ Đã gửi kết quả cho cô · {identity.studentName} · {identity.className}</p> : waiting ? <p>Đang gửi kết quả cho cô…</p> : <>
+      {!automatic && <><h3>Nộp kết quả cho cô</h3>
+      <p>Cô sẽ xem được điểm, từng câu trả lời và phần viết của em.</p>
+      <fieldset disabled={status === 'sending'}><StudentIdentityFields value={identity} onChange={setIdentity} /></fieldset></>}
+      {error && <p role="alert" className="ex-bad">{error}</p>}
+      {!loading && !user && <p role="alert" className="ex-bad">Chưa kết nối được phiên học sinh. Em hãy tải lại trang để thử lại.</p>}
+      <button type="button" onClick={() => void send()} disabled={loading || !user || !validIdentity(identity) || status === 'sending'} className={automatic ? 'ghost' : 'go'}>{status === 'sending' ? 'Đang gửi…' : status === 'error' ? 'Gửi lại kết quả' : 'Gửi kết quả cho cô'}</button>
+      {automatic && <details className="ex-more"><summary>Sửa tên hoặc lớp</summary><StudentIdentityFields value={identity} onChange={setIdentity} /></details>}
+      <p>Chỉ khi hiện “Đã gửi kết quả cho cô” thì cô mới nhận được bài.</p>
     </>}
   </section>;
 }

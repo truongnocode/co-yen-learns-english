@@ -1,6 +1,4 @@
 import { useState, useEffect, useCallback } from "react";
-import { motion } from "framer-motion";
-import { Play, Volume2 } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import { loadSGKData } from "@/data/loader";
 import type { MCQuestion, SGKData } from "@/data/types";
@@ -12,13 +10,11 @@ import { speakUS } from "@/lib/tts";
 import ExplanationBox from "@/components/ExplanationBox";
 import ExamReport from "@/components/ExamReport";
 import PageShell from "@/components/PageShell";
-import { Progress } from "@/components/ui/progress";
 import QuizSettingsBar, { type ReviewMode } from "@/components/QuizSettingsBar";
 import CountdownTimer from "@/components/CountdownTimer";
 import ReviewAllAnswers from "@/components/ReviewAllAnswers";
 import PageBack from "@/components/PageBack";
-
-const smooth = { duration: 0.5, ease: [0.22, 1, 0.36, 1] as const };
+import { Answers, LoadingPage, QuizScreen, SettingsButton } from "./learnParts";
 
 const DynamicTestPage = () => {
   const { user, profile } = useAuth();
@@ -115,169 +111,97 @@ const DynamicTestPage = () => {
     return analyzeDiagnostics(results);
   };
 
-  if (loading) return (
-    <PageShell><div className="flex items-center justify-center pt-40">
-      <motion.div animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-        className="w-8 h-8 border-3 border-primary border-t-transparent rounded-full" />
-    </div></PageShell>
-  );
+  if (loading) return <LoadingPage />;
+
+  // ─── Đang làm: mỗi màn một câu ───
+  const q = questions[current];
+  if (started && !finished && q) {
+    const instant = reviewMode === "instant";
+    return (
+      <QuizScreen
+        kick={`Tự tạo đề · Lớp ${grade}`}
+        index={current}
+        total={questions.length}
+        ask={q.q}
+        onSpeak={() => speakUS(q.q)}
+        top={timeLimit > 0 && <CountdownTimer minutes={timeLimit} onTimeUp={handleTimeUp} started={started && !finished} />}
+        bottom={instant && (
+          <button type="button" className="go" onClick={handleNext} disabled={selected === null}>
+            {selected === null ? "Em chọn một đáp án" : current < questions.length - 1 ? "Câu tiếp" : "Xem kết quả"}
+          </button>
+        )}
+      >
+        <Answers opts={q.opts} selected={selected} ans={q.ans} reveal={instant} onPick={handleSelect} />
+        {selected !== null && instant && (
+          <ExplanationBox
+            explain={q.explain}
+            isCorrect={selected === q.ans}
+            correctAnswer={q.opts[q.ans]}
+            correctIndex={q.ans}
+            opts={q.opts}
+            selectedIndex={selected}
+          />
+        )}
+      </QuizScreen>
+    );
+  }
 
   return (
     <PageShell>
-      <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-        <PageBack className="mb-6" />
-
-        {!started ? (
-          /* Setup screen */
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={smooth}>
-            <h1 className="font-display font-extrabold text-2xl text-foreground mb-1">Kiểm tra ngẫu nhiên</h1>
-            <p className="text-muted-foreground text-base mb-6">Tạo đề thi từ ngân hàng câu hỏi SGK Lớp {grade}</p>
-
-            {/* Question count */}
-            <div className="bg-card rounded-2xl p-5 mb-4 shadow-1 border border-border">
-              <label className="text-xs font-bold text-foreground block mb-3">Số câu hỏi</label>
-              <div className="flex gap-2">
-                {[10, 20, 30].map((n) => (
-                  <motion.button key={n} whileTap={{ scale: 0.95 }}
-                    onClick={() => setQuestionCount(n)}
-                    className={`flex-1 py-2.5 rounded-xl font-bold text-sm border transition-all ${
-                      questionCount === n ? "bg-primary text-primary-foreground border-transparent" : "bg-card border-border text-foreground"
-                    }`}>
-                    {n} câu
-                  </motion.button>
-                ))}
-              </div>
-            </div>
-
-            {/* Unit selection */}
-            <div className="bg-card rounded-2xl p-5 mb-6 shadow-1 border border-border">
-              <label className="text-xs font-bold text-foreground block mb-3">
-                Chọn Unit <span className="text-muted-foreground font-normal">(bỏ trống = tất cả)</span>
-              </label>
-              <div className="grid grid-cols-3 gap-2 sm:flex sm:flex-wrap">
-                {unitKeys.map((key) => {
-                  const isSelected = selectedUnits.includes(key);
-                  return (
-                    <motion.button key={key} whileTap={{ scale: 0.9 }}
-                      onClick={() => setSelectedUnits(isSelected ? selectedUnits.filter((k) => k !== key) : [...selectedUnits, key])}
-                      className={`px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap border transition-all ${
-                        isSelected ? "bg-accent text-accent-foreground border-transparent" : "bg-card border-border text-foreground"
-                      }`}>
-                      Unit {key}
-                    </motion.button>
-                  );
-                })}
-              </div>
-            </div>
-
-            <QuizSettingsBar
-              reviewMode={reviewMode}
-              onReviewModeChange={setReviewMode}
-              timeLimit={timeLimit}
-              onTimeLimitChange={setTimeLimit}
-            />
-
-            <motion.button whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}
-              onClick={startTest}
-              className="w-full bg-primary text-primary-foreground rounded-2xl py-4 font-display font-extrabold text-lg btn-press inline-flex items-center justify-center gap-2">
-              <Play className="h-5 w-5" /> Bắt đầu kiểm tra
-            </motion.button>
-          </motion.div>
-
-        ) : finished ? (
-          /* Results with diagnostics */
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={smooth}>
-            <h1 className="font-display font-extrabold text-2xl text-foreground mb-4">Kết quả kiểm tra</h1>
-            <ExamReport report={getReport()} />
+      <main className="nx-wrap">
+        <PageBack />
+        {finished ? (
+          <>
+            <h1 className="nx-title">Kết quả</h1>
+            <div style={{ marginTop: 20 }}><ExamReport report={getReport()} /></div>
             {reviewMode === "after" && (
               <ReviewAllAnswers
-                questions={questions.map((q, i) => ({
-                  q: q.q,
-                  opts: q.opts,
-                  ans: q.ans,
-                  explain: q.explain,
+                questions={questions.map((item, i) => ({
+                  q: item.q,
+                  opts: item.opts,
+                  ans: item.ans,
+                  explain: item.explain,
                   selected: answers[i],
                 }))}
               />
             )}
-            <motion.button whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}
-              onClick={() => { setStarted(false); setFinished(false); setQuestions([]); }}
-              className="w-full bg-primary text-primary-foreground rounded-2xl py-3.5 font-display font-extrabold shadow-1 mt-6">
-              Làm bài mới
-            </motion.button>
-          </motion.div>
-
-        ) : questions[current] ? (
-          /* Quiz mode */
-          <div>
-            <div className="flex items-center justify-between mb-4">
-              <span className="text-xs font-bold text-muted-foreground">Câu {current + 1}/{questions.length}</span>
-              {timeLimit > 0 && (
-                <CountdownTimer minutes={timeLimit} onTimeUp={handleTimeUp} started={started && !finished} />
-              )}
+            <div className="lp-center" style={{ marginTop: 30 }}>
+              <button type="button" className="go" onClick={() => { setStarted(false); setFinished(false); setQuestions([]); }}>Làm đề mới</button>
             </div>
-            <Progress value={((current + 1) / questions.length) * 100} className="h-2 mb-6 rounded-full" />
+          </>
+        ) : (
+          <>
+            <h1 className="nx-title">Tự tạo đề</h1>
+            <p className="nx-lead">Câu hỏi lấy từ sách lớp {grade}.</p>
 
-            <div className="bg-card rounded-2xl p-5 mb-4 shadow-1 border border-border">
-              <div className="flex items-start gap-3">
-                <p className="font-bold text-foreground flex-1 text-base">{questions[current].q}</p>
-                <button onClick={() => speakUS(questions[current].q)}
-                  className="p-2 rounded-full bg-primary/10 hover:bg-primary/20 transition-colors shrink-0">
-                  <Volume2 className="h-4 w-4 text-primary" />
-                </button>
-              </div>
+            <h2 className="lp-q">Mấy câu?</h2>
+            <div className="pills lp-tabs lp-tabs--left">
+              {[10, 20, 30].map((n) => (
+                <button key={n} type="button" className={`pill ${questionCount === n ? "on" : ""}`} aria-pressed={questionCount === n} onClick={() => setQuestionCount(n)}>{n} câu</button>
+              ))}
             </div>
 
-            <div className="space-y-2.5">
-              {questions[current].opts.map((opt, i) => {
-                const isCorrect = i === questions[current].ans;
-                const isSelected = selected === i;
-                let optStyle: string;
-                if (selected !== null) {
-                  if (reviewMode === "after") {
-                    optStyle = isSelected
-                      ? "bg-primary/10 border-primary text-primary"
-                      : "bg-card border-border text-muted-foreground";
-                  } else {
-                    optStyle = isCorrect ? "bg-success/10 border-success text-success" :
-                      isSelected ? "bg-destructive/10 border-destructive text-destructive" :
-                      "bg-card border-border text-muted-foreground";
-                  }
-                } else {
-                  optStyle = "bg-card border-border text-foreground hover:border-primary/40";
-                }
+            <h2 className="lp-q">Unit nào?<small>không chọn là lấy tất cả</small></h2>
+            <div className="pills lp-tabs lp-tabs--left">
+              {unitKeys.map((key) => {
+                const isSelected = selectedUnits.includes(key);
                 return (
-                  <motion.button key={i} whileTap={{ scale: 0.97 }}
-                    onClick={() => handleSelect(i)}
-                    className={`w-full text-left rounded-2xl px-5 py-3.5 font-bold text-sm border transition-all ${optStyle}`}>
-                    <span className="text-primary/60 mr-2">{String.fromCharCode(65 + i)}.</span>{opt}
-                  </motion.button>
+                  <button key={key} type="button" className={`pill num ${isSelected ? "on" : ""}`} aria-pressed={isSelected} aria-label={`Unit ${key}`}
+                    onClick={() => setSelectedUnits(isSelected ? selectedUnits.filter((k) => k !== key) : [...selectedUnits, key])}>{key}</button>
                 );
               })}
             </div>
 
-            {selected !== null && reviewMode === "instant" && (
-              <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3 }} className="mt-4">
-                <div className={`flex items-center gap-2 text-base font-medium ${selected === questions[current].ans ? "text-success" : "text-destructive"}`}>
-                  {selected === questions[current].ans ? "Chính xác!" : `Đáp án: ${String.fromCharCode(65 + questions[current].ans)}. ${questions[current].opts[questions[current].ans]}`}
-                </div>
-                <ExplanationBox
-                  explain={questions[current].explain}
-                  isCorrect={selected === questions[current].ans}
-                  correctAnswer={questions[current].opts[questions[current].ans]}
-                  correctIndex={questions[current].ans}
-                  opts={questions[current].opts}
-                  selectedIndex={selected}
-                />
-                <motion.button whileTap={{ scale: 0.95 }} onClick={handleNext}
-                  className="w-full mt-4 bg-primary text-primary-foreground py-3 rounded-2xl font-display font-bold text-sm">
-                  {current < questions.length - 1 ? "Câu tiếp theo" : "Xem kết quả"}
-                </motion.button>
-              </motion.div>
-            )}
-          </div>
-        ) : null}
-      </div>
+            <div className="flex items-center justify-center" style={{ marginTop: 40 }}>
+              <button type="button" className="go" style={{ minWidth: 220, marginRight: 14 }} onClick={startTest}>Bắt đầu</button>
+              <SettingsButton>
+                <QuizSettingsBar reviewMode={reviewMode} onReviewModeChange={setReviewMode} timeLimit={timeLimit} onTimeLimitChange={setTimeLimit} />
+              </SettingsButton>
+            </div>
+            <p className="lp-note lp-center">{reviewMode === "instant" ? "Xem đáp án từng câu" : "Xem đáp án khi nộp bài"} · {timeLimit > 0 ? `${timeLimit} phút` : "không hẹn giờ"}</p>
+          </>
+        )}
+      </main>
     </PageShell>
   );
 };

@@ -1,8 +1,7 @@
-import { useState, useEffect, useRef, useCallback } from "react";
+import { useState, useEffect, useRef, useCallback, type CSSProperties } from "react";
 import { createPortal } from "react-dom";
 import { useParams } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
-import { Camera, BookOpen, Zap, ClipboardList, Video, Hand } from "lucide-react";
+import { Check, Clock, X } from "lucide-react";
 import PageShell from "@/components/PageShell";
 import PageBack from "@/components/PageBack";
 import { useAudio } from "@/lib/useAudio";
@@ -10,68 +9,63 @@ import { speakUS } from "@/lib/tts";
 import { loadSGKData, loadGrade10Vocab, loadGrade10Grammar, loadGrade10Tests } from "@/data/loader";
 import { collectCameraQuestions, type CameraQuestion } from "@/lib/cameraQuestions";
 import type { SGKData } from "@/data/types";
+import { Emo, Waiting, orn, ornSize } from "@/noel/ui";
+import { EndScreen, LostPage } from "./learnParts";
 
-const smooth = { duration: 0.7, ease: [0.22, 1, 0.36, 1] as const };
+/** Thanh đầy dần bằng scaleX (không làm bố cục tính lại). */
+const fillTo = (ratio: number): CSSProperties => ({ transform: `scaleX(${Math.max(0, Math.min(ratio, 1))})` });
 
 // ---- Per-grade config for curriculum-appropriate content ----
 const gradeCamera: Record<number, {
-  title: string; desc: string;
+  title: string;
   vocabLabel: string; vocabDesc: string;
   grammarLabel: string; grammarDesc: string;
   unitLabel: string;
 }> = {
   3: {
     title: "Lớp 3 · iLearn Smart Start",
-    desc: "Ôn từ vựng và mẫu câu đầu tiên qua cử chỉ — vui và dễ cho lớp 3",
     vocabLabel: "Từ vựng", vocabDesc: "Anh ↔ Việt · Từ vựng cơ bản",
     grammarLabel: "Ngữ pháp", grammarDesc: "Câu ngắn · Mẫu câu nền tảng",
     unitLabel: "Chọn Unit",
   },
   4: {
     title: "Lớp 4 · iLearn Smart Start",
-    desc: "Ôn từ vựng và ngữ pháp cơ bản qua cử chỉ — phù hợp chương trình lớp 4",
     vocabLabel: "Từ vựng", vocabDesc: "Anh ↔ Việt · Dịch nghĩa từ",
     grammarLabel: "Ngữ pháp", grammarDesc: "Câu đơn giản · Ngữ pháp cơ bản",
     unitLabel: "Chọn Unit",
   },
   5: {
     title: "Lớp 5 · iLearn Smart Start",
-    desc: "Củng cố từ vựng và mẫu câu qua vận động — chuẩn bị lên cấp 2",
     vocabLabel: "Từ vựng", vocabDesc: "Anh ↔ Việt · Chủ đề quen thuộc",
     grammarLabel: "Ngữ pháp", grammarDesc: "Câu đơn giản · Thì hiện tại",
     unitLabel: "Chọn Unit",
   },
   6: {
     title: "Lớp 6 · SGK Global Success",
-    desc: "Ôn từ vựng và ngữ pháp cơ bản qua cử chỉ — phù hợp chương trình lớp 6",
     vocabLabel: "Từ vựng", vocabDesc: "Anh ↔ Việt · Dịch nghĩa từ",
     grammarLabel: "Ngữ pháp", grammarDesc: "Thì hiện tại · Câu đơn giản",
     unitLabel: "Chọn Unit",
   },
   7: {
     title: "Lớp 7 · SGK Global Success",
-    desc: "Luyện từ vựng theo chủ đề và ngữ pháp nâng cao qua cử chỉ cơ thể",
     vocabLabel: "Từ vựng", vocabDesc: "Anh ↔ Việt · Chủ đề mở rộng",
     grammarLabel: "Ngữ pháp", grammarDesc: "So sánh · Thì quá khứ",
     unitLabel: "Chọn Unit",
   },
   8: {
     title: "Lớp 8 · SGK Global Success",
-    desc: "Củng cố vốn từ và cấu trúc ngữ pháp phức tạp hơn qua vận động",
     vocabLabel: "Từ vựng", vocabDesc: "Anh ↔ Việt · Từ nâng cao",
     grammarLabel: "Ngữ pháp", grammarDesc: "Câu bị động · Mệnh đề quan hệ",
     unitLabel: "Chọn Unit",
   },
   9: {
     title: "Lớp 9 · Ôn thi vào 10",
-    desc: "Tổng ôn từ vựng và ngữ pháp trọng tâm — sẵn sàng cho kỳ thi vào lớp 10!",
     vocabLabel: "Từ vựng", vocabDesc: "Anh ↔ Việt · Trọng tâm thi",
     grammarLabel: "Ngữ pháp", grammarDesc: "Tổng hợp · Đề thi thử",
     unitLabel: "Chọn Unit",
   },
   10: {
     title: "Lớp 10 · Chuyên đề",
-    desc: "Trắc nghiệm từ vựng, ngữ pháp và đề thi chuyên sâu qua camera",
     vocabLabel: "Từ vựng", vocabDesc: "Trắc nghiệm A/B chuyên đề",
     grammarLabel: "Ngữ pháp", grammarDesc: "Trắc nghiệm A/B nâng cao",
     unitLabel: "Chọn đề thi",
@@ -417,153 +411,64 @@ function CameraOverlay({
   };
 
   const q = questions[currentQ] || { text: "", optA: "", optB: "", correct: "A" as const };
-  const timerPercent = (timeLeft / 15) * 100;
+  const urgent = timeLeft <= 5;
+  const hold = fillTo(gestureHoldTime / 1.5);
+  const option = (key: "A" | "B") => (
+    <div className={`lp-cam__opt ${detectedGesture === key ? "on" : ""}`}>
+      <span className={orn(key === "A" ? "ice" : "pink")} style={ornSize(66)}>{key}</span>
+      <b>{key === "A" ? q.optA : q.optB}</b>
+      <small>{key === "A" ? "Tay trái, nghiêng trái" : "Tay phải, nghiêng phải"}</small>
+      <div className="lp-cam__hold"><i style={hold} /></div>
+    </div>
+  );
 
   return createPortal(
-    <div className="fixed inset-0 z-[9999] flex flex-col bg-background text-foreground">
-      {/* Header */}
-      <div className="flex items-center justify-between gap-2 px-5 py-2.5 bg-card border-b border-border shrink-0">
-        <div className="font-bold text-sm">
-          <span className="text-muted-foreground">Score:</span> {score}/{questions.length}
+    <div className="nx lp-cam">
+      <div className="lp-cam__top">
+        <span style={{ minWidth: 76 }}>Câu {Math.min(currentQ + 1, questions.length)}/{questions.length}</span>
+        <span className={`lp-cam__time ${urgent ? "hot" : ""}`}>{timeLeft}s</span>
+        <span className="flex items-center"><span style={{ marginRight: 12 }}>Đúng {score}</span>
+          <button type="button" className="round" onClick={handleClose} aria-label="Đóng"><X className="h-5 w-5" aria-hidden /></button>
+        </span>
+      </div>
+      <div className={`lp-cam__bar ${urgent ? "hot" : ""}`}><i style={fillTo(timeLeft / 15)} /></div>
+
+      <div className="lp-cam__q" aria-live="polite">{phase !== "countdown" && phase !== "finished" ? q.text : null}</div>
+
+      {/* A | Camera | B — điện thoại dọc: camera ở trên, A và B ở dưới */}
+      <div className="lp-cam__body">
+        {option("A")}
+        <div className="lp-cam__vid">
+          <video ref={videoRef} playsInline muted />
+          <canvas ref={canvasRef} width={640} height={480} />
+          {!cameraReady && <p className="mid">Đang mở camera…</p>}
+          {cameraReady && !poseReady && !poseError && <p>Đang tải phần nhận cử chỉ…</p>}
+          {poseError && <p role="alert">{poseError}</p>}
         </div>
-        <div className={`text-xl font-extrabold tabular-nums min-w-[70px] text-center ${timeLeft <= 5 ? "text-destructive animate-pulse" : "text-primary"}`}>
-          {timeLeft}s
-        </div>
-        <div className="flex items-center gap-3">
-          <span className="text-sm font-semibold text-muted-foreground">{currentQ + 1}/{questions.length}</span>
-          <button onClick={handleClose} className="w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center rounded-xl bg-card border border-border hover:bg-destructive/15 hover:text-destructive transition-colors text-lg">
-            ✕
-          </button>
-        </div>
+        {option("B")}
       </div>
 
-      {/* Countdown */}
-      <AnimatePresence>
-        {phase === "countdown" && (
-          <motion.div
-            initial={{ scale: 0.3, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 2, opacity: 0 }}
-            className="fixed inset-0 z-[10000] flex items-center justify-center"
-          >
-            <span className="text-8xl font-black text-primary drop-shadow-lg">{countdown || "GO!"}</span>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {phase === "countdown" && (
+        <div className="lp-cam__over"><span key={countdown} className="lp-cam__go">{countdown || "Bắt đầu!"}</span></div>
+      )}
 
-      {/* Question */}
-      {phase !== "countdown" && phase !== "finished" && (
-        <div className="text-center px-5 py-3 bg-card border-b border-border shrink-0">
-          <div className="text-xs text-primary font-bold uppercase tracking-widest mb-1">Câu {currentQ + 1}</div>
-          <div className="text-lg sm:text-2xl font-extrabold leading-relaxed max-w-3xl mx-auto px-5 py-3 bg-card rounded-2xl border border-border shadow-1 break-words">
-            {q.text}
+      {resultPopup && (
+        <div className="lp-cam__over" role="status">
+          <div className={`lp-cam__res ${resultPopup.type}`}>
+            {resultPopup.type === "correct" ? <Check aria-hidden /> : resultPopup.type === "wrong" ? <X aria-hidden /> : <Clock aria-hidden />}
+            {resultPopup.type === "correct" ? "Chính xác!" : resultPopup.type === "wrong" ? "Chưa đúng" : "Hết giờ!"}
+            {resultPopup.type !== "correct" && <small>Đáp án: {resultPopup.correctAnswer}. {resultPopup.correctAnswer === "A" ? q.optA : q.optB}</small>}
           </div>
         </div>
       )}
 
-      {/* Body: A | Camera | B */}
-      <div className="flex-1 flex items-stretch gap-4 px-5 py-4 min-h-0 portrait:flex-col max-sm:gap-2 max-sm:px-2">
-        {/* Option A */}
-        <div className={`flex-1 flex flex-col items-center justify-center text-center p-5 rounded-2xl font-bold text-xl transition-all duration-300
-          ${detectedGesture === "A" ? "bg-primary text-primary-foreground shadow-2 scale-[1.03]" : "bg-card border-2 border-border text-foreground"}`}>
-          <span className="text-3xl sm:text-4xl flex-1 flex items-center justify-center py-4 break-words min-w-0">{q.optA}</span>
-          <div className="text-xs opacity-60 border-t border-border pt-2 w-full flex items-center justify-center gap-1.5">
-            <Hand className="h-4 w-4 opacity-60" /> Tay trái / Nghiêng trái
-          </div>
-          {detectedGesture === "A" && (
-            <div className="w-full h-1.5 bg-white/30 rounded-full mt-2 overflow-hidden">
-              <div className="h-full bg-white rounded-full transition-all duration-100" style={{ width: `${Math.min(gestureHoldTime / 1.5, 1) * 100}%` }} />
-            </div>
-          )}
+      {phase === "finished" && finalScore && (
+        <div className="lp-cam__over lp-cam__over--fin">
+          <EndScreen score={finalScore.score} total={finalScore.total} title={finalScore.score >= finalScore.total * 0.7 ? "Giỏi lắm!" : "Cố thêm chút nữa nhé!"}>
+            <button type="button" className="go" onClick={handleClose}>Xong rồi</button>
+          </EndScreen>
         </div>
-
-        {/* Camera feed */}
-        <div className="w-[260px] min-w-[180px] shrink-0 relative rounded-2xl overflow-hidden border-2 border-border self-center bg-muted shadow-1 portrait:w-[100px] portrait:min-w-[80px] portrait:h-[75px] portrait:order-first">
-          <video ref={videoRef} className="w-full h-full object-cover" style={{ transform: "scaleX(-1)" }} playsInline muted />
-          <canvas ref={canvasRef} className="absolute inset-0 w-full h-full" width={640} height={480} style={{ transform: "scaleX(-1)" }} />
-          {!cameraReady && (
-            <div className="absolute inset-0 flex items-center justify-center text-muted-foreground">
-              <motion.div animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-                className="w-8 h-8 border-3 border-primary border-t-transparent rounded-full" />
-            </div>
-          )}
-          {cameraReady && !poseReady && !poseError && (
-            <div className="absolute bottom-0 inset-x-0 bg-black/60 text-white text-[10px] text-center py-1">
-              Đang tải AI...
-            </div>
-          )}
-          {poseError && (
-            <div className="absolute bottom-0 inset-x-0 bg-destructive text-destructive-foreground text-[10px] text-center py-1">
-              {poseError}
-            </div>
-          )}
-        </div>
-
-        {/* Option B */}
-        <div className={`flex-1 flex flex-col items-center justify-center text-center p-5 rounded-2xl font-bold text-xl transition-all duration-300
-          ${detectedGesture === "B" ? "bg-primary text-primary-foreground shadow-2 scale-[1.03]" : "bg-card border-2 border-border text-foreground"}`}>
-          <span className="text-3xl sm:text-4xl flex-1 flex items-center justify-center py-4 break-words min-w-0">{q.optB}</span>
-          <div className="text-xs opacity-60 border-t border-border pt-2 w-full flex items-center justify-center gap-1.5">
-            <Hand className="h-4 w-4 opacity-60 -scale-x-100" /> Tay phải / Nghiêng phải
-          </div>
-          {detectedGesture === "B" && (
-            <div className="w-full h-1.5 bg-white/30 rounded-full mt-2 overflow-hidden">
-              <div className="h-full bg-white rounded-full transition-all duration-100" style={{ width: `${Math.min(gestureHoldTime / 1.5, 1) * 100}%` }} />
-            </div>
-          )}
-        </div>
-      </div>
-
-      {/* Timer bar */}
-      <div className="h-1.5 bg-muted shrink-0">
-        <div className={`h-full rounded-r-sm transition-[width] duration-100 ${timeLeft <= 5 ? "bg-destructive" : "bg-primary"}`} style={{ width: `${timerPercent}%` }} />
-      </div>
-
-      {/* Result popup */}
-      <AnimatePresence>
-        {resultPopup && (
-          <motion.div
-            initial={{ scale: 0.3, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.8, opacity: 0 }}
-            className={`fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-[10000] w-[380px] max-w-[85vw] rounded-2xl overflow-hidden shadow-2 border border-border text-center pointer-events-none
-              ${resultPopup.type === "correct" ? "bg-success text-success-foreground" : resultPopup.type === "wrong" ? "bg-destructive text-destructive-foreground" : "bg-warning text-warning-foreground"}`}
-          >
-            <div className="text-4xl pt-6 pb-1">
-              {resultPopup.type === "correct" ? "✓" : resultPopup.type === "wrong" ? "✗" : "⏰"}
-            </div>
-            <div className="text-2xl font-extrabold px-6 pb-3">
-              {resultPopup.type === "correct" ? "Chính xác!" : resultPopup.type === "wrong" ? "Sai rồi!" : "Hết giờ!"}
-            </div>
-            {resultPopup.type !== "correct" && (
-              <div className="text-base font-semibold px-5 pb-5 border-t border-white/20 pt-3 mx-5">
-                Đáp án: {resultPopup.correctAnswer}
-              </div>
-            )}
-          </motion.div>
-        )}
-      </AnimatePresence>
-
-      {/* Final score */}
-      <AnimatePresence>
-        {phase === "finished" && finalScore && (
-          <motion.div
-            initial={{ scale: 0.3, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
-            className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-[10001] bg-card rounded-2xl p-10 text-center shadow-2 border border-border"
-          >
-            <h2 className="text-2xl font-extrabold mb-1">Kết quả</h2>
-            <div className="text-6xl font-black text-primary leading-tight">{finalScore.score}/{finalScore.total}</div>
-            <div className="mt-2 text-muted-foreground">{Math.round((finalScore.score / finalScore.total) * 100)}%</div>
-            <div className="w-48 h-1.5 bg-muted rounded-full mx-auto mt-3 overflow-hidden">
-              <motion.div
-                initial={{ width: 0 }} animate={{ width: `${(finalScore.score / finalScore.total) * 100}%` }}
-                transition={{ duration: 1.5, ease: "easeOut" }}
-                className="h-full bg-primary rounded-full"
-              />
-            </div>
-            <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} onClick={handleClose}
-              className="mt-6 px-10 py-3 bg-primary text-primary-foreground rounded-2xl font-display font-extrabold shadow-1">
-              Đóng
-            </motion.button>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      )}
     </div>,
     document.body,
   );
@@ -634,127 +539,38 @@ const CameraPage = () => {
     });
   }
 
-  if (loading) {
-    return (
-      <PageShell>
-        <div className="flex items-center justify-center pt-40">
-          <motion.div animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-            className="w-8 h-8 border-3 border-primary border-t-transparent rounded-full" />
-        </div>
-      </PageShell>
-    );
-  }
-
-  if (error) {
-    return (
-      <PageShell>
-        <div className="text-center pt-40 text-destructive">Lỗi: {error}</div>
-      </PageShell>
-    );
-  }
+  if (loading) return <PageShell><Waiting /></PageShell>;
+  if (error) return <LostPage title={`Chưa tải được bài: ${error}`} />;
 
   return (
     <PageShell>
-      <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-        {/* Navigation */}
-        <PageBack className="mb-6" />
+      <main className="nx-wrap">
+        <PageBack />
+        <h1 className="nx-title">Giơ tay chọn đáp án</h1>
+        <p className="nx-lead">{gcfg.title}</p>
 
-        {/* Hero */}
-        <motion.div
-          initial={{ opacity: 0, y: 20, filter: "blur(6px)" }}
-          animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-          transition={smooth}
-          className="relative rounded-2xl overflow-hidden shadow-2 mb-8 bg-accent2 text-accent2-foreground"
-        >
-          <div className="relative z-10 p-8">
-            <div className="inline-flex items-center gap-2 bg-accent2-foreground/15 rounded-xl px-4 py-1.5 mb-3">
-              <Camera className="h-4 w-4" />
-              <span className="text-xs font-extrabold uppercase tracking-wider">Camera tương tác</span>
-            </div>
-            <h1 className="font-display font-extrabold text-3xl mb-2">Học bằng cử chỉ cơ thể</h1>
-            <p className="text-base opacity-90 max-w-lg mb-1">{gcfg.title}</p>
-            <p className="text-sm opacity-75 max-w-lg">{gcfg.desc}</p>
-          </div>
-        </motion.div>
+        <div className="lp-hands">
+          <div><span className={orn("ice")}>A</span><b>Tay trái</b><small>hoặc nghiêng đầu sang trái</small></div>
+          <div><span className={orn("pink")}>B</span><b>Tay phải</b><small>hoặc nghiêng đầu sang phải</small></div>
+        </div>
+        <p className="lp-note lp-center">Giữ yên <b>1,5 giây</b> để chọn. Mỗi câu <b>15 giây</b>, nhiều nhất 20 câu.</p>
 
-        {/* Instructions */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ ...smooth, delay: 0.1 }}
-          className="bg-card rounded-2xl p-6 shadow-1 border border-border mb-6"
-        >
-          <h3 className="font-display font-extrabold text-lg mb-3 flex items-center gap-2">
-            <Video className="h-5 w-5 text-primary" /> Hướng dẫn
-          </h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-base text-muted-foreground">
-            <div className="flex items-start gap-2.5 bg-primary/5 rounded-xl p-3">
-              <span className="text-lg">🤚</span>
-              <div><strong className="text-foreground">Chọn A:</strong> Giơ tay trái hoặc nghiêng đầu sang trái</div>
-            </div>
-            <div className="flex items-start gap-2.5 bg-primary/5 rounded-xl p-3">
-              <span className="text-lg">✋</span>
-              <div><strong className="text-foreground">Chọn B:</strong> Giơ tay phải hoặc nghiêng đầu sang phải</div>
-            </div>
-            <div className="flex items-start gap-2.5 bg-primary/5 rounded-xl p-3">
-              <span className="text-lg">⏱️</span>
-              <div><strong className="text-foreground">Giữ 1.5 giây</strong> để xác nhận câu trả lời</div>
-            </div>
-            <div className="flex items-start gap-2.5 bg-primary/5 rounded-xl p-3">
-              <span className="text-lg">⏰</span>
-              <div><strong className="text-foreground">15 giây</strong> mỗi câu · Tối đa 20 câu</div>
-            </div>
-          </div>
-        </motion.div>
+        <div className="lp-two">
+          <button type="button" onClick={() => startGame("vocab", null)}><span className={orn("gold")}><Emo name="books" /></span><b>{gcfg.vocabLabel}</b><small>{gcfg.vocabDesc}</small></button>
+          <button type="button" onClick={() => startGame("grammar", null)}><span className={orn("violet")}><Emo name="pencil" /></span><b>{gcfg.grammarLabel}</b><small>{gcfg.grammarDesc}</small></button>
+        </div>
 
-        {/* Mode selection */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ ...smooth, delay: 0.2 }}
-          className="mb-6"
-        >
-          <h3 className="font-display font-extrabold text-lg mb-3">Chọn chế độ</h3>
-          <div className="grid grid-cols-2 gap-3">
-            <motion.button whileHover={{ scale: 1.03, y: -2 }} whileTap={{ scale: 0.97 }}
-              onClick={() => startGame("vocab", null)}
-              className="bg-accent text-accent-foreground rounded-2xl p-5 text-left shadow-1 transition-all hover:-translate-y-0.5 hover:shadow-2">
-              <BookOpen className="h-7 w-7 mb-2 opacity-80" />
-              <div className="font-display font-extrabold text-lg">{gcfg.vocabLabel}</div>
-              <div className="opacity-80 text-sm mt-1">{gcfg.vocabDesc}</div>
-            </motion.button>
-            <motion.button whileHover={{ scale: 1.03, y: -2 }} whileTap={{ scale: 0.97 }}
-              onClick={() => startGame("grammar", null)}
-              className="bg-accent2 text-accent2-foreground rounded-2xl p-5 text-left shadow-1 transition-all hover:-translate-y-0.5 hover:shadow-2">
-              <Zap className="h-7 w-7 mb-2 opacity-80" />
-              <div className="font-display font-extrabold text-lg">{gcfg.grammarLabel}</div>
-              <div className="opacity-80 text-sm mt-1">{gcfg.grammarDesc}</div>
-            </motion.button>
-          </div>
-        </motion.div>
-
-        {/* Test/Unit selection */}
         {selectionItems.length > 0 && (
-          <motion.div
-            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ ...smooth, delay: 0.3 }}
-          >
-            <h3 className="font-display font-extrabold text-lg mb-3 flex items-center gap-2">
-              <ClipboardList className="h-5 w-5 text-primary" />
-              {gcfg.unitLabel}
-            </h3>
-            <div className="grid grid-cols-3 sm:grid-cols-5 gap-2.5">
-              {selectionItems.map((item, i) => (
-                <motion.button
-                  key={item.key}
-                  initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }}
-                  transition={{ ...smooth, delay: 0.3 + i * 0.03 }}
-                  whileHover={{ scale: 1.05, y: -2 }} whileTap={{ scale: 0.95 }}
-                  onClick={() => startGame(isGrade10 ? "test" : "g6unit", item.key)}
-                  className="bg-primary text-primary-foreground rounded-2xl py-3.5 px-2 font-display font-bold text-sm shadow-1 transition-all hover:-translate-y-0.5 hover:shadow-2"
-                >
-                  {item.label}
-                </motion.button>
+          <>
+            <h2 className="lp-q lp-center">{gcfg.unitLabel}</h2>
+            <div className="pills lp-tabs">
+              {selectionItems.map((item) => (
+                <button key={item.key} type="button" className="pill num" aria-label={isGrade10 ? item.label : `Unit ${item.label}`} onClick={() => startGame(isGrade10 ? "test" : "g6unit", item.key)}>{item.label}</button>
               ))}
             </div>
-          </motion.div>
+          </>
         )}
-      </div>
+      </main>
 
       {/* Camera overlay portal */}
       {showOverlay && questions.length > 0 && (

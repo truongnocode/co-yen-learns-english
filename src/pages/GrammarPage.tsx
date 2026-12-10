@@ -1,13 +1,20 @@
 import { useParams, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
 import { loadSGKData } from "@/data/loader";
 import { type SGKUnit } from "@/data/types";
 import PageShell from "@/components/PageShell";
 import PageBack from "@/components/PageBack";
-import Breadcrumb from "@/components/Breadcrumb";
+import { LoadingPage, LostPage } from "./learnParts";
 
-const smooth = { duration: 0.7, ease: [0.22, 1, 0.36, 1] as const };
+/** Bài ghi một đoạn dài: xuống dòng trước mỗi nhãn «Cấu trúc:», «Ví dụ:»… cho dễ đọc. */
+const splitLabels = (notes: string) =>
+  notes.includes("\n") ? notes : notes.replace(/([.?!)])\s+(?=\p{Lu}[^.?!:]{1,45}:\s)/gu, "$1\n");
+
+/** In đậm nhãn đầu dòng. */
+const withLabel = (line: string) => {
+  const m = /^([^.?!:"]{2,60}:)(\s.+)$/.exec(line);
+  return m ? <><b>{m[1]}</b>{m[2]}</> : line;
+};
 
 const GrammarPage = () => {
   const { gradeId, unitKey } = useParams();
@@ -20,20 +27,8 @@ const GrammarPage = () => {
     loadSGKData(grade).then(data => setUnit(data.units[unitKey!] || null)).finally(() => setLoading(false));
   }, [grade, unitKey]);
 
-  if (loading) return (
-    <PageShell withNavbar={false}>
-      <div className="flex items-center justify-center pt-40">
-        <motion.div animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-          className="w-8 h-8 border-3 border-primary border-t-transparent rounded-full" />
-      </div>
-    </PageShell>
-  );
-
-  if (!unit) return (
-    <PageShell withNavbar={false}>
-      <div className="flex items-center justify-center pt-40 text-muted-foreground">Không tìm thấy bài học.</div>
-    </PageShell>
-  );
+  if (loading) return <LoadingPage />;
+  if (!unit) return <LostPage title="Không tìm thấy bài học" />;
 
   const parseNotes = (notes: string) => {
     // Split by newline sections for detailed grammar notes
@@ -77,66 +72,39 @@ const GrammarPage = () => {
     return sections;
   };
 
-  const notes = parseNotes(unit.grammar_notes);
+  const notes = parseNotes(splitLabels(unit.grammar_notes));
 
   return (
     <PageShell withNavbar={false}>
-      <div className="max-w-3xl mx-auto w-full px-5 pt-12 pb-20">
-        <PageBack className="mb-4" />
-        <div className="mb-6">
-          <p className="font-display font-extrabold text-sm text-foreground">Unit {unitKey} — {unit.title}</p>
-          <p className="text-xs text-muted-foreground">Ngữ pháp</p>
-        </div>
-        <Breadcrumb />
+      <main className="lp">
+        <PageBack className="self-start" />
+        <p className="nx-lead" style={{ margin: "14px 0 6px" }}>Unit {unitKey} · {unit.title}</p>
+        <h1 className="nx-title">Ngữ pháp</h1>
+        <ul className="lp-points">
+          {unit.grammar.map((g, i) => <li key={i}>{g}</li>)}
+        </ul>
 
-        {/* Grammar topics */}
-        <motion.div initial={{ opacity: 0, y: 15, filter: "blur(6px)" }} animate={{ opacity: 1, y: 0, filter: "blur(0px)" }} transition={smooth}
-          className="flex flex-wrap gap-2 mb-6">
-          {unit.grammar.map((g, i) => (
-            <span key={i} className="bg-primary text-primary-foreground text-xs font-bold px-3 py-1.5 rounded-full">{g}</span>
+        <div className="lp-sheet lp-read nx-light">
+          {notes.map((n, i) => (
+            <section key={i}>
+              {n.heading && <h2>{n.heading}</h2>}
+              {n.body.split("\n").map((line, j) => {
+                const trimmed = line.trim();
+                if (!trimmed) return null;
+                // Highlight examples (lines starting with - or Ví dụ or Ex:)
+                const isExample = /^[-–•]/.test(trimmed) || /^(Ví dụ|Ex|E\.g)/i.test(trimmed);
+                // Highlight formulas (lines with + or →)
+                const isFormula = /^(S\s*\+|If\s*\+|\(\+\)|\(-\)|\(\?\))/.test(trimmed);
+                return <p key={j} className={isFormula ? "rule" : isExample ? "eg" : undefined}>{withLabel(trimmed)}</p>;
+              })}
+            </section>
           ))}
-        </motion.div>
+        </div>
 
-        {/* Grammar notes */}
-        <motion.div initial={{ opacity: 0, y: 20, filter: "blur(6px)" }} animate={{ opacity: 1, y: 0, filter: "blur(0px)" }} transition={{ ...smooth, delay: 0.1 }}
-          className="bg-card rounded-2xl p-6 border border-border shadow-1 mb-8">
-          <h3 className="font-display font-extrabold text-lg text-foreground mb-4">📖 Ghi nhớ ngữ pháp</h3>
-          <div className="space-y-4">
-            {notes.map((n, i) => (
-              <div key={i}>
-                {n.heading && <p className="font-bold text-primary text-sm mb-1">{n.heading}</p>}
-                <div className="text-muted-foreground text-sm leading-relaxed space-y-1">
-                  {n.body.split("\n").map((line, j) => {
-                    const trimmed = line.trim();
-                    if (!trimmed) return null;
-                    // Highlight examples (lines starting with - or Ví dụ or Ex:)
-                    const isExample = /^[-–•]/.test(trimmed) || /^(Ví dụ|Ex|E\.g)/i.test(trimmed);
-                    // Highlight formulas (lines with + or →)
-                    const isFormula = /^(S\s*\+|If\s*\+|\(\+\)|\(-\)|\(\?\))/.test(trimmed);
-                    return (
-                      <p key={j} className={
-                        isFormula ? "font-mono text-xs bg-primary/5 px-2 py-1 rounded-lg text-primary/80 break-words whitespace-pre-wrap" :
-                        isExample ? "pl-3 border-l-2 border-primary/20 text-foreground/80" : ""
-                      }>
-                        {trimmed}
-                      </p>
-                    );
-                  })}
-                </div>
-              </div>
-            ))}
-          </div>
-        </motion.div>
-
-        <motion.button
-          initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ ...smooth, delay: 0.2 }}
-          whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}
-          onClick={() => navigate(`/grade/${gradeId}/exercises/${unitKey}`)}
-          className="w-full btn-press bg-primary text-primary-foreground rounded-2xl py-4 font-display font-extrabold text-center shadow-1"
-        >
-          Làm bài tập trắc nghiệm ({unit.exercises.length} câu)
-        </motion.button>
-      </div>
+        <div className="lp-center" style={{ marginTop: 30 }}>
+          <button type="button" className="go" onClick={() => navigate(`/grade/${gradeId}/exercises/${unitKey}`)}>Làm {unit.exercises.length} câu bài tập</button>
+        </div>
+      </main>
     </PageShell>
   );
 };

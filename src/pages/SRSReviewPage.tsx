@@ -1,18 +1,17 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
-import { ThumbsDown, Minus, ThumbsUp } from "lucide-react";
+import { Eye, Minus, ThumbsDown, ThumbsUp } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import { getProgress } from "@/lib/progress";
 import { loadSGKData } from "@/data/loader";
 import { getDueWords, updateSRS, initSRSItems, type SRSItem } from "@/lib/srs";
-import type { VocabItem } from "@/data/types";
+import { wordTypeLabels, type VocabItem } from "@/data/types";
 import { speakUS } from "@/lib/tts";
-import PageShell from "@/components/PageShell";
-import PageBack from "@/components/PageBack";
+import { getEmoji } from "@/data/emojiMap";
 import { doc, updateDoc } from "firebase/firestore";
 import { db } from "@/lib/firebase";
-
+import { ORN_COLORS, orn, ornSize } from "@/noel/ui";
+import { Bulbs, EndScreen, LearnPage, LoadingPage } from "./learnParts";
 
 const SRSReviewPage = () => {
   const navigate = useNavigate();
@@ -67,107 +66,59 @@ const SRSReviewPage = () => {
     }
   };
 
-  if (loading) return (
-    <PageShell><div className="flex items-center justify-center pt-40">
-      <motion.div animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-        className="w-8 h-8 border-3 border-primary border-t-transparent rounded-full" />
-    </div></PageShell>
-  );
+  if (loading) return <LoadingPage />;
 
   const item = current >= 0 ? dueItems[current] : null;
   const vocab = item ? vocabMap.get(item.word) : null;
   const isFinished = current < 0 || dueItems.length === 0;
 
   return (
-    <PageShell>
-      <div className="max-w-3xl mx-auto px-5 pt-28 pb-20">
-        <PageBack className="mb-4" />
-
-        {!isFinished && (
-          <div className="flex mb-6">
-            <span className="ml-auto text-xs bg-primary text-primary-foreground px-3 py-1.5 rounded-full font-bold">
-              {current + 1}/{dueItems.length}
-            </span>
+    <LearnPage title="Ôn từ sắp quên" sub={dueItems.length > 0 ? `${dueItems.length} từ cần ôn hôm nay` : undefined}>
+      <div className="lp-body">
+        {isFinished ? (
+          <EndScreen
+            score={reviewed}
+            total={Math.max(dueItems.length, 1)}
+            big={reviewed}
+            unit="từ đã ôn"
+            stars={3}
+            title={dueItems.length === 0 ? "Hôm nay không có từ cần ôn" : "Ôn xong rồi!"}
+            text="Hẹn em ngày mai nhé!"
+          >
+            <button type="button" className="go" onClick={() => navigate("/dashboard")}>Về đường đi</button>
+          </EndScreen>
+        ) : vocab ? (
+          <div className="lp-flow">
+            <Bulbs total={dueItems.length} current={current} />
+            <div className="lp-mid lp-fc">
+              <button type="button" className="lp-word" onClick={() => { setFlipped(!flipped); if (!flipped) speakUS(vocab.en); }} aria-label={`${vocab.en}. Lật thẻ`}>
+                <span className={orn(ORN_COLORS[current % ORN_COLORS.length])} style={ornSize(116)}>{getEmoji(vocab.en) ?? vocab.en[0].toUpperCase()}</span>
+                <span className={`fc__word ${vocab.en.length > 18 ? "w3" : vocab.en.length > 9 ? "w2" : ""}`}>{vocab.en}</span>
+                {vocab.ipa && <span className="fc__ipa">{vocab.ipa}</span>}
+                <span className="kind">{wordTypeLabels[vocab.type] || vocab.type}</span>
+              </button>
+              <div className="fc__vi" aria-live="polite">
+                {flipped
+                  ? <button type="button" className="lp-mean" onClick={() => setFlipped(false)}>{vocab.vi}</button>
+                  : <button type="button" className="ghost" onClick={() => { setFlipped(true); speakUS(vocab.en); }}><Eye aria-hidden />Lật xem nghĩa</button>}
+              </div>
+              {/* Chỉ chấm sau khi lật; giữ chỗ để bố cục không nhảy. */}
+              <div className="fc__acts" style={flipped ? undefined : { visibility: "hidden" }}>
+                <button type="button" onClick={() => handleRate(1)}><span className={orn("red")}><ThumbsDown className="ico" aria-hidden /></span>Khó</button>
+                <button type="button" onClick={() => handleRate(3)}><span className={orn("gold")}><Minus className="ico" aria-hidden /></span>Vừa</button>
+                <button type="button" onClick={() => handleRate(5)}><span className={orn("pine")}><ThumbsUp className="ico" aria-hidden /></span>Dễ</button>
+              </div>
+            </div>
+          </div>
+        ) : (
+          // Từ ôn của lớp cũ, sách lớp hiện tại không có: bỏ qua, không ghi gì.
+          <div className="lp-center">
+            <p className="ask"><small>Từ này không có trong sách lớp {grade}</small>{item?.word}</p>
+            <button type="button" className="go" onClick={() => { setFlipped(false); setCurrent((c) => (c < dueItems.length - 1 ? c + 1 : -1)); }}>Từ tiếp theo</button>
           </div>
         )}
-
-        <h1 className="font-display font-extrabold text-2xl text-foreground mb-1">Ôn tập thông minh</h1>
-        <p className="text-muted-foreground text-base mb-6">
-          {dueItems.length > 0 ? `${dueItems.length} từ cần ôn hôm nay` : "Không có từ nào cần ôn!"}
-        </p>
-
-        {isFinished ? (
-          <motion.div initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
-            className="bg-card rounded-2xl p-8 text-center shadow-2 border border-border">
-            <span className="text-6xl block mb-4">{dueItems.length === 0 ? "🎯" : "🎉"}</span>
-            <h2 className="font-display font-extrabold text-2xl text-foreground mb-2">
-              {dueItems.length === 0 ? "Tuyệt vời!" : "Hoàn thành!"}
-            </h2>
-            <p className="text-muted-foreground text-base mb-6">
-              {dueItems.length === 0 ? "Không có từ nào cần ôn. Hẹn em mai nhé!" : `Đã ôn ${reviewed} từ`}
-            </p>
-            <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}
-              onClick={() => navigate("/dashboard")}
-              className="bg-primary text-primary-foreground rounded-2xl px-8 py-3 font-display font-extrabold shadow-1 btn-press">
-              Về trang chủ
-            </motion.button>
-          </motion.div>
-        ) : vocab ? (
-          <div>
-            {/* Flashcard */}
-            <motion.div
-              onClick={() => { setFlipped(!flipped); if (!flipped) speakUS(vocab.en); }}
-              className={`w-full aspect-[4/3] rounded-2xl shadow-2 flex flex-col items-center justify-center cursor-pointer p-8 border relative overflow-hidden mb-6 ${
-                flipped ? "bg-accent2 text-accent2-foreground border-accent2" : "bg-card border-border"
-              }`}
-            >
-              <AnimatePresence mode="wait">
-                <motion.div key={flipped ? "back" : "front"}
-                  initial={{ rotateY: 90, opacity: 0 }} animate={{ rotateY: 0, opacity: 1 }} exit={{ rotateY: -90, opacity: 0 }}
-                  className="text-center"
-                >
-                  {!flipped ? (
-                    <>
-                      <span className="text-4xl font-display font-bold mb-3 block">{vocab.en}</span>
-                      <span className="text-sm opacity-60 block">Nhấn để xem nghĩa</span>
-                    </>
-                  ) : (
-                    <>
-                      <span className="text-3xl font-display font-bold mb-2 block">{vocab.vi}</span>
-                      <span className="text-lg opacity-80 block">{vocab.en}</span>
-                      <span className="text-xs mt-1 opacity-60 block">({vocab.type})</span>
-                    </>
-                  )}
-                </motion.div>
-              </AnimatePresence>
-            </motion.div>
-
-            {/* Rating buttons */}
-            {flipped && (
-              <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
-                className="flex gap-3"
-              >
-                <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.9 }}
-                  onClick={() => handleRate(1)}
-                  className="flex-1 bg-destructive/10 text-destructive rounded-2xl py-3.5 font-bold text-sm flex items-center justify-center gap-2 border border-destructive/20">
-                  <ThumbsDown className="h-4 w-4" /> Khó
-                </motion.button>
-                <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.9 }}
-                  onClick={() => handleRate(3)}
-                  className="flex-1 bg-streak/10 text-streak rounded-2xl py-3.5 font-bold text-sm flex items-center justify-center gap-2 border border-streak/20">
-                  <Minus className="h-4 w-4" /> OK
-                </motion.button>
-                <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.9 }}
-                  onClick={() => handleRate(5)}
-                  className="flex-1 bg-success/10 text-success rounded-2xl py-3.5 font-bold text-sm flex items-center justify-center gap-2 border border-success/20">
-                  <ThumbsUp className="h-4 w-4" /> Dễ
-                </motion.button>
-              </motion.div>
-            )}
-          </div>
-        ) : null}
       </div>
-    </PageShell>
+    </LearnPage>
   );
 };
 

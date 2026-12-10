@@ -277,3 +277,7 @@ git clone https://github.com/truongnocode/co-yen-learns-english.git ten-trung-ta
 | Ghi Firestore bị từ chối (permission denied) | Sai security rules hoặc thiếu claim admin | Kiểm tra `firestore.rules` đã deploy; với `grade10_vocab/*`, `grade10_grammar/*` cần bổ sung rule (hiện chưa có) |
 | `batch-import.ts` không gọi được Claude | `CLAUDE_EXE` trỏ sai phiên bản | Sửa đường dẫn `CLAUDE_EXE` ở `scripts/batch-import.ts` cho khớp phiên bản Claude Code đã cài |
 | `curl api.../health` không trả về | Worker chưa deploy / route chưa gắn | `npm run deploy` + kiểm tra `routes` trong `wrangler.jsonc` |
+
+## Cô dặn học sinh
+
+Khu cô giáo → Hôm nay → «Dặn học sinh» ghi `teacher_notes/{khối}` (tối đa 200 chữ). Học sinh khối đó thấy ở đầu «Đường đi» trong 14 ngày. Quyền nằm ở `firestore.rules`; đổi luật thì chạy `npx firebase-tools deploy --only firestore:rules`.

@@ -1,10 +1,8 @@
-import { useEffect, useMemo, useState } from "react";
-import { motion } from "framer-motion";
+import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
-import { ArrowLeft, ChevronRight, Film, Home, PlayCircle } from "lucide-react";
+import { ChevronLeft, ChevronRight, PlayCircle } from "lucide-react";
 import PageShell from "@/components/PageShell";
-import { Badge } from "@/components/ui/badge";
-import { Progress } from "@/components/ui/progress";
+import PageBack from "@/components/PageBack";
 import { useAuth } from "@/contexts/AuthContext";
 import {
   getVideoLessonProgress,
@@ -12,8 +10,13 @@ import {
   type VideoLesson,
   type VideoLessonProgress,
 } from "@/lib/videoLessons";
+import { Bear, Waiting } from "@/noel/ui";
+import "./learn.css";
 
-const smooth = { duration: 0.6, ease: [0.22, 1, 0.36, 1] as const };
+const Thumb = ({ videoId }: { videoId: string }) => (
+  <span className="lp-thumb"><img src={`https://img.youtube.com/vi/${videoId}/mqdefault.jpg`} alt="" loading="lazy" /><PlayCircle aria-hidden /></span>
+);
+const Ring = ({ pct }: { pct: number }) => <span className="pring" style={{ "--p": pct } as CSSProperties}>{pct}%</span>;
 
 const VideoLessonsPage = () => {
   const navigate = useNavigate();
@@ -92,117 +95,41 @@ const VideoLessonsPage = () => {
 
   return (
     <PageShell>
-      <div className="mx-auto max-w-3xl px-5 pb-20 pt-28">
-        <div className="mb-6 flex items-center gap-3">
-          <motion.button
-            whileTap={{ scale: 0.9 }}
-            onClick={() => navigate("/dashboard")}
-            className="rounded-xl border border-border bg-card p-2.5 text-foreground shadow-1"
-            aria-label="Trang chủ"
-          >
-            <Home className="h-5 w-5" />
-          </motion.button>
-          {selectedGroup ? (
-            <button
-              onClick={clearTopic}
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground transition-colors hover:text-foreground"
-            >
-              <ArrowLeft className="h-4 w-4" /> Tất cả chủ đề
-            </button>
-          ) : (
-            <button
-              onClick={() => navigate(-1)}
-              className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
-            >
-              <ArrowLeft className="h-4 w-4" /> Quay lại
-            </button>
-          )}
-        </div>
-
-        <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={smooth} className="mb-8">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-xl bg-card border border-border px-4 py-1.5 text-xs font-extrabold uppercase tracking-wider text-primary shadow-1">
-            <Film className="h-4 w-4" />
-            Học thuộc lời thoại
-          </div>
-          {selectedGroup ? (
-            <>
-              <h1 className="font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-                {selectedGroup.series}
-              </h1>
-              <p className="mt-2 max-w-2xl text-sm font-semibold text-muted-foreground">
-                {selectedGroup.items.length} bài · Chọn một tập để nghe từng câu và đọc thuộc.
-              </p>
-            </>
-          ) : (
-            <>
-              <h1 className="font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-                Học tiếng Anh bằng video
-              </h1>
-              <p className="mt-2 max-w-2xl text-sm font-semibold text-muted-foreground">
-                Chọn một chủ đề để xem danh sách các tập. Nghe từng câu, nhại theo video, che chữ dần rồi đọc thuộc.
-              </p>
-            </>
-          )}
-        </motion.div>
+      <main className="nx-wrap">
+        {selectedGroup
+          ? <button type="button" className="nx-back" onClick={clearTopic}><ChevronLeft aria-hidden /> Tất cả chủ đề</button>
+          : <PageBack />}
+        <h1 className="nx-title">{selectedGroup ? selectedGroup.series : "Học bằng video"}</h1>
+        {!loading && visibleLessons.length > 0 && (
+          <p className="nx-lead">{selectedGroup ? `${selectedGroup.items.length} tập. Nghe từng câu rồi đọc thuộc.` : "Nghe từng câu, nhại theo rồi đọc thuộc."}</p>
+        )}
 
         {loading ? (
-          <div className="rounded-2xl border border-border bg-card p-8 text-center text-base text-muted-foreground shadow-1">
-            Đang tải bài học…
-          </div>
+          <Waiting />
         ) : visibleLessons.length === 0 ? (
-          <div className="rounded-2xl border border-dashed border-border bg-card p-8 text-center shadow-1">
-            <p className="font-display text-xl font-bold text-foreground">Chưa có bài video</p>
-            <p className="mt-1 text-base text-muted-foreground">Cô giáo sẽ thêm bài học bằng URL YouTube trong trang admin.</p>
+          <div className="lp-lost" style={{ minHeight: "50vh" }}>
+            <Bear />
+            <h1>Chưa có bài video</h1>
+            <p>Cô Yến sẽ thêm bài sớm thôi.</p>
           </div>
         ) : selectedGroup ? (
           // ─── Topic detail: the lessons inside the chosen topic ───
-          <div className="grid gap-4 sm:grid-cols-2">
-            {selectedGroup.items.map((lesson, index) => {
+          <div className="rowlist lp-vrows mt-6">
+            {selectedGroup.items.map((lesson) => {
               const { total, done, pct } = lessonStats(lesson);
               return (
-                <motion.button
-                  key={lesson.id}
-                  initial={{ opacity: 0, y: 18, filter: "blur(5px)" }}
-                  animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                  transition={{ ...smooth, delay: Math.min(index * 0.04, 0.3) }}
-                  whileHover={{ scale: 1.02, y: -3 }}
-                  whileTap={{ scale: 0.97 }}
-                  onClick={() => navigate(`/video-lessons/${lesson.id}`)}
-                  className="rounded-2xl border border-border bg-card p-5 text-left shadow-1 transition-all hover:-translate-y-0.5 hover:shadow-2"
-                >
-                  <div className="mb-4 aspect-video overflow-hidden rounded-2xl bg-black">
-                    <img
-                      src={`https://img.youtube.com/vi/${lesson.videoId}/hqdefault.jpg`}
-                      alt=""
-                      className="h-full w-full object-cover"
-                    />
-                  </div>
-                  <div className="mb-3 flex items-start justify-between gap-3">
-                    <div className="min-w-0">
-                      <h2 className="line-clamp-2 font-display text-xl font-extrabold text-foreground">
-                        {lesson.title}
-                      </h2>
-                      <p className="mt-1 text-xs font-semibold text-muted-foreground">
-                        {total} câu luyện thuộc{lesson.grade ? ` · Lớp ${lesson.grade}` : ""}
-                      </p>
-                    </div>
-                    <PlayCircle className="mt-1 h-6 w-6 shrink-0 text-primary" />
-                  </div>
-                  <div className="mb-2 flex items-center justify-between gap-2">
-                    <Badge variant={pct === 100 ? "default" : "secondary"}>{pct}%</Badge>
-                    <span className="text-xs font-bold text-muted-foreground">
-                      {done}/{total} câu đã thuộc
-                    </span>
-                  </div>
-                  <Progress value={pct} className="h-2 rounded-full" />
-                </motion.button>
+                <button key={lesson.id} type="button" onClick={() => navigate(`/video-lessons/${lesson.id}`)}>
+                  <Thumb videoId={lesson.videoId} />
+                  <span className="grow"><b>{lesson.title}</b><small>Thuộc {done}/{total} câu{lesson.grade ? ` · Lớp ${lesson.grade}` : ""}</small></span>
+                  <Ring pct={pct} />
+                </button>
               );
             })}
           </div>
         ) : (
-          // ─── Topic overview: one card per topic ───
-          <div className="grid gap-4 sm:grid-cols-2">
-            {groups.map((group, index) => {
+          // ─── Topic overview: one row per topic ───
+          <div className="rowlist lp-vrows mt-6">
+            {groups.map((group) => {
               const cover = group.items[0];
               const totals = group.items.reduce(
                 (acc, lesson) => {
@@ -213,50 +140,16 @@ const VideoLessonsPage = () => {
               );
               const pct = totals.total ? Math.round((totals.done / totals.total) * 100) : 0;
               return (
-                <motion.button
-                  key={group.series}
-                  initial={{ opacity: 0, y: 18, filter: "blur(5px)" }}
-                  animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                  transition={{ ...smooth, delay: Math.min(index * 0.05, 0.3) }}
-                  whileHover={{ scale: 1.02, y: -3 }}
-                  whileTap={{ scale: 0.97 }}
-                  onClick={() => openTopic(group.series)}
-                  className="rounded-2xl border border-border bg-card p-5 text-left shadow-1 transition-all hover:-translate-y-0.5 hover:shadow-2"
-                >
-                  <div className="relative mb-4 aspect-video overflow-hidden rounded-2xl bg-black">
-                    {cover && (
-                      <img
-                        src={`https://img.youtube.com/vi/${cover.videoId}/hqdefault.jpg`}
-                        alt=""
-                        className="h-full w-full object-cover"
-                      />
-                    )}
-                    <span className="absolute right-2 top-2 rounded-full bg-black/65 px-2.5 py-1 text-xs font-extrabold text-white">
-                      {group.items.length} bài
-                    </span>
-                  </div>
-                  <div className="mb-3 flex items-center justify-between gap-3">
-                    <div className="min-w-0">
-                      <h2 className="line-clamp-1 font-display text-xl font-extrabold text-foreground">
-                        {group.series}
-                      </h2>
-                      <p className="mt-1 text-xs font-semibold text-muted-foreground">
-                        {group.items.length} bài học · nhấn để mở
-                      </p>
-                    </div>
-                    <ChevronRight className="h-6 w-6 shrink-0 text-primary" />
-                  </div>
-                  <div className="mb-2 flex items-center justify-between gap-2">
-                    <Badge variant={pct === 100 ? "default" : "secondary"}>{pct}%</Badge>
-                    <span className="text-xs font-bold text-muted-foreground">cả chủ đề</span>
-                  </div>
-                  <Progress value={pct} className="h-2 rounded-full" />
-                </motion.button>
+                <button key={group.series} type="button" onClick={() => openTopic(group.series)}>
+                  {cover && <Thumb videoId={cover.videoId} />}
+                  <span className="grow"><b>{group.series}</b><small>{group.items.length} tập · thuộc {pct}%</small></span>
+                  <ChevronRight className="ico" aria-hidden />
+                </button>
               );
             })}
           </div>
         )}
-      </div>
+      </main>
     </PageShell>
   );
 };

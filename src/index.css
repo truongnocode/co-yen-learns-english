@@ -1,163 +1,116 @@
-@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@400;500&family=Nunito:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Lexend:wght@400;500&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* ============================================================
-   Dopamine Candy Glass Design System
-   ============================================================ */
-
 @layer base {
+  /* ===== «Đêm tuyết»: nền đêm là mặc định cho toàn trang; .nx-light = nền sáng khi làm bài. Xem docs/DESIGN-SYSTEM.md ===== */
   :root {
-    /* ===== "Sân trường" design system (bright, flat, kid-friendly) ===== */
-    /* --- Surfaces --- */
-    --background: 48 33% 97%;          /* #FBFAF6 warm off-white */
-    --foreground: 225 6% 16%;          /* #26272B */
+    --background: 236 88% 14%;         /* #04083F → trời đêm */
+    --foreground: 228 100% 98%;
+    --card: 236 66% 27%;               /* #171C72 mảng nền nổi */
+    --card-foreground: 228 100% 98%;
+    --popover: 236 62% 26%;
+    --popover-foreground: 228 100% 98%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 225 6% 16%;
+    --primary: 43 100% 62%;            /* #FFC83D vàng đèn */
+    --primary-foreground: 38 100% 9%;
+    --primary-deep: 39 100% 36%;
+    --primary-glow: 43 100% 72%;
+    --primary-tint: 236 55% 34%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 225 6% 16%;
+    --secondary: 235 55% 34%;
+    --secondary-foreground: 228 100% 98%;
+    --muted: 235 50% 33%;
+    --muted-foreground: 230 72% 85%;   /* #BCC5F4 */
 
-    /* --- Brand + accents (bright fills; deep partners for text/edge) --- */
-    --primary: 220 84% 55%;            /* #2F6FED sky blue */
-    --primary-foreground: 0 0% 100%;
-    --primary-deep: 222 74% 41%;       /* #1B4FB5 */
-    --primary-glow: 220 84% 65%;       /* legacy alias */
-    --primary-tint: 218 89% 95%;       /* #E8F0FE */
+    --accent: 338 100% 72%;            /* #FF6FB1 hồng */
+    --accent-foreground: 338 80% 10%;
+    --accent-2: 255 100% 74%;          /* #9D7BFF tím */
+    --accent-2-foreground: 255 80% 12%;
 
-    --secondary: 60 14% 94%;           /* #F1F1EC neutral panel */
-    --secondary-foreground: 225 6% 16%;
+    --xp: 43 100% 62%;
+    --xp-foreground: 38 100% 9%;
+    --xp-tint: 43 60% 24%;
+    --streak: 28 100% 62%;
+    --streak-foreground: 28 100% 9%;
 
-    --muted: 60 9% 93%;
-    --muted-foreground: 222 5% 38%;    /* #5C5F66 */
+    --success: 159 78% 45%;            /* #19CF8F */
+    --success-foreground: 160 80% 8%;
+    --success-deep: 159 70% 62%;
+    --success-tint: 159 60% 18%;
+    --warning: 38 100% 60%;
+    --warning-foreground: 38 100% 9%;
+    --destructive: 355 100% 69%;       /* #FF616E */
+    --destructive-foreground: 355 90% 9%;
 
-    --accent: 6 100% 68%;              /* #FF6B5E coral */
-    --accent-foreground: 0 0% 100%;
-    --accent-2: 258 90% 66%;           /* #8B5CF6 grape */
-    --accent-2-foreground: 0 0% 100%;
+    --energy: 38 100% 62%;
+    --energy-foreground: 38 100% 9%;
+    --pink: 333 100% 72%;
+    --pink-foreground: 333 80% 10%;
+    --cyan: 193 100% 75%;
+    --cyan-foreground: 200 80% 10%;
 
-    --xp: 45 100% 59%;                 /* #FFC42E gold */
-    --xp-foreground: 225 6% 16%;
-    --xp-tint: 48 100% 93%;
-    --streak: 28 100% 56%;             /* #FF8A1E flame */
-    --streak-foreground: 0 0% 100%;
+    --border: 233 45% 44%;
+    --input: 233 45% 50%;
+    --ring: 43 100% 62%;
 
-    --success: 145 62% 43%;            /* #28B463 */
-    --success-foreground: 0 0% 100%;
-    --success-deep: 145 64% 29%;       /* #1B7A45 */
-    --success-tint: 145 60% 93%;
-    --warning: 38 92% 50%;             /* #F59E0B try-again */
-    --warning-foreground: 30 92% 18%;
-    --destructive: 358 76% 59%;        /* #E5484D */
-    --destructive-foreground: 0 0% 100%;
+    --radius-sm: 12px;
+    --radius: 18px;
+    --radius-lg: 24px;
+    --radius-xl: 30px;
 
-    /* legacy decorative aliases (retired during cleanup phase) */
-    --energy: 38 95% 55%;
-    --energy-foreground: 30 50% 15%;
-    --pink: 340 75% 58%;
-    --pink-foreground: 0 0% 100%;
-    --cyan: 185 70% 45%;
-    --cyan-foreground: 0 0% 100%;
+    --shadow-1: none;
+    --shadow-2: 0 14px 30px -14px rgba(0,0,0,.5);
+    --shadow-3: 0 24px 50px -16px rgba(0,0,0,.6);
 
-    /* --- UI chrome --- */
-    --border: 52 11% 88%;              /* #E4E4DE */
-    --input: 52 8% 80%;                /* #CFCFC8 */
-    --ring: 220 84% 55%;
-
-    /* --- Radius (no sharp corners) --- */
-    --radius-sm: 10px;
-    --radius: 14px;
-    --radius-lg: 18px;
-    --radius-xl: 24px;
-
-    /* --- Elevation (flat + soft) --- */
-    --shadow-1: 0 2px 8px rgba(20,20,40,.08);
-    --shadow-2: 0 8px 24px rgba(20,20,40,.12);
-    --shadow-3: 0 16px 40px rgba(20,20,40,.16);
-
-    /* --- Typography --- */
-    --font-display: 'Baloo 2', system-ui, cursive;
+    --font-display: 'Bricolage Grotesque', 'Be Vietnam Pro', system-ui, sans-serif;
     --font-body: 'Be Vietnam Pro', system-ui, sans-serif;
     --font-reading: 'Lexend', system-ui, sans-serif;
 
-
-    /* --- Sidebar --- */
-    --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 234 30% 28%;
-    --sidebar-primary: 234 60% 25%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 230 25% 95%;
-    --sidebar-accent-foreground: 234 50% 25%;
-    --sidebar-border: 230 20% 90%;
-    --sidebar-ring: 234 70% 55%;
+    --sidebar-background: 236 66% 20%;
+    --sidebar-foreground: 228 100% 98%;
+    --sidebar-primary: 43 100% 62%;
+    --sidebar-primary-foreground: 38 100% 9%;
+    --sidebar-accent: 236 55% 34%;
+    --sidebar-accent-foreground: 228 100% 98%;
+    --sidebar-border: 233 45% 44%;
+    --sidebar-ring: 43 100% 62%;
   }
 
-  /* --- Dark Mode --- */
-  .dark {
-    --background: 222 16% 9%;          /* #13151B */
-    --foreground: 220 9% 92%;          /* #ECEDEF */
-
-    --card: 222 15% 13%;               /* #1B1E26 */
-    --card-foreground: 220 9% 92%;
-
-    --popover: 222 15% 13%;
-    --popover-foreground: 220 9% 92%;
-
-    --primary: 220 80% 65%;
+  /* Nền sáng: làm bài, đọc dài. Đặt class này lên khối bọc ngoài. */
+  .nx-light {
+    --background: 222 100% 97%;
+    --foreground: 234 67% 19%;
+    --card: 0 0% 100%;
+    --card-foreground: 234 67% 19%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 234 67% 19%;
+    --primary: 235 58% 40%;            /* #2B35A1 */
     --primary-foreground: 0 0% 100%;
-    --primary-deep: 220 80% 72%;
-    --primary-glow: 220 80% 72%;
-    --primary-tint: 220 40% 20%;
-
-    --secondary: 222 12% 18%;
-    --secondary-foreground: 220 9% 92%;
-
-    --muted: 222 12% 18%;
-    --muted-foreground: 220 7% 64%;
-
-    --accent: 6 90% 68%;
+    --primary-deep: 235 64% 28%;
+    --primary-glow: 235 58% 55%;
+    --primary-tint: 228 100% 95%;
+    --secondary: 225 100% 95%;
+    --secondary-foreground: 234 67% 19%;
+    --muted: 225 80% 94%;
+    --muted-foreground: 230 25% 44%;
+    --accent: 347 78% 46%;
     --accent-foreground: 0 0% 100%;
-    --accent-2: 258 80% 70%;
+    --accent-2: 255 60% 55%;
     --accent-2-foreground: 0 0% 100%;
-
-    --xp: 45 95% 60%;
-    --xp-foreground: 30 40% 12%;
-    --xp-tint: 45 40% 20%;
-    --streak: 28 90% 60%;
-    --streak-foreground: 0 0% 100%;
-
-    --success: 145 55% 50%;
+    --success: 160 87% 28%;
     --success-foreground: 0 0% 100%;
-    --success-deep: 145 50% 60%;
-    --success-tint: 145 30% 18%;
-    --warning: 38 88% 56%;
-    --warning-foreground: 30 50% 12%;
-    --destructive: 358 66% 58%;
+    --success-deep: 160 87% 20%;
+    --success-tint: 154 60% 92%;
+    --warning: 32 95% 40%;
+    --warning-foreground: 0 0% 100%;
+    --destructive: 352 68% 46%;
     --destructive-foreground: 0 0% 100%;
-
-    --energy: 38 85% 55%;
-    --energy-foreground: 30 40% 15%;
-    --pink: 340 65% 60%;
-    --pink-foreground: 0 0% 100%;
-    --cyan: 185 60% 50%;
-    --cyan-foreground: 0 0% 100%;
-
-    --border: 222 12% 22%;
-    --input: 222 12% 26%;
-    --ring: 220 80% 65%;
-
-
-    --sidebar-background: 230 20% 8%;
-    --sidebar-foreground: 220 12% 75%;
-    --sidebar-primary: 234 60% 62%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 230 10% 14%;
-    --sidebar-accent-foreground: 220 12% 85%;
-    --sidebar-border: 230 10% 16%;
-    --sidebar-ring: 234 65% 62%;
+    --border: 226 60% 85%;
+    --input: 226 45% 76%;
+    --ring: 235 58% 40%;
   }
 }
 
@@ -165,17 +118,18 @@
   * {
     @apply border-border;
     scrollbar-width: thin;
-    scrollbar-color: hsl(234 50% 55% / 0.2) transparent;
+    scrollbar-color: hsl(230 70% 75% / 0.35) transparent;
   }
 
   *::-webkit-scrollbar { width: 6px; height: 6px; }
   *::-webkit-scrollbar-track { background: transparent; }
   *::-webkit-scrollbar-thumb {
-    background: hsl(234 50% 55% / 0.15);
+    background: hsl(230 70% 75% / 0.3);
     border-radius: 9999px;
   }
-  *::-webkit-scrollbar-thumb:hover { background: hsl(234 50% 55% / 0.3); }
+  *::-webkit-scrollbar-thumb:hover { background: hsl(230 70% 75% / 0.5); }
 
+  html { background: #03063E; }
   body {
     @apply text-foreground;
     font-family: var(--font-body);
@@ -185,6 +139,9 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
+    letter-spacing: -.02em;
+    font-weight: 800;
+    line-height: 1.12;
   }
 
   /* Height of the fixed top navbar (top-4 gap + bar). Used so in-page anchors and

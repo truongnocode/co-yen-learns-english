@@ -1,0 +1,674 @@
+{
+  "id": "ck1-g7-2026-04",
+  "number": 4,
+  "title": "Đề 04",
+  "subtitle": "Tiếng Anh 7 · Global Success · Cuối học kỳ I · Đề tháng 11/2026",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "A. LISTENING (2,5 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "<p><strong>I. </strong><strong>Part 1: Listen to the talk about a composer. Decide if the statements are True (T) or False (F).</strong><strong> You will listen </strong><strong>TWICE</strong><strong>. </strong><strong>(1</strong><strong>,25</strong><strong> point</strong><strong>s</strong><strong>)</strong></p>",
+      "questions": [
+        {
+          "id": "s1-q1",
+          "number": "1",
+          "html": "<p><strong>1.</strong> Mozart was a brilliant composer of pop music.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "referenceHtml": "<p>Mozart was a brilliant composer of pop music.\t\t\t\t\t___<strong>F</strong>__</p>",
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>“Wolfgang Amadeus Mozart was an <strong>Austrian composer</strong>.”</em> – Mozart là một nhà soạn nhạc người Áo; ông sáng tác bản <em>Requiem in D minor</em> (nhạc cổ điển). Bài nghe không hề nói ông soạn nhạc <strong>pop</strong> (nhạc pop là nhạc hiện đại, ra đời sau thời Mozart rất lâu) → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s1-q2",
+          "number": "2",
+          "html": "<p><strong>2.</strong> He began playing a harpsichord when he was four years old.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "referenceHtml": "<p>He began playing a harpsichord when he was six years old.\t\t\t\t__<strong>F</strong>___</p>",
+          "options": [
+            "T",
+            "F"
+          ],
+          "note": "Đáp án giữ F như đáp án gốc: bài nghe không nhắc đến đàn harpsichord hay tuổi lên bốn; mốc tuổi duy nhất về việc bắt đầu là “began composing when he was only five” (bắt đầu sáng tác năm 5 tuổi). Câu đề trong đáp án gốc ghi “six years old”, khác đề (“four years old”).",
+          "explanation": "<p>Bài nghe chỉ nói: <em>“His father … taught Mozart to play and write music from a very young age… He began <strong>composing</strong> when he was only <strong>five</strong> years old.”</em> – Bố dạy Mozart chơi và viết nhạc từ rất nhỏ; ông bắt đầu <strong>sáng tác</strong> khi mới <strong>5 tuổi</strong>. Bài không hề nói Mozart bắt đầu chơi đàn harpsichord lúc <strong>4 tuổi</strong>, nên câu đề không đúng với bài nghe → <strong>F</strong> (theo đáp án của đề).</p>"
+        },
+        {
+          "id": "s1-q3",
+          "number": "3",
+          "html": "<p><strong>3.</strong> His father began taking him and his sister to perform concerts throughout Europe.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "referenceHtml": "<p>His father began taking him and his sister to perform concerts throughout Europe.\t__<strong>T</strong>___</p>",
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bài nghe: <em>“When he was seven, he began <strong>touring Europe with his older sister</strong>, who was also very talented.”</em> – Năm 7 tuổi, Mozart bắt đầu đi biểu diễn khắp châu Âu cùng chị gái, người cũng rất tài năng. Ý “đi biểu diễn khắp châu Âu cùng chị gái” khớp với câu đề → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s1-q4",
+          "number": "4",
+          "html": "<p><strong>4.</strong> Mozart could play different instruments such as the guitar, the violin and the piano.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "referenceHtml": "<p>Mozart could play different instruments such as the guitar, the violin and the piano.__<strong> </strong><strong>T</strong>_\t</p>",
+          "options": [
+            "T",
+            "F"
+          ],
+          "unscored": true,
+          "note": "Không tính điểm: bài nghe không nhắc đến việc Mozart chơi những nhạc cụ nào (chỉ nói bố ông là nghệ sĩ vi-ô-lông và dạy ông chơi nhạc), càng không nhắc đến guitar. Đáp án gốc ghi T nhưng không thể kiểm chứng bằng bài nghe.",
+          "explanation": "<p>Câu này <strong>không tính điểm tự động</strong>. Câu đề nói Mozart chơi được nhiều nhạc cụ như guitar, vi-ô-lông và piano, nhưng bài nghe chỉ có câu <em>“His father, Leopold, was a professional violinist, and he taught Mozart to play and write music”</em> – bố ông là nghệ sĩ vi-ô-lông và dạy ông chơi và viết nhạc. Bài nghe không kể tên nhạc cụ nào Mozart chơi, nên không thể nghe để chọn T hay F (đáp án gốc ghi T).</p>"
+        },
+        {
+          "id": "s1-q5",
+          "number": "5",
+          "html": "<p><strong>5.</strong> Mozart died in 1791 at the age of 35.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "referenceHtml": "<p>Mozart died in 1791 at the age of 35.\t\t\t\t\t___<strong> </strong><strong>T</strong>__</p>",
+          "options": [
+            "T",
+            "F"
+          ],
+          "note": "Bài nghe nói Mozart mất khi 35 tuổi; năm 1791 không được đọc trong bài nhưng khớp với lịch sử (1756–1791). Đáp án T.",
+          "explanation": "<p>Bài nghe có câu <em>“He died when he was only 35, and Requiem in D minor was left unfinished.”</em> – Ông mất khi mới <strong>35 tuổi</strong>, bản Requiem giọng Rê thứ còn dang dở.</p><p>Câu đề nói Mozart mất năm 1791, lúc 35 tuổi. Số tuổi khớp với bài nghe (năm 1791 bài nghe không đọc, nhưng đúng với tiểu sử Mozart: sinh 1756, mất 1791), nên chọn <strong>T</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "II. Listen to Minh talking about the eating habits in his area. Complete the sentences with correct information for questions 6-10. You will listen TWICE. (1,25 points)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "6",
+          "html": "<p><strong>6.</strong> People in my area often have three meals a day: ____, lunch and dinner.</p>",
+          "kind": "text",
+          "answers": [
+            "breakfast",
+            "People in my area often have three meals a day: breakfast, lunch and dinner."
+          ],
+          "referenceHtml": "<p>People in my area often have three meals a day: <strong>breakfast</strong>, lunch and dinner.</p>",
+          "explanation": "<p>Bài nghe: <em>“People in my area often have three meals a day: <strong>breakfast</strong>, lunch and dinner.”</em> – Người dân vùng mình thường ăn ba bữa một ngày: bữa sáng, bữa trưa và bữa tối. Chỗ trống đứng trước <em>lunch and dinner</em> nên là bữa còn lại: <strong>breakfast</strong>.</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "7",
+          "html": "<p><strong>7.</strong> Lunch often starts at ____ a.m.</p>",
+          "kind": "text",
+          "answers": [
+            "11.30",
+            "11:30",
+            "11.30 a.m.",
+            "11:30 a.m.",
+            "eleven thirty"
+          ],
+          "referenceHtml": "<p>Lunch often starts at ______ <strong>11</strong>________ a.m.</p>",
+          "note": "Sửa đáp án: đáp án gốc ghi “11”, nhưng bài nghe nói “Lunch often starts at 11.30 a.m.”.",
+          "explanation": "<p>Bài nghe: <em>“Lunch often starts at <strong>11.30</strong> a.m.”</em> – Bữa trưa thường bắt đầu lúc <strong>11 giờ 30</strong> sáng. Đáp án gốc ghi “11” là thiếu: phải điền <strong>11.30</strong> (viết <em>11:30</em> hoặc <em>eleven thirty</em> cũng được). Chú ý đừng nhầm với 7.30 là giờ ăn tối.</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "8",
+          "html": "<p><strong>8.</strong> ____ is the main meal of the day.</p>",
+          "kind": "text",
+          "answers": [
+            "Dinner"
+          ],
+          "referenceHtml": "<p>____ <strong>Lunch</strong>____ is the main meal of the day.</p>",
+          "note": "Sửa đáp án: đáp án gốc ghi “Lunch”, nhưng bài nghe nói “Dinner is the main meal of the day.”",
+          "explanation": "<p>Bài nghe: <em>“<strong>Dinner</strong> is the main meal of the day. It’s also the time when family members gather at home.”</em> – Bữa tối là bữa chính trong ngày, cũng là lúc cả nhà quây quần. Đáp án gốc ghi <em>Lunch</em> là chưa đúng với bài nghe; đáp án đúng: <strong>Dinner</strong>.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "9",
+          "html": "<p><strong>9.</strong> We usually have ____ with a lot of fresh vegetables and seafood or meat.</p>",
+          "kind": "text",
+          "answers": [
+            "rice"
+          ],
+          "referenceHtml": "<p>We usually have ____ <strong>rice</strong>_______ with a lot of fresh vegetables and seafood or meat.</p>",
+          "explanation": "<p>Bài nghe: <em>“We usually have <strong>rice</strong> with a lot of fresh vegetables and seafood or meat.”</em> – Chúng tôi thường ăn <strong>cơm</strong> với nhiều rau tươi và hải sản hoặc thịt. Đáp án: <strong>rice</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "10",
+          "html": "<p><strong>10.</strong> It&#x27;s very ____ and delicious.</p>",
+          "kind": "text",
+          "answers": [
+            "healthy"
+          ],
+          "referenceHtml": "<p>It&#x27;s very _____ <strong>healthy</strong>__ and delicious.</p>",
+          "explanation": "<p>Bài nghe: <em>“I think the food in my area is fabulous. It’s very <strong>healthy</strong> and delicious.”</em> – Mình nghĩ đồ ăn ở vùng mình rất tuyệt. Nó rất <strong>tốt cho sức khỏe</strong> và ngon. Chỗ trống cần một tính từ đứng cùng <em>delicious</em>: <strong>healthy</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "B. LANGUAGE FOCUS (2,5 POINTS)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s4",
+      "title": "I. Phonetics (0,5 points)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>C</strong><strong>ircle</strong><strong> the letter A, B, C or D to indicate the word whose underlined part is pronounced differently from the others.</strong></p>",
+      "questions": [
+        {
+          "id": "s4-q1",
+          "number": "11",
+          "html": "<p><strong>11.</strong> <strong>A.</strong> h<strong><u>o</u></strong>t\t<strong>B.</strong> p<strong><u>o</u></strong>t\t<strong>C.</strong> sh<strong><u>o</u></strong>rt\t<strong>D.</strong> j<strong><u>o</u></strong>b</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>A.</strong> h<strong><u>o</u></strong>t\t<strong>B.</strong> p<strong><u>o</u></strong>t\t<strong>C.</strong> <strong>sh</strong><strong><u>o</u></strong><strong>rt</strong>\t<strong>D.</strong> j<strong><u>o</u></strong>b</p>",
+          "explanation": "<p>Phần gạch chân là chữ <strong>o</strong>: <em>hot</em> /hɒt/, <em>pot</em> /pɒt/, <em>job</em> /dʒɒb/ đều đọc là <strong>/ɒ/</strong> (o ngắn). Riêng <em>short</em> /ʃɔːt/ có <strong>or</strong> đọc là <strong>/ɔː/</strong> (o dài). Mẹo: <em>o</em> + <em>r</em> trong cùng âm tiết (<em>short, sport, fork</em>) thường đọc /ɔː/. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s4-q2",
+          "number": "12",
+          "html": "<p><strong>12.</strong> <strong>A.</strong> cook<strong><u>ed</u></strong>\t<strong>B.</strong> provid<strong><u>ed</u></strong>\t<strong>C.</strong> stopp<strong><u>ed</u></strong>\t<strong>D.</strong> watch<strong><u>ed</u></strong></p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>A.</strong> cook<strong><u>ed</u></strong>\t<strong>B.</strong> <strong>provid</strong><strong><u>ed</u></strong>\t<strong>C.</strong> stopp<strong><u>ed</u></strong>\t<strong>D.</strong> watch<strong><u>ed</u></strong></p>",
+          "explanation": "<p>Quy tắc đọc đuôi <strong>-ed</strong>: đọc <strong>/ɪd/</strong> sau âm /t/, /d/; đọc <strong>/t/</strong> sau các âm vô thanh /k/, /p/, /s/, /ʃ/, /tʃ/, /f/; còn lại đọc /d/. <em>cooked</em> /kʊkt/, <em>stopped</em> /stɒpt/, <em>watched</em> /wɒtʃt/ đều đọc <strong>/t/</strong>. <em>provided</em> /prəˈvaɪdɪd/ tận cùng bằng âm /d/ nên đọc <strong>/ɪd/</strong>. Đáp án <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "II. Circle the letter A, B, C or D to complete each of the following sentences. (1,0 point)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "13",
+          "html": "<p><strong>13.</strong> I am not as _________ my brother.</p>\n<p><strong>A.</strong> tall\t<strong>B.</strong> as tall as\t<strong>C.</strong> tall as\t<strong>D.</strong> as tall</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>I am not as _________ my brother.</p>\n<p><strong>A.</strong> tall\t<strong>B.</strong> as tall as\t<strong>C</strong><strong>.</strong><strong> </strong><strong>tall as</strong>\t<strong>D.</strong> as tall</p>",
+          "explanation": "<p>Cấu trúc <strong>so sánh bằng</strong>: <strong>S + be (not) + as + tính từ + as + N</strong>. Trong câu đã có sẵn <em>as</em> đầu tiên (<em>I am not as ___ my brother</em>) nên chỉ cần điền <strong>tall as</strong>. Dịch: Tôi không cao bằng anh trai tôi. B (<em>as tall as</em>) và D (<em>as tall</em>) bị thừa <em>as</em>; A thiếu <em>as</em> thứ hai. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "14",
+          "html": "<p><strong>14.</strong> Your taste is __________ from mine.</p>\n<p><strong>A.</strong> different\t<strong>B.</strong> like\t<strong>C.</strong> as\t<strong>D.</strong> same</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>Your taste is __________ from mine.</p>\n<p><strong>A.</strong> <strong>different</strong>\t<strong>B.</strong> like\t<strong>C.</strong> as\t<strong>D.</strong> same</p>",
+          "explanation": "<p>Cấu trúc: <strong>be different from</strong> = khác với. Dấu hiệu: sau chỗ trống có <em>from</em>. Dịch: Khẩu vị của bạn khác với khẩu vị của tôi. <em>like</em> (giống) và <em>as</em> không đi với <em>from</em>; <em>same</em> phải dùng <em>the same as</em>. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "15",
+          "html": "<p><strong>15.</strong> Trinh Cong Son was a famous __________ in Viet Nam.</p>\n<p><strong>A.</strong> photographer\t<strong>B.</strong> composer\t<strong>C.</strong> artist\t<strong>D.</strong> writer</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>Trinh Cong Son was a famous __________ in Viet Nam.</p>\n<p><strong>A.</strong> photographer\t<strong>B.</strong> <strong>composer</strong>\t<strong>C.</strong> artist\t<strong>D.</strong> writer</p>",
+          "explanation": "<p>Trịnh Công Sơn là <strong>nhạc sĩ</strong> nổi tiếng của Việt Nam, người sáng tác rất nhiều bài hát → <strong>composer</strong> (nhà soạn nhạc, nhạc sĩ). Dịch: Trịnh Công Sơn là một nhạc sĩ nổi tiếng ở Việt Nam. <em>photographer</em> (nhiếp ảnh gia), <em>artist</em> (họa sĩ), <em>writer</em> (nhà văn) không đúng. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "16",
+          "html": "<p><strong>16.</strong> My brother can ________ many musical instruments such as guitar and violin.</p>\n<p><strong>A.</strong> sing\t<strong>B.</strong> play\t<strong>C.</strong> dance\t<strong>D.</strong> write</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p>My brother can ________ many musical instruments such as guitar and violin.</p>\n<p><strong>A.</strong> sing\t<strong>B.</strong> <strong>play</strong>\t<strong>C.</strong> dance\t<strong>D.</strong> write</p>",
+          "explanation": "<p>Cụm từ: <strong>play + nhạc cụ</strong> = chơi nhạc cụ (<em>play the guitar, play the violin</em>). Dịch: Anh trai tôi có thể chơi nhiều nhạc cụ như ghi-ta và vi-ô-lông. <em>sing</em> (hát), <em>dance</em> (nhảy), <em>write</em> (viết) không đi với <em>musical instruments</em>. Đáp án <strong>B</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "III. Give the correct form of the verb. Write your answers in the blanks. (1,0 point)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "17",
+          "html": "<p><strong>17.</strong> When I (be)____ young, I (watch) ____ lots of cartoons every day after school.</p>\n<p><em>(Điền 2 chỗ trống theo thứ tự, cách nhau bằng dấu “ / ”.)</em></p>",
+          "kind": "text",
+          "answers": [
+            "was / watched"
+          ],
+          "referenceHtml": "<p>When I (be)_<strong>was</strong>_ young, I (watch) __<strong>watched</strong>__ lots of cartoons every day after school.</p>",
+          "explanation": "<p>Câu kể chuyện <strong>trong quá khứ</strong>: <em>When I was young</em> (khi tôi còn nhỏ) → cả hai động từ chia <strong>thì quá khứ đơn</strong>. Chủ ngữ <em>I</em> + <em>be</em> → <strong>was</strong>; <em>watch</em> là động từ có quy tắc → thêm <em>-ed</em>: <strong>watched</strong>. Dịch: Khi còn nhỏ, ngày nào tan học tôi cũng xem rất nhiều phim hoạt hình. Đáp án: <strong>was / watched</strong>. Lưu ý: <em>every day</em> ở đây nói thói quen trong quá khứ nên vẫn dùng quá khứ đơn.</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "18",
+          "html": "<p><strong>18.</strong> (They, plant) ____ a lot of trees in the city park last Monday?</p>",
+          "kind": "text",
+          "answers": [
+            "Did they plant"
+          ],
+          "referenceHtml": "<p>(They, plant) __ <strong>Did they plant</strong>___ a lot of trees in the city park last Monday?</p>",
+          "explanation": "<p>Dấu hiệu <strong>last Monday</strong> (thứ Hai tuần trước) → <strong>thì quá khứ đơn</strong>; câu có dấu hỏi → câu nghi vấn: <strong>Did + S + V (nguyên mẫu)?</strong> Vì đã có <em>Did</em> nên động từ giữ nguyên <em>plant</em>, không thêm -ed. Dịch: Thứ Hai tuần trước họ có trồng nhiều cây trong công viên thành phố không? Đáp án: <strong>Did they plant</strong>.</p>"
+        },
+        {
+          "id": "s6-q3",
+          "number": "19",
+          "html": "<p><strong>19.</strong> She enjoys painting landscapes but her sister’s artistic style (be) ____ different from hers.</p>",
+          "kind": "text",
+          "answers": [
+            "is"
+          ],
+          "referenceHtml": "<p>She enjoys painting landscapes but her sister’s artistic style (be) __<strong>is</strong>__ different from hers.</p>",
+          "explanation": "<p>Câu nói về sự thật ở hiện tại (vế trước dùng <em>enjoys</em> – hiện tại đơn) → dùng <strong>thì hiện tại đơn</strong>. Chủ ngữ <em>her sister’s artistic style</em> (phong cách nghệ thuật của chị cô ấy) là danh từ số ít → <strong>is</strong>. Dịch: Cô ấy thích vẽ tranh phong cảnh nhưng phong cách nghệ thuật của chị cô ấy khác với cô ấy. Đáp án: <strong>is</strong>.</p>"
+        },
+        {
+          "id": "s6-q4",
+          "number": "20",
+          "html": "<p><strong>20.</strong> People in my area often (have) ____ three meals a day.</p>",
+          "kind": "text",
+          "answers": [
+            "have"
+          ],
+          "referenceHtml": "<p>People in my area often (have) ___<strong>have</strong>____ three meals a day.</p>",
+          "explanation": "<p>Dấu hiệu <strong>often</strong> (thường) → <strong>thì hiện tại đơn</strong> diễn tả thói quen. Chủ ngữ <em>People</em> (mọi người) là số nhiều → động từ giữ nguyên, không thêm -s: <strong>have</strong>. Dịch: Người dân ở vùng tôi thường ăn ba bữa một ngày. Đáp án: <strong>have</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "C. READING (2,5 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s8",
+      "title": "I. Choose the answer (A, B, C or D) to complete the passage. (1,25 points)",
+      "part": "READING",
+      "introHtml": "<p><strong>My favourite kind of music</strong></p>\n<p>Hi, I&#x27;m Linda. I like ______ (<strong>21</strong>) to many kinds of music such as pop, jazz and country. ______ (<strong>22</strong>), I like country music best.</p>\n<p>First, this type of music is traditional and very popular in Vietnam. I can listen to it on the radio, on TV, on CDs or on the Internet. Second, country music helps me ______ (<strong>23</strong>). For example, when I feel stressed or tired, I always listen to my favourite songs. It makes ______ (<strong>24</strong>) feel more comfortable. Third, country music can connect people together. At a party, especially in the countryside, people often get together and sing popular songs of this type. Generally, I think more and more people enjoy listening to ______ (<strong>25</strong>) music.</p>",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "21",
+          "html": "<p><strong>21.</strong> <strong>A.</strong> listen\t<strong>B.</strong> listening\t<strong>C.</strong> listens\t\t<strong>D.</strong> listened</p>",
+          "kind": "choice",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>A.</strong> listen\t<strong>B.</strong> <strong>listening</strong>\t<strong>C.</strong> listens\t\t<strong>D.</strong> listened</p>",
+          "explanation": "<p>Cấu trúc: <strong>like + V-ing</strong> = thích làm gì. Dịch: Chào, mình là Linda. Mình thích <strong>nghe</strong> nhiều thể loại nhạc như pop, jazz và nhạc đồng quê. Sau <em>like</em> không dùng <em>listen</em> (nguyên mẫu không <em>to</em>), <em>listens</em> hay <em>listened</em>. Đáp án <strong>B</strong>.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "22",
+          "html": "<p><strong>22.</strong> <strong>A.</strong> So\t<strong>B.</strong> Because\t<strong>C.</strong> Therefore\t\t<strong>D.</strong> However</p>",
+          "kind": "choice",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>A.</strong> So\t<strong>B.</strong> Because\t<strong>C.</strong> Therefore\t\t<strong>D.</strong> <strong>However</strong></p>",
+          "explanation": "<p>Câu trước: Linda thích <strong>nhiều</strong> loại nhạc; câu sau: <em>I like country music best</em> – mình thích nhạc đồng quê <strong>nhất</strong>. Hai ý có sự đối lập nhẹ (thích nhiều thứ – nhưng thích nhất một thứ) → dùng <strong>However</strong> (tuy nhiên). <em>So</em>, <em>Therefore</em> (vì vậy) chỉ kết quả; <em>Because</em> (bởi vì) không đứng một mình trước dấu phẩy. Đáp án <strong>D</strong>.</p>"
+        },
+        {
+          "id": "s8-q3",
+          "number": "23",
+          "html": "<p><strong>23.</strong> <strong>A.</strong> tired\t<strong>B.</strong> boring\t<strong>C.</strong> relax\t\t<strong>D.</strong> exhausted</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>A.</strong> tired\t<strong>B.</strong> boring\t<strong>C.</strong> <strong>relax</strong>\t\t<strong>D.</strong> exhausted</p>",
+          "explanation": "<p>Cấu trúc: <strong>help + somebody + V (nguyên mẫu)</strong> = giúp ai làm gì → cần một <strong>động từ</strong>: <strong>relax</strong> (thư giãn). Câu sau là bằng chứng: <em>“when I feel stressed or tired, I always listen to my favourite songs”</em> – khi căng thẳng hay mệt, mình luôn nghe bài hát yêu thích. <em>tired</em>, <em>boring</em>, <em>exhausted</em> là tính từ và sai nghĩa. Đáp án <strong>C</strong>.</p>"
+        },
+        {
+          "id": "s8-q4",
+          "number": "24",
+          "html": "<p><strong>24.</strong> <strong>A.</strong> me\t<strong>B.</strong> it\t<strong>C.</strong> him\t\t<strong>D.</strong> her</p>",
+          "kind": "choice",
+          "answers": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>A.</strong> <strong>me</strong>\t<strong>B.</strong> it\t<strong>C.</strong> him\t\t<strong>D.</strong> her</p>",
+          "explanation": "<p>Cấu trúc: <strong>make + somebody + V</strong> = khiến ai làm gì/cảm thấy thế nào. Người nghe nhạc và cảm thấy thoải mái là Linda (người kể, ngôi thứ nhất) → tân ngữ <strong>me</strong>. Dịch: Nó (âm nhạc) làm <strong>mình</strong> cảm thấy dễ chịu hơn. <em>it, him, her</em> không chỉ người viết. Đáp án <strong>A</strong>.</p>"
+        },
+        {
+          "id": "s8-q5",
+          "number": "25",
+          "html": "<p><strong>25.</strong> <strong>A.</strong> jazz\t<strong>B.</strong> pop\t<strong>C.</strong> country\t\t<strong>D.</strong> much</p>",
+          "kind": "choice",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "referenceHtml": "<p><strong>A.</strong> jazz\t<strong>B.</strong> pop\t<strong>C.</strong> <strong>country</strong>\t\t<strong>D.</strong> much</p>",
+          "explanation": "<p>Cả bài nói về thể loại Linda thích nhất là <strong>country music</strong> (nhạc đồng quê); câu kết tổng kết: <em>“I think more and more people enjoy listening to <strong>country</strong> music”</em> – Mình nghĩ ngày càng nhiều người thích nghe nhạc đồng quê. <em>jazz</em>, <em>pop</em> không phải chủ đề chính; <em>much music</em> sai nghĩa. Đáp án <strong>C</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "II. Read and decide if the following statements are True or False. (1,25 points)",
+      "part": "READING",
+      "introHtml": "<p><strong>My </strong><strong>favourite</strong><strong> dish</strong></p>\n<p>There are many delicious dishes in Vietnam, but one of my favourite dishes is Banh Mi which originated from Ho Chi Minh City. Banh Mi, called &quot;Vietnamese sandwich&quot;, is the most popular street food in Vietnam because it is convenient, delicious, and full of nutrients. Banh Mi has many different ingredients such as pork, fried eggs, pate, cucumber, green onion, butter, and chili sauce. All of these create a unique flavor of this dish. Vietnamese sandwich is served as an ideal breakfast and light snack. Today, Vietnamese sandwich is not only common in Ho Chi Minh City, but it is also very popular in other cities in Vietnam. People can buy this dish very easily on the Vietnamese streets. I am a huge fan of this dish and I can eat it every day.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "26",
+          "html": "<p><strong>26.</strong> Vietnamese sandwich originates from Ho Chi Minh City.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "referenceHtml": "<p>Vietnamese sandwich originates from Ho Chi Minh City. __<strong>T</strong>____</p>",
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bằng chứng: <em>“one of my favourite dishes is Banh Mi which <strong>originated from Ho Chi Minh City</strong>.”</em> – Bánh mì có nguồn gốc từ Thành phố Hồ Chí Minh. Khớp với câu đề → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "27",
+          "html": "<p><strong>27.</strong> Vietnamese sandwich is very popular in Vietnam.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "referenceHtml": "<p>Vietnamese sandwich is very popular in Vietnam. __<strong> </strong><strong>T</strong> ____</p>",
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bằng chứng: <em>“Banh Mi … is <strong>the most popular street food in Vietnam</strong>”</em> và <em>“it is also <strong>very popular</strong> in other cities in Vietnam.”</em> – Bánh mì là món ăn đường phố phổ biến nhất Việt Nam. Khớp với câu đề → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "28",
+          "html": "<p><strong>28.</strong> Vietnamese sandwich doesn&#x27;t have any nutrients.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "referenceHtml": "<p>Vietnamese sandwich doesn&#x27;t have any nutrients. ___<strong>F</strong>___</p>",
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bằng chứng: <em>“… because it is convenient, delicious, and <strong>full of nutrients</strong>.”</em> – Bánh mì tiện lợi, ngon và <strong>giàu chất dinh dưỡng</strong>. Câu đề nói bánh mì <strong>không có</strong> chất dinh dưỡng nào là ngược lại → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "29",
+          "html": "<p><strong>29.</strong> Vietnamese sandwich contains only a component which is pork.</p>",
+          "kind": "tf",
+          "answers": [
+            "F"
+          ],
+          "referenceHtml": "<p>Vietnamese sandwich contains only a component which is pork. __<strong> </strong><strong>F</strong> ____</p>",
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bằng chứng: <em>“Banh Mi has <strong>many different ingredients</strong> such as pork, fried eggs, pate, cucumber, green onion, butter, and chili sauce.”</em> – Bánh mì có <strong>nhiều nguyên liệu</strong>: thịt lợn, trứng rán, pa-tê, dưa chuột, hành lá, bơ, tương ớt. Câu đề nói chỉ có <em>only</em> một thành phần là thịt lợn → <strong>F</strong>.</p>"
+        },
+        {
+          "id": "s9-q5",
+          "number": "30",
+          "html": "<p><strong>30.</strong> You can buy Vietnamese sandwich easily on the streets in Vietnam.</p>",
+          "kind": "tf",
+          "answers": [
+            "T"
+          ],
+          "referenceHtml": "<p>You can buy Vietnamese sandwich easily on the streets in Vietnam. __<strong> </strong><strong>T</strong> ____</p>",
+          "options": [
+            "T",
+            "F"
+          ],
+          "explanation": "<p>Bằng chứng: <em>“People can <strong>buy this dish very easily</strong> on the Vietnamese streets.”</em> – Mọi người có thể mua món này rất dễ dàng trên đường phố Việt Nam. Khớp với câu đề → <strong>T</strong>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "D. WRITING (2,5 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "I. Complete the second sentence so that it means the same as the sentence before. (0,75 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "31",
+          "html": "<p><strong>31.</strong> The first exam was difficult. The second exam was difficult too. (as...as).</p>\n<p>→ The first exam ____</p>",
+          "kind": "text",
+          "answers": [
+            "was as difficult as the second exam",
+            "was as difficult as the second one",
+            "was as difficult as the second",
+            "The first exam was as difficult as the second exam.",
+            "The first exam was as difficult as the second one."
+          ],
+          "referenceHtml": "<p>The first exam was difficult. The second exam was difficult too. (as...as).</p>\n<p>→ The first exam <strong>was as difficult as the second exam</strong>.</p>",
+          "explanation": "<p>Hai bài thi khó như nhau → dùng <strong>so sánh bằng</strong>: <strong>S + be + as + tính từ + as + N</strong>. Giữ thì quá khứ <em>was</em> như câu gốc. Đáp án: <strong>The first exam was as difficult as the second exam.</strong> (có thể viết <em>the second one</em>) – Bài thi thứ nhất khó bằng bài thi thứ hai.</p>"
+        },
+        {
+          "id": "s11-q2",
+          "number": "32",
+          "html": "<p><strong>32.</strong> Life in the countryside is quieter than life in the city.</p>\n<p>→ Life in the city ____</p>",
+          "kind": "text",
+          "answers": [
+            "is noisier than life in the countryside",
+            "is noisier than in the countryside",
+            "is noisier than that in the countryside",
+            "is louder than life in the countryside",
+            "Life in the city is noisier than life in the countryside.",
+            "Life in the city is louder than life in the countryside."
+          ],
+          "referenceHtml": "<p>Life in the countryside is quieter than life in the city.</p>\n<p>→ Life in the city <strong>is noisier than life in the countryside</strong>.</p>",
+          "explanation": "<p>Đổi chủ ngữ từ <em>countryside</em> sang <em>city</em> thì phải dùng tính từ <strong>trái nghĩa</strong>: <em>quiet</em> (yên tĩnh) ↔ <strong>noisy</strong> (ồn ào). So sánh hơn của tính từ ngắn tận cùng bằng <em>-y</em>: đổi <em>y → i</em> + <em>-er</em>: <strong>noisier than</strong>. Đáp án: <strong>Life in the city is noisier than life in the countryside.</strong> – Cuộc sống ở thành phố ồn ào hơn ở nông thôn. Lỗi hay gặp: viết <em>more noisy</em> hoặc <em>noiser</em>.</p>"
+        },
+        {
+          "id": "s11-q3",
+          "number": "33",
+          "html": "<p><strong>33.</strong> Because of the heavy rain, they didn’t go camping yesterday.</p>\n<p>→ Because it ____</p>",
+          "kind": "text",
+          "answers": [
+            "rained heavily, they didn't go camping yesterday",
+            "rained heavily, they did not go camping yesterday",
+            "was raining heavily, they didn't go camping yesterday",
+            "was raining heavily, they did not go camping yesterday",
+            "Because it rained heavily, they didn't go camping yesterday.",
+            "Because it rained heavily, they did not go camping yesterday."
+          ],
+          "referenceHtml": "<p>Because of the heavy rain, they didn’t go camping yesterday.</p>\n<p>→ Because it <strong>rained heavily, they didn&#x27;t go camping yesterday</strong>.</p>",
+          "explanation": "<p><strong>Because of + danh từ/cụm danh từ</strong> (<em>the heavy rain</em>) → <strong>Because + mệnh đề (S + V)</strong>. Cụm <em>the heavy rain</em> (cơn mưa to) đổi thành mệnh đề <em>it rained heavily</em> (trời mưa to): danh từ <em>rain</em> → động từ <em>rained</em> (quá khứ vì có <em>yesterday</em>), tính từ <em>heavy</em> → trạng từ <em>heavily</em>. Đáp án: <strong>Because it rained heavily, they didn’t go camping yesterday.</strong> – Vì trời mưa to nên hôm qua họ không đi cắm trại.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "II. Reorder the words to make complete sentences. (0,75 points)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "34",
+          "html": "<p><strong>34.</strong> We / at / weren’t / my / house / three / friend’s / days / ago.</p>\n<p>→ ____</p>",
+          "kind": "text",
+          "answers": [
+            "We weren't at my friend's house three days ago.",
+            "We were not at my friend's house three days ago."
+          ],
+          "referenceHtml": "<p>We / at / weren’t / my / house / three / friend’s / days / ago.</p>\n<p>→ <strong>We weren&#x27;t at my friend&#x27;s house three days ago.</strong></p>",
+          "explanation": "<p>Câu phủ định quá khứ đơn với <em>be</em>: <strong>S + weren’t + nơi chốn + thời gian</strong>. <em>my friend’s house</em> = nhà của bạn tôi (sở hữu cách <em>’s</em>); <em>three days ago</em> = ba ngày trước, đặt cuối câu. Đáp án: <strong>We weren’t at my friend’s house three days ago.</strong> – Ba ngày trước chúng tôi không ở nhà bạn tôi.</p>"
+        },
+        {
+          "id": "s12-q2",
+          "number": "35",
+          "html": "<p><strong>35.</strong> not / as / at / as / I / English / am / my sister. / good</p>\n<p>→ ____</p>",
+          "kind": "text",
+          "answers": [
+            "I am not as good at English as my sister."
+          ],
+          "referenceHtml": "<p>not / as / at / as / I / English / am / my sister. / good</p>\n<p>→ <strong>I am not as good at English as my sister.</strong></p>",
+          "explanation": "<p>Kết hợp <strong>so sánh bằng phủ định</strong>: <strong>S + be + not + as + tính từ + as + N</strong> và cụm <strong>be good at + môn học</strong> (giỏi môn gì). <em>good at English</em> nằm giữa hai chữ <em>as</em>. Đáp án: <strong>I am not as good at English as my sister.</strong> – Tôi không giỏi tiếng Anh bằng chị/em gái tôi.</p>"
+        },
+        {
+          "id": "s12-q3",
+          "number": "36",
+          "html": "<p><strong>36.</strong> breakfast / We / of salt / need / to make / for / an omelette / a teaspoon</p>\n<p>→ ____</p>",
+          "kind": "text",
+          "answers": [
+            "We need a teaspoon of salt to make an omelette for breakfast."
+          ],
+          "referenceHtml": "<p>breakfast / We / of salt / need / to make / for / an omelette / a teaspoon</p>\n<p>→ <strong>We need a teaspoon of salt to make an omelette for breakfast.</strong></p>",
+          "explanation": "<p>Trật tự: <strong>S + need + lượng + of + danh từ + to V (mục đích) + for + bữa ăn</strong>. <em>a teaspoon of salt</em> = một thìa cà phê muối (danh từ không đếm được đi với đơn vị đo); <em>to make an omelette</em> = để làm món trứng ốp lết; <em>for breakfast</em> = cho bữa sáng. Đáp án: <strong>We need a teaspoon of salt to make an omelette for breakfast.</strong> – Chúng tôi cần một thìa cà phê muối để làm trứng ốp lết cho bữa sáng.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "III. Write a paragraph (70-80 words) about a popular dish in your city, using the following cues. (1,0 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "III",
+          "html": "<p>What is the name of the dish?</p>\n<p>Where can people eat or buy it?</p>\n<p>What ingredients does it have?</p>\n<p>What does it taste like?</p>\n<p>Why is it popular?</p>\n<p>Do you like it? Why or why not?</p>",
+          "kind": "manual",
+          "answers": [],
+          "referenceHtml": "<p><strong>Bài mẫu trong đáp án:</strong></p><p>My favourite dish is Banh Mi. People can buy it at many food stalls and bakeries in my city. It has bread, pork, pate, cucumber, green onion, butter and chili sauce. It tastes delicious and a little spicy. Banh Mi is popular because it is cheap, convenient and full of nutrients. I like this dish very much because it is tasty and easy to eat for breakfast or lunch.</p>",
+          "explanation": "<p>Đây là bài viết đoạn văn 70–80 từ (1 điểm), cô chấm tay. Em trả lời lần lượt 6 câu gợi ý theo 3 phần:</p><ul><li><strong>Mở đoạn:</strong> tên món – <em>One popular dish in my city is …</em></li><li><strong>Thân đoạn:</strong> mua/ăn ở đâu (<em>People can buy it at …</em>), nguyên liệu (<em>It has …</em> / <em>The main ingredients are …</em>), vị (<em>It tastes delicious / a little spicy / sweet</em>), vì sao phổ biến (<em>It is popular because it is cheap and convenient.</em>).</li><li><strong>Kết đoạn:</strong> em có thích không, vì sao – <em>I like it very much because …</em></li></ul><p>Đoạn mẫu: <em>One popular dish in my city is pho. People can eat it at small restaurants or street stalls everywhere. It has rice noodles, beef or chicken, broth, and herbs like spring onions. It tastes delicious and a little sweet. Pho is popular because it is tasty, cheap, and good for breakfast. I love pho very much because it is hot and makes me feel warm on cold mornings.</em> (khoảng 70 từ)</p><p>Mẹo: dùng thì hiện tại đơn, từ nối <em>and, because, so</em>; đếm từ để đủ 70–80 từ.</p>"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "BÀI NGHE 1.wma",
+      "sourceHash": "fc3ea78ad895325d605181d766692f45e3419672998349a62747db9b3ed38d83",
+      "src": "/data/grade7-ck1-2026/audio/ck1-g7-2026-04-1.mp3",
+      "duration": 67.319333,
+      "sectionIds": [
+        "s1"
+      ],
+      "transcript": "Wolfgang Amadeus Mozart was an Austrian composer. He was born in Salzburg in 1756. His father, Leopold, was a professional violinist, and he taught Mozart to play and write music from a very young age. Mozart was a child prodigy. He began composing when he was only five years old. When he was seven, he began touring Europe with his older sister, who was also very talented. He composed over 600 pieces in his lifetime. Even though he was famous for his work, Mozart struggled financially later in his life. He also became ill while writing Requiem in D minor, his final piece. He died when he was only 35, and Requiem in D minor was left unfinished."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "BÀI NGHE 2.wma",
+      "sourceHash": "c6df293adf05cadab451fac003c860e296722da1bcfd4ba0659972c502559742",
+      "src": "/data/grade7-ck1-2026/audio/ck1-g7-2026-04-2.mp3",
+      "duration": 83.97,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Listen to Minh talking about the eating habits in his area. Circle the food and drink you hear.\nMinh: People in my area often have three meals a day: breakfast, lunch and dinner. For breakfast, we usually have pho or eel soup with bread. Sometimes we have instant noodles or xoi, sticky rice. Lunch often starts at 11.30 a.m. Most of us have lunch at home. We often have rice, fish, meat and vegetables. Dinner is the main meal of the day. It's also the time when family members gather at home, so it takes a bit longer than the other meals. It often starts at around 7.30 p.m. We usually have rice with a lot of fresh vegetables and seafood or meat. We normally talk about everyday activities during the meal. Then we have some fruit and green tea. I think the food in my area is fabulous. It's very healthy and delicious."
+    }
+  ],
+  "sourceHash": "14b51f56e8db4d4015f7d590afc777557dc2d0cd6877b093a82287df6e1ac25a",
+  "sourceFolder": "04. ĐỀ THAM KHẢO ANH 7 - CK1 - VEDEC",
+  "reviewed": true,
+  "scopeHtml": "<ul><li>Nghe (2,5 điểm): 5 câu Đúng/Sai về nhà soạn nhạc Mozart (Unit 4 – Music and arts) và 5 câu điền thông tin về thói quen ăn uống (Unit 5 – Food and drink).</li><li>Kiến thức ngôn ngữ (2,5 điểm): 2 câu phát âm (âm /ɒ/ – /ɔː/, đuôi <em>-ed</em>), 4 câu trắc nghiệm (so sánh bằng <em>as … as</em>, <em>different from</em>, từ vựng Unit 4–5) và 4 câu chia động từ (quá khứ đơn, hiện tại đơn).</li><li>Đọc (2,5 điểm): 5 câu chọn từ điền vào đoạn văn về âm nhạc (Unit 4) và 5 câu Đúng/Sai về món bánh mì (Unit 5).</li><li>Viết (2,5 điểm): 3 câu viết lại (so sánh bằng, so sánh hơn, <em>Because of → Because</em> + mệnh đề), 3 câu sắp xếp từ và 1 đoạn văn 70–80 từ về một món ăn phổ biến.</li></ul>"
+}

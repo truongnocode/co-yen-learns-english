@@ -1,10 +1,11 @@
-# Đề tháng 11/2026 · Cuối học kỳ I · lớp 6, 8, 9
+# Đề tháng 11/2026 · Cuối học kỳ I · lớp 6–9
 
 Mục riêng trên web, tách khỏi bộ «Ôn thi giữa kỳ I».
 
 | Lớp | Trang danh sách | Số đề | Thư mục dữ liệu | Mã đề |
 | --- | --- | ---: | --- | --- |
 | 6 | `/grade/6/de-thang-11-2026` | 14 | `public/data/grade6-ck1-2026/` | `ck1-g6-2026-01` … `14` |
+| 7 | `/grade/7/de-thang-11-2026` | 13 | `public/data/grade7-ck1-2026/` | `ck1-g7-2026-01` … `13` |
 | 8 | `/grade/8/de-thang-11-2026` | 15 | `public/data/grade8-ck1-2026/` | `ck1-g8-2026-01` … `15` |
 | 9 | `/grade/9/de-thang-11-2026` | 14 | `public/data/grade9-ck1-2026/` | `ck1-g9-2026-01` … `14` |
 
@@ -18,6 +19,7 @@ Cấu hình bộ đề nằm ở `EXAM_COLLECTIONS` trong `src/lib/grade6Exam.ts
 Thư mục cô gửi trên Desktop (không sửa, không commit):
 
 - `BỘ ĐỀ THAM KHẢO ANH 6 - CK1 - VEDEC - V3` (14 thư mục đề, đánh số nguồn 02–16, thiếu 01 và 05)
+- `BỘ ĐỀ THAM KHẢO ANH 7 - CK1 - VEDEC - V2` (13 thư mục 01–13, thêm ngày 11/12/2026; file nghe gồm mp3, wav, wma)
 - `BỘ ĐỀ THAM KHẢO ANH 8 - CK1 - VEDEC - V3` (15 thư mục, thiếu 10 và 14)
 - `BỘ ĐỀ THAM KHẢO ANH 9 - CK1 - VEDEC - V2 (1)` (14 thư mục)
 
@@ -62,7 +64,8 @@ Sửa nội dung một câu thì sửa thẳng JSON rồi chạy lại bước 4
 | 6 | 14 | 538 | 34 | 1 | 23 |
 | 8 | 15 | 580 | 28 | 1 | 25 |
 | 9 | 14 | 525 | 15 | 1 | 7 |
-| Cộng | 43 | 1.643 | 77 | 3 | 55 (128 phút) |
+| 7 (11/12/2026) | 13 | 500 | 20 | 2 | 19 (61 phút) |
+| Cộng | 56 | 2.143 | 97 | 5 | 74 (189 phút) |
 
 Mọi câu đều có giải thích. Thời lượng 55 MP3 lệch < 1 giây so với file gốc.
 Lớp 9 các đề 01, 03, 04, 05, 08, 09, 11–14 không có phần nghe trong đề gốc.
@@ -82,6 +85,17 @@ Mỗi câu có `note` hiện cho học sinh. «Key» = file đáp án của cô.
 - Đề 11: câu tìm từ trái nghĩa với *beautiful* không chấm (không phương án nào trái nghĩa; key chọn *nice*).
 - Đề 12: viết lại câu 4 key thiếu *more* → «more expensive than this bike/one»; nghe Part 2 key lệch số → F, T, T, F.
 - Đề 14: 10 câu Ngôn ngữ key không đánh dấu → 1B 2C 3B 4C 5C 6B 7C 8A 9C 10B (mỗi câu chỉ một phương án đúng).
+
+**Lớp 7** (thêm 11/12/2026; lời bài nghe chép bằng Whisper large-v3 ở `tmp/ck1-transcripts/grade7/`)
+- Đề 02: câu 5 nghe → T (bài nghe: ăn trái cây, uống trà xanh sau bữa tối); câu 14 → C (*as*); câu 31 → C (*My favorite room is the living room.*).
+- Đề 04: câu 7 → *11.30*; câu 8 → *Dinner* (theo bài nghe); câu 4 không chấm (bài nghe không kể tên nhạc cụ Mozart chơi); câu 5 giữ T (bài nghe: mất lúc 35 tuổi).
+- Đề 05: câu 2 → B (*difficult*, theo bài nghe).
+- Đề 06: câu 9 không chấm (bài nghe không nói hoạt động tình nguyện «thường» làm theo nhóm).
+- Đề 07: câu B.II.2 key không đánh dấu → A (*actress*).
+- Đề 08: câu 31 → C (*in a notebook*); đề gốc in sẵn lời bài nghe trên giấy, web chỉ hiện lời sau khi chấm.
+- Đề 12: câu 9 nghe → T (cùng lý do đề 02).
+- Đề 13: Đọc hiểu câu 1 → D (bài: tranh vẽ trên vỉa hè, không ở phòng tranh).
+- Đề 01, 05, 08, 10 không có phần Nói trong đề in; đề 05 có phần Nói trong bảng nội dung kiểm tra nhưng đề không in, không tạo bài nói giả.
 
 **Lớp 8**
 - Đề 02: câu 6 → B (*classmates*, theo bài nghe); câu 16 → A (*Where*); câu 29 → D (*the river bank*); câu 31 thêm *very*.

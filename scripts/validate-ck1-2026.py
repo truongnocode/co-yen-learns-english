@@ -1,6 +1,6 @@
 """Validate reviewed exam-collection JSON and rebuild each index.json.
 
-Collections: ck1 (Đề tháng 11/2026, lớp 6/8/9), ninhbinh (CKI - Ninh Bình, lớp 6–9) and
+Collections: ck1 (Đề tháng 11/2026, lớp 6–9), ninhbinh (CKI - Ninh Bình, lớp 6–9) and
 nbprimary (CKI - Ninh Bình · Cấp 1, lớp 3–5; items are lessons titled "Bài NN").
 Usage: py -X utf8 scripts/validate-ck1-2026.py [--collection ck1|ninhbinh|nbprimary] [--grade N] [--exam ID] [--draft-ok]
 --draft-ok skips checks that only reviewed papers must pass (explanations, transcripts).
@@ -15,7 +15,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[1]
 COLLECTIONS = {
-    'ck1': {'grades': (6, 8, 9), 'folder': 'grade{g}-ck1-2026', 'glob': 'ck1-g{g}-2026-*.json'},
+    'ck1': {'grades': (6, 7, 8, 9), 'folder': 'grade{g}-ck1-2026', 'glob': 'ck1-g{g}-2026-*.json'},
     'ninhbinh': {'grades': (6, 7, 8, 9), 'folder': 'grade{g}-cki-ninhbinh', 'glob': 'nb-g{g}-*.json'},
     'nbprimary': {'grades': (3, 4, 5), 'folder': 'grade{g}-cki-ninhbinh', 'glob': 'nb-g{g}-*.json', 'title': 'Bài'},
 }

@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { attemptKey, EXAM_COLLECTIONS, isAutoScored, isCorrectExamAnswer, isValidCollectionExamId, NOV2026_EXAM_COUNTS, type ExamGrade, type ExamSummary, type Grade6Exam } from './grade6Exam';
 
-const grades = [6, 8, 9] as ExamGrade[];
+const grades = [6, 7, 8, 9] as ExamGrade[];
 const load = (grade: ExamGrade) => {
   const root = resolve('public/data', EXAM_COLLECTIONS.nov2026.folder(grade));
   const manifest: ExamSummary[] = JSON.parse(readFileSync(resolve(root, 'index.json'), 'utf8'));
@@ -55,6 +55,7 @@ describe('November 2026 end-of-term papers', () => {
     expect(isValidCollectionExamId('nov2026', 6, 'ck1-g6-2026-15')).toBe(false);
     expect(isValidCollectionExamId('nov2026', 8, 'ck1-g6-2026-01')).toBe(false);
     expect(isValidCollectionExamId('midterm', 8, 'ck1-g8-2026-01')).toBe(false);
-    expect(isValidCollectionExamId('nov2026', 7, 'ck1-g7-2026-01')).toBe(false);
+    expect(isValidCollectionExamId('nov2026', 7, 'ck1-g7-2026-13')).toBe(true);
+    expect(isValidCollectionExamId('nov2026', 7, 'ck1-g7-2026-14')).toBe(false);
   });
 });

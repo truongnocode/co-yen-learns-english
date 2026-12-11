@@ -1,0 +1,700 @@
+{
+  "id": "ck1-g7-2026-02",
+  "number": 2,
+  "title": "Đề 02",
+  "subtitle": "Tiếng Anh 7 · Global Success · Cuối học kỳ I · Đề tháng 11/2026",
+  "sourceHash": "c8eff273a95ce27a06ba90c93ddadd7a59b3c5aa421dc127df840bb049dca965",
+  "sourceFolder": "02. ĐỀ THAM KHẢO ANH 7 - CK1 - VEDEC",
+  "reviewed": true,
+  "scopeHtml": "<ul><li>Nghe (2,0 điểm): nghe Minh nói về thói quen ăn uống – chọn Đúng/Sai (Unit 5); nghe về họa sĩ Picasso – điền không quá hai từ/số (Unit 4).</li><li>Kiến thức ngôn ngữ (2,0 điểm): 8 câu trắc nghiệm (từ vựng, lượng từ, từ để hỏi, so sánh, love + V-ing, câu điều kiện loại 1, thì quá khứ đơn) và 2 câu điền vào thông báo.</li><li>Đọc (2,0 điểm): điền từ vào đoạn văn về trường học (My school); đọc hiểu về múa rối nước; đọc biển báo.</li><li>Viết (2,0 điểm): sắp xếp từ thành câu, sắp xếp câu thành đoạn, viết lại câu (should, so sánh hơn, What about + V-ing), viết đoạn văn 70–80 từ về thói quen ăn uống.</li><li>Nói (2,0 điểm): trả lời câu hỏi cá nhân và nói về một sự kiện em đã tham gia.</li></ul>",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "PART A: LISTENING (2.0 POINTS)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s2",
+      "title": "I. You will hear Minh talking about eating habits in his area. Listen and tick T (True) or F (False). (1.0 point)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s2-q1",
+          "number": "1",
+          "html": "<p><strong>Question 1:</strong> People in Minh’s area often have four meals a day.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Minh nói: <em>“People in my area often have three meals a day: breakfast, lunch and dinner.”</em> (Người dân vùng mình thường ăn ba bữa một ngày.)</p><p>Câu đề bài nói <em>four meals</em> (bốn bữa) nhưng bài nghe là <strong>three</strong> (ba bữa) → <strong>F</strong> (Sai).</p>"
+        },
+        {
+          "id": "s2-q2",
+          "number": "2",
+          "html": "<p><strong>Question 2:</strong> Most of them have lunch at home.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Lời nghe: <em>“Lunch often starts at 11.30 a.m. Most of us have lunch at home.”</em> (Phần lớn chúng mình ăn trưa ở nhà.)</p><p><em>Most of us</em> trong bài = <em>Most of them</em> trong câu hỏi → <strong>T</strong> (Đúng).</p>"
+        },
+        {
+          "id": "s2-q3",
+          "number": "3",
+          "html": "<p><strong>Question 3:</strong> Lunch is the main meal of the day in his area.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "F"
+          ],
+          "explanation": "<p>Lời nghe: <em>“Dinner is the main meal of the day.”</em> (Bữa tối mới là bữa chính trong ngày.)</p><p>Câu đề bài nói bữa chính là <em>Lunch</em> (bữa trưa) → khác bài nghe (<strong>Dinner</strong> – bữa tối) → <strong>F</strong>. <em>main meal</em> = bữa ăn chính.</p>"
+        },
+        {
+          "id": "s2-q4",
+          "number": "4",
+          "html": "<p><strong>Question 4:</strong> People in his neighbourhood often have rice, fresh vegetables, and seafood or meat for dinner.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Về bữa tối, Minh nói: <em>“We usually have rice with a lot of fresh vegetables and seafood or meat.”</em> (Chúng mình thường ăn cơm với nhiều rau tươi và hải sản hoặc thịt.)</p><p>Câu đề bài khớp với bài nghe (<em>often</em> ≈ <em>usually</em>) → <strong>T</strong>.</p>"
+        },
+        {
+          "id": "s2-q5",
+          "number": "5",
+          "html": "<p><strong>Question 5:</strong> After dinner, they often have some fruit and green tea.</p>",
+          "kind": "tf",
+          "options": [
+            "T",
+            "F"
+          ],
+          "answers": [
+            "T"
+          ],
+          "explanation": "<p>Sau khi kể về bữa tối, Minh nói: <em>“We normally talk about everyday activities during the meal. Then, we have some fruit and green tea.”</em> (Trong bữa ăn chúng mình thường nói chuyện… Sau đó, chúng mình ăn chút trái cây và uống trà xanh.)</p><p><em>Then</em> (sau đó) = sau bữa tối, và đúng là trái cây với trà xanh → <strong>T</strong>. Đáp án gốc ghi F là chưa khớp với bài nghe nên đã sửa thành T.</p>",
+          "note": "Đáp án gốc ghi F; bài nghe nói rõ “Then, we have some fruit and green tea” ngay sau phần bữa tối, nên sửa thành T."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "II. You are going to hear about Picasso. Listen and fill each blank with NO more than two words/number you hear. (1.0 point)",
+      "part": "LISTENING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s3-q1",
+          "number": "6",
+          "html": "<p><strong>Question 6:</strong> Picasso (Pablo Ruiz y Picasso) is one of the greatest artists of the ____ century.</p>",
+          "kind": "text",
+          "answers": [
+            "20th",
+            "twentieth"
+          ],
+          "explanation": "<p>Lời nghe: <em>“Picasso, Pablo Ruiz y Picasso, is one of the greatest artists of the 20th century.”</em> (Picasso là một trong những nghệ sĩ vĩ đại nhất thế kỷ 20.)</p><p>Điền số thứ tự <strong>20th</strong> (twentieth). Trước <em>century</em> dùng số thứ tự, không dùng <em>20</em>.</p>"
+        },
+        {
+          "id": "s3-q2",
+          "number": "7",
+          "html": "<p><strong>Question 7:</strong> Picasso received formal artistic training from ____ .</p>",
+          "kind": "text",
+          "answers": [
+            "his father"
+          ],
+          "explanation": "<p>Lời nghe: <em>“…at the age of seven, Picasso received formal artistic training from his father.”</em> (…lúc bảy tuổi, Picasso được bố dạy vẽ một cách bài bản.)</p><p>Điền <strong>his father</strong> (bố của ông) – đúng hai từ, đúng yêu cầu “không quá hai từ”.</p>"
+        },
+        {
+          "id": "s3-q3",
+          "number": "8",
+          "html": "<p><strong>Question 8:</strong> In 1896, he completed ‘ ____ of Aunt Pepa’</p>",
+          "kind": "text",
+          "answers": [
+            "Portrait"
+          ],
+          "explanation": "<p>Lời nghe: <em>“In 1896, he completed Portrait of Aunt Pepa, which is considered one of the greatest works of Spain.”</em> (Năm 1896, ông hoàn thành bức “Chân dung dì Pepa”.)</p><p>Điền <strong>Portrait</strong> (bức chân dung). Đây là tên tác phẩm nên viết hoa chữ cái đầu.</p>"
+        },
+        {
+          "id": "s3-q4",
+          "number": "9",
+          "html": "<p><strong>Question 9:</strong> he produced an enormous number of works of art: about ____ in total</p>",
+          "kind": "text",
+          "answers": [
+            "50,000",
+            "50.000",
+            "50000",
+            "fifty thousand"
+          ],
+          "explanation": "<p>Lời nghe: <em>“During his life, he produced an enormous number of works of art, about 50,000 in total, including 1,885 paintings.”</em> (Cả đời ông sáng tác khoảng 50.000 tác phẩm, trong đó có 1.885 bức tranh.)</p><p>Điền <strong>50,000</strong> (fifty thousand). Đừng nhầm với <em>1,885</em> – đó là số bức tranh (paintings), không phải tổng số tác phẩm.</p>"
+        },
+        {
+          "id": "s3-q5",
+          "number": "10",
+          "html": "<p><strong>Question 10:</strong> He ____ on 8 April, 1973 in Mougins, France.</p>",
+          "kind": "text",
+          "answers": [
+            "died"
+          ],
+          "explanation": "<p>Lời nghe: <em>“Picasso died on 8 April 1973 in Mougins, France.”</em> (Picasso mất ngày 8 tháng 4 năm 1973 tại Mougins, Pháp.)</p><p>Điền động từ quá khứ <strong>died</strong> (đã mất). Chỗ trống đứng sau chủ ngữ <em>He</em> nên cần một động từ; sự việc đã qua nên chia quá khứ đơn.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "PART B. LANGUAGE FOCUS (2.0 POINTS)",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s5",
+      "title": "Choose the best answer A, B, C or D to complete the sentences.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s5-q1",
+          "number": "11",
+          "html": "<p><strong>Question 11:</strong> In Viet Nam, the Dan Bau is a traditional ____ instrument.</p><p><strong>A.</strong> music</p><p><strong>B.</strong> musician</p><p><strong>C.</strong> musical</p><p><strong>D.</strong> musically</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Câu: “Ở Việt Nam, đàn bầu là một nhạc cụ truyền thống.”</p><p>Trước danh từ <em>instrument</em> cần một <strong>tính từ</strong> → <strong>musical</strong> (thuộc về âm nhạc) (C). Cụm cố định: <em>musical instrument</em> = nhạc cụ. <em>music</em> (danh từ: âm nhạc), <em>musician</em> (nhạc sĩ), <em>musically</em> (trạng từ) đều sai từ loại.</p>"
+        },
+        {
+          "id": "s5-q2",
+          "number": "12",
+          "html": "<p><strong>Question 12:</strong> \"Would you like to have ____ apple juice?\"</p><p><strong>A.</strong> some</p><p><strong>B.</strong> a lot of</p><p><strong>C.</strong> much</p><p><strong>D.</strong> a little</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu: “Bạn có muốn uống chút nước táo không?”</p><p>Trong lời mời <strong>Would you like…?</strong> ta dùng <strong>some</strong> (dù là câu hỏi) → <strong>A</strong>. <em>much</em> thường dùng trong câu phủ định/câu hỏi về số lượng; <em>a lot of</em>, <em>a little</em> không tự nhiên trong lời mời này.</p>"
+        },
+        {
+          "id": "s5-q3",
+          "number": "13",
+          "html": "<p><strong>Question 13:</strong> - \" ____ is a kilo of beef, please?\" - \"It's 300,000 dong.\"</p><p><strong>A.</strong> How much</p><p><strong>B.</strong> How many</p><p><strong>C.</strong> What money</p><p><strong>D.</strong> How high</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu trả lời <em>“It’s 300,000 dong.”</em> là giá tiền → câu hỏi giá: <strong>How much is/are + …?</strong> (… giá bao nhiêu?) → <strong>A</strong>.</p><p><em>How many</em> hỏi số lượng danh từ đếm được; <em>How high</em> hỏi độ cao; <em>What money</em> không phải cách hỏi giá.</p>"
+        },
+        {
+          "id": "s5-q4",
+          "number": "14",
+          "html": "<p><strong>Question 14:</strong> This camera is not as expensive ____ I thought at first.</p><p><strong>A.</strong> like</p><p><strong>B.</strong> different</p><p><strong>C.</strong> as</p><p><strong>D.</strong> same</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Câu: “Chiếc máy ảnh này không đắt như tôi nghĩ lúc đầu.”</p><p>Cấu trúc so sánh không bằng: <strong>not as + tính từ + as</strong>. Đã có <em>not as expensive</em> nên chỗ trống phải là <strong>as</strong> → <strong>C</strong>. <em>same</em> phải đi theo cụm <em>the same as</em>, <em>different</em> đi với <em>from</em>, <em>like</em> không đi sau <em>as + adj</em>.</p><p>Lưu ý: đáp án gốc ghi D (<em>same</em>) là nhầm; đáp án đúng là C.</p>",
+          "note": "Đáp án gốc ghi D (same); cấu trúc “not as + adj + as” cần “as”, nên sửa thành C."
+        },
+        {
+          "id": "s5-q5",
+          "number": "15",
+          "html": "<p><strong>Question 15:</strong> My brother loves ____ a horse.</p><p><strong>A.</strong> ride &nbsp;&nbsp; <strong>B.</strong> rided &nbsp;&nbsp; <strong>C.</strong> riding &nbsp;&nbsp; <strong>D.</strong> rides</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Câu: “Anh/em trai tôi rất thích cưỡi ngựa.”</p><p>Quy tắc: <strong>love + V-ing</strong> (hoặc <em>love + to V</em>) để nói về sở thích → <strong>riding</strong> (C). <em>rided</em> sai (quá khứ của <em>ride</em> là <em>rode</em>); <em>ride/rides</em> không đứng ngay sau <em>loves</em>.</p>"
+        },
+        {
+          "id": "s5-q6",
+          "number": "16",
+          "html": "<p><strong>Question 16:</strong> The lemonade isn’t very sweet. I’ll add some more ____.</p><p><strong>A.</strong> salt</p><p><strong>B.</strong> pepper</p><p><strong>C.</strong> sugar</p><p><strong>D.</strong> lemon</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Câu: “Nước chanh không ngọt lắm. Tôi sẽ cho thêm chút …”</p><p>Muốn ngọt hơn thì thêm <strong>sugar</strong> (đường) → <strong>C</strong>. <em>salt</em> (muối) mặn, <em>pepper</em> (hạt tiêu) cay, <em>lemon</em> (chanh) chua.</p>"
+        },
+        {
+          "id": "s5-q7",
+          "number": "17",
+          "html": "<p><strong>Question 17:</strong> You will fail the exam ____ you study harder.</p><p><strong>A.</strong> because</p><p><strong>B.</strong> unless</p><p><strong>C.</strong> if</p><p><strong>D.</strong> when</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu: “Bạn sẽ thi trượt trừ khi bạn học chăm hơn.”</p><p>Câu điều kiện loại 1: <strong>S + will + V … unless + S + V(hiện tại)</strong>. <strong>unless = if … not</strong> (trừ khi/nếu không) → <strong>B</strong>. Nếu dùng <em>if</em> thì nghĩa thành “học chăm hơn sẽ thi trượt” – vô lý.</p>"
+        },
+        {
+          "id": "s5-q8",
+          "number": "18",
+          "html": "<p><strong>Question 18:</strong> I ____ my grandparents in Ha Noi yesterday morning.</p><p><strong>A.</strong> visit &nbsp;&nbsp; <strong>B.</strong> visits &nbsp;&nbsp; <strong>C.</strong> visited &nbsp;&nbsp; <strong>D.</strong> visiting</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Câu: “Tôi đã đến thăm ông bà ở Hà Nội vào sáng hôm qua.”</p><p>Dấu hiệu <strong>yesterday morning</strong> → thì quá khứ đơn: <em>visit</em> → <strong>visited</strong> (C). <em>visit/visits</em> là hiện tại, <em>visiting</em> thiếu trợ động từ.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Read the following announcement and mark the letter A, B, C or D to indicate the correct option that best fits each of the numbered blanks.",
+      "part": "LANGUAGE FOCUS",
+      "introHtml": "<p><strong>Lost and Found Notice</strong></p><p>A black school bag was found ____ (19) the library this morning. If you lost your bag, please come to the office ____ (20) get it back.</p>",
+      "questions": [
+        {
+          "id": "s6-q1",
+          "number": "19",
+          "html": "<p><strong>Question 19:</strong></p><p><strong>A.</strong> between &nbsp;&nbsp; <strong>B.</strong> under &nbsp;&nbsp; <strong>C.</strong> in &nbsp;&nbsp; <strong>D.</strong> behind</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Câu: <em>“A black school bag was found ____ the library this morning.”</em> (Một chiếc cặp đen được tìm thấy trong thư viện sáng nay.)</p><p>Ở trong một tòa nhà/căn phòng dùng giới từ <strong>in</strong> → <strong>in the library</strong> (C). <em>between</em> cần hai vật (between A and B); <em>under</em> (dưới), <em>behind</em> (phía sau) không hợp với thông báo nhặt được đồ trong thư viện.</p>"
+        },
+        {
+          "id": "s6-q2",
+          "number": "20",
+          "html": "<p><strong>Question 20:</strong></p><p><strong>A.</strong> so &nbsp;&nbsp; <strong>B.</strong> and &nbsp;&nbsp; <strong>C.</strong> but &nbsp;&nbsp; <strong>D.</strong> or</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu: <em>“…please come to the office ____ get it back.”</em> (…hãy đến văn phòng và nhận lại cặp.)</p><p>Hai hành động nối tiếp nhau (đến văn phòng rồi nhận cặp) → dùng <strong>and</strong> (B). <em>but</em> (nhưng) chỉ sự trái ngược, <em>or</em> (hoặc) chỉ lựa chọn, <em>so</em> (vì vậy) chỉ kết quả – đều không hợp nghĩa.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "PART C: READING (2.0 POINTS)",
+      "part": "READING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s8",
+      "title": "I. Read the following passage and circle the letter A, B, C or D to indicate the correct word or phrase that best fits each of the numbered blanks. (0.8 point)",
+      "part": "READING",
+      "introHtml": "<p>I am a grade 7 student at Shakespeare School in Birmingham. I often walk to school because I live nearby.</p><p>I don’t wear a uniform only when I have physical education(P.E).Then I have to wear <strong>(21)</strong> ____ white T- shirt with the school’s name, blue shorts and white socks. Besides English, I learn Spanish and German as foreign languages.</p><p>My school is well- equipped. There <strong>(22)</strong> ____ a laboratory to do experiments, a library to read books, a music room to play musical instruments, and a computer <strong>(23)</strong> ____ room to learn how to use a computer. There is also a large <strong>(24)</strong> ____ where we can have lunch and a small snack bar to buy some drinks.</p>",
+      "questions": [
+        {
+          "id": "s8-q1",
+          "number": "21",
+          "html": "<p><strong>Question 21:</strong></p><p><strong>A.</strong> a &nbsp;&nbsp; <strong>B.</strong> an &nbsp;&nbsp; <strong>C.</strong> some &nbsp;&nbsp; <strong>D.</strong> many</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu: <em>“Then I have to wear ____ white T-shirt…”</em> (Khi đó tôi phải mặc một chiếc áo phông trắng…)</p><p><em>T-shirt</em> là danh từ đếm được số ít → cần mạo từ <em>a/an</em>. Từ đứng ngay sau là <em>white</em>, bắt đầu bằng âm phụ âm /w/ → dùng <strong>a</strong> (A). <em>an</em> chỉ dùng trước nguyên âm; <em>some/many</em> không đi với danh từ số ít.</p>"
+        },
+        {
+          "id": "s8-q2",
+          "number": "22",
+          "html": "<p><strong>Question 22:</strong></p><p><strong>A.</strong> are &nbsp;&nbsp; <strong>B.</strong> is &nbsp;&nbsp; <strong>C.</strong> has &nbsp;&nbsp; <strong>D.</strong> have</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu: <em>“There ____ a laboratory to do experiments, a library…, a music room…”</em> (Có một phòng thí nghiệm, một thư viện…)</p><p>Cấu trúc <strong>There is / There are</strong> (có). Khi liệt kê, động từ chia theo danh từ <em>đứng ngay sau</em>: <em>a laboratory</em> (số ít) → <strong>is</strong> (B). <em>has/have</em> không dùng sau <em>There</em>. Câu sau cũng có <em>“There is also a large…”</em>.</p>"
+        },
+        {
+          "id": "s8-q3",
+          "number": "23",
+          "html": "<p><strong>Question 23:</strong></p><p><strong>A.</strong> room &nbsp;&nbsp; <strong>B.</strong> rooms &nbsp;&nbsp; <strong>C.</strong> roomses &nbsp;&nbsp; <strong>D.</strong> a room</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Cụm cần điền: <em>“a computer ____”</em> → <strong>a computer room</strong> (phòng máy tính) – danh từ số ít vì đã có <em>a</em> → <strong>A. room</strong>.</p><p><em>rooms</em> là số nhiều (không đi với <em>a</em>), <em>roomses</em> sai chính tả, <em>a room</em> thừa mạo từ. Lưu ý: trong đề, sau chỗ trống còn in thêm chữ <em>room</em> (“computer ____ room”), có lẽ là lỗi đánh máy; đáp án vẫn là <em>room</em>.</p>",
+          "note": "Đề in “a computer (23) ____ room” nên sau khi điền sẽ lặp chữ “room” (lỗi đánh máy của đề); đáp án A vẫn là phương án đúng duy nhất."
+        },
+        {
+          "id": "s8-q4",
+          "number": "24",
+          "html": "<p><strong>Question 24:</strong></p><p><strong>A.</strong> canteen &nbsp;&nbsp; <strong>B.</strong> theatre &nbsp;&nbsp; <strong>C.</strong> schoolyard &nbsp;&nbsp; <strong>D.</strong> garden</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu: <em>“There is also a large ____ where we can have lunch…”</em> (Còn có một … rộng, nơi chúng tôi ăn trưa.)</p><p>Nơi ăn trưa ở trường là <strong>canteen</strong> (căng tin) → <strong>A</strong>. <em>theatre</em> (nhà hát), <em>schoolyard</em> (sân trường), <em>garden</em> (khu vườn) không phải chỗ ăn trưa.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "II. Read the passage and circle the letter A, B, C, or D to indicate the correct answer to each of the questions. (0.8 point)",
+      "part": "READING",
+      "introHtml": "<p>Have you ever seen a water puppet show? It is so special and fantastic. It’s a unique Vietnamese tradition. Children love the performance, and tourists who come to Viet Nam greatly enjoy this kind of art.</p><p>Water puppetry ( Múa rối nước) is a traditional art form. It began in the 11th century. It originated in the villages of the Red River Delta of North Viet Nam. The show is performed in a pool. The puppets are supported by strings under the water and controlled by the puppeteers behind a screen, so they appear to be moving on the water. The puppets are made of wood and then painted.</p><p>The themes of the puppet show are rural: the performances show everyday life in the countryside and folk tales. There are stories about rice farming, fishing, and Vietnamese village festivals.</p>",
+      "questions": [
+        {
+          "id": "s9-q1",
+          "number": "25",
+          "html": "<p><strong>Question 25:</strong> When did water puppetry begin?</p><p><strong>A.</strong> in the 12th century</p><p><strong>B.</strong> in the 11th century</p><p><strong>C.</strong> in the 14th century</p><p><strong>D.</strong> in the 15th century</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu hỏi: “Múa rối nước bắt đầu khi nào?” Bài đọc: <em>“It began in the 11th century.”</em> (Nó bắt đầu từ thế kỷ 11.)</p><p>→ <strong>B. in the 11th century</strong>. Các thế kỷ 12, 14, 15 không có trong bài.</p>"
+        },
+        {
+          "id": "s9-q2",
+          "number": "26",
+          "html": "<p><strong>Question 26:</strong> Where does a water puppet show take place?</p><p><strong>A.</strong> in a pool.</p><p><strong>B.</strong> in the lake</p><p><strong>C.</strong> in the sea</p><p><strong>D.</strong> in the river</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu hỏi: “Buổi múa rối nước diễn ra ở đâu?” Bài đọc: <em>“The show is performed in a pool.”</em> (Buổi diễn được biểu diễn trong một cái ao/bể nước.)</p><p><em>take place</em> (diễn ra) ≈ <em>is performed</em> (được biểu diễn) → <strong>A. in a pool</strong>. Hồ (lake), biển (sea), sông (river) không được nhắc tới.</p>"
+        },
+        {
+          "id": "s9-q3",
+          "number": "27",
+          "html": "<p><strong>Question 27:</strong> Who are the puppets controlled by?</p><p><strong>A.</strong> the singers</p><p><strong>B.</strong> the puppeteers</p><p><strong>C.</strong> the doctor</p><p><strong>D.</strong> the gỉls</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "<p>Câu hỏi: “Những con rối được ai điều khiển?” Bài đọc: <em>“The puppets are … controlled by the puppeteers behind a screen.”</em> (Con rối được các nghệ nhân múa rối điều khiển phía sau tấm màn.)</p><p>→ <strong>B. the puppeteers</strong> (nghệ nhân múa rối). Ca sĩ (singers), bác sĩ (doctor) không có trong bài.</p>"
+        },
+        {
+          "id": "s9-q4",
+          "number": "28",
+          "html": "<p><strong>Question 28:</strong> What are water puppet show normally about?</p><p><strong>A.</strong> everyday life in the countryside and folk tales</p><p><strong>B.</strong> everyday life in the city.</p><p><strong>C.</strong> everyday life in the small town.</p><p><strong>D.</strong> everyday life in the countryside and sometimes city</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Câu hỏi: “Múa rối nước thường nói về điều gì?” Bài đọc: <em>“…the performances show everyday life in the countryside and folk tales.”</em> (…các tiết mục thể hiện cuộc sống thường ngày ở nông thôn và truyện dân gian.)</p><p>→ <strong>A</strong>. Bài nói chủ đề là <em>rural</em> (nông thôn), không nhắc tới thành phố (city) hay thị trấn (town), nên B, C, D sai.</p>"
+        },
+        {
+          "id": "s9-q5",
+          "number": "29",
+          "html": "<p><strong>Question 29:</strong> What does the notice mean?</p><p><img src=\"/data/grade7-ck1-2026/images/dbbc6072a4816a26.png\" alt=\"Notice: KEEP THE SCHOOL CLEAN!\" loading=\"lazy\"></p><p><strong>A.</strong> You should make the school clean.</p><p><strong>B.</strong> You can play in the classroom.</p><p><strong>C.</strong> You must throw rubbish everywhere.</p><p><strong>D.</strong> You can draw on the wall.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Biển ghi: <em>“KEEP THE SCHOOL CLEAN!”</em> (Hãy giữ trường học sạch sẽ!)</p><p>Nghĩa là em nên giữ cho trường sạch → <strong>A. You should make the school clean.</strong> C (phải vứt rác khắp nơi) và D (được vẽ lên tường) ngược với biển; B không liên quan.</p>"
+        },
+        {
+          "id": "s9-q6",
+          "number": "30",
+          "html": "<p><strong>Question 30:</strong> What does this sign mean?</p><p><img src=\"/data/grade7-ck1-2026/images/f22394f0d7fd387a.png\" alt=\"Sign: a burger and a drink inside a red circle with a line through it\" loading=\"lazy\"></p><p><strong>A.</strong> You can eat here.</p><p><strong>B.</strong> You should bring food.</p><p><strong>C.</strong> You mustn’t eat or drink here.</p><p><strong>D.</strong> Eating is allowed only for children.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Biển có hình bánh hamburger và cốc nước nằm trong vòng tròn đỏ có gạch chéo – đây là biển <strong>cấm</strong> ăn uống.</p><p>→ <strong>C. You mustn’t eat or drink here.</strong> (Bạn không được ăn hay uống ở đây.) <em>mustn’t</em> = không được phép. A, B, D đều cho phép ăn nên sai.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "PART D: WRITING (2.0 POINTS)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": []
+    },
+    {
+      "id": "s11",
+      "title": "I. Put the following words and phrases in correct order to make sentences. (0.2 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "number": "31",
+          "html": "<p><strong>Question 31:</strong> room / My / the / favorite / is / living /room./</p><p><strong>A.</strong> My room is the living favorite room.</p><p><strong>B.</strong> The living room is my favorite room.</p><p><strong>C.</strong> My favorite room is the living room.</p><p><strong>D.</strong> The favorite room is my living room.</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "<p>Từ <em>My</em> viết hoa nên đứng đầu câu: <strong>My favorite room</strong> (căn phòng yêu thích của tôi) là chủ ngữ; <em>is</em> là động từ; <strong>the living room</strong> (phòng khách) đứng cuối, có dấu chấm ở <em>room.</em></p><p>→ <strong>C. My favorite room is the living room.</strong> A sai trật tự từ (<em>the living favorite room</em> – tính từ phải đứng trước cụm danh từ ghép <em>living room</em>). B và D đều bắt đầu bằng <em>The</em> trong khi đề bài cho <em>the</em> viết thường.</p><p>Lưu ý: đáp án gốc ghi A là nhầm; đáp án đúng là C.</p>",
+          "note": "Đáp án gốc ghi A (“My room is the living favorite room.”) – câu sai ngữ pháp; sửa thành C."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "II. Rearrange the sentences to make a meaningful paragraph. (0.2 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s12-q1",
+          "number": "32",
+          "html": "<p><strong>Question 32:</strong></p><p>1. It has a big library and a beautiful garden.</p><p>2. I love my school very much.</p><p>3. My school is called Sun Flower Secondary School.</p><p>4. The teachers are kind and the students are friendly.</p><p><strong>A.</strong> 3-1-4-2 &nbsp;&nbsp; <strong>B.</strong> 1-2-3-4 &nbsp;&nbsp; <strong>C.</strong> 4-3-1-2 &nbsp;&nbsp; <strong>D.</strong> 1-4-2-3</p>",
+          "kind": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "<p>Đoạn văn mở đầu bằng câu giới thiệu tên trường <strong>3</strong> (<em>My school is called…</em>). Câu <strong>1</strong> có <em>It</em> = trường học nên phải đứng sau câu 3 (mô tả cơ sở vật chất).</p><p>Tiếp theo <strong>4</strong> nói về thầy cô và học sinh, cuối cùng <strong>2</strong> là câu kết nêu cảm xúc (<em>I love my school very much</em>). Thứ tự <strong>3-1-4-2</strong> → <strong>A</strong>. B và D sai vì bắt đầu bằng câu 1 có <em>It</em> mà chưa biết <em>It</em> là gì.</p>"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "III. Rewrite the sentences so that it has the same meaning as the first one. (0.6 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s13-q1",
+          "number": "33",
+          "html": "<p><strong>Question 33:</strong> It is good to do your homework before going to school.</p><p>=> You should ____</p>",
+          "kind": "text",
+          "answers": [
+            "do your homework before going to school",
+            "do your homework before you go to school",
+            "You should do your homework before going to school"
+          ],
+          "explanation": "<p>Câu gốc: “Làm bài tập về nhà trước khi đến trường là điều tốt.” → đây là một lời khuyên.</p><p>Cấu trúc: <strong>It is good to + V</strong> = <strong>You should + V (nguyên thể)</strong>. → <strong>You should do your homework before going to school.</strong> Sau <em>should</em> không thêm <em>to</em>, không chia động từ.</p>",
+          "referenceHtml": "<p>You should do your homework before going to school.</p>"
+        },
+        {
+          "id": "s13-q2",
+          "number": "34",
+          "html": "<p><strong>Question 34:</strong> The Royal is more expensive the Ford.</p><p>=>The Ford is ____</p>",
+          "kind": "text",
+          "answers": [
+            "cheaper than the Royal",
+            "not as expensive as the Royal",
+            "less expensive than the Royal",
+            "The Ford is cheaper than the Royal",
+            "The Ford is not as expensive as the Royal"
+          ],
+          "explanation": "<p>Câu gốc (ý là: <em>The Royal is more expensive than the Ford</em> – xe Royal đắt hơn xe Ford; đề in thiếu chữ <em>than</em>). Đổi chủ ngữ thành <em>The Ford</em> thì phải nói ngược lại: Ford rẻ hơn.</p><p>Cách 1 – so sánh hơn với tính từ ngắn: <em>cheap</em> → <strong>cheaper than</strong>: <strong>The Ford is cheaper than the Royal.</strong></p><p>Cách 2 – so sánh không bằng: <strong>not as + adj + as</strong>: <em>The Ford is not as expensive as the Royal.</em></p>",
+          "referenceHtml": "<p>The Ford is cheaper than the Royal. / The Ford is not as expensive as the Royal.</p>"
+        },
+        {
+          "id": "s13-q3",
+          "number": "35",
+          "html": "<p><strong>Question 35:</strong> Let’s go to the cinema this weekend.</p><p>=> What about ____?</p>",
+          "kind": "text",
+          "answers": [
+            "going to the cinema this weekend",
+            "What about going to the cinema this weekend"
+          ],
+          "explanation": "<p>Các cách rủ rê cùng nghĩa: <strong>Let’s + V</strong> = <strong>What about / How about + V-ing?</strong></p><p>Đổi <em>go</em> thành <em>going</em>: <strong>What about going to the cinema this weekend?</strong> (Cuối tuần này đi xem phim thì sao?)</p>",
+          "referenceHtml": "<p>What about going to the cinema this weekend?</p>"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "IV. Write a paragraph (about 70 – 80 words) about eating habits of people in your country based on the following suggestions: (1.0 point)",
+      "part": "WRITING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s14-q1",
+          "number": "Viết",
+          "html": "<p>Write a paragraph (about 70 – 80 words) about eating habits of people in your country based on the following suggestions:</p><p><strong>* Suggestion:</strong></p><ul><li>What time do people in your area often have breakfast, lunch and dinner?</li><li>What do they often have for breakfast, lunch, and dinner?</li><li>What do you think about the eating habits?</li></ul>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p><strong>Dàn ý 3 phần:</strong></p><ul><li><strong>Mở đoạn:</strong> người dân ở vùng em thường ăn mấy bữa một ngày.</li><li><strong>Thân đoạn:</strong> bữa sáng, bữa trưa, bữa tối ăn lúc mấy giờ và ăn/uống gì.</li><li><strong>Kết đoạn:</strong> em nghĩ gì về thói quen ăn uống này (healthy, delicious…).</li></ul><p><strong>Từ vựng, cấu trúc nên dùng:</strong> <em>have breakfast/lunch/dinner at + giờ</em>, <em>usually/often</em>, <em>main meal</em>, <em>rice, fish, pork, tofu, vegetables, soup, pho, bread, green tea</em>; thì hiện tại đơn; từ nối <em>First, Then, Finally, In my opinion</em>.</p><p><strong>Đoạn mẫu (khoảng 80 từ):</strong></p><p><em>People in my area usually have three meals a day. They often have breakfast at about 6 a.m. They eat pho, bread or sticky rice and drink milk or tea. Lunch is at around 11.30 a.m. People usually have rice, fish, meat and vegetables. Dinner is the main meal, and it starts at about 7 p.m. The whole family eats together, then they have some fruit and green tea. In my opinion, these eating habits are healthy and good for families.</em></p><p><strong>Tiêu chí chấm (theo đáp án):</strong> hình thức – một đoạn văn có mở, thân, kết (0,1 điểm); nội dung (0,4 điểm); ngôn ngữ (0,3 điểm); trình bày mạch lạc (0,2 điểm).</p>",
+          "referenceHtml": "<p>1. Format: (0.1 point for correct format). One paragraph only with the introduction, the body, and the conclusion.</p><p>2. Content: (0.4 point): a provision of main ideas and details as appropriate to the main idea.</p><p>3. Language: (0.3 point): a variety of vocabulary and structures appropriate to the level of grade 7 students.</p><p>4. Presentation: (0.2 point): Coherence, cohesion and style appropriate to the level of grade 7 students.</p>",
+          "note": "Bài viết đoạn văn do cô chấm tay, không tính điểm tự động."
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "PART E – SPEAKING (2.0 POINTS)",
+      "part": "SPEAKING",
+      "introHtml": "",
+      "questions": [
+        {
+          "id": "s15-q1",
+          "number": "I",
+          "html": "<p><strong>I. Answer the personal questions.</strong></p><p>1. What is your full name?</p><p>2. How many people are there in your family?</p><p>3. What do you do in your free time?</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p>Trả lời thành câu đầy đủ, rõ ràng; có thể nói thêm 1 ý cho mỗi câu.</p><ul><li><em>What is your full name?</em> (Họ tên đầy đủ của em là gì?) → <em>My full name is Nguyen Minh Anh.</em></li><li><em>How many people are there in your family?</em> (Gia đình em có mấy người?) → dùng <strong>There are + số + people</strong>: <em>There are four people in my family: my parents, my brother and me.</em></li><li><em>What do you do in your free time?</em> (Lúc rảnh em làm gì?) → thì hiện tại đơn + trạng từ tần suất: <em>In my free time, I usually read books and sometimes play badminton with my friends.</em></li></ul>",
+          "note": "Phần nói do cô chấm trực tiếp, không tính điểm tự động."
+        },
+        {
+          "id": "s15-q2",
+          "number": "II",
+          "html": "<p><strong>II. Talk about the topic.</strong></p><p>Tell me about an event you took part in.</p>",
+          "kind": "manual",
+          "answers": [],
+          "explanation": "<p><strong>Dàn ý 3 phần:</strong> (1) Giới thiệu sự kiện: tên sự kiện, khi nào, ở đâu; (2) Kể chi tiết: em đi với ai, đã làm gì, thấy gì; (3) Cảm nghĩ của em.</p><p><strong>Ngữ pháp:</strong> kể chuyện đã qua nên dùng <strong>thì quá khứ đơn</strong> (<em>went, took part in, joined, saw, had, enjoyed</em>). Từ vựng: <em>school festival, music festival, charity event, volunteer activity, food stall, performance</em>.</p><p><strong>Bài nói mẫu:</strong> <em>Last month, I took part in a charity event at my school. It was on Sunday morning. My classmates and I collected old books and clothes for poor children. We also sold cakes to raise money. It was hard work, but we had a lot of fun. I felt very happy because we could help other people.</em></p>",
+          "note": "Phần nói do cô chấm trực tiếp, không tính điểm tự động."
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "title": "Bài nghe 1",
+      "sourceName": "NGHE 1.mp3",
+      "sourceHash": "4ee11acdbb5e802846c724c08cd97b9ec4ba244729d8697982e893efb1edab8b",
+      "src": "/data/grade7-ck1-2026/audio/ck1-g7-2026-02-1.mp3",
+      "duration": 98.45551,
+      "sectionIds": [
+        "s2"
+      ],
+      "transcript": "Track 36. Unit 5. Food and drink. Page 57. Skills 2. Listening. Activity 2. Listen to Minh talking about the eating habits in his area. Circle the food and drink you hear.\nMinh: People in my area often have three meals a day: breakfast, lunch and dinner. For breakfast, we usually have pho or eel soup with bread. Sometimes we have instant noodles or xoi (sticky rice). Lunch often starts at 11.30 a.m. Most of us have lunch at home. We often have rice, fish, meat and vegetables. Dinner is the main meal of the day. It's also the time when family members gather at home, so it takes a bit longer than the other meals. It often starts at around 7.30 p.m. We usually have rice with a lot of fresh vegetables and seafood or meat. We normally talk about everyday activities during the meal. Then, we have some fruit and green tea. I think the food in my area is fabulous. It's very healthy and delicious."
+    },
+    {
+      "title": "Bài nghe 2",
+      "sourceName": "NGHE 2.mp3",
+      "sourceHash": "5c1d57de1ee975b2df7e71527d93bd723698be2ca62151087e3f3ef5b813be48",
+      "src": "/data/grade7-ck1-2026/audio/ck1-g7-2026-02-2.mp3",
+      "duration": 114.259592,
+      "sectionIds": [
+        "s3"
+      ],
+      "transcript": "Unit 4, page 45. Skills 2. Activity 2. Listen to the passage again and choose the correct answers.\nPicasso, Pablo Ruiz y Picasso, is one of the greatest artists of the 20th century. He was born on 25 October 1881 in Malaga, Spain. He showed a great love and skill for drawing from an early age, and at the age of seven, Picasso received formal artistic training from his father. At 13, he was admitted to a school of fine arts in Barcelona. In 1896, he completed Portrait of Aunt Pepa, which is considered one of the greatest works of Spain. During his life, he produced an enormous number of works of art, about 50,000 in total, including 1,885 paintings. Several paintings by Picasso rank among the most expensive paintings in the world. Picasso died on 8 April 1973 in Mougins, France."
+    }
+  ]
+}

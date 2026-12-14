@@ -13,7 +13,7 @@ export function isValidMidtermExamId(grade: ExamGrade, id: string) {
 // November 2026 = the teacher's end-of-term I (cuối kỳ I) papers, kept as their own collection.
 export const NOV2026_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 6: 14, 7: 13, 8: 15, 9: 14 };
 // «CKI - Ninh Bình» = end-of-term I papers shared by Ninh Bình teachers (group 1, 2026-2027).
-export const NINHBINH_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 6: 31, 7: 30, 8: 20, 9: 35 };
+export const NINHBINH_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 6: 31, 7: 33, 8: 20, 9: 35 };
 // «CKI - Ninh Bình · Cấp 1» = review lessons and papers (bài) for primary grades 3–5; more grades may be added later.
 export const NBPRIMARY_EXAM_COUNTS: Partial<Record<ExamGrade, number>> = { 3: 20, 4: 11, 5: 16 };
 export type ExamCollectionId = 'midterm' | 'nov2026' | 'ninhbinh' | 'nbprimary';

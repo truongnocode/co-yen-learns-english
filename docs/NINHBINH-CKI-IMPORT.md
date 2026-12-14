@@ -61,3 +61,20 @@ Xử lý đặc biệt:
 - Ảnh biển báo: lớp 7 đề 20 câu 21 (ảnh gốc là ảnh chụp màn hình có đáp án tô đỏ) đã cắt riêng biển;
   lớp 7 đề 18 câu 21 (ảnh .emf trình duyệt không hiện) đã đổi sang PNG.
 - Câu ví dụ số 0 đưa vào phần giới thiệu của phần, không tính là câu hỏi.
+
+## Bổ sung lớp 7: bài tập trắc nghiệm Unit 1–6 (14/12/2026)
+
+Cô gửi thêm 3 file Word bài tập trắc nghiệm Global Success 7 (Unit 1–6, có «Mẹo nhớ nhanh» và đáp án),
+thêm vào cuối bộ lớp 7 (bảng kết quả ở trên là trước khi bổ sung):
+
+| Mã đề | File gốc | Câu |
+| --- | --- | ---: |
+| `nb-g7-31` | `Bai_tap_trac_nghiem_co_ban_Tieng_Anh_7_Global_Success_Unit1_6.docx` | 30 (5 câu/Unit) |
+| `nb-g7-32` | `Bai_tap_trac_nghiem_Tieng_Anh_7_Global_Success_Unit1_6_120cau.docx` | 120 (20 câu/Unit) |
+| `nb-g7-33` | `Bai_tap_trac_nghiem_Tieng_Anh_7_Global_Success_Unit1_6_180cau.docx` | 180 (30 câu/Unit) |
+
+- Mỗi Unit là một phần (LANGUAGE FOCUS), «Mẹo nhớ nhanh» ở phần giới thiệu; không có bài nghe. Tên file gốc ghi ở `sourceFile`.
+- Ba file dùng chung câu hỏi (bản 30 câu = 5 câu đầu mỗi Unit của bản 180, bản 120 = 20 câu đầu); đáp án ba file khớp nhau.
+  Mọi câu có giải thích tiếng Việt.
+- Sửa: Unit 4 câu 5 (*Which do you ___, playing the guitar or singing?*) nhận A/B/C (prefer, like better, love more đều đúng);
+  bản 120 câu: Unit 2 câu 16 bỏ chữ «on» in thừa trước chỗ trống, Unit 4 câu 16 phương án A «so / as» → «so» (theo bản 180 câu).

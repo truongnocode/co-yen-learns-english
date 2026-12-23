@@ -37,7 +37,8 @@ const OnboardingPage = () => {
     setSaving(true);
     try {
       await completeOnboarding({ studentName: name.trim(), grade, phone: normalized });
-      if (user && pet) await createPet(user.uid, pet, getSpecies(pet).name).catch(() => {});
+      // Không chờ: bạn đồng hành chọn lại được sau, còn đường đi thì mở ngay.
+      if (user && pet) void createPet(user.uid, pet, getSpecies(pet).name).catch(() => {});
       navigate('/dashboard', { replace: true });
     } catch {
       setError('Chưa lưu được. Em kiểm tra mạng rồi bấm lại nhé.');

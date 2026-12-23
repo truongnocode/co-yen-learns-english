@@ -22,6 +22,7 @@ export default function Index({ change = false }: { change?: boolean }) {
   const onboarded = isOnboarded(profile);
   const [grade, setGrade] = useState<number | null>(null);
   const [saving, setSaving] = useState(false);
+  const [failed, setFailed] = useState(false);
   // Em đã ghi tên mở trang chủ thì vào thẳng «Đường đi»; /?cong=1 để xem lại cổng.
   useEffect(() => { if (!change && onboarded && !params.get('cong')) navigate('/dashboard', { replace: true }); }, [change, onboarded, params, navigate]);
 
@@ -32,7 +33,10 @@ export default function Index({ change = false }: { change?: boolean }) {
   const enter = async () => {
     if (!grade) return;
     if (!onboarded) { navigate(`/onboarding?lop=${grade}`); return; }
-    if (user && profile?.grade !== grade) { setSaving(true); await selectGrade(grade).catch(() => {}); setSaving(false); }
+    if (user && profile?.grade !== grade) {
+      setSaving(true); setFailed(false);
+      try { await selectGrade(grade); } catch { setFailed(true); return; } finally { setSaving(false); }
+    }
     navigate('/dashboard');
   };
   if (!change && !params.get('cong') && known && profileError) return <ProfileError withNavbar={false} />;
@@ -50,8 +54,9 @@ export default function Index({ change = false }: { change?: boolean }) {
         <Link to="/admin" className="txt inline-flex items-center">Cô giáo vào đây</Link>
       </footer>
     </main>
-    <Sheet open={grade !== null} onOpenChange={open => { if (!open) setGrade(null); }} title={grade === 10 ? 'Ôn thi vào 10' : `Lớp ${grade ?? ''}`}>
-      <div className="sheet__acts"><button type="button" className="go go--wide" disabled={saving} onClick={() => void enter()}><Play aria-hidden /> {onboarded ? 'Vào đường đi của em' : 'Bắt đầu học'}</button></div>
+    <Sheet open={grade !== null} onOpenChange={open => { if (!open) { setGrade(null); setFailed(false); } }} title={grade === 10 ? 'Ôn thi vào 10' : `Lớp ${grade ?? ''}`}>
+      <div className="sheet__acts"><button type="button" className="go go--wide" disabled={saving} onClick={() => void enter()}><Play aria-hidden /> {saving ? 'Đang đổi lớp…' : onboarded ? 'Vào đường đi của em' : 'Bắt đầu học'}</button></div>
+      {failed && <p className="onb__err" role="alert">Chưa đổi được lớp. Em kiểm tra mạng rồi bấm lại nhé.</p>}
       <p className="part">Hoặc làm đề ngay</p>
       {grade !== null && <ExamCollections grade={grade} />}
       {grade !== null && <Link className="nx-back" to={`/leaderboard?grade=${grade}`}>Xem bảng xếp hạng</Link>}

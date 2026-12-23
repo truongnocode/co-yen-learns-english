@@ -15,6 +15,7 @@ import { getProgress, type UserProgress } from '@/lib/progress';
 import { isChristmasSeason } from '@/lib/season';
 import { getDueWords } from '@/lib/srs';
 import { buildTrail, nightsToChristmas, type TrailStop } from '@/lib/trail';
+import { within } from '@/lib/within';
 import { getSpecies } from '@/data/pets';
 import { freshNote, loadTeacherNote } from '@/lib/teacherNotes';
 import type { NoelPic } from '@/noel/pics';
@@ -57,10 +58,11 @@ export default function DashboardPage() {
   useEffect(() => {
     if (authLoading || profileError) return;
     if (!user) { navigate('/'); return; }
-    getProgress(user.uid).then(async p => {
+    within(getProgress(user.uid).then(async p => {
+      setProgress(p);
       const { streak } = await checkAndUpdateStreak(user.uid, p);
       setProgress({ ...p, dailyStreak: streak, lastActiveDate: new Date().toISOString().slice(0, 10) });
-    }).catch(() => {}).finally(() => setLoading(false));
+    })).catch(() => {}).finally(() => setLoading(false));
   }, [user, authLoading, profileError, navigate]);
 
   const sgk = useQuery({ queryKey: ['sgk', grade], queryFn: () => loadSGKData(grade!), enabled: !!grade && grade <= 9, staleTime: Infinity });
@@ -104,6 +106,6 @@ export default function DashboardPage() {
       </section>
     </main>
     <Sheet open={exams} onOpenChange={setExams} title={grade === 10 ? 'Đề ôn vào 10' : `Đề của lớp ${grade}`}>{grade && <ExamCollections grade={grade} onPick={() => setExams(false)} />}</Sheet>
-    <GradeSelectDialog open={!!profile && !profile.grade} onSelect={g => void selectGrade(g)} />
+    <GradeSelectDialog open={!!profile && !profile.grade} onSelect={g => void selectGrade(g).catch(() => {})} />
   </PageShell>;
 }

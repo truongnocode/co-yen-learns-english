@@ -7,6 +7,7 @@ import PetPicker from '@/components/PetPicker';
 import { useAuth } from '@/contexts/AuthContext';
 import { getSpecies } from '@/data/pets';
 import { PET_STAGES, changePetSpecies, createPet, getNextStage, getPetData, getStageLabel } from '@/lib/pet';
+import { within } from '@/lib/within';
 import { ORN_COLORS, Say, Waiting, orn, ornSize } from '@/noel/ui';
 
 const SAYS = ['Em làm bài đúng là mình lớn thêm đó!', 'Học càng chăm, mình càng vui.', 'Mỗi từ mới là một bữa ngon.', 'Hôm nay mình ôn từ nhé!', 'Cùng đi hết đường đèn nào!'];
@@ -30,7 +31,7 @@ export default function VirtualPetPage() {
   if (isError) return <PageShell><div className="nx-wait"><p>Chưa gọi được bạn nhỏ.</p><button type="button" className="go mt-5" onClick={() => void refetch()}>Thử lại</button></div></PageShell>;
   const run = async (work: () => Promise<unknown>) => {
     setBusy(true); setError('');
-    try { const value = await work(); if (value) client.setQueryData(key, value); setChanging(false); setSelected(null); } catch { setError('Chưa lưu được. Em thử lại nhé.'); } finally { setBusy(false); }
+    try { const value = await within(work()); if (value) client.setQueryData(key, value); setChanging(false); setSelected(null); } catch { setError('Chưa lưu được. Em thử lại nhé.'); } finally { setBusy(false); }
   };
   if (!pet || changing) {
     const picked = selected ?? pet?.type ?? null;

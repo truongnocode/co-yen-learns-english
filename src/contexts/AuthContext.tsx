@@ -12,8 +12,7 @@ import {
 } from "firebase/auth";
 import { auth, googleProvider } from "@/lib/firebase";
 import { getUserProfile, createUserProfile, setUserGrade, completeOnboarding as saveOnboarding, type UserProfile } from "@/lib/progress";
-
-const PROFILE_WAIT_MS = 8_000;
+import { within } from "@/lib/within";
 
 interface AuthContextType {
   user: User | null;
@@ -24,6 +23,7 @@ interface AuthContextType {
   authError: string | null;
   signInWithGoogle: () => Promise<void>;
   logout: () => Promise<void>;
+  /** Saving rejects when the server does not answer in time. A save that gets through later still counts. */
   selectGrade: (grade: number) => Promise<void>;
   completeOnboarding: (data: { studentName: string; grade: number; phone: string }) => Promise<void>;
   refreshProfile: () => Promise<void>;
@@ -40,6 +40,9 @@ export const useAuth = () => {
 const readOrCreateProfile = async (u: User): Promise<UserProfile> =>
   await getUserProfile(u.uid) ?? await createUserProfile(u.uid, { displayName: u.displayName || "", photoURL: u.photoURL || "" });
 
+/** A slow save can finish after the student signed out or changed account. */
+const isCurrent = (u: User) => auth.currentUser?.uid === u.uid;
+
 export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const [user, setUser] = useState<User | null>(null);
   const [profile, setProfile] = useState<UserProfile | null>(null);
@@ -51,7 +54,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const profileRequest = useRef(0);
 
   /**
-   * Never rejects and takes PROFILE_WAIT_MS at most, so no page waits forever. A profile that
+   * Never rejects and stops waiting after SERVER_WAIT_MS, so no page waits forever. A profile that
    * arrives later is still used, unless a newer request or a change of account replaced this one.
    */
   const loadProfile = useCallback(async (u: User) => {
@@ -61,15 +64,10 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       setProfile(p);
       setProfileError(!p);
     };
-    let timer: number | undefined;
-    const late = new Promise<void>((done) => {
-      timer = window.setTimeout(() => { show(null); done(); }, PROFILE_WAIT_MS);
-    });
-    const read = readOrCreateProfile(u).then(show, (err) => {
+    await within(readOrCreateProfile(u).then(show)).catch((err) => {
       console.warn("profile read failed:", err);
       show(null);
-    }).finally(() => window.clearTimeout(timer));
-    await Promise.race([read, late]);
+    });
   }, []);
 
   useEffect(() => {
@@ -171,18 +169,23 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
 
   const selectGrade = async (grade: number) => {
     if (!user) return;
-    await setUserGrade(user.uid, grade);
-    setProfile((prev) => prev ? { ...prev, grade } : null);
+    await within(setUserGrade(user.uid, grade).then(() => {
+      if (isCurrent(user)) setProfile((prev) => prev ? { ...prev, grade } : null);
+    }));
   };
 
   const completeOnboarding = async (data: { studentName: string; grade: number; phone: string }) => {
     if (!user) return;
-    // Without a profile (it could not be read) make sure the document exists: saving only updates it.
-    const current = profile ?? await readOrCreateProfile(user);
-    await saveOnboarding(user.uid, data);
-    profileRequest.current++;
-    setProfile({ ...current, ...data });
-    setProfileError(false);
+    const save = async () => {
+      // Without a profile (it could not be read) make sure the document exists: saving only updates it.
+      const current = profile ?? await readOrCreateProfile(user);
+      await saveOnboarding(user.uid, data);
+      if (!isCurrent(user)) return;
+      profileRequest.current++;
+      setProfile({ ...current, ...data });
+      setProfileError(false);
+    };
+    await within(save());
   };
 
   const refreshProfile = async () => {

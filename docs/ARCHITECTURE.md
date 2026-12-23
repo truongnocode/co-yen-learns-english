@@ -245,8 +245,8 @@ Tệp `firestore.rules` là cốt lõi kiểm soát quyền. Tóm tắt:
 
 | Collection / path | Đọc | Ghi |
 |---|---|---|
-| `users/{uid}` | chính chủ, tài khoản thật (Google) hoặc admin — khách ẩn danh chỉ đọc doc của mình | tạo: chính chủ; sửa: chính chủ hoặc admin; xoá: cấm |
-| `progress/{uid}` | chính chủ, tài khoản thật hoặc admin | tạo/sửa: chính chủ; xoá: cấm |
+| `users/{uid}` | chính chủ hoặc admin (có tên và số điện thoại phụ huynh) | tạo: chính chủ; sửa: chính chủ hoặc admin; xoá: cấm |
+| `progress/{uid}` | chính chủ hoặc admin | tạo/sửa: chính chủ; xoá: cấm |
 | `pets/{uid}` | chính chủ hoặc admin | tạo/sửa: chính chủ; xoá: cấm |
 | `exams/{grade}/tests/{examId}` | mọi user đã đăng nhập (kể cả ẩn danh) | chỉ admin |
 | `sgk/{grade}/units/{unitId}` | mọi user đã đăng nhập (kể cả ẩn danh) | chỉ admin |
@@ -261,7 +261,7 @@ Tệp `firestore.rules` là cốt lõi kiểm soát quyền. Tóm tắt:
 | `writing_attempts/{uid}/items/{attemptId}` | chính chủ hoặc admin | tạo: chính chủ; sửa/xoá: cấm (append-only) |
 | mọi path khác | cấm | cấm |
 
-Helper trong rules: `isSignedIn()`, `isOwner(uid)` (`request.auth.uid == uid`), `isAdmin()` (`request.auth.token.email` nằm trong danh sách hai email giáo viên ghi ngay trong `firestore.rules`), `isPermanent()` (đã đăng nhập và `sign_in_provider != 'anonymous'` — phân biệt tài khoản thật với khách ẩn danh do guest mode tự cấp).
+Helper trong rules: `isSignedIn()`, `isOwner(uid)` (`request.auth.uid == uid`), `isAdmin()` (`request.auth.token.email` nằm trong danh sách hai email giáo viên ghi ngay trong `firestore.rules`).
 
 > Bảng xếp hạng `/leaderboard` đọc `exam_leaderboard` nên không cần đăng nhập, không đọc `users`/`progress`. Rules trong repo chỉ có hiệu lực trên production sau khi deploy bằng tay (lệnh ở [OPERATIONS.md §5](./OPERATIONS.md#5-cấu-hình-firebase)) — CI **không** tự deploy rules.
 

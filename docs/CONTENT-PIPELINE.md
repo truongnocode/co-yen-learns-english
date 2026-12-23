@@ -263,6 +263,8 @@ pip install -r .claude/skills/content-processor/requirements.txt
 
 ## 9. Seed JSON → Firestore
 
+> Web **không hiển thị** các bản seed này (nhận ra nhờ trường `seededFrom`), vì JSON kèm web luôn mới bằng hoặc hơn. Muốn sửa nội dung: sửa JSON rồi deploy, hoặc lưu từ `/admin`.
+
 Sau khi `public/data/*.json` cập nhật, để đưa nội dung lên Firestore (cho phần Firestore-first hoạt động), chạy:
 
 ```bash

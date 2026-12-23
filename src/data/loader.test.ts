@@ -81,6 +81,14 @@ describe("published units and topics", () => {
     expect(await loader.loadSGKData(6)).toEqual({ units: { unit1: { ...unit, grammar: [], grammar_notes: "" } } });
   });
 
+  it("ignores old copies of the shipped files, which would hide later corrections", async () => {
+    const copy = { seededFrom: "public/data", seededAt: 1 };
+    fs.getDocs.mockResolvedValue(docs({ unit1: { ...unit, ...copy }, unit2: unit }));
+    expect(Object.keys((await loader.loadSGKData(6)).units)).toEqual(["unit2"]);
+    fs.getDocs.mockResolvedValue(docs({ test1: { title: "Bản cũ", ...copy } }));
+    expect(await loader.loadGrade10Test("test1")).toEqual(files["/data/grade10-tests/test1.json"]);
+  });
+
   it("shows shipped content when Firestore is slow, then the published content once it has arrived", async () => {
     vi.useFakeTimers();
     let answer = (_: unknown) => {};

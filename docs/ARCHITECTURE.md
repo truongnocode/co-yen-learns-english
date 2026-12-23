@@ -294,6 +294,7 @@ Logic trong `src/data/loader.ts`. Mỗi dataset:
    - SGK lớp 3–9: collection `sgk/grade{N}/units` → merge đè lên `units` của JSON.
    - Đề lớp 10: collection `exams/grade10/tests` → thêm vào theo doc id; trùng key thì bản Firestore thắng. Danh sách chỉ tải tên đề (`/data/grade10-tests/index.json`), mở đề nào tải đề đó.
    - Vocab/Grammar lớp 10: collection `grade10_vocab` / `grade10_grammar` → merge theo key.
+   - Bỏ qua các bản sao do `migrate-json-to-firestore.mjs` tạo (có trường `seededFrom`): chúng là bản cũ của JSON và sẽ che mất phần JSON sửa sau này. Bài lưu từ `/admin` thay cả tài liệu nên không có trường này.
 3. **Nếu Firestore trống hoặc lỗi** → dùng nguyên JSON (log cảnh báo, không vỡ UI). Lỗi mạng thì lần sau thử lại; bị rules từ chối thì không hỏi lại trong phiên.
 4. Kết quả cache in-memory (`Map`); `clearContentCache()` xoá cache sau khi admin lưu nội dung mới.
 

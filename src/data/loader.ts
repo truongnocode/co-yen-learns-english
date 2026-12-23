@@ -52,11 +52,18 @@ async function signedIn(): Promise<void> {
   stop();
 }
 
-/** All documents of a collection by id. Rejects when offline instead of answering "empty". */
+/**
+ * What the teacher saved in a collection, by id. Rejects when offline instead of answering "empty".
+ * Copies made by scripts/migrate-json-to-firestore.mjs (`seededFrom`) are left out: they are old
+ * versions of the shipped files and would hide later corrections. Saving from /admin replaces the
+ * whole document, so it drops that mark.
+ */
 async function readCloud(path: string): Promise<[id: string, data: Record<string, unknown>][]> {
   await signedIn();
   const snap = await getDocsFromServer(collection(db, path));
-  return snap.docs.map((d) => [d.id, d.data()]);
+  return snap.docs
+    .map((d): [string, Record<string, unknown>] => [d.id, d.data()])
+    .filter(([, data]) => !data.seededFrom);
 }
 
 /**

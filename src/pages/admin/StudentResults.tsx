@@ -70,7 +70,8 @@ export function StudentResultDetail() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const [saving, setSaving] = useState(false);
-  const [saved, setSaved] = useState(false);
+  const [savedReview, setSavedReview] = useState<TeacherReview | null>(null);
+  const saved = savedReview === review;
   const [saveFailed, setSaveFailed] = useState(false);
   const [retry, setRetry] = useState(0);
   const [onlyWrong, setOnlyWrong] = useState(false);
@@ -83,9 +84,9 @@ export function StudentResultDetail() {
   const badScore = review.writingScore !== null && (!Number.isFinite(review.writingScore) || review.writingScore < 0 || review.writingScore > 10);
   async function save() {
     if (!resultId || !user || !row || isDraftSubmission(row) || badScore) return;
-    setSaving(true); setSaved(false); setSaveFailed(false);
-    // Lưu xong muộn thì bài vẫn rời hàng chờ chấm.
-    try { await within(saveTeacherReview(resultId, { ...review, reviewedBy: user.email || user.uid }).then(() => announceReview(resultId))); setSaved(true); }
+    setSaving(true); setSavedReview(null); setSaveFailed(false);
+    // Lưu xong muộn cũng báo «Đã lưu», trừ khi cô đã sửa thêm.
+    try { await within(saveTeacherReview(resultId, { ...review, reviewedBy: user.email || user.uid }).then(() => { setSavedReview(review); announceReview(resultId); })); }
     catch { setSaveFailed(true); }
     finally { setSaving(false); }
   }
@@ -121,11 +122,11 @@ export function StudentResultDetail() {
           <h2>Lời cô</h2>
           {draft && <p className="nx-lead">Bạn đang làm, chưa nộp. Trang này tự cập nhật. Cô chấm sau khi bạn nộp bài.</p>}
           <fieldset disabled={draft} className="mt-4">
-            <label className="adm-field">Điểm phần cô chấm (0–10, có thể để trống)<input type="number" inputMode="decimal" min="0" max="10" step="0.1" value={review.writingScore ?? ''} onChange={e => { setSaved(false); setReview({ ...review, writingScore: e.target.value === '' ? null : Number(e.target.value) }); }} className="adm-input" style={{ width: 140 }} /></label>
-            <label className="adm-field mt-4">Nhận xét<textarea maxLength={5000} rows={4} value={review.comment} onChange={e => { setSaved(false); setReview({ ...review, comment: e.target.value }); }} className="adm-input" /></label>
+            <label className="adm-field">Điểm phần cô chấm (0–10, có thể để trống)<input type="number" inputMode="decimal" min="0" max="10" step="0.1" value={review.writingScore ?? ''} onChange={e => setReview({ ...review, writingScore: e.target.value === '' ? null : Number(e.target.value) })} className="adm-input" style={{ width: 140 }} /></label>
+            <label className="adm-field mt-4">Nhận xét<textarea maxLength={5000} rows={4} value={review.comment} onChange={e => setReview({ ...review, comment: e.target.value })} className="adm-input" /></label>
             <button type="button" onClick={() => void save()} disabled={saving || badScore} className="go mt-5">{saving ? 'Đang lưu…' : 'Lưu nhận xét'}</button>
             {saved && <p role="status" className="st-ok mt-3">Đã lưu nhận xét.</p>}
-            {saveFailed && <p role="alert" className="adm-alert">Chưa lưu được nhận xét. Cô kiểm tra mạng rồi bấm lưu lại nhé.</p>}
+            {saveFailed && !saved && <p role="alert" className="adm-alert">Chưa lưu được nhận xét. Cô kiểm tra mạng rồi bấm lưu lại nhé.</p>}
           </fieldset>
           <p className="dim adm-words">Điểm này lưu riêng, không cộng vào điểm máy chấm.</p>
         </section>

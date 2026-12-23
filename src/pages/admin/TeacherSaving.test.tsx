@@ -85,7 +85,33 @@ describe('a review on the result page', () => {
     expect(heard).not.toHaveBeenCalled();
     write.arrive(); await settle();
     expect(heard).toHaveBeenCalledTimes(1);
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument();
+    expect(screen.getByRole('status')).toHaveTextContent('Đã lưu nhận xét.');
     window.removeEventListener(REVIEW_SAVED, heard);
+  });
+});
+
+describe('changes made while a save is on its way', () => {
+  it('does not call a review saved when the teacher typed more', async () => {
+    const write = pending();
+    mock.review.mockReturnValue(write.work);
+    await open(<Routes><Route path="/r/:resultId" element={<StudentResultDetail />} /></Routes>, '/r/a1');
+    type('Nhận xét', 'Tốt.');
+    await press('Lưu nhận xét');
+    type('Nhận xét', 'Tốt. Viết dài hơn nhé.');
+    write.arrive(); await settle();
+    expect(screen.queryByRole('status')).not.toBeInTheDocument();
+    expect(button('Lưu nhận xét')).toBeEnabled();
+  });
+  it('keeps the save button for rhythm marks changed after pressing save', async () => {
+    const write = pending();
+    mock.video.mockReturnValue(write.work);
+    await open(<Routes><Route path="/v/:lessonId" element={<VideoLessonReviewPage />} /></Routes>, '/v/v1');
+    await press(/Đang ngắt ngắn/);
+    await press('Lưu thay đổi');
+    await press(/Đang ngắt dài/);
+    write.arrive(); await settle();
+    expect(button('Lưu thay đổi')).toBeEnabled();
   });
 });
 

@@ -21,7 +21,8 @@ export default function VideoLessonReviewPage() {
   const [lines, setLines] = useState<VideoLessonLine[]>([]);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
-  const [dirty, setDirty] = useState(false);
+  const [savedLines, setSavedLines] = useState(lines);
+  const dirty = lines !== savedLines;
 
   useEffect(() => {
     if (!lessonId) return;
@@ -29,7 +30,9 @@ export default function VideoLessonReviewPage() {
     getVideoLesson(lessonId)
       .then((row) => {
         setLesson(row);
-        setLines(row?.lines.map(cloneLine) ?? []);
+        const loaded = row?.lines.map(cloneLine) ?? [];
+        setLines(loaded);
+        setSavedLines(loaded);
       })
       .catch((error) => {
         toast({
@@ -56,7 +59,6 @@ export default function VideoLessonReviewPage() {
 
   const updateLine = (lineIndex: number, updater: (line: VideoLessonLine) => VideoLessonLine) => {
     setLines((current) => current.map((line, index) => (index === lineIndex ? updater(cloneLine(line)) : line)));
-    setDirty(true);
   };
 
   const toggleBoundary = (lineIndex: number, chunkIndex: number) => {
@@ -102,8 +104,7 @@ export default function VideoLessonReviewPage() {
         lessonId,
         lines,
         rhythmSource: lesson.rhythmSource,
-      }));
-      setDirty(false);
+      }).then(() => setSavedLines(lines)));
       toast({
         title: "Đã lưu",
         description: `${lines.length} câu đã được cập nhật.`,

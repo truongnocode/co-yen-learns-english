@@ -47,8 +47,16 @@ const ShadowingPage = () => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   /** Changes with every new recording or sentence, so that a late verdict is not shown for the wrong one. */
   const take = useRef(0);
+  const starting = useRef(false);
+  const left = useRef(false);
   const { user } = useAuth();
   const { toast } = useToast();
+
+  // Leaving the page turns the microphone off.
+  useEffect(() => {
+    left.current = false;
+    return () => { left.current = true; stopRecording().catch(() => {}); };
+  }, []);
 
   // Build sentences from vocabulary
   useEffect(() => {
@@ -85,7 +93,9 @@ const ShadowingPage = () => {
       setRecording(false);
       setRecordingBlob(blob);
       setRecordingUrl(getAudioUrl(blob));
-    } else {
+    } else if (!starting.current) {
+      // A second tap while the browser asks for the microphone would open it twice and leave one on.
+      starting.current = true;
       setRecordingUrl(null);
       setRecordingBlob(null);
       setVerdict(null);
@@ -100,7 +110,10 @@ const ShadowingPage = () => {
           description: "Em cho phép trang này dùng micro rồi bấm lại nhé.",
         });
         return;
+      } finally {
+        starting.current = false;
       }
+      if (left.current) { stopRecording().catch(() => {}); return; }
       setRecording(true);
       // Auto-play the sentence while recording
       speak();

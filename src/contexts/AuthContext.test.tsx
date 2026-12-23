@@ -129,6 +129,19 @@ describe('guest sign-in', () => {
     expect(mock.guest).toHaveBeenCalledTimes(2);
   });
 
+  it('makes one account however often the pupil presses', async () => {
+    mock.auth.currentUser = null;
+    let fail = () => {};
+    mock.guest.mockImplementation(() => new Promise((_, reject) => { fail = () => reject(new Error('client is offline')); }));
+    const press = async () => { fireEvent.click(screen.getByRole('button', { name: 'save' })); await settle(); };
+    await open();
+    await press(); await press();
+    expect(mock.guest).toHaveBeenCalledTimes(1);
+    fail(); await settle();
+    await press(); await press();
+    expect(mock.guest).toHaveBeenCalledTimes(2);
+  });
+
   it('does not lose the form of a pupil who is not signed in yet', async () => {
     failOnce();
     mock.read.mockResolvedValue({ displayName: '', photoURL: '', grade: null, createdAt: '2026-12-23' });

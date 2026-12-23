@@ -29,7 +29,7 @@ export default function VirtualPetPage() {
   if (!user && !authLoading) return <PageShell><div className="nx-wait"><p role="alert">Chưa kết nối được. Em kiểm tra mạng rồi tải lại trang nhé.</p><button type="button" className="go mt-5" onClick={() => window.location.reload()}>Tải lại</button></div></PageShell>;
   if (isLoading || !user) return <PageShell><Waiting>Đang gọi bạn nhỏ…</Waiting></PageShell>;
   // Lỗi tải thì không cho nhận nuôi mới, tránh ghi đè bạn đồng hành đang có.
-  if (isError && !pet) return <PageShell><div className="nx-wait"><p>Chưa gọi được bạn nhỏ.</p><button type="button" className="go mt-5" onClick={() => void refetch()}>Thử lại</button></div></PageShell>;
+  if (isError && pet === undefined) return <PageShell><div className="nx-wait"><p>Chưa gọi được bạn nhỏ.</p><button type="button" className="go mt-5" onClick={() => void refetch()}>Thử lại</button></div></PageShell>;
   const run = async (work: () => Promise<unknown>) => {
     setBusy(true); setError('');
     try { const value = await within(work()); if (value) client.setQueryData(key, value); setChanging(false); setSelected(null); } catch { setError('Chưa lưu được. Em thử lại nhé.'); } finally { setBusy(false); }

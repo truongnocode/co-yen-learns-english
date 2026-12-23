@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import ExamSubmission from './ExamSubmission';
 import { sendExamSubmission } from '@/lib/examSubmissions';
 
-vi.mock('@/contexts/AuthContext', () => ({ useAuth: () => ({ user: { uid: 'student-1' }, profile: null, loading: false }) }));
+vi.mock('@/contexts/AuthContext', () => ({ useAuth: () => ({ user: { uid: 'student-1', isAnonymous: true }, profile: null, loading: false }) }));
 vi.mock('@/lib/examSubmissions', async original => ({ ...await original<typeof import('@/lib/examSubmissions')>(), sendExamSubmission: vi.fn() }));
 const value = { version: 1 as const, grade: 6, examId: 'vedec-2026-01', examTitle: 'Đề 01', mode: 'test' as const, startedAt: 100, finishedAt: 200, correct: 1, total: 1, manual: 1, score: 10, questions: [
   { id: 'q1', number: '1', section: 'Listening', prompt: 'Question', context: '', options: ['T', 'F'], answer: 'T', expected: ['T'], status: 'correct' as const },
@@ -25,7 +25,7 @@ describe('student submission delivery', () => {
     expect(screen.queryByRole('status')).not.toBeInTheDocument();
     acknowledge!();
     expect(await screen.findByRole('status')).toHaveTextContent('Đã gửi kết quả cho cô');
-    expect(sendExamSubmission).toHaveBeenCalledWith('attempt-1', expect.objectContaining({ uid: 'student-1', studentName: 'Minh Anh', className: '6A1', questions: value.questions }));
+    expect(sendExamSubmission).toHaveBeenCalledWith('attempt-1', expect.objectContaining({ uid: 'student-1', studentName: 'Minh Anh', className: '6A1', questions: value.questions }), true);
   });
   it('keeps the same attempt ID and answers when retrying a failed automatic send', async () => {
     vi.mocked(sendExamSubmission).mockRejectedValueOnce(new Error('offline')).mockResolvedValueOnce(undefined);

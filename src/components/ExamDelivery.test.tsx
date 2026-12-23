@@ -15,6 +15,8 @@ const server = vi.hoisted(() => {
     docs, uid: '', teacher: false, offline: false,
     /** What happens to the connection while this document is being written. */
     drop: null as null | { path: string; reply: boolean },
+    /** What happens while the next document is being read. */
+    meanwhile: null as null | (() => unknown),
     /** Every document asked for, in order. */
     reads: [] as string[], refusals: 0,
     mayRead: (path: string) => path.startsWith('exam_leaderboard/') || !docs.has(path) || docs.get(path)!.uid === server.uid || server.teacher,
@@ -36,6 +38,7 @@ const server = vi.hoisted(() => {
       const refuse = () => { server.refusals += 1; return failure('permission-denied'); };
       const result = await action({
         get: async (path: string) => {
+          const { meanwhile } = server; server.meanwhile = null; await meanwhile?.();
           if (server.offline) throw failure('unavailable');
           server.reads.push(path);
           if (!server.mayRead(path)) throw refuse();
@@ -77,10 +80,14 @@ const ranked = () => [...server.docs.keys()].filter(path => path.startsWith('exa
 const waiting = () => Object.keys(localStorage).filter(key => key.startsWith('coyen:pending-submission:')).map(key => key.split(':').pop());
 const resultScreen = (id: string, identity = student, more: Partial<typeof value> = {}) => render(<ExamSubmission id={id} value={{ ...value, ...more }} identity={identity} autoSend />);
 const SENT = /Đã gửi kết quả cho cô ·/;
+const settle = () => act(async () => { await new Promise(resolve => setTimeout(resolve, 20)); });
+/** The site is open under this account; it sends what is waiting. */
+const openSite = async (...who: Parameters<typeof signIn>) => { signIn(...who); render(<PendingExamSubmissions />); await settle(); cleanup(); };
+const lostConnection = () => Object.assign(new Error('unavailable'), { code: 'unavailable' });
 
 beforeEach(() => {
   localStorage.clear(); server.docs.clear();
-  Object.assign(server, { offline: false, drop: null, reads: [], refusals: 0 });
+  Object.assign(server, { offline: false, drop: null, meanwhile: null, reads: [], refusals: 0 });
   signIn('anon-a');
 });
 afterEach(() => { cleanup(); vi.useRealTimers(); });
@@ -173,6 +180,85 @@ describe('a finished paper the server refuses', () => {
   });
 });
 
+describe('a paper finished while the device has no account', () => {
+  it('waits on the device and is sent by the next anonymous account, even if the pupil never opens it again', async () => {
+    account.user = null;
+    resultScreen('no-account');
+    expect(screen.getByRole('alert')).toHaveTextContent('Khi có mạng, em tải lại trang để gửi nhé.');
+    expect(waiting()).toEqual(['no-account']);
+    cleanup();
+    await openSite('teacher', 'teacher');
+    expect(finals()).toEqual([]);
+    await openSite('anon-a');
+    expect(server.docs.get('exam_submissions/no-account')).toMatchObject({ ...student, uid: 'anon-a' });
+    expect(waiting()).toEqual([]);
+  });
+  it('is not sent again when the teacher has it already', async () => {
+    await sendExamSubmission('has-it', paper('anon-a'));
+    account.user = null;
+    resultScreen('has-it');
+    expect(waiting()).toEqual([]);
+  });
+});
+
+describe('a result opened under the account of the teacher', () => {
+  it('leaves the waiting paper to the pupil', async () => {
+    await openSite('anon-a');
+    server.offline = true;
+    await expect(sendExamSubmission('looked-at', paper('anon-a'))).rejects.toMatchObject({ code: 'unavailable' });
+    server.offline = false;
+    signIn('teacher', 'teacher');
+    resultScreen('looked-at');
+    expect(await screen.findByRole('alert')).toHaveTextContent('Nhờ cô đăng xuất rồi bấm Gửi lại.');
+    expect(finals()).toEqual([]);
+    cleanup();
+    await openSite('anon-b');
+    expect(server.docs.get('exam_submissions/looked-at')).toMatchObject({ uid: 'anon-b' });
+  });
+  it('is sent by the next pupil when only the draft was on the server', async () => {
+    await sendExamProgress('draft-only', draft('anon-a'));
+    signIn('teacher', 'teacher');
+    resultScreen('draft-only');
+    await screen.findByRole('alert'); cleanup();
+    await openSite('anon-b');
+    expect(finals()).toEqual(['draft-only-2']);
+    expect(waiting()).toEqual([]);
+  });
+});
+
+describe('a name corrected while the paper is on its way', () => {
+  const held = () => { let release = () => {}; server.meanwhile = () => new Promise<void>((done, fail) => { release = () => fail(lostConnection()); held.arrive = done; }); return () => release(); };
+  held.arrive = () => {};
+  it('goes out when the first try fails', async () => {
+    const fail = held();
+    const first = sendExamSubmission('renamed', paper('anon-a', { studentName: 'Minh An' }));
+    const second = sendExamSubmission('renamed', paper('anon-a'));
+    fail();
+    await expect(first).rejects.toMatchObject({ code: 'unavailable' });
+    await second;
+    expect(finals()).toEqual(['renamed']);
+    expect(server.docs.get('exam_submissions/renamed')).toMatchObject(student);
+  });
+  it('is not shown as sent when the first try got through', async () => {
+    held();
+    const first = sendExamSubmission('too-late', paper('anon-a', { studentName: 'Minh An' }));
+    resultScreen('too-late');
+    await act(async () => { held.arrive(); await first; });
+    expect(await screen.findByText(SENT)).toHaveTextContent('Minh An · 6A1');
+    expect(finals()).toEqual(['too-late']);
+  });
+});
+
+it('does not send a second paper from a tab that was still trying the first id', async () => {
+  await sendExamProgress('two-tabs', draft('anon-a', { studentName: 'Minh An' }));
+  server.meanwhile = () => {
+    localStorage.setItem('coyen:submission-second-id:two-tabs', 'two-tabs-2');
+    server.docs.set('exam_submissions/two-tabs-2', { ...paper('anon-a') }); server.docs.set('exam_leaderboard/two-tabs-2', { ...student });
+  };
+  await sendExamSubmission('two-tabs', paper('anon-a', { studentName: 'Minh An' }));
+  expect(finals()).toEqual(['two-tabs-2']);
+});
+
 describe('a paper the teacher already has', () => {
   it('is not sent as a second paper by the same account', async () => {
     await sendExamSubmission('again', paper('anon-a'));
@@ -209,7 +295,6 @@ describe('a paper the teacher already has', () => {
 });
 
 describe('papers waiting from an earlier account of the device', () => {
-  const settle = () => act(async () => { await new Promise(resolve => setTimeout(resolve, 20)); });
   it('are sent by the next anonymous account, never by a Google account', async () => {
     render(<PendingExamSubmissions />); await settle(); cleanup();
     await sendExamProgress('handed-over', draft('anon-a'));

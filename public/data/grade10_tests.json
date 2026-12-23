@@ -11976,6 +11976,9 @@
   },
   "test021": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT - Trường THCS Nghĩa Trung, xã Nghĩa Hưng (Số 3, Năm Học 2026-2027)",
+    "formerSignatures": [
+      "v2:b4d63e38"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -12175,8 +12178,8 @@
             "You mustn't go straight ahead.",
             "You must knock the door before coming into the room."
           ],
-          "ans": 3,
-          "explain": "Biển báo yêu cầu gõ cửa trước khi vào phòng (Knock before entering). 'Must' diễn đạt nghĩa vụ bắt buộc."
+          "ans": 0,
+          "explain": "Biển \"NO ENTRY\" với hình người đi bộ bị gạch chéo nghĩa là cấm vào, nên bạn không được vào phòng."
         },
         {
           "sign": "Library hours",
@@ -12188,8 +12191,8 @@
             "The library is open 5 days a week.",
             "The library is open earlier on the weekend."
           ],
-          "ans": 2,
-          "explain": "Biển báo giờ mở cửa thư viện cho thấy thư viện hoạt động 5 ngày trong tuần (thứ Hai đến thứ Sáu), đóng cửa cuối tuần."
+          "ans": 0,
+          "explain": "Thông báo chỉ ghi giờ mở cửa các ngày trong tuần và thứ Bảy, không có Chủ nhật, nên thư viện không mở cửa vào Chủ nhật."
         }
       ],
       "reading1": {
@@ -12409,6 +12412,9 @@
   },
   "test022": {
     "title": "Đề thi tuyển sinh lớp 10 THPT - Trường THCS Nghĩa Đồng, xã Đồng Thịnh (Ninh Bình) 2026-2027",
+    "formerSignatures": [
+      "v2:7e22c8ad"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D to indicate the correct answer to each of the following questions.",
@@ -12559,8 +12565,8 @@
             "Noise is prohibited in this area.",
             "Noise levels are moderate."
           ],
-          "ans": 2,
-          "explain": "Biển báo 'High Noise Area' cảnh báo khu vực cấm tiếng ồn hoặc yêu cầu bảo vệ tai; đáp án theo đáp án chính thức."
+          "ans": 1,
+          "explain": "Biển \"HIGH NOISE AREA\" cho biết khu vực này có mức độ tiếng ồn cao, chứ không cấm gây tiếng ồn."
         },
         {
           "sign": "NO PHOTOGRAPHY",
@@ -18421,6 +18427,9 @@
   },
   "test045": {
     "title": "Đề Tham Khảo Tuyển Sinh Lớp 10 THPT - Trường THCS Nhân Nghĩa, Xã Trần Thương",
+    "formerSignatures": [
+      "v2:ff545e25"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Choose the best option A, B, C or D to complete each of the following sentences.",
@@ -18584,8 +18593,8 @@
             "Dogs can't be entered.",
             "You can't come into."
           ],
-          "ans": 0,
-          "explain": "Biển báo cấm điện thoại di động, nghĩa là không được sử dụng điện thoại ở khu vực này."
+          "ans": 2,
+          "explain": "Biển ghi \"No dogs allowed\" cùng hình con chó bị gạch chéo, nghĩa là không được đưa chó vào khu vui chơi của trẻ em."
         }
       ],
       "cloze": {
@@ -20578,6 +20587,9 @@
   },
   "test051": {
     "title": "Đề tham khảo ôn thi vào lớp 10 - Trường THCS Hoàng Nam, xã Đồng Thịnh (2026-2027)",
+    "formerSignatures": [
+      "v2:f6078d98"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -20720,7 +20732,6 @@
       "signs": [
         {
           "sign": "CHANGING ROOMS\nUp to five items only are permitted at a time.",
-          "image": "data/images/extracted/grade10/test051/img-001.png",
           "q": "What does the sign encourage people to do?",
           "opts": [
             "You cannot take more than five things into the changing rooms.",
@@ -20733,6 +20744,7 @@
         },
         {
           "sign": "(Thông báo: cấm người dưới 18 tuổi)",
+          "image": "data/images/extracted/grade10/test051/img-001.png",
           "q": "What does the notice say?",
           "opts": [
             "People who are under eighteen have to be admitted.",
@@ -22731,6 +22743,9 @@
   },
   "test056": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường THCS Bạch Long, Xã Phường Giao Bình (Năm học 2026–2027)",
+    "formerSignatures": [
+      "v2:581a3b05"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -22943,8 +22958,8 @@
             "Tell Tom if they want to go on the picnic.",
             "Gather at the park on Saturday morning."
           ],
-          "ans": 3,
-          "explain": "Thông báo kêu gọi mọi người tập trung tại công viên vào sáng thứ Bảy để đi dã ngoại."
+          "ans": 0,
+          "explain": "Tin nhắn dặn \"Bring something for the barbecue\": mang theo đồ ăn để nướng. Giờ hẹn là 2.30, không phải buổi sáng."
         }
       ],
       "reading1": {
@@ -24449,6 +24464,9 @@
   },
   "test139": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường THCS Khánh Hội, Xã Khánh Hội (2026-2027)",
+    "formerSignatures": [
+      "v2:27894294"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -24661,8 +24679,8 @@
             "You should turn off the tap to protect children.",
             "You shouldn't use water for any purposes."
           ],
-          "ans": 0,
-          "explain": "Theo đáp án chính thức của đề thi. Thông báo về việc sử dụng nước."
+          "ans": 1,
+          "explain": "Biển ghi \"Please Don't Waste Water – Protect the Environment for our Children\", nghĩa là hãy tiết kiệm nước cho thế hệ tương lai."
         }
       ],
       "reading1": {
@@ -25313,6 +25331,9 @@
   },
   "test141": {
     "title": "Đề thi tuyển sinh lớp 10 THPT – Tiếng Anh (Trường THCS Yên Phú, xã Phong Doanh) – Năm học 2026-2027",
+    "formerSignatures": [
+      "v2:8961b095"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D to indicate the correct answer to each of the following questions.",
@@ -25504,7 +25525,6 @@
       "signs": [
         {
           "sign": "NO PARKING",
-          "image": "data/images/extracted/grade10/test141/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "You can park here.",
@@ -25517,7 +25537,6 @@
         },
         {
           "sign": "HIGH VOLTAGE – DANGER OF DEATH",
-          "image": "data/images/extracted/grade10/test141/img-002.jpg",
           "q": "What does the notice say?",
           "opts": [
             "To indicate a safe area for working on electrical equipment.",
@@ -27470,6 +27489,9 @@
   },
   "test146": {
     "title": "Đề Thi Tuyển Sinh Vào Lớp 10 - Trường THCS Gia Tường, Xã Gia Tường (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:cb7bbcd0"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -27669,8 +27691,8 @@
             "Do not eat or drink anything outside this place.",
             "Be careful when eating and drinking outside this place."
           ],
-          "ans": 0,
-          "explain": "Biển báo cấm mang thức ăn và đồ uống vào bên trong. Đáp án A diễn đạt đúng ý nghĩa: thức ăn và đồ uống không được phép trong nơi này."
+          "ans": 1,
+          "explain": "Biển ghi \"NO OUTSIDE FOOD ALLOWED\", nghĩa là không được mang đồ ăn, thức uống từ bên ngoài vào đây."
         },
         {
           "sign": "Sports Smartwatch - 2 Year Battery Life",
@@ -27682,8 +27704,8 @@
             "It has a built-in camera",
             "It can connect to your laptop"
           ],
-          "ans": 0,
-          "explain": "Tính năng đặc biệt nổi bật của đồng hồ thể thao thông minh được quảng cáo là thời lượng pin lên đến 2 năm mà không cần sạc."
+          "ans": 1,
+          "explain": "Quảng cáo ghi đồng hồ \"perfect for any sport\" (phù hợp với mọi môn thể thao), còn pin chỉ dùng được tối đa 2 tuần chứ không phải 2 năm."
         }
       ],
       "reading1": {
@@ -30916,6 +30938,9 @@
   },
   "test156": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 – Đặc Tả Số 1 (Trường THCS Quất Lâm, Xã Giao Ninh)",
+    "formerSignatures": [
+      "v2:50d583f3"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D to indicate the correct answer to each of the following questions.",
@@ -31128,8 +31153,8 @@
             "You can smoke on the platform before going on the underground.",
             "Drinking water at the station is forbidden."
           ],
-          "ans": 1,
-          "explain": "Thông báo cho phép ăn uống tại khu vực được chỉ định (special areas) trong ga tàu điện ngầm, không cấm hoàn toàn."
+          "ans": 3,
+          "explain": "Thông báo ghi hành khách không được ăn, uống hoặc hút thuốc trong hệ thống tàu điện ngầm, nên uống nước ở nhà ga cũng bị cấm."
         }
       ],
       "reading1": {
@@ -33929,6 +33954,9 @@
   },
   "test164": {
     "title": "Đề ôn thi vào lớp 10 - Trường THCS Văn Lý, xã Lý Nhân",
+    "formerSignatures": [
+      "v2:7e0de8f"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -34073,8 +34101,8 @@
             "Do not bring pets",
             "Pets must wear a leash"
           ],
-          "ans": 3,
-          "explain": "Biển báo trong ảnh yêu cầu thú cưng phải đeo dây dắt (leash) khi vào khu vực này.",
+          "ans": 2,
+          "explain": "Biển có hình chú chó bị gạch chéo và dòng chữ NO PETS ALLOWED: không được mang thú cưng vào.",
           "image": "data/images/extracted/grade10/test164/img-001.jpg"
         },
         {
@@ -35660,6 +35688,9 @@
   },
   "test171": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường THCS Đức Lý, Xã Nam Xang (Sở GD&ĐT Tỉnh Ninh Bình)",
+    "formerSignatures": [
+      "v2:f8c9eed1"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -35802,7 +35833,6 @@
       "signs": [
         {
           "sign": "WET PAINT – DO NOT TOUCH",
-          "image": "data/images/extracted/grade10/test171/img-001.jpg",
           "q": "What does the sign say?",
           "opts": [
             "The paint is dry and safe to touch.",
@@ -36090,6 +36120,9 @@
   },
   "test172": {
     "title": "Đề Tham Khảo Tuyển Sinh Lớp 10 THPT - Trường THCS Khánh Cư, Xã Yên Khánh",
+    "formerSignatures": [
+      "v2:9c6203c3"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -38248,6 +38281,9 @@
   },
   "test176": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT – Trường Nam Phong, Phường Vị Khê (Số 3)",
+    "formerSignatures": [
+      "v2:f301be65"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -38460,8 +38496,8 @@
             "Tickets must be bought before boarding the bus.",
             "You should not bring too much money on the bus."
           ],
-          "ans": 1,
-          "explain": "Biển báo yêu cầu hành khách chuẩn bị sẵn vé để kiểm tra → 'keep your ticket ready for checking'."
+          "ans": 0,
+          "explain": "\"Please have ready the exact fare\" nghĩa là hãy chuẩn bị sẵn đúng số tiền vé khi lên xe buýt."
         }
       ],
       "reading1": {
@@ -41694,6 +41730,9 @@
   },
   "test062": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT - Trường THCS Xuân Ngọc, Xã Xuân Trường (Ninh Bình) 2026-2027",
+    "formerSignatures": [
+      "v2:b1cc034b"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -41885,7 +41924,6 @@
       "signs": [
         {
           "sign": "No Pets Allowed",
-          "image": "data/images/extracted/grade10/test062/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "Bring any pets except dogs.",
@@ -41898,7 +41936,6 @@
         },
         {
           "sign": "Silence - Exam in Progress",
-          "image": "data/images/extracted/grade10/test062/img-002.png",
           "q": "What does the notice say?",
           "opts": [
             "You don't have to talk in this area.",
@@ -44282,6 +44319,9 @@
   },
   "test068": {
     "title": "Đề Tham Khảo Tuyển Sinh Vào Lớp 10 – Trường THCS Khánh Lợi, Xã Khánh Thiện (Cụm 25 – Số 7, Năm 2026-2027)",
+    "formerSignatures": [
+      "v2:8d29d10a"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -44494,8 +44534,8 @@
             "This sign means all vehicles must stop here.",
             "This sign means pedestrians must cross the road here."
           ],
-          "ans": 2,
-          "explain": "Biển báo STOP (dừng lại) yêu cầu tất cả các phương tiện phải dừng hẳn tại vị trí này trước khi tiếp tục di chuyển."
+          "ans": 1,
+          "explain": "Biển màu xanh có hình xe buýt cho biết khu vực này dành riêng cho xe buýt."
         }
       ],
       "reading1": {
@@ -45577,6 +45617,9 @@
   },
   "test070": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT - THCS Trịnh Xá, Phường Liêm Tuyền",
+    "formerSignatures": [
+      "v2:4a3c288e"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -45776,8 +45819,8 @@
             "You must be careful with drunk drivers.",
             "You should be careful as there is a pub ahead."
           ],
-          "ans": 1,
-          "explain": "Biển báo cảnh báo không được lái xe khi sử dụng thuốc/chất kích thích."
+          "ans": 0,
+          "explain": "Biển Slippery Road cảnh báo đường trơn trượt: phải lái xe chậm và cẩn thận."
         },
         {
           "sign": "[Thông báo quy định điện thoại - xem hình ảnh]",
@@ -45789,8 +45832,8 @@
             "Students must not show their mobile phones to their friends.",
             "Students must turn off their mobile phones after getting into campus."
           ],
-          "ans": 2,
-          "explain": "Thông báo quy định về việc không được trưng/dùng điện thoại trong khuôn viên trường học."
+          "ans": 0,
+          "explain": "Thông báo yêu cầu học sinh tắt điện thoại TRƯỚC khi vào trường (before entering school building)."
         }
       ],
       "reading1": {
@@ -53345,6 +53388,9 @@
   },
   "test091": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT - Môn Tiếng Anh - Trường THCS Phù Vân, Phường Phù Vân",
+    "formerSignatures": [
+      "v2:77d06782"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -53544,8 +53590,8 @@
             "Put recyclable items here.",
             "Dangerous area."
           ],
-          "ans": 1,
-          "explain": "Biển báo cấm xả rác thường hiển thị hình thùng rác với dấu gạch chéo, nghĩa là không được xả rác (Do not litter)."
+          "ans": 2,
+          "explain": "Thùng rác có biểu tượng tái chế và chứa chai, lon, giấy báo, nên biển có nghĩa là hãy bỏ đồ tái chế được vào đây."
         },
         {
           "sign": "Please Keep Off The Grass",
@@ -58957,6 +59003,9 @@
   },
   "test109": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT - Trường TH-THCS Nam Toàn (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:c6af4680"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -59169,8 +59218,8 @@
             "You should turn off the tap.",
             "You should save water for our children"
           ],
-          "ans": 2,
-          "explain": "Thông báo tiết kiệm nước thường nhắc nhở: tắt vòi nước khi không dùng ('turn off the tap')."
+          "ans": 3,
+          "explain": "Biển ghi \"Please Don't Waste Water – Protect the environment for our children\", nghĩa là chúng ta nên tiết kiệm nước vì con em mình."
         }
       ],
       "reading1": {
@@ -61973,6 +62022,9 @@
   },
   "test119": {
     "title": "Đề thi tuyển sinh lớp 10 THPT – Trường THCS Hải Đường, xã Hải Anh, tỉnh Ninh Bình",
+    "formerSignatures": [
+      "v2:690efe69"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -62185,8 +62237,8 @@
             "You can buy cheaper apples after 6 p.m.",
             "You can only buy apples today."
           ],
-          "ans": 2,
-          "explain": "Thông báo giảm giá táo sau 6 giờ tối — đây là hình thức khuyến mãi cuối ngày, giá rẻ hơn sau 6 p.m."
+          "ans": 0,
+          "explain": "Biển ghi 'Offer ends at 6 p.m.' và 'Today only', nghĩa là hôm nay chỉ mua được táo giá rẻ trước 6 giờ tối."
         }
       ],
       "reading1": {
@@ -64119,6 +64171,9 @@
   },
   "test123": {
     "title": "Đề Tuyển Sinh Lớp 10 THPT - Trường THCS Nho Quan 1, Xã Nho Quan",
+    "formerSignatures": [
+      "v2:99a0a1b8"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -64299,7 +64354,7 @@
       "signs": [
         {
           "sign": "[Water conservation sign]",
-          "image": "data/images/extracted/grade10/test123/img-001.jpg",
+          "image": "data/images/extracted/grade10/test246/img-001.gif",
           "q": "What does the sign say? Choose the best option (A, B, C or D).",
           "opts": [
             "You should turn off the tap after using.",
@@ -64307,11 +64362,12 @@
             "You should use more water.",
             "You should save water for our children"
           ],
-          "ans": 0,
-          "explain": "Biển báo kêu gọi tiết kiệm nước bằng cách tắt vòi sau khi dùng xong. Đây là thông điệp phổ biến nhất trên biển báo tiết kiệm nước."
+          "ans": 3,
+          "explain": "Biển \"Please Don't Waste Water. Protect the environment for our children\": hãy tiết kiệm nước vì trẻ em."
         },
         {
           "sign": "[No deforestation / no tree cutting sign]",
+          "image": "data/images/extracted/grade10/test123/img-001.jpg",
           "q": "What does the notice say? Choose the best option (A, B, C or D).",
           "opts": [
             "Deforestation is prohibited here.",
@@ -66297,6 +66353,9 @@
   },
   "test130": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường THCS Đại Cương, Tỉnh Ninh Bình (2026–2027)",
+    "formerSignatures": [
+      "v2:1d1b09a4"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -66448,8 +66507,7 @@
               "much"
             ],
             "ans": 2,
-            "explain": "Lượng từ 'all' dùng với danh từ số nhiều (students) không xác định. 'Each/every' theo sau danh từ số ít; 'much' dùng với danh từ không đếm được.",
-            "image": "data/images/extracted/grade10/test130/img-001.png"
+            "explain": "Lượng từ 'all' dùng với danh từ số nhiều (students) không xác định. 'Each/every' theo sau danh từ số ít; 'much' dùng với danh từ không đếm được."
           },
           {
             "q": "The journey will begin (14) ______ Saturday, May 20th.",
@@ -66489,7 +66547,7 @@
       "signs": [
         {
           "sign": "[Sign image]",
-          "image": "data/images/extracted/grade10/test130/img-002.png",
+          "image": "data/images/extracted/grade10/test130/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "Swimming is prohibited in this area.",
@@ -66502,6 +66560,7 @@
         },
         {
           "sign": "[Notice image]",
+          "image": "data/images/extracted/grade10/test130/img-002.png",
           "q": "What does the notice say?",
           "opts": [
             "You must exit in this direction.",
@@ -66509,8 +66568,8 @@
             "You are not allowed to go in here.",
             "Turn right to find the door."
           ],
-          "ans": 2,
-          "explain": "Thông báo 'No Entry' (Cấm vào) cho biết người dùng không được phép đi vào khu vực đó."
+          "ans": 1,
+          "explain": "Biển ENTRANCE có mũi tên chỉ lối vào: đây là đường để đi vào."
         }
       ],
       "reading1": {
@@ -69743,6 +69802,9 @@
   },
   "test186": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT Năm Học 2026-2027 - Trường THCS Gia Hưng, Xã Gia Hưng (Ninh Bình)",
+    "formerSignatures": [
+      "v2:2216e9bf"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -69899,7 +69961,7 @@
         {
           "sign": "[Biển báo về điện thoại di động trong trường học]",
           "image": "data/images/extracted/grade10/test186/img-002.png",
-          "q": "What is the main reason James cannot attend the concert?",
+          "q": "What does the notice say?",
           "opts": [
             "Students must leave their mobile phones at home.",
             "Students must not show their mobile phones to their friends.",
@@ -71164,6 +71226,9 @@
   },
   "test190": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – THCS Thanh Sơn 1, Xã Thanh Sơn (Số 8)",
+    "formerSignatures": [
+      "v2:76fe16f6"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -71363,8 +71428,8 @@
             "You can buy cheaper apples after 6 p.m.",
             "You can only buy apples today."
           ],
-          "ans": 2,
-          "explain": "Biển báo thông báo bán táo giảm giá sau 6 giờ chiều, do đó bạn có thể mua táo rẻ hơn sau 6 p.m."
+          "ans": 0,
+          "explain": "Biển ghi 'Offer ends at 6 p.m.', nghĩa là ưu đãi kết thúc lúc 6 giờ tối nên chỉ mua được táo giá rẻ trước giờ đó."
         },
         {
           "sign": "This Area Is Under 24 Hour Video Surveillance",
@@ -74187,6 +74252,9 @@
   },
   "test201": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường THCS Yên Bắc, Phường Đồng Văn (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:3c828206"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -74399,8 +74467,8 @@
             "Students can decide to join the trip after today.",
             "Students who have booked the trip do not need to come to school."
           ],
-          "ans": 1,
-          "explain": "Thông báo yêu cầu học sinh phải đến trường trước khi tham gia chuyến đi."
+          "ans": 3,
+          "explain": "Thông báo: em nào CHƯA đăng ký chuyến đi thì đến trường như bình thường, nên em đã đăng ký thì không phải đến trường."
         }
       ],
       "reading1": {
@@ -74617,6 +74685,9 @@
   },
   "test206": {
     "title": "Đề ôn thi tuyển sinh lớp 10 THPT năm học 2026-2027 (Số 5) - Trường THCS Ý Yên",
+    "formerSignatures": [
+      "v2:2b625ae"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D to indicate the correct answer.",
@@ -74829,8 +74900,8 @@
             "You must smoke if you are in one of the building's smoking areas.",
             "Smoking is encouraged in the building."
           ],
-          "ans": 0,
-          "explain": "Biển 'No Smoking' cấm hoàn toàn việc hút thuốc trong toàn bộ tòa nhà."
+          "ans": 1,
+          "explain": "Thông báo ghi 'Smoking is only allowed in smoking area', nghĩa là chỉ được hút thuốc ở một số nơi quy định."
         }
       ],
       "reading1": {
@@ -80226,6 +80297,9 @@
   },
   "test230": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT - Trường THCS Khánh Vân, Xã Yên Khánh (Số 7)",
+    "formerSignatures": [
+      "v2:6fdea58f"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the following questions.",
@@ -80418,7 +80492,7 @@
         {
           "sign": "No Littering Sign",
           "image": "data/images/extracted/grade10/test230/img-001.png",
-          "q": "What does the sign on the left mean?",
+          "q": "What does the sign mean?",
           "opts": [
             "Do not leave litter in this area.",
             "Cleaning services are available here.",
@@ -80431,7 +80505,7 @@
         {
           "sign": "No Mobile Phones Sign",
           "image": "data/images/extracted/grade10/test230/img-002.png",
-          "q": "What does the sign on the right mean?",
+          "q": "What does the sign mean?",
           "opts": [
             "Mobile phones are allowed during breaks.",
             "Students must turn off phones before the exam.",
@@ -82806,6 +82880,9 @@
   },
   "test236": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT - Trường THCS Xuân Ninh, Xã Xuân Trường (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:87fa8b51"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -83010,7 +83087,6 @@
         },
         {
           "sign": "NO FLASH PHOTOGRAPHY",
-          "image": "data/images/extracted/grade10/test236/img-002.jpg",
           "q": "What does this sign mean?",
           "opts": [
             "Flash photography is allowed.",
@@ -84100,6 +84176,9 @@
   },
   "test242": {
     "title": "Đề tham khảo tuyển sinh lớp 10 - Trường THCS Hải Hậu",
+    "formerSignatures": [
+      "v2:39dcc7da"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D to indicate the best answer to each of the following questions.",
@@ -84250,8 +84329,8 @@
             "If your car breaks down, towing service is free.",
             "Only authorized vehicles are allowed to park here."
           ],
-          "ans": 0,
-          "explain": "Biển báo cho biết xe không được phép sẽ bị kéo đi với chi phí do chủ xe chịu, hàm ý bạn phải có sự cho phép (permission) của chủ bãi để đỗ xe ở đây."
+          "ans": 3,
+          "explain": "Biển ghi xe không được phép (unauthorized vehicles) sẽ bị kéo đi và chủ xe phải trả phí, nghĩa là chỉ xe được cấp phép mới được đỗ ở đây."
         },
         {
           "sign": "DON'T DRINK AND DRIVE",
@@ -84971,6 +85050,9 @@
   },
   "test246": {
     "title": "Đề thi Tuyển sinh vào Lớp 10 THPT - Trường THCS Nam Tiến, xã Nam Minh (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:49fc83b"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -85170,8 +85252,8 @@
             "You should turn off the tap.",
             "You should save water for our children."
           ],
-          "ans": 2,
-          "explain": "Biển báo tiết kiệm nước thường nhắc nhở khóa vòi nước khi không dùng ('turn off the tap')."
+          "ans": 3,
+          "explain": "Biển \"Please Don't Waste Water. Protect the environment for our children\": hãy tiết kiệm nước vì trẻ em."
         },
         {
           "sign": "[Road hazard warning sign]",
@@ -90552,6 +90634,9 @@
   },
   "test260": {
     "title": "Đề thi thử tuyển sinh vào lớp 10 THPT - Trường THCS Phúc Sơn, phường Tây Hoa Lư (Số 5)",
+    "formerSignatures": [
+      "v2:4d93762c"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -90751,8 +90836,8 @@
             "Keep the cart in your car until you get home.",
             "Return the cart at the store entrance."
           ],
-          "ans": 0,
-          "explain": "Theo đáp án đề: biển báo yêu cầu trả xe đẩy về đây (tại điểm chỉ định này trong bãi đỗ xe)."
+          "ans": 1,
+          "explain": "Biển ghi 'Please return your shopping cart here' kèm mũi tên, nghĩa là phải trả xe đẩy về đúng khu vực quy định, không phải để ở bất cứ đâu."
         },
         {
           "sign": "[Restaurant notice]",
@@ -91415,6 +91500,9 @@
   },
   "test261": {
     "title": "Đề Tham Khảo Tuyển Sinh Lớp 10 - Trường THCS Nhân Nghĩa, xã Trần Thương",
+    "formerSignatures": [
+      "v2:9b108846"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Choose the correct option A, B, C, or D to complete each sentence.",
@@ -91578,8 +91666,8 @@
             "Dogs can't be entered.",
             "You can't come into."
           ],
-          "ans": 0,
-          "explain": "Biển cấm sử dụng điện thoại di động thường gặp ở các địa điểm công cộng/trường học, thông báo không được dùng điện thoại."
+          "ans": 2,
+          "explain": "Biển \"Children's play area. No dogs allowed\": không được dắt chó vào khu vui chơi của trẻ em."
         }
       ],
       "cloze": {
@@ -93143,6 +93231,9 @@
   },
   "test266": {
     "title": "Đề Tham Khảo Tuyển Sinh Lớp 10 THPT – THCS Yên Lâm, Xã Yên Mạc (2025–2026)",
+    "formerSignatures": [
+      "v2:fd876f5e"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the following questions.",
@@ -93306,8 +93397,8 @@
             "Recycling is very important to protect the environment.",
             "You shouldn't throw your garbage here."
           ],
-          "ans": 3,
-          "explain": "Biển báo cấm vứt rác: thông điệp phù hợp nhất là 'You shouldn't throw your garbage here.'"
+          "ans": 2,
+          "explain": "Ba mũi tên nối thành vòng là biểu tượng tái chế (recycling), nhắc mọi người tái chế để bảo vệ môi trường."
         }
       ],
       "cloze": {
@@ -93571,6 +93662,9 @@
   },
   "test270": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường THCS Xuân Bắc, Xã Xuân Hưng (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:8068162a"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the following questions.",
@@ -93783,8 +93877,8 @@
             "Patient can only park here with permission.",
             "Patients can only use this car park in emergencies."
           ],
-          "ans": 1,
-          "explain": "Thông báo dành riêng bãi đậu xe cho xe cứu thương (ambulances only car park)."
+          "ans": 3,
+          "explain": "Thông báo \"Patients can park here in an emergency\": bệnh nhân chỉ được đỗ xe ở đây khi khẩn cấp."
         }
       ],
       "reading1": {
@@ -98318,6 +98412,9 @@
   },
   "test281": {
     "title": "Đề Thi Tham Khảo Tuyển Sinh Lớp 10 THPT – THCS Hải Trung, Xã Hải Hậu (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:daab58ac"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions.",
@@ -98517,8 +98614,8 @@
             "You shouldn't throw your garbage here.",
             "Recycling is very important to protect the environment."
           ],
-          "ans": 2,
-          "explain": "Biển báo tái chế đặt tại điểm thu gom rác tái chế, có nghĩa là không được vứt rác thông thường tại đây."
+          "ans": 3,
+          "explain": "Ba mũi tên nối thành vòng là biểu tượng tái chế (recycling), nhắc mọi người tái chế để bảo vệ môi trường."
         },
         {
           "sign": "[Keep off the grass sign]",
@@ -103922,6 +104019,9 @@
   },
   "test296": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT Năm Học 2026-2027 – Trường THCS An Đổ, Xã Bình Sơn",
+    "formerSignatures": [
+      "v2:e876d0ea"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D to indicate the best answer to each of the following questions.",
@@ -104121,8 +104221,8 @@
             "You must pay attention when you bring a backpack.",
             "Backpacks are not allowed in this area without your attention."
           ],
-          "ans": 3,
-          "explain": "Biển báo cấm mang ba lô vào khu vực. Đáp án D diễn đạt đúng nội dung biển cấm theo hình ảnh."
+          "ans": 1,
+          "explain": "Biển NO BACKPACKS ALLOWED: không được mang ba lô vào khu vực này."
         },
         {
           "sign": "Notice\nRestaurant has new rules for reservations.\n- You need to pay a deposit for reservations.",
@@ -106508,6 +106608,9 @@
   },
   "test306": {
     "title": "Đề Tham Khảo Tuyển Sinh Vào Lớp 10 THPT - Trường THCS Nghĩa Phong (Xã Hồng Phong)",
+    "formerSignatures": [
+      "v2:ef60c6c7"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D to indicate the correct answer to each of the following questions.",
@@ -106720,8 +106823,8 @@
             "dogs can't be entered.",
             "you can't come into."
           ],
-          "ans": 0,
-          "explain": "Biển báo cấm sử dụng điện thoại di động; hình ảnh điện thoại bị gạch chéo cho thấy điều bị cấm."
+          "ans": 2,
+          "explain": "Biển ghi \"No dogs allowed\" cùng hình con chó bị gạch chéo, nghĩa là không được đưa chó vào khu vui chơi của trẻ em."
         }
       ],
       "reading1": {
@@ -112961,6 +113064,9 @@
   },
   "test325": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT Năm Học 2026-2027 – Trường THCS Hải Xuân, Xã Hải Xuân (Đặc Tả Số 2)",
+    "formerSignatures": [
+      "v2:8a75700d"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -113173,8 +113279,8 @@
             "You should turn off the tap.",
             "You should save water for our children."
           ],
-          "ans": 2,
-          "explain": "Thông báo tiết kiệm nước khuyến khích hành động cụ thể là tắt vòi khi không sử dụng để tránh lãng phí nước."
+          "ans": 3,
+          "explain": "Biển ghi \"Please Don't Waste Water – Protect the environment for our children\", nghĩa là chúng ta nên tiết kiệm nước vì con em mình."
         }
       ],
       "reading1": {
@@ -115112,6 +115218,9 @@
   },
   "test331": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT Tỉnh Ninh Bình – Trường THCS Nam Thái, Xã Nam Đồng (2026–2027)",
+    "formerSignatures": [
+      "v2:cdfc0f78"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -115303,7 +115412,6 @@
       "signs": [
         {
           "sign": "CAUTION: WET FLOOR",
-          "image": "data/images/extracted/grade10/test331/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "The floor is safe to walk on.",
@@ -115316,7 +115424,6 @@
         },
         {
           "sign": "MOBILE PHONES OFF",
-          "image": "data/images/extracted/grade10/test331/img-002.png",
           "q": "What does the notice say?",
           "opts": [
             "Students must leave their mobile phones at home.",
@@ -118124,6 +118231,9 @@
   },
   "test337": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường THCS Nam Hồng, Xã Nam Hồng (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:4253c67b"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -118336,8 +118446,8 @@
             "The library opens at 9 AM on Saturdays.",
             "The library is open on Sundays."
           ],
-          "ans": 2,
-          "explain": "Thông báo cho biết thư viện mở cửa lúc 9 giờ sáng vào thứ Bảy, muộn hơn so với các ngày trong tuần."
+          "ans": 1,
+          "explain": "Thông báo ghi thư viện mở từ 9 giờ sáng đến 6 giờ chiều từ thứ Hai đến thứ Sáu, tức là đóng cửa lúc 6 giờ chiều các ngày trong tuần; thứ Bảy thì 10 giờ sáng mới mở."
         }
       ],
       "reading1": {
@@ -125030,6 +125140,9 @@
   },
   "test362": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT Năm Học 2026-2027 – Trường THCS Thanh Sơn, Phường Lý Thường Kiệt, Tỉnh Ninh Bình",
+    "formerSignatures": [
+      "v2:4bb6eec8"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -125221,7 +125334,6 @@
       "signs": [
         {
           "sign": "DO NOT FEED THE ANIMALS",
-          "image": "data/images/extracted/grade10/test362/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "Visitors can play with the animals here.",
@@ -126760,7 +126872,6 @@
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
       "questions": [
         {
-          "id": 1,
           "q": "When I came, she _____ TV in the living room.",
           "opts": [
             "watched",
@@ -126772,7 +126883,6 @@
           "explain": "Thì Quá khứ tiếp diễn (was/were + V-ing) dùng để diễn tả hành động đang xảy ra tại một thời điểm trong quá khứ, thường đi với 'when' + Quá khứ đơn."
         },
         {
-          "id": 2,
           "q": "He suggested _____ concert tickets in advance so that we could have a good view of the stage.",
           "opts": [
             "booking",
@@ -126784,7 +126894,6 @@
           "explain": "Động từ 'suggest' theo sau bởi V-ing (gerund): suggest + V-ing."
         },
         {
-          "id": 3,
           "q": "If she learns English well, she _____ in English-speaking countries.",
           "opts": [
             "study",
@@ -126796,7 +126905,6 @@
           "explain": "Câu điều kiện loại 1: If + hiện tại đơn, tương lai đơn (will + V). Diễn tả điều kiện có thể xảy ra trong hiện tại/tương lai."
         },
         {
-          "id": 4,
           "q": "I wish I _____ more free time to relax.",
           "opts": [
             "have",
@@ -126808,7 +126916,6 @@
           "explain": "Câu ước ở hiện tại (Wish + V-ed/quá khứ đơn) diễn tả điều không có thật ở hiện tại. 'Wish I had' = ước giá có."
         },
         {
-          "id": 5,
           "q": "_____ it rains heavily, we decide to start the match on time.",
           "opts": [
             "For",
@@ -126820,7 +126927,6 @@
           "explain": "Although + mệnh đề (S + V) diễn tả sự tương phản. 'Despite' và 'Because of' đi với cụm danh từ, không phải mệnh đề đầy đủ."
         },
         {
-          "id": 6,
           "q": "Today's cities are _____ than cities in the past.",
           "opts": [
             "lots larger",
@@ -126832,7 +126938,6 @@
           "explain": "So sánh hơn của tính từ ngắn: much + adj-er + than. 'Much' dùng để nhấn mạnh mức độ hơn; 'lots' không dùng trước tính từ so sánh."
         },
         {
-          "id": 7,
           "q": "He said that he _____ help me with my homework.",
           "opts": [
             "can",
@@ -126844,7 +126949,6 @@
           "explain": "Câu tường thuật: 'will' chuyển thành 'would', 'can' chuyển thành 'could'. Vì động từ tường thuật 'said' ở quá khứ, 'can → could'."
         },
         {
-          "id": 8,
           "q": "The Temple of Literature is a famous _____ site in Hanoi.",
           "opts": [
             "historical",
@@ -126856,7 +126960,6 @@
           "explain": "Cần tính từ để bổ nghĩa cho danh từ 'site'. 'Historical' (tính từ) = thuộc về lịch sử. 'History' là danh từ, 'historically' là trạng từ."
         },
         {
-          "id": 9,
           "q": "Eating _____ food is a popular habit of young people in big cities in Vietnam.",
           "opts": [
             "canteen",
@@ -126868,7 +126971,6 @@
           "explain": "Street food (đồ ăn đường phố) là collocation phổ biến chỉ món ăn bán trên vỉa hè/đường phố ở Việt Nam."
         },
         {
-          "id": 10,
           "q": "Many young people prefer a healthy _____, with regular exercise.",
           "opts": [
             "lifestyle",
@@ -126880,7 +126982,6 @@
           "explain": "'Lifestyle' (lối sống) phù hợp ngữ cảnh nói về thói quen và lối sống lành mạnh. 'Lifeline' = dây cứu sinh, 'lifetime' = suốt đời, 'lifework' = sự nghiệp."
         },
         {
-          "id": 11,
           "q": "The closest potentially _____ planet ever found has been spotted by Australian scientists, and it's just 14 light-years away.",
           "opts": [
             "habitable",
@@ -126892,7 +126993,6 @@
           "explain": "'Habitable' (có thể sinh sống được) phù hợp ngữ cảnh nói về hành tinh nơi con người có thể sinh tồn. Đây là từ vựng thuộc chủ đề Our Future/Space."
         },
         {
-          "id": 12,
           "q": "We should _____ our shoes before entering the temple.",
           "opts": [
             "take up",
@@ -126906,62 +127006,60 @@
       ]
     },
     "partB": {
-      "clozePassage": "Ha Long Bay is one of the most famous natural wonders in Vietnam, located (13)………….Quang Ninh Province. It is well known for its thousands of limestone islands and beautiful caves. Every year, millions of tourists visit this place to enjoy its stunning scenery. There are (14)………amazing caves and beaches to explore, which attract visitors from all over the world. (15)……..it can be crowded during peak seasons, many people still choose to come here for their holidays. Visitors (16)………come here can take boat trips, go kayaking, and enjoy fresh seafood. To protect the environment, tourists should not leave any trash behind and must follow",
-      "clozeQuestions": [
+      "cloze": {
+        "passage": "Ha Long Bay is one of the most famous natural wonders in Vietnam, located (13)………….Quang Ninh Province. It is well known for its thousands of limestone islands and beautiful caves. Every year, millions of tourists visit this place to enjoy its stunning scenery. There are (14)………amazing caves and beaches to explore, which attract visitors from all over the world. (15)……..it can be crowded during peak seasons, many people still choose to come here for their holidays. Visitors (16)………come here can take boat trips, go kayaking, and enjoy fresh seafood. To protect the environment, tourists should not leave any trash behind and must follow",
+        "questions": [
+          {
+            "q": "Ha Long Bay is one of the most famous natural wonders in Vietnam, located _____ Quang Ninh Province.",
+            "opts": [
+              "at",
+              "in",
+              "on",
+              "from"
+            ],
+            "ans": 1,
+            "explain": "Giới từ 'in' dùng với tên tỉnh/thành phố/quốc gia để chỉ địa điểm: located in Quang Ninh Province."
+          },
+          {
+            "q": "There are _____ amazing caves and beaches to explore.",
+            "opts": [
+              "much",
+              "many",
+              "little",
+              "a little"
+            ],
+            "ans": 1,
+            "explain": "'Many' đi với danh từ đếm được số nhiều (caves, beaches). 'Much' dùng với danh từ không đếm được."
+          },
+          {
+            "q": "_____ it can be crowded during peak seasons, many people still choose to come here.",
+            "opts": [
+              "Although",
+              "Because",
+              "If",
+              "However"
+            ],
+            "ans": 0,
+            "explain": "'Although' (mặc dù) đi với mệnh đề để diễn tả sự tương phản. 'However' là trạng từ liên kết, không nối hai mệnh đề trực tiếp."
+          },
+          {
+            "q": "Visitors _____ come here can take boat trips, go kayaking, and enjoy fresh seafood.",
+            "opts": [
+              "who",
+              "which",
+              "whom",
+              "whose"
+            ],
+            "ans": 0,
+            "explain": "Đại từ quan hệ 'who' thay thế cho danh từ chỉ người (Visitors) làm chủ ngữ trong mệnh đề quan hệ."
+          }
+        ]
+      },
+      "signs": [
         {
-          "id": 13,
-          "q": "Ha Long Bay is one of the most famous natural wonders in Vietnam, located _____ Quang Ninh Province.",
-          "opts": [
-            "at",
-            "in",
-            "on",
-            "from"
-          ],
-          "ans": 1,
-          "explain": "Giới từ 'in' dùng với tên tỉnh/thành phố/quốc gia để chỉ địa điểm: located in Quang Ninh Province."
-        },
-        {
-          "id": 14,
-          "q": "There are _____ amazing caves and beaches to explore.",
-          "opts": [
-            "much",
-            "many",
-            "little",
-            "a little"
-          ],
-          "ans": 1,
-          "explain": "'Many' đi với danh từ đếm được số nhiều (caves, beaches). 'Much' dùng với danh từ không đếm được."
-        },
-        {
-          "id": 15,
-          "q": "_____ it can be crowded during peak seasons, many people still choose to come here.",
-          "opts": [
-            "Although",
-            "Because",
-            "If",
-            "However"
-          ],
-          "ans": 0,
-          "explain": "'Although' (mặc dù) đi với mệnh đề để diễn tả sự tương phản. 'However' là trạng từ liên kết, không nối hai mệnh đề trực tiếp."
-        },
-        {
-          "id": 16,
-          "q": "Visitors _____ come here can take boat trips, go kayaking, and enjoy fresh seafood.",
-          "opts": [
-            "who",
-            "which",
-            "whom",
-            "whose"
-          ],
-          "ans": 0,
-          "explain": "Đại từ quan hệ 'who' thay thế cho danh từ chỉ người (Visitors) làm chủ ngữ trong mệnh đề quan hệ."
-        }
-      ],
-      "signQuestions": [
-        {
-          "id": 17,
-          "q": "What does the sign say? Choose the best option (A, B, C or D)",
+          "sign": "",
           "image": "data/images/extracted/grade10/test366/img-001.png",
+          "q": "What does the sign say? Choose the best option (A, B, C or D)",
           "opts": [
             "Falling rocks",
             "Flying planets",
@@ -126972,9 +127070,9 @@
           "explain": "Biển báo hình tam giác với hình đá rơi xuống là biển cảnh báo 'Falling rocks' (đá rơi/sạt lở đá)."
         },
         {
-          "id": 18,
-          "q": "What does the notice say? Choose the best option (A, B, C or D)",
+          "sign": "",
           "image": "data/images/extracted/grade10/test366/img-002.png",
+          "q": "What does the notice say? Choose the best option (A, B, C or D)",
           "opts": [
             "Students must switch off their mobile phones before getting into campus.",
             "Students must leave their mobile phones at home.",
@@ -126985,256 +127083,218 @@
           "explain": "Thông báo yêu cầu tắt điện thoại trước khi vào khuôn viên trường. 'Switch off' = turn off = tắt; 'before getting into campus' là chi tiết quan trọng."
         }
       ],
-      "readingPassages": [
-        {
-          "title": "Living in Big Cities",
-          "text": "Do you live in a big city? It is said that living in big cities is expensive because of the high living cost. There are also pollution and traffic problems that make living in big cities unpleasant. However, many people enjoy living in big cities because they offer convenience and countless options for entertainment.\n\nMany big cities already have good public transportation systems, which makes it easy for the citizens to go anywhere around the city. This also reduces and helps overcome the problem of traffic jams that often occur at peak times. With the convenience of public transportation, the citizens do not have to drive everywhere and can save money as they do not have to pay for parking charges.\n\nStaying healthy is everybody's concern and in big cities you can find the best possible medical care for any diseases, especially the severe ones. Moreover, compared to rural areas, access to medical treatment is easier because there are always clinics or medical centers that open 24 hours in many parts of the city so you can get medical help anytime, as soon as you need it. Reaching hospitals is also easier as public transport is usually available 24 hours a day.",
-          "questions": [
-            {
-              "id": 19,
-              "q": "What is the passage mainly about?",
-              "opts": [
-                "Advantages of living in big cities",
-                "Disadvantages of living in big cities",
-                "Drawbacks of living rural areas",
-                "Benefits of living rural areas"
-              ],
-              "ans": 0,
-              "explain": "Bài đọc chủ yếu nêu các lợi ích của việc sống ở thành phố lớn (giao thông, y tế, tiện nghi), dù có đề cập đến nhược điểm ở câu mở đầu."
-            },
-            {
-              "id": 20,
-              "q": "The word \"They\" in the first paragraph refers to",
-              "opts": [
-                "people",
-                "big cities",
-                "traffic problems",
-                "options"
-              ],
-              "ans": 1,
-              "explain": "Đại từ 'they' thay thế cho danh từ gần nhất đứng trước và phù hợp ngữ nghĩa: 'big cities' offer convenience and countless options."
-            },
-            {
-              "id": 21,
-              "q": "What makes living in big cities costly?",
-              "opts": [
-                "public transport",
-                "healthcare",
-                "high cost of living",
-                "high parking charges"
-              ],
-              "ans": 2,
-              "explain": "Bài đọc nêu rõ: 'living in big cities is expensive because of the high living cost' → high cost of living."
-            },
-            {
-              "id": 22,
-              "q": "According to the passage, what is people's concern?",
-              "opts": [
-                "traffic congestions",
-                "air pollution",
-                "medical centers",
-                "good health"
-              ],
-              "ans": 3,
-              "explain": "Bài đọc nêu: 'Staying healthy is everybody's concern' → good health là mối quan tâm của mọi người."
-            },
-            {
-              "id": 23,
-              "q": "Which of the following is TRUE according to the passage?",
-              "opts": [
-                "No one cares about the high cost of living.",
-                "It's impossible to get medical care for severe diseases.",
-                "Traffic jams are often seen during rush hours.",
-                "City dwellers do not have to pay for parking."
-              ],
-              "ans": 2,
-              "explain": "Bài đọc nêu: 'the problem of traffic jams that often occur at peak times' → peak times = rush hours (giờ cao điểm)."
-            }
-          ]
-        },
-        {
-          "title": "Exploring Natural Wonders",
-          "text": "Natural wonders are breathtaking places created by nature without any human interference. One of the most famous examples is the Grand Canyon in the USA. Carved by the Colorado River over millions of years, this immense canyon displays stunning layers of red rock. Visitors often feel overwhelmed by its sheer size and beauty. Another spectacular wonder is Ha Long Bay in Viet Nam, which features thousands of limestone karsts and isles in various shapes and sizes. It was recognized as a UNESCO World Heritage Site due to its outstanding geological values.\n\nIn addition to these, the Great Barrier Reef in Australia is the world's largest coral reef system. It is home to a diverse range of marine life, including colorful fish and sea turtles. However, many natural wonders are currently facing threats from climate change and pollution. Protecting these sites is crucial so that future generations can continue to admire their splendor. People should raise awareness about environmental conservation and take action to preserve the planet's natural beauty. Exploring these wonders not only provides us with amazing experiences but also reminds us of our responsibility to protect the Earth.",
-          "questions": [
-            {
-              "id": 24,
-              "q": "What created the Grand Canyon over millions of years?",
-              "opts": [
-                "The ocean waves",
-                "The Colorado River",
-                "Strong winds",
-                "Volcanic eruptions"
-              ],
-              "ans": 1,
-              "explain": "Bài đọc nêu: 'Carved by the Colorado River over millions of years' → Grand Canyon được tạo ra bởi sông Colorado."
-            },
-            {
-              "id": 25,
-              "q": "The word \"It\" in the first paragraph refers to ________.",
-              "opts": [
-                "The Grand Canyon",
-                "The USA",
-                "Ha Long Bay",
-                "A limestone karst"
-              ],
-              "ans": 2,
-              "explain": "Đại từ 'It' thay thế cho 'Ha Long Bay' vừa được đề cập trước đó trong câu văn."
-            },
-            {
-              "id": 26,
-              "q": "Why is the Great Barrier Reef in Australia special?",
-              "opts": [
-                "It is a man-made site",
-                "It has the world's largest coral system",
-                "It is located in the USA",
-                "It is a desert with many red rocks"
-              ],
-              "ans": 1,
-              "explain": "Bài đọc nêu: 'the Great Barrier Reef in Australia is the world's largest coral reef system' → rạn san hô lớn nhất thế giới."
-            },
-            {
-              "id": 27,
-              "q": "The word \"diverse\" in the second paragraph is closest in meaning to ________.",
-              "opts": [
-                "similar",
-                "limited",
-                "varied",
-                "boring"
-              ],
-              "ans": 2,
-              "explain": "'Diverse' có nghĩa là đa dạng, phong phú. Từ đồng nghĩa gần nhất là 'varied' (đa dạng, phong phú)."
-            },
-            {
-              "id": 28,
-              "q": "What is the most suitable title for the passage?",
-              "opts": [
-                "The History of the USA",
-                "Saving Marine Life in Australia",
-                "How to Build Limestone Isles",
-                "The Beauty and Preservation of Natural Wonders"
-              ],
-              "ans": 3,
-              "explain": "Bài đọc đề cập đến vẻ đẹp của các kỳ quan thiên nhiên (Grand Canyon, Hạ Long, Great Barrier Reef) và tầm quan trọng của việc bảo tồn chúng."
-            }
-          ]
-        }
-      ]
+      "reading1": {
+        "title": "Living in Big Cities",
+        "passage": "Do you live in a big city? It is said that living in big cities is expensive because of the high living cost. There are also pollution and traffic problems that make living in big cities unpleasant. However, many people enjoy living in big cities because they offer convenience and countless options for entertainment.\n\nMany big cities already have good public transportation systems, which makes it easy for the citizens to go anywhere around the city. This also reduces and helps overcome the problem of traffic jams that often occur at peak times. With the convenience of public transportation, the citizens do not have to drive everywhere and can save money as they do not have to pay for parking charges.\n\nStaying healthy is everybody's concern and in big cities you can find the best possible medical care for any diseases, especially the severe ones. Moreover, compared to rural areas, access to medical treatment is easier because there are always clinics or medical centers that open 24 hours in many parts of the city so you can get medical help anytime, as soon as you need it. Reaching hospitals is also easier as public transport is usually available 24 hours a day.",
+        "questions": [
+          {
+            "q": "What is the passage mainly about?",
+            "opts": [
+              "Advantages of living in big cities",
+              "Disadvantages of living in big cities",
+              "Drawbacks of living rural areas",
+              "Benefits of living rural areas"
+            ],
+            "ans": 0,
+            "explain": "Bài đọc chủ yếu nêu các lợi ích của việc sống ở thành phố lớn (giao thông, y tế, tiện nghi), dù có đề cập đến nhược điểm ở câu mở đầu."
+          },
+          {
+            "q": "The word \"They\" in the first paragraph refers to",
+            "opts": [
+              "people",
+              "big cities",
+              "traffic problems",
+              "options"
+            ],
+            "ans": 1,
+            "explain": "Đại từ 'they' thay thế cho danh từ gần nhất đứng trước và phù hợp ngữ nghĩa: 'big cities' offer convenience and countless options."
+          },
+          {
+            "q": "What makes living in big cities costly?",
+            "opts": [
+              "public transport",
+              "healthcare",
+              "high cost of living",
+              "high parking charges"
+            ],
+            "ans": 2,
+            "explain": "Bài đọc nêu rõ: 'living in big cities is expensive because of the high living cost' → high cost of living."
+          },
+          {
+            "q": "According to the passage, what is people's concern?",
+            "opts": [
+              "traffic congestions",
+              "air pollution",
+              "medical centers",
+              "good health"
+            ],
+            "ans": 3,
+            "explain": "Bài đọc nêu: 'Staying healthy is everybody's concern' → good health là mối quan tâm của mọi người."
+          },
+          {
+            "q": "Which of the following is TRUE according to the passage?",
+            "opts": [
+              "No one cares about the high cost of living.",
+              "It's impossible to get medical care for severe diseases.",
+              "Traffic jams are often seen during rush hours.",
+              "City dwellers do not have to pay for parking."
+            ],
+            "ans": 2,
+            "explain": "Bài đọc nêu: 'the problem of traffic jams that often occur at peak times' → peak times = rush hours (giờ cao điểm)."
+          }
+        ]
+      },
+      "reading2": {
+        "title": "Exploring Natural Wonders",
+        "passage": "Natural wonders are breathtaking places created by nature without any human interference. One of the most famous examples is the Grand Canyon in the USA. Carved by the Colorado River over millions of years, this immense canyon displays stunning layers of red rock. Visitors often feel overwhelmed by its sheer size and beauty. Another spectacular wonder is Ha Long Bay in Viet Nam, which features thousands of limestone karsts and isles in various shapes and sizes. It was recognized as a UNESCO World Heritage Site due to its outstanding geological values.\n\nIn addition to these, the Great Barrier Reef in Australia is the world's largest coral reef system. It is home to a diverse range of marine life, including colorful fish and sea turtles. However, many natural wonders are currently facing threats from climate change and pollution. Protecting these sites is crucial so that future generations can continue to admire their splendor. People should raise awareness about environmental conservation and take action to preserve the planet's natural beauty. Exploring these wonders not only provides us with amazing experiences but also reminds us of our responsibility to protect the Earth.",
+        "questions": [
+          {
+            "q": "What created the Grand Canyon over millions of years?",
+            "opts": [
+              "The ocean waves",
+              "The Colorado River",
+              "Strong winds",
+              "Volcanic eruptions"
+            ],
+            "ans": 1,
+            "explain": "Bài đọc nêu: 'Carved by the Colorado River over millions of years' → Grand Canyon được tạo ra bởi sông Colorado."
+          },
+          {
+            "q": "The word \"It\" in the first paragraph refers to ________.",
+            "opts": [
+              "The Grand Canyon",
+              "The USA",
+              "Ha Long Bay",
+              "A limestone karst"
+            ],
+            "ans": 2,
+            "explain": "Đại từ 'It' thay thế cho 'Ha Long Bay' vừa được đề cập trước đó trong câu văn."
+          },
+          {
+            "q": "Why is the Great Barrier Reef in Australia special?",
+            "opts": [
+              "It is a man-made site",
+              "It has the world's largest coral system",
+              "It is located in the USA",
+              "It is a desert with many red rocks"
+            ],
+            "ans": 1,
+            "explain": "Bài đọc nêu: 'the Great Barrier Reef in Australia is the world's largest coral reef system' → rạn san hô lớn nhất thế giới."
+          },
+          {
+            "q": "The word \"diverse\" in the second paragraph is closest in meaning to ________.",
+            "opts": [
+              "similar",
+              "limited",
+              "varied",
+              "boring"
+            ],
+            "ans": 2,
+            "explain": "'Diverse' có nghĩa là đa dạng, phong phú. Từ đồng nghĩa gần nhất là 'varied' (đa dạng, phong phú)."
+          },
+          {
+            "q": "What is the most suitable title for the passage?",
+            "opts": [
+              "The History of the USA",
+              "Saving Marine Life in Australia",
+              "How to Build Limestone Isles",
+              "The Beauty and Preservation of Natural Wonders"
+            ],
+            "ans": 3,
+            "explain": "Bài đọc đề cập đến vẻ đẹp của các kỳ quan thiên nhiên (Grand Canyon, Hạ Long, Great Barrier Reef) và tầm quan trọng của việc bảo tồn chúng."
+          }
+        ]
+      }
     },
     "partC": {
-      "arrangingQuestions": [
+      "arrange_paragraph": [
         {
-          "id": 29,
-          "type": "paragraph",
-          "instruction": "Arranging sentences to make a paragraph:",
-          "sentences": {
-            "a": "In conclusion, protecting the environment is extremely important, and everyone should take simple actions every day to make our planet cleaner, greener, and more sustainable for future generations.",
-            "b": "Firstly, we can reduce pollution by using public transport such as buses or bicycles instead of private vehicles, which helps decrease the amount of harmful gases released into the air.",
-            "c": "There are several effective and practical ways that individuals can do in their daily lives to protect the environment and reduce negative impacts on nature.",
-            "d": "Secondly, recycling materials like paper, plastic, and glass not only saves natural resources but also reduces the amount of waste that goes into landfills and pollutes the environment."
-          },
-          "opts": [
-            "c – b – d – a",
-            "c – d – b – a",
-            "a – b – d – c",
-            "c – b – a – d"
+          "num": 29,
+          "sentences": [
+            "a. In conclusion, protecting the environment is extremely important, and everyone should take simple actions every day to make our planet cleaner, greener, and more sustainable for future generations.",
+            "b. Firstly, we can reduce pollution by using public transport such as buses or bicycles instead of private vehicles, which helps decrease the amount of harmful gases released into the air.",
+            "c. There are several effective and practical ways that individuals can do in their daily lives to protect the environment and reduce negative impacts on nature.",
+            "d. Secondly, recycling materials like paper, plastic, and glass not only saves natural resources but also reduces the amount of waste that goes into landfills and pollutes the environment."
           ],
-          "ans": 0,
-          "explain": "Câu c là câu chủ đề (topic sentence), tiếp theo là b (Firstly…), d (Secondly…), và a là câu kết luận (In conclusion…)."
+          "answer": [
+            "c",
+            "b",
+            "d",
+            "a"
+          ]
         },
         {
-          "id": 30,
-          "type": "email",
-          "instruction": "Arranging sentences to make an email:",
-          "sentences": {
-            "a": "I'm really looking forward to hearing from you soon, and I truly hope that you will be able to come and celebrate this special day with me.",
-            "b": "I am writing to invite you to my birthday party, which will take place this Saturday evening at my house with many interesting activities.",
-            "c": "Dear Lan,",
-            "d": "The party will start at 7 p.m., and there will be a lot of exciting games, music, delicious food, and an opportunity for all of us to spend time together and have fun.",
-            "e": "Best wishes,\nMinh"
-          },
-          "opts": [
-            "c – d – b – a – e",
-            "c – b – d – a – e",
-            "b – c – d – a – e",
-            "c – b – a – d – e"
+          "num": 30,
+          "sentences": [
+            "a. I'm really looking forward to hearing from you soon, and I truly hope that you will be able to come and celebrate this special day with me.",
+            "b. I am writing to invite you to my birthday party, which will take place this Saturday evening at my house with many interesting activities.",
+            "c. Dear Lan,",
+            "d. The party will start at 7 p.m., and there will be a lot of exciting games, music, delicious food, and an opportunity for all of us to spend time together and have fun.",
+            "e. Best wishes,\nMinh"
           ],
-          "ans": 1,
-          "explain": "Cấu trúc email: c (lời chào) → b (lý do viết thư: mời dự tiệc) → d (chi tiết về buổi tiệc) → a (lời kết mong chờ) → e (lời chào cuối)."
+          "answer": [
+            "c",
+            "b",
+            "d",
+            "a",
+            "e"
+          ]
         }
       ],
-      "rearrangingQuestions": [
+      "arrange_words": [
         {
-          "id": 31,
-          "words": [
-            "stay",
-            "If",
-            "tomorrow,",
-            "it rains",
-            "we will",
-            "at home."
-          ],
-          "ans": "If it rains tomorrow, we will stay at home.",
-          "explain": "Câu điều kiện loại 1: If + hiện tại đơn (it rains), tương lai đơn (we will stay at home)."
+          "num": 31,
+          "words": "stay / If / tomorrow, / it rains / we will / at home.",
+          "answer": "If it rains tomorrow, we will stay at home."
         },
         {
-          "id": 32,
-          "words": [
-            "gets,",
-            "the city",
-            "The bigger",
-            "becomes.",
-            "the life",
-            "the busier"
-          ],
-          "ans": "The bigger the city gets, the busier the life becomes.",
-          "explain": "Cấu trúc so sánh kép: The + so sánh hơn + S + V, the + so sánh hơn + S + V."
+          "num": 32,
+          "words": "gets, / the city / The bigger / becomes. / the life / the busier",
+          "answer": "The bigger the city gets, the busier the life becomes."
         },
         {
-          "id": 33,
-          "words": [
-            "it is",
-            "He doesn't",
-            "because",
-            "go out",
-            "raining heavily.",
-            "with his friends"
-          ],
-          "ans": "He doesn't go out with his friends because it is raining heavily.",
-          "explain": "Mệnh đề chỉ nguyên nhân: because + S + V. 'Because' nối mệnh đề chỉ nguyên nhân vào mệnh đề chính."
+          "num": 33,
+          "words": "it is / He doesn't / because / go out / raining heavily. / with his friends",
+          "answer": "He doesn't go out with his friends because it is raining heavily."
         }
       ],
-      "rewritingQuestions": [
+      "fill_in": [
         {
-          "id": 34,
-          "original": "Linda doesn't know how to speak Chinese.",
-          "prompt": "Linda wishes _________________________________ Chinese.",
-          "ans": "she could speak",
-          "explain": "Câu ước ở hiện tại: Wish + S + could + V (diễn tả khả năng không có thật ở hiện tại)."
+          "num": 34,
+          "q": "Linda doesn't know how to speak Chinese.\n→ Linda wishes _________________________________ Chinese.",
+          "answer": [
+            "she could speak"
+          ]
         },
         {
-          "id": 35,
-          "original": "The man is very kind. He spent 15 minutes measuring our kitchen. (who)",
-          "prompt": "The man _______________________________________ is very kind.",
-          "ans": "who measured our kitchen",
-          "explain": "Mệnh đề quan hệ xác định dùng 'who' thay thế cho danh từ chỉ người (the man) làm chủ ngữ trong mệnh đề quan hệ."
+          "num": 35,
+          "q": "The man is very kind. He spent 15 minutes measuring our kitchen. (who)\n→ The man _______________________________________ is very kind.",
+          "answer": [
+            "who measured our kitchen",
+            "who spent 15 minutes measuring our kitchen"
+          ]
         },
         {
-          "id": 36,
-          "original": "\"Will you come to Sa Pa this summer?\" May asked Hoa.",
-          "prompt": "May asked Hoa __________________________________ summer.",
-          "ans": "if she would visit Sa Pa that",
-          "explain": "Câu tường thuật câu hỏi Yes/No: asked + if/whether + S + V (lùi thì: will → would; this → that)."
+          "num": 36,
+          "q": "\"Will you come to Sa Pa this summer?\" May asked Hoa.\n→ May asked Hoa __________________________________ summer.",
+          "answer": [
+            "if she would visit Sa Pa that",
+            "whether she would visit Sa Pa that",
+            "if she would come to Sa Pa that",
+            "whether she would come to Sa Pa that"
+          ]
         }
       ],
-      "writingPrompt": {
-        "id": 37,
-        "topic": "Academic pressure and daily life can cause a lot of stress for students. Write a paragraph (100–120 words) about solutions to reduce stress among teenagers.",
-        "hints": [
+      "writing": {
+        "num": 37,
+        "prompt": "Academic pressure and daily life can cause a lot of stress for students. Write a paragraph (100–120 words) about solutions to reduce stress among teenagers.",
+        "suggestions": [
           "Doing exercise regularly",
           "Managing time effectively",
           "Talking to relatives and friends",
           "Relaxing (music/hobby)"
-        ]
+        ],
+        "wordCount": "100-120 words"
       }
     }
   },
@@ -131548,6 +131608,9 @@
   },
   "test380": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT – Trường TH&THCS Nhân Mỹ (Số 1)",
+    "formerSignatures": [
+      "v2:4b56b73d"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -131739,7 +131802,7 @@
       "signs": [
         {
           "sign": "NO ENTRY",
-          "image": "data/images/extracted/grade10/test380/img-001.jpg",
+          "image": "data/images/extracted/grade10/test380/img-002.png",
           "q": "What does the sign say?",
           "opts": [
             "You mustn't enter the room.",
@@ -131752,7 +131815,7 @@
         },
         {
           "sign": "BỎ RÁC ĐÚNG NƠI QUY ĐỊNH",
-          "image": "data/images/extracted/grade10/test380/img-002.png",
+          "image": "data/images/extracted/grade10/test380/img-001.jpg",
           "q": "What does the notice say?",
           "opts": [
             "Please keep our environment clean.",
@@ -131982,6 +132045,9 @@
   },
   "test381": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường TH&THCS Tiên Hải Phường Hà Nam (Tỉnh Ninh Bình)",
+    "formerSignatures": [
+      "v2:dc51e556"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -132187,7 +132253,7 @@
         {
           "sign": "NOTICE",
           "image": "data/images/extracted/grade10/test381/img-002.png",
-          "q": "What does the notice say?",
+          "q": "When will the new schedule be posted?",
           "opts": [
             "This afternoon.",
             "Tomorrow morning.",
@@ -135423,6 +135489,9 @@
   },
   "test390": {
     "title": "Đề Thi Thử Tuyển Sinh vào Lớp 10 THPT – Trường THCS Trực Thái (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:92954df"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -135573,8 +135642,8 @@
             "People can come to the library from 9 a.m. to 5.30 p.m. every day.",
             "People cannot come to the library on the weekends."
           ],
-          "ans": 0,
-          "explain": "Đọc thông báo giờ mở cửa thư viện để xác định thông tin đúng."
+          "ans": 1,
+          "explain": "Thông báo ghi thứ Bảy thư viện mở từ 9 giờ sáng đến 1 giờ chiều, nên sau 1 giờ chiều thứ Bảy thư viện đóng cửa."
         },
         {
           "sign": "Traffic Sign",
@@ -139300,6 +139369,9 @@
   },
   "test402": {
     "title": "Đề Tuyển Sinh Lớp 10 THPT Năm Học 2026-2027 – Trường THCS Tiêu Động, Xã Bình Sơn",
+    "formerSignatures": [
+      "v2:c6882345"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -139455,7 +139527,6 @@
         },
         {
           "sign": "Please switch off all electronic devices",
-          "image": "data/images/extracted/grade10/test402/img-002.png",
           "q": "What does the notice say?",
           "opts": [
             "You can use devices freely",
@@ -139731,6 +139802,9 @@
   },
   "test401": {
     "title": "Đề thi tuyển sinh lớp 10 THPT năm học 2026-2027 – Trường THCS Hải Đông, xã Hải Quang, tỉnh Ninh Bình",
+    "formerSignatures": [
+      "v2:8d4cf7a7"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -139942,9 +140016,9 @@
             "Parking is available in the direction.",
             "No parking beyond this point."
           ],
-          "ans": 1,
+          "ans": 2,
           "image": "data/images/extracted/grade10/test401/img-002.jpg",
-          "explain": "Biển báo cấm đỗ xe. 'Prohibited' (cấm) diễn đạt lại ý nghĩa của biển 'No Parking'."
+          "explain": "Biển ghi 'PARKING' kèm mũi tên chỉ sang trái, nghĩa là có chỗ đỗ xe theo hướng mũi tên."
         }
       ],
       "reading1": {
@@ -140163,6 +140237,9 @@
   },
   "test403": {
     "title": "Đề Tuyển Sinh Lớp 10 THPT Năm Học 2026-2027 – Trường THCS Tiêu Động, THCS An Lão, THCS An Đổ Xã Bình Sơn",
+    "formerSignatures": [
+      "v2:cd9e59f4"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -140318,7 +140395,6 @@
         },
         {
           "sign": "PLEASE SWITCH OFF ALL ELECTRONIC DEVICES",
-          "image": "data/images/extracted/grade10/test403/img-002.png",
           "q": "What does the notice say?",
           "opts": [
             "You can use devices freely",
@@ -141026,6 +141102,9 @@
   },
   "test404": {
     "title": "Đề Tuyển Sinh Lớp 10 THPT – Trường THCS Thạch Bình, Xã Phú Sơn (Năm học 2025–2026)",
+    "formerSignatures": [
+      "v2:c1d7d8f4"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -141176,8 +141255,8 @@
             "You can buy cheaper apples after 6 p.m.",
             "You can only buy apples today."
           ],
-          "ans": 2,
-          "explain": "Biển báo thông báo giảm giá táo sau 6 giờ chiều, không phải trước 6 giờ chiều."
+          "ans": 0,
+          "explain": "Biển ghi ưu đãi 5 quả táo giá 2 đô chỉ có hôm nay và kết thúc lúc 6 giờ chiều, nên bạn mua được táo rẻ hơn trước 6 giờ chiều."
         },
         {
           "sign": "Speed limit 40",
@@ -145775,6 +145854,9 @@
   },
   "test407": {
     "title": "Đề Tham Khảo Tuyển Sinh Lớp 10 THPT - Trường THCS Trần Đăng Ninh, Phường Nam Định",
+    "formerSignatures": [
+      "v2:6b1a48f2"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -145987,8 +146069,8 @@
             "Broken glass may damage your bicycle.",
             "Your bicycle may not be safe here."
           ],
-          "ans": 3,
-          "explain": "Thông báo cảnh báo xe đạp có thể không an toàn tại khu vực đó (Your bicycle may not be safe here)."
+          "ans": 0,
+          "explain": "Thông báo NO BICYCLES AGAINST GLASS PLEASE: không dựa xe đạp vào cửa kính."
         }
       ],
       "reading1": {
@@ -146619,6 +146701,9 @@
   },
   "test410": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT - Trường THCS Lê Hồng Phong, Phường Phù Vân (Số 9)",
+    "formerSignatures": [
+      "v2:6332e0e5"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -146831,8 +146916,8 @@
             "You must not enter through this door.",
             "You must enter through this door."
           ],
-          "ans": 2,
-          "explain": "Biển 'DO NOT ENTER' (Không được vào) yêu cầu người đọc không được đi vào qua cửa này. Đây là lệnh cấm vào, không liên quan đến việc để cửa mở hay khóa cửa."
+          "ans": 0,
+          "explain": "Biển ghi \"Keep Door Closed\" (giữ cửa luôn đóng), nghĩa là bạn không được để cửa mở."
         }
       ],
       "reading1": {
@@ -148772,6 +148857,9 @@
   },
   "test416": {
     "title": "Đề ôn thi tuyển sinh lớp 10 THPT năm học 2026-2027 – Trường THCS Giao Thủy, xã Giao Thủy",
+    "formerSignatures": [
+      "v2:35c33f6b"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D to indicate the correct answer to each of the following questions.",
@@ -148963,7 +149051,7 @@
       "signs": [
         {
           "sign": "[Hình ảnh biển báo y tế]",
-          "image": "data/images/extracted/grade10/test416/img-001.png",
+          "image": "images/signs/hospital_nearby.png",
           "q": "What does the sign mean?",
           "opts": [
             "There is a nearby medical center.",
@@ -148976,7 +149064,7 @@
         },
         {
           "sign": "[Hình ảnh biển báo giới hạn tuổi 18+]",
-          "image": "data/images/extracted/grade10/test416/img-002.png",
+          "image": "data/images/extracted/grade10/test051/img-001.png",
           "q": "What does the notice mean?",
           "opts": [
             "People who are under eighteen have to be admitted.",
@@ -150068,6 +150156,9 @@
   },
   "test417": {
     "title": "Đề Thi Tham Khảo Tuyển Sinh Lớp 10 THPT – Trường THCS Thanh Sơn 3, Ninh Bình (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:b85693b8"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -150210,7 +150301,6 @@
       "signs": [
         {
           "sign": "NO PHOTOGRAPHY",
-          "image": "data/images/extracted/grade10/test417/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "You are allowed to take photos in this area without any limitations.",
@@ -151361,6 +151451,9 @@
   },
   "test421": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT – THCS Hải Châu Xã Hải Thịnh (Số 2)",
+    "formerSignatures": [
+      "v2:49e30927"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D to indicate the correct answer to each of the following questions.",
@@ -151560,8 +151653,8 @@
             "You must eat outside only",
             "You can bring snacks here"
           ],
-          "ans": 2,
-          "explain": "Biển 'No food & drink' cấm mang thức ăn và đồ uống vào khu vực này; hàm ý là phải ăn uống ở bên ngoài."
+          "ans": 1,
+          "explain": "Biển có hình đồ ăn và đồ uống bị gạch chéo, nghĩa là không được mang đồ ăn, đồ uống vào đây."
         },
         {
           "sign": "Emergency exit",
@@ -151792,6 +151885,9 @@
   },
   "test422": {
     "title": "Đề thi tham khảo tuyển sinh lớp 10 THPT - Trường THCS Hải Sơn, xã Hải Tiến",
+    "formerSignatures": [
+      "v2:51db562d"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -152004,8 +152100,8 @@
             "Students must not show their mobile phones to their friends.",
             "Students must turn off their mobile phones after getting into campus."
           ],
-          "ans": 3,
-          "explain": "Thông báo yêu cầu tắt điện thoại sau khi vào khuôn viên trường (after getting into campus). Đáp án A sai vì nói 'before' — trước khi vào, không phải sau."
+          "ans": 0,
+          "explain": "Thông báo ghi \"before entering school building\", nghĩa là học sinh phải tắt điện thoại trước khi vào trường, không phải sau khi vào."
         }
       ],
       "reading1": {
@@ -154379,6 +154475,9 @@
   },
   "test429": {
     "title": "Đề Ôn Thi Tuyển Sinh Lớp 10 THPT - THCS Hải Cường Xã Hải Xuân (Bản Đặc Tả Số 2, Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:c9580cfa"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -154583,7 +154682,6 @@
         },
         {
           "sign": "Sign about English subtitle options",
-          "image": "data/images/extracted/grade10/test429/img-002.png",
           "q": "What does the sign say?",
           "opts": [
             "Subtitles are only in Vietnamese.",
@@ -157413,6 +157511,9 @@
   },
   "test436": {
     "title": "Đề ôn thi tuyển sinh vào lớp 10 - THCS Xuân Hồng, xã Xuân Hồng (Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:893d5257"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Circle the letter A, B, C, or D to indicate the correct answer to each of the following questions.",
@@ -157555,7 +157656,6 @@
       "signs": [
         {
           "sign": "Road sign with a mobile phone crossed out",
-          "image": "data/images/extracted/grade10/test436/img-001.png",
           "q": "This road sign means:",
           "opts": [
             "you must not use a camera here.",
@@ -157568,7 +157668,6 @@
         },
         {
           "sign": "School notice about mobile phones on campus",
-          "image": "data/images/extracted/grade10/test436/img-002.png",
           "q": "What does the notice say?",
           "opts": [
             "Students must switch off their mobile phones before getting into campus.",
@@ -160428,6 +160527,9 @@
   },
   "test446": {
     "title": "Đề tham khảo ôn thi tuyển sinh vào lớp 10 - Trường THCS Bắc Lý, xã Bắc Lý (Đặc tả số 10)",
+    "formerSignatures": [
+      "v2:a4e2c0db"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C or D to indicate the best answer to each of the following questions.",
@@ -160619,7 +160721,6 @@
       "signs": [
         {
           "sign": "STAFF PARKING ONLY",
-          "image": "data/images/extracted/grade10/test446/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "No one is allowed to park in this area.",
@@ -160640,8 +160741,8 @@
             "Please put on your shoes when entering this place.",
             "You can't buy any shoes in this place"
           ],
-          "ans": 2,
-          "explain": "Thông báo yêu cầu mang giày khi vào khu vực, đáp án đúng là 'Please put on your shoes when entering'."
+          "ans": 0,
+          "explain": "Biển ghi 'Shoes not allowed here' với hình đôi giày bị gạch chéo, nghĩa là phải cởi giày khi vào nơi này."
         }
       ],
       "reading1": {
@@ -164309,6 +164410,9 @@
   },
   "test457": {
     "title": "Đề Luyện Số 5 – Kỳ Thi Tuyển Sinh Lớp 10 THPT (Trường THCS Yên Chính, Xã Phong HH – Ninh Bình)",
+    "formerSignatures": [
+      "v2:e81bbc9d"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -164500,7 +164604,6 @@
       "signs": [
         {
           "sign": "USE OTHER DOOR",
-          "image": "data/images/extracted/grade10/test457/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "You should use this door if you want to enter.",
@@ -166035,6 +166138,9 @@
   },
   "test463": {
     "title": "Đề ôn thi tuyển sinh lớp 10 THPT năm học 2026-2027 - Trường THCS Giao Long, xã Giao Hưng",
+    "formerSignatures": [
+      "v2:89370fc3"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -166234,8 +166340,8 @@
             "You can buy cheaper apples after 6 p.m.",
             "You can only buy apples today."
           ],
-          "ans": 2,
-          "explain": "Biển báo thông báo giá táo giảm sau 6 giờ chiều, không phải trước 6 giờ."
+          "ans": 0,
+          "explain": "Biển ghi 'Offer ends at 6 p.m.' và 'Today only', nghĩa là hôm nay chỉ mua được táo giá rẻ trước 6 giờ tối."
         },
         {
           "sign": "Notice about phone use",
@@ -169909,6 +170015,9 @@
   },
   "test476": {
     "title": "Đề thi tham khảo tuyển sinh lớp 10 THPT – Trường THCS Đinh Tiên Hoàng (phố Thanh Xuân), phường Hoa Lư – Năm học 2026-2027",
+    "formerSignatures": [
+      "v2:edb133d5"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -175940,6 +176049,9 @@
   },
   "test490": {
     "title": "Đề Thi Tuyển Sinh Vào Lớp 10 THPT – Trường THCS Đồng Du, Xã Bình Lục (2026-2027)",
+    "formerSignatures": [
+      "v2:2f0f294a"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -176082,7 +176194,7 @@
       "signs": [
         {
           "sign": "[Library opening hours notice]",
-          "image": "data/images/extracted/grade10/test490/img-001.png",
+          "image": "data/images/extracted/grade10/test149/img-001.png",
           "q": "What does the notice say?",
           "opts": [
             "The library is not open at noon.",
@@ -177233,6 +177345,9 @@
   },
   "test493": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường THCS Nhân Chính (Tỉnh Ninh Bình, Năm học 2026-2027)",
+    "formerSignatures": [
+      "v2:4a70c1de"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -177432,8 +177547,8 @@
             "You must go out",
             "You must knock the door before coming into the room."
           ],
-          "ans": 3,
-          "explain": "Biển báo yêu cầu gõ cửa trước khi vào phòng (Please knock before entering)."
+          "ans": 0,
+          "explain": "Biển NO ENTRY có nghĩa là cấm vào: không được vào phòng."
         },
         {
           "sign": "Notice image",
@@ -178529,6 +178644,9 @@
   },
   "test498": {
     "title": "Đề ôn thi tuyển sinh vào lớp 10 THPT - Trường THS Mỹ Thắng phường Đông A (Số 4)",
+    "formerSignatures": [
+      "v2:5286860c"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions.",
@@ -178741,8 +178859,8 @@
             "The minimum speed is 40 miles per hour.",
             "You can drive 40 miles per hour or more."
           ],
-          "ans": 2,
-          "explain": "Theo đáp án chính thức, biển báo chỉ tốc độ tối thiểu là 40 dặm/giờ (minimum speed sign)."
+          "ans": 0,
+          "explain": "Biển ghi 'Speed limit 40', tức là tốc độ tối đa là 40 dặm/giờ, không được lái nhanh hơn mức này."
         }
       ],
       "reading1": {

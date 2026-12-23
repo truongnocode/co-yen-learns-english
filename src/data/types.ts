@@ -13,6 +13,7 @@ export interface MCQuestion {
   ans: number;
   explain?: string; // Brief explanation: why correct answer is right & why others are wrong
   sign?: string; // Optional sign/symbol key rendered by SignVisual (grade 10 reading "signs" section)
+  image?: string; // Picture of the original paper, relative to public/
 }
 
 export interface SGKUnit {
@@ -54,6 +55,7 @@ export type Grade10GrammarData = Record<string, Grade10GrammarTopic>;
 
 export interface Grade10SignQuestion {
   sign: string;
+  image?: string;
   q: string;
   opts: string[];
   ans: number;
@@ -113,6 +115,8 @@ export interface Grade10TestPartC {
 
 export interface Grade10Test {
   title: string;
+  /** Signatures of earlier versions with the same questions and options: answers saved under them still fit. */
+  formerSignatures?: string[];
   partA: Grade10TestPartA;
   partB: Grade10TestPartB;
   partC?: Grade10TestPartC;

@@ -1,8 +1,10 @@
+import { useState } from "react";
 import "@/pages/learn.css";
 
 /**
  * SignVisual - renders a real sign image for quiz questions.
- * Maps sign text to SVG image files in /images/signs/.
+ * Shows the picture of the original paper when the question has one.
+ * Otherwise maps sign text to image files in /images/signs/.
  * Falls back to a styled text card for unmapped signs.
  */
 
@@ -124,11 +126,27 @@ const SIGN_EXT: Record<string, string> = {
 // ── Component ──
 
 interface SignVisualProps {
-  sign: string;
+  sign?: string;
+  /** Path of the picture, relative to public/. */
+  image?: string;
   className?: string;
 }
 
-export default function SignVisual({ sign, className = "" }: SignVisualProps) {
+export default function SignVisual({ sign = "", image, className = "" }: SignVisualProps) {
+  const [broken, setBroken] = useState("");
+
+  // The text of such a sign was written without seeing the picture ("[Sign image]"), so the picture goes first.
+  if (image && image !== broken) {
+    return (
+      <div className={`nx mb-4 text-center ${className}`}>
+        <span className="lp-sign lp-sign--pic">
+          <img src={`/${image}`} alt="Biển báo trong đề" onError={() => setBroken(image)} />
+        </span>
+      </div>
+    );
+  }
+  if (!sign.trim()) return image ? <p className="dim mb-4" role="alert">Chưa tải được hình của câu này. Em kiểm tra mạng rồi mở lại đề nhé.</p> : null;
+
   const imageId = getSignImageId(sign);
 
   if (imageId) {

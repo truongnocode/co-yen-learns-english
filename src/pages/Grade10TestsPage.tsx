@@ -254,7 +254,7 @@ function flattenQuestions(test: TestData) {
   const { cloze } = test.partB;
   test.partA.questions.forEach(q => result.push({ ...q, context: "Part A: Ngữ pháp & Từ vựng" }));
   if (cloze) cloze.questions.forEach(q => result.push({ ...q, context: "Part B: Điền từ vào đoạn văn", passage: cloze.passage }));
-  if (test.partB.signs) test.partB.signs.forEach((s: Grade10SignQuestion) => result.push({ q: s.q, opts: s.opts, ans: s.ans, explain: s.explain, context: "Part B: Đọc biển báo", sign: s.sign }));
+  if (test.partB.signs) test.partB.signs.forEach((s: Grade10SignQuestion) => result.push({ q: s.q, opts: s.opts, ans: s.ans, explain: s.explain, context: "Part B: Đọc biển báo", sign: s.sign, image: s.image }));
   [test.partB.reading1, test.partB.reading2].forEach(r => {
     if (r) r.questions.forEach(q => result.push({ ...q, context: `Part B: Đọc hiểu · ${r.title}`, passage: r.passage }));
   });
@@ -266,14 +266,14 @@ function TestExamGate({ test, examId, onBack }: { test: TestData; examId: string
   const [restart, setRestart] = useState(false);
   const signature = useMemo(() => examSignature(test), [test]);
   const options = useMemo(() => flattenQuestions(test).map(q => q.opts), [test]);
-  if (!identity) return <PageShell><main className="nx-wrap g10"><button type="button" className="nx-back" onClick={onBack}><ChevronLeft aria-hidden /> Chọn đề khác</button><ExamStudentStart title={test.title} saved={student => { const saved = restoreGrade10Attempt(grade10AttemptKey(examId, student), signature, options, test.partC?.fill_in?.length || 0); return saved ? { answered: saved.userAnswers.filter(a => a !== null).length + saved.partCAnswers.filter(a => a.trim()).length, submitted: !!saved.finishedAt } : null; }} onStart={(student, _unnamed, fresh) => { setRestart(fresh); setIdentity(student); }} /></main></PageShell>;
+  if (!identity) return <PageShell><main className="nx-wrap g10"><button type="button" className="nx-back" onClick={onBack}><ChevronLeft aria-hidden /> Chọn đề khác</button><ExamStudentStart title={test.title} saved={student => { const saved = restoreGrade10Attempt(grade10AttemptKey(examId, student), [signature, ...test.formerSignatures ?? []], options, test.partC?.fill_in?.length || 0); return saved ? { answered: saved.userAnswers.filter(a => a !== null).length + saved.partCAnswers.filter(a => a.trim()).length, submitted: !!saved.finishedAt } : null; }} onStart={(student, _unnamed, fresh) => { setRestart(fresh); setIdentity(student); }} /></main></PageShell>;
   return <TestExam key={studentIdentityKey(identity)} test={test} examId={examId} student={identity} restart={restart} onBack={onBack} onChangeStudent={() => setIdentity(null)} />;
 }
 const TestExam = ({ test, examId, student, restart = false, onBack, onChangeStudent }: { test: TestData; examId: string; student: StudentIdentity; restart?: boolean; onBack: () => void; onChangeStudent: () => void }) => {
   const allQuestions = useMemo(() => flattenQuestions(test), [test]);
   const signature = useMemo(() => examSignature(test), [test]);
   const storageKey = grade10AttemptKey(examId, student);
-  const [attempt, setAttempt] = useState<Grade10Attempt>(() => (restart ? null : restoreGrade10Attempt(storageKey, signature, allQuestions.map(q => q.opts), test.partC?.fill_in?.length || 0)) ?? newGrade10Attempt(allQuestions.length, student));
+  const [attempt, setAttempt] = useState<Grade10Attempt>(() => (restart ? null : restoreGrade10Attempt(storageKey, [signature, ...test.formerSignatures ?? []], allQuestions.map(q => q.opts), test.partC?.fill_in?.length || 0)) ?? newGrade10Attempt(allQuestions.length, student));
   const [storageError, setStorageError] = useState(false);
   const { current, selected, submitted, score, finished, partCAnswers, partCSubmitted, showPartC, partCScore, reviewMode, timeLimit, userAnswers, timerStarted, finishedAt } = attempt;
   const setters = useMemo(() => {
@@ -408,6 +408,7 @@ const TestExam = ({ test, examId, student, restart = false, onBack, onChangeStud
         explain: aq.explain,
         selected: userAnswers[i],
         sign: aq.sign,
+        image: aq.image,
       }))}
     /></div>
   );
@@ -519,7 +520,7 @@ const TestExam = ({ test, examId, student, restart = false, onBack, onChangeStud
       timer={timeLimit > 0 ? <CountdownTimer minutes={timeLimit} onTimeUp={handleTimeUp} started={timerStarted} deadline={attempt.timerStartedAt && timeLimit > 0 ? attempt.timerStartedAt + timeLimit * 60000 : undefined} /> : undefined}>
       <main className={`stage ${passage ? 'stage--read' : ''}`}>
         <p className="kick"><span className="num">Câu {current + 1}/{totalMCQ}</span><span className="g10-ctx">{topic}</span>{!storageError && <span className="saved"><Check aria-hidden className="ico" />Đã lưu</span>}</p>
-        <McqView q={compactExamText(q.q)} opts={q.opts.map(compactExamText)} ans={q.ans} explain={q.explain} sign={q.sign} passage={passage} passageTitle={passageTitle}
+        <McqView q={compactExamText(q.q)} opts={q.opts.map(compactExamText)} ans={q.ans} explain={q.explain} sign={q.sign} image={q.image} passage={passage} passageTitle={passageTitle}
           selected={selected} submitted={submitted} reviewMode={reviewMode}
           onPick={idx => {
             if (reviewMode === "after") {

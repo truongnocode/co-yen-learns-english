@@ -106,6 +106,14 @@ Script: `scripts/batch-import.ts` (chạy bằng **Bun**). Dùng để nạp nhi
 6. Copy ảnh liên quan sang `public/data/images/extracted/grade10/<testKey>/`.
 7. Merge vào `public/data/grade10_tests.json` (đọc lại file ngay trước khi ghi để tránh race với worker song song).
 
+### Sau khi nhập: soi ảnh biển báo
+Học sinh thấy đúng tấm ảnh trong `signs[].image`; chữ ở `sign` chỉ hiện khi câu không có ảnh. Bước trích đề không nhìn ảnh, nên với mỗi câu biển báo phải mở ảnh và kiểm:
+- Đáp án (`ans`, `explain`) khớp với ảnh. Cùng một ảnh ở nhiều đề thì đáp án phải giống nhau.
+- Ảnh thuộc đúng câu đó, không phải câu bên cạnh hay hình trang trí.
+- Ảnh chỉ có tấm biển. Ảnh chụp màn hình hoặc cả trang sách phải cắt lại, và bỏ chữ làm lộ đáp án.
+
+Sửa ảnh, đáp án hay lời giải mà giữ nguyên các câu và phương án thì thêm chữ ký cũ của đề (`examSignature`) vào `formerSignatures`, để bài học sinh đang làm dở vẫn mở lại được.
+
 ### Cấu hình quan trọng (đầu file, dòng 29–41)
 ```ts
 const CLAUDE_EXE = "C:\\Users\\Truong\\AppData\\Roaming\\Claude\\claude-code\\2.1.142\\claude.exe";

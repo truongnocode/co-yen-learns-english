@@ -74,8 +74,8 @@ export function Passage({ title, text, mark }: { title?: string; text: string; m
 }
 
 /** Một câu trắc nghiệm: bài đọc (nếu có) bên trái, câu hỏi + đáp án + giải thích bên phải. */
-export function McqView({ q, instruction, opts, ans, explain, sign, passage, passageTitle, selected, submitted, reviewMode, onPick, children }: {
-  q: string; instruction?: string; opts: string[]; ans: number; explain?: string; sign?: string; passage?: string; passageTitle?: string;
+export function McqView({ q, instruction, opts, ans, explain, sign, image, passage, passageTitle, selected, submitted, reviewMode, onPick, children }: {
+  q: string; instruction?: string; opts: string[]; ans: number; explain?: string; sign?: string; image?: string; passage?: string; passageTitle?: string;
   selected: number | null; submitted: boolean; reviewMode: ReviewMode; onPick: (index: number) => void; children?: ReactNode;
 }) {
   const reveal = reviewMode === 'instant' && submitted;
@@ -90,7 +90,7 @@ export function McqView({ q, instruction, opts, ans, explain, sign, passage, pas
   }, [reveal]);
   const mark = passage ? q.match(/[Tt]he\s+word\s+"([^"]+)"/)?.[1] : undefined;
   const body = <div className="g10-q">
-    {sign && <SignVisual sign={sign} />}
+    {(sign || image) && <SignVisual sign={sign} image={image} />}
     <h2 className={`ask ${q.length > 110 || passage ? 'ask--long' : ''}`}>{instruction && <small>{instruction}</small>}{q}</h2>
     <Answers opts={opts} selected={selected} ans={ans} reveal={reveal} narrow={!!passage} onPick={onPick} />
     {reveal && <div ref={feedback} className="g10-why">

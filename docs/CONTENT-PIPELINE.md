@@ -31,7 +31,7 @@ Các file JSON gốc:
 | File | Nội dung |
 |---|---|
 | `public/data/sgk_eng{3..9}_data.json` | Unit SGK lớp 3–9 (title, vocabulary, grammar, exercises) |
-| `public/data/grade10_tests.json` | Đề thi thử lớp 10 (Part A/B/C) — ~9 MB |
+| `public/data/grade10_tests.json` | Đề thi thử lớp 10 (Part A/B/C) — ~9 MB. Build tự chia thành `/data/grade10-tests/{key}.json`, không sửa các file đã chia |
 | `public/data/grade10_vocab.json` | Chuyên đề từ vựng lớp 10 (MCQ) |
 | `public/data/grade10_grammar.json` | Chuyên đề ngữ pháp lớp 10 (MCQ + rearrange + completion + rewrite) |
 | `public/data/grade10_reading.json` | Bài đọc / biển báo / cloze lớp 10. Mỗi bài cloze, đọc hiểu phải có `passage`; cloze đánh số chỗ trống `(1) ______` (test: `src/data/grade10Reading.test.ts`) |

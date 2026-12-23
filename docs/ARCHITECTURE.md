@@ -30,7 +30,7 @@ Hai tài liệu đi kèm:
 
 | Thành phần | Công nghệ | Host production | Vai trò |
 |---|---|---|---|
-| **Frontend** | React 18 + TypeScript + Vite + Tailwind + shadcn/ui | GitHub Pages (`tienganhcoyen.online`) | Toàn bộ giao diện học sinh + trang admin của cô Yến |
+| **Frontend** | React 18 + TypeScript + Vite + Tailwind | GitHub Pages (`tienganhcoyen.online`) | Toàn bộ giao diện học sinh + trang admin của cô Yến |
 | **API backend** | Cloudflare Worker (Hono) | `api.tienganhcoyen.online` | Verify Firebase ID token (RS256), chấm AI, import nội dung từ file |
 | **Auth + DB** | Firebase Auth (Google) + Cloud Firestore | Google Cloud (project `english-class-28f06`) | Đăng nhập, lưu tiến độ học, nội dung do admin import |
 
@@ -78,11 +78,11 @@ Tĩnh JSON (nội dung dự phòng) ship kèm bundle frontend trên GitHub Pages
 ## 3. Sơ đồ thư mục
 
 ```
-D:\co-yen-learns-english\
+co-yen-learns-english/
 ├── index.html                  # Entry HTML cho Vite
-├── package.json                # Frontend deps + scripts (dev/build/test/lint)
-├── vite.config.ts              # Cấu hình Vite (alias @ → src/)
-├── tailwind.config.ts          # Theme Tailwind + shadcn
+├── package.json                # Frontend deps + scripts (dev/build/check/check:bundle)
+├── vite.config.ts              # Cấu hình Vite (alias @ → src/, tách firebase/react, chia đề lớp 10)
+├── tailwind.config.ts          # Theme Tailwind
 ├── firebase.json               # Trỏ tới firestore.rules (dùng cho deploy rules)
 ├── firestore.rules             # Security rules cho Firestore (CỐT LÕI bảo mật)
 ├── .env.example                # Mẫu biến môi trường (commit được)
@@ -90,7 +90,7 @@ D:\co-yen-learns-english\
 │
 ├── src/                        # ─── FRONTEND ───
 │   ├── main.tsx                # Bootstrap React
-│   ├── App.tsx                 # Router (React Router 6) — toàn bộ route
+│   ├── App.tsx                 # Router (React Router 6) — toàn bộ route, mỗi trang tải riêng (lazy)
 │   ├── pages/                  # Trang theo route
 │   │   ├── Index.tsx           # Trang chủ
 │   │   ├── DashboardPage.tsx   # Bảng tiến độ học sinh
@@ -110,16 +110,15 @@ D:\co-yen-learns-english\
 │   │       ├── ExamList.tsx    # Danh sách đề đã import
 │   │       └── Analytics.tsx   # Thống kê lớp học
 │   ├── components/
-│   │   ├── ui/                 # shadcn/ui primitives
+│   │   ├── ui/                 # toast, toaster (Radix)
 │   │   ├── admin/              # RequireAdmin (gate), AdminLayout
 │   │   ├── AppNav.tsx, PageShell.tsx  # Khung trang + thanh điều hướng học sinh (hệ «Đêm tuyết», xem DESIGN-SYSTEM.md)
 │   │   ├── ExamReport.tsx, SpeakingFeedback.tsx, ...
 │   ├── contexts/
 │   │   └── AuthContext.tsx     # Quản lý phiên đăng nhập + profile
 │   ├── data/
-│   │   ├── loader.ts           # Nạp nội dung: Firestore-first + JSON fallback
+│   │   ├── loader.ts           # Nạp nội dung: JSON kèm web + bản cô đăng trên Firestore (chờ tối đa 5 giây)
 │   │   ├── types.ts            # Type runtime (SGKData, Grade10Test, ...)
-│   │   ├── vocabulary.ts       # Dữ liệu vocab tĩnh phụ
 │   │   └── emojiMap.ts
 │   ├── lib/
 │   │   ├── firebase.ts         # Khởi tạo Firebase app (auth, db, googleProvider)
@@ -128,17 +127,17 @@ D:\co-yen-learns-english\
 │   │   ├── progress.ts         # Đọc/ghi tiến độ học sinh (Firestore)
 │   │   ├── analytics.ts        # Tổng hợp thống kê cho trang admin
 │   │   ├── pet.ts, srs.ts, daily.ts, diagnostics.ts, testGenerator.ts
-│   │   ├── tts.ts              # Text-to-Speech (Puter.js → Web Speech API)
+│   │   ├── tts.ts              # Text-to-Speech (Puter.js, chỉ tải ở trang cần đọc → Web Speech API)
 │   │   ├── recorder.ts         # Ghi âm mic cho game Shadowing
 │   │   ├── answerMatch.ts      # So khớp đáp án tự luận
 │   │   └── *.test.ts           # Unit test (Vitest)
-│   └── hooks/                  # use-toast, use-mobile
+│   └── hooks/                  # use-toast
 │
 ├── public/
 │   ├── CNAME                   # "tienganhcoyen.online" (custom domain GitHub Pages)
 │   └── data/                   # ─── NỘI DUNG JSON TĨNH (fallback) ───
 │       ├── sgk_eng{3..9}_data.json   # Unit SGK lớp 3–9
-│       ├── grade10_tests.json        # Đề thi thử lớp 10 (~9 MB)
+│       ├── grade10_tests.json        # Đề thi thử lớp 10 (~9 MB, NGUỒN — build chia thành grade10-tests/{key}.json)
 │       ├── grade10_vocab.json / grade10_grammar.json
 │       ├── grade10_reading.json / grade10_writing.json
 │       └── images/                   # Ảnh nhúng (biển báo, minh hoạ)
@@ -156,6 +155,8 @@ D:\co-yen-learns-english\
 │           └── env.ts          # Type binding biến môi trường Worker
 │
 ├── scripts/                    # ─── SCRIPT VẬN HÀNH / NỘI DUNG ───
+│   ├── vite/grade10-tests.ts   # Plugin Vite: chia grade10_tests.json thành từng đề
+│   ├── check-bundle.mjs        # Ngân sách dung lượng lần mở đầu (JS 300 KB, CSS 45 KB, gzip)
 │   ├── batch-import.ts         # Import hàng loạt đề thi DOCX (Bun)
 │   ├── generate_explanations.cjs  # Sinh lời giải MCQ bằng Gemini
 │   ├── migrate-json-to-firestore.mjs  # Seed Firestore từ public/data
@@ -167,6 +168,7 @@ D:\co-yen-learns-english\
 │   └── tienganh/files/<NNN>_*/
 │
 ├── deliverables/               # Sản phẩm từ điển đã build (DOCX + JSON + CSV)
+├── .archive/                   # Mã nguồn đã ngừng dùng nhưng giữ lại nội dung, không build
 ├── tmp/                        # Workspace tạm (batch-import, dict pipeline)
 │
 ├── .claude/
@@ -182,14 +184,19 @@ D:\co-yen-learns-english\
 
 ### Công nghệ
 - **React 18 + TypeScript**, bundle bằng **Vite 5** (plugin `@vitejs/plugin-react-swc`).
-- **Tailwind CSS 3** + **shadcn/ui** (primitives Radix UI trong `src/components/ui/`).
+- **Tailwind CSS 3**; hộp thông báo dùng Radix Toast (`src/components/ui/`).
 - **React Router 6** (`BrowserRouter`) — toàn bộ route khai báo trong `src/App.tsx`.
 - **TanStack Query** (`QueryClient`) cho cache/async state.
-- **Framer Motion** (animation), **Recharts** (biểu đồ analytics), **Sonner** (toast).
+- **Recharts** (biểu đồ, chỉ tải ở `/admin/analytics`). Hiệu ứng viết bằng CSS.
 
 ### Điểm vào
 - `index.html` → `src/main.tsx` → `src/App.tsx`.
-- `App.tsx` bọc cây component bằng (theo thứ tự): `QueryClientProvider` → `AuthProvider` → `TooltipProvider` → `BrowserRouter` → `Routes`.
+- `App.tsx` bọc cây component bằng (theo thứ tự): `QueryClientProvider` → `AuthProvider` → `BrowserRouter` → `Suspense` → `Routes`.
+
+### Quy tắc giữ web nhẹ
+- Trang mới trong `App.tsx` khai báo bằng `lazy()`; chỉ trang chủ nằm trong gói chính. CSS của trang thì import trong `main.tsx`, đúng thứ tự đang có.
+- Đừng import module nặng (zod, recharts, dữ liệu đề) từ file mà gói chính dùng tới. `bun run check:bundle` báo lỗi khi vượt ngân sách.
+- Sau mỗi lần deploy, tab đang mở có thể xin file JS cũ đã bị xoá: `src/lib/staleChunks.ts` tự tải lại trang một lần.
 
 ### Nhóm route chính (xem bảng đầy đủ ở [mục 11](#11-bảng-route--endpoint--port))
 - Học theo lớp: `/grades`, `/grade/:gradeId`, và route riêng cho lớp 10 (`/grade/10/vocab|grammar|tests|writing|exercises`).
@@ -283,10 +290,11 @@ Logic trong `src/data/loader.ts`. Mỗi dataset:
 
 1. **Luôn nạp file JSON tĩnh** từ `public/data/*.json` làm baseline (đi kèm bundle, nhanh, không bao giờ xoá).
 2. **Thử đọc Firestore** cùng loại:
+   - Đợi đăng nhập (kể cả khách ẩn danh) rồi mới đọc, vì rules yêu cầu. Quá 5 giây thì hiện nội dung JSON; bản Firestore đến muộn được dùng từ lần mở trang sau.
    - SGK lớp 3–9: collection `sgk/grade{N}/units` → merge đè lên `units` của JSON.
-   - Đề lớp 10: collection `exams/grade10/tests` → thêm vào theo doc id (không ghi đè key `test1/test2/...` của JSON).
+   - Đề lớp 10: collection `exams/grade10/tests` → thêm vào theo doc id; trùng key thì bản Firestore thắng. Danh sách chỉ tải tên đề (`/data/grade10-tests/index.json`), mở đề nào tải đề đó.
    - Vocab/Grammar lớp 10: collection `grade10_vocab` / `grade10_grammar` → merge theo key.
-3. **Nếu Firestore trống hoặc lỗi** → dùng nguyên JSON (log cảnh báo, không vỡ UI).
+3. **Nếu Firestore trống hoặc lỗi** → dùng nguyên JSON (log cảnh báo, không vỡ UI). Lỗi mạng thì lần sau thử lại; bị rules từ chối thì không hỏi lại trong phiên.
 4. Kết quả cache in-memory (`Map`); `clearContentCache()` xoá cache sau khi admin lưu nội dung mới.
 
 > Triết lý: JSON tĩnh là "bộ dữ liệu gốc" (bootstrap), không bao giờ bị xoá. Khi cô Yến import một unit/đề vào Firestore, bản Firestore sẽ đè/bổ sung lên JSON tại runtime.

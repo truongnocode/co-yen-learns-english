@@ -6,7 +6,7 @@ import PageShell from "@/components/PageShell";
 import PageBack from "@/components/PageBack";
 import { useAudio } from "@/lib/useAudio";
 import { speakUS } from "@/lib/tts";
-import { loadSGKData, loadGrade10Vocab, loadGrade10Grammar, loadGrade10Tests } from "@/data/loader";
+import { loadSGKData, loadGrade10Vocab, loadGrade10Grammar, loadGrade10Test } from "@/data/loader";
 import { collectCameraQuestions, type CameraQuestion } from "@/lib/cameraQuestions";
 import type { SGKData } from "@/data/types";
 import { Emo, Waiting, orn, ornSize } from "@/noel/ui";
@@ -495,10 +495,8 @@ const CameraPage = () => {
           const data = await loadSGKData(grade);
           setGradeData(data);
         } else if (grade === 10) {
-          const [vocab, grammar, tests] = await Promise.all([
-            loadGrade10Vocab(), loadGrade10Grammar(), loadGrade10Tests(),
-          ]);
-          setGradeData({ vocabTopics: vocab, grammarTopics: grammar, tests });
+          const [vocab, grammar] = await Promise.all([loadGrade10Vocab(), loadGrade10Grammar()]);
+          setGradeData({ vocabTopics: vocab, grammarTopics: grammar });
         }
       } catch (e) {
         setError((e as Error).message);
@@ -509,7 +507,7 @@ const CameraPage = () => {
     load();
   }, [grade]);
 
-  const startGame = (mode: "vocab" | "grammar" | "test" | "g6unit", testNum: string | number | null) => {
+  const startGame = async (mode: "vocab" | "grammar" | "test" | "g6unit", testNum: string | number | null) => {
     if (!gradeData) return;
 
     let dataForMode: SGKData | Record<string, unknown> = gradeData;
@@ -517,7 +515,15 @@ const CameraPage = () => {
       const d = gradeData as Record<string, unknown>;
       if (mode === "vocab") dataForMode = d.vocabTopics as Record<string, unknown>;
       else if (mode === "grammar") dataForMode = d.grammarTopics as Record<string, unknown>;
-      else if (mode === "test") dataForMode = d.tests as Record<string, unknown>;
+      else if (mode === "test") {
+        const key = `test${testNum}`;
+        try {
+          dataForMode = { [key]: await loadGrade10Test(key) };
+        } catch {
+          alert("Chưa tải được đề. Em kiểm tra mạng rồi thử lại nhé.");
+          return;
+        }
+      }
     }
 
     const qs = collectCameraQuestions(mode, testNum, dataForMode, grade);
@@ -556,8 +562,8 @@ const CameraPage = () => {
         <p className="lp-note lp-center">Giữ yên <b>1,5 giây</b> để chọn. Mỗi câu <b>15 giây</b>, nhiều nhất 20 câu.</p>
 
         <div className="lp-two">
-          <button type="button" onClick={() => startGame("vocab", null)}><span className={orn("gold")}><Emo name="books" /></span><b>{gcfg.vocabLabel}</b><small>{gcfg.vocabDesc}</small></button>
-          <button type="button" onClick={() => startGame("grammar", null)}><span className={orn("violet")}><Emo name="pencil" /></span><b>{gcfg.grammarLabel}</b><small>{gcfg.grammarDesc}</small></button>
+          <button type="button" onClick={() => void startGame("vocab", null)}><span className={orn("gold")}><Emo name="books" /></span><b>{gcfg.vocabLabel}</b><small>{gcfg.vocabDesc}</small></button>
+          <button type="button" onClick={() => void startGame("grammar", null)}><span className={orn("violet")}><Emo name="pencil" /></span><b>{gcfg.grammarLabel}</b><small>{gcfg.grammarDesc}</small></button>
         </div>
 
         {selectionItems.length > 0 && (
@@ -565,7 +571,7 @@ const CameraPage = () => {
             <h2 className="lp-q lp-center">{gcfg.unitLabel}</h2>
             <div className="pills lp-tabs">
               {selectionItems.map((item) => (
-                <button key={item.key} type="button" className="pill num" aria-label={isGrade10 ? item.label : `Unit ${item.label}`} onClick={() => startGame(isGrade10 ? "test" : "g6unit", item.key)}>{item.label}</button>
+                <button key={item.key} type="button" className="pill num" aria-label={isGrade10 ? item.label : `Unit ${item.label}`} onClick={() => void startGame(isGrade10 ? "test" : "g6unit", item.key)}>{item.label}</button>
               ))}
             </div>
           </>

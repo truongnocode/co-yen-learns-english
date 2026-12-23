@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { hasSubmissionReceipt, resendPendingSubmissions, sendExamSubmission, sendExamProgress, queueExamProgress, type ExamSubmission } from './examSubmissions';
 const mock = vi.hoisted(() => ({ read: vi.fn(), write: vi.fn(), transaction: vi.fn() }));

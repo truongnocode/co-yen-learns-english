@@ -17,10 +17,10 @@ describe('public rankings page', () => {
     fireEvent.change(screen.getByRole('textbox', { name: 'Tìm học sinh hoặc lớp' }), { target: { value: 'binh' } });
     expect(screen.getByRole('row', { name: /Bình/ })).toHaveTextContent('2');
     expect(screen.queryByText('An')).toBeNull();
-    fireEvent.click(screen.getByRole('button', { name: 'Luyện tập', exact: true }));
+    fireEvent.click(screen.getByRole('button', { name: 'Luyện tập' }));
     expect(await screen.findByText('Lan')).toBeVisible();
     expect(screen.queryByText('Bình')).toBeNull();
-    fireEvent.click(screen.getByRole('button', { name: 'Lớp 7', exact: true }));
+    fireEvent.click(screen.getByRole('button', { name: 'Lớp 7' }));
     await waitFor(() => expect(mock.load).toHaveBeenCalledWith(7));
     expect(await screen.findByText('Chưa có kết quả ở mục này')).toBeVisible();
   });

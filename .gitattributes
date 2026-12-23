@@ -1,0 +1,5 @@
+# Store and check out text with LF everywhere, so files edited on Windows do not show up as fully changed.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.emf binary
+*.jfif binary

@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import type { DiagnosticReport } from "@/lib/diagnostics";
 
 interface Props {
@@ -27,12 +26,9 @@ const ExamReport = ({ report }: Props) => {
             <span className={`shrink-0 text-sm font-extrabold tabular-nums ${TEXT[tone(c.pct)]}`}>{c.correct}/{c.total} ({c.pct}%)</span>
           </div>
           <div className="h-2.5 w-full overflow-hidden rounded-full bg-muted">
-            <motion.div
-              initial={{ scaleX: 0 }}
-              animate={{ scaleX: 1 }}
-              transition={{ duration: 0.8, ease: "easeOut" }}
-              style={{ width: `${c.pct}%`, transformOrigin: "0 50%" }}
-              className={`h-full rounded-full ${FILL[tone(c.pct)]}`}
+            <div
+              style={{ width: `${c.pct}%` }}
+              className={`h-full origin-left animate-grow-x rounded-full motion-reduce:animate-none ${FILL[tone(c.pct)]}`}
             />
           </div>
         </div>

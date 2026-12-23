@@ -138,7 +138,7 @@ export function buildPhonetics(vocabulary: { en: string; ipa?: string }[], total
   const questions: PhoneticQuestion[] = [];
   let wantStress = true;
   while (questions.length < total) {
-    const next = make(wantStress ? 'stress' : 'sound') ?? make(wantStress ? 'sound' : 'stress');
+    const next: PhoneticQuestion | null = make(wantStress ? 'stress' : 'sound') ?? make(wantStress ? 'sound' : 'stress');
     if (!next) break;
     questions.push(next);
     wantStress = next.kind !== 'stress';

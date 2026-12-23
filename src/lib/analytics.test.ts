@@ -186,7 +186,6 @@ describe("aggregateAnalytics", () => {
         uid: "u1",
         progress: {
           ...emptyProgress(),
-          // @ts-expect-error test bad data tolerance at runtime
           quizHistory: [
             null,
             { date: "2026-04-10T09:00:00.000Z", grade: 10, unit: "1", score: 5, total: 0 }, // total=0
@@ -197,6 +196,7 @@ describe("aggregateAnalytics", () => {
       },
     ];
 
+    // @ts-expect-error test bad data tolerance at runtime
     const b = aggregateAnalytics(profiles, rows, NOW);
     expect(b.attempts).toHaveLength(1);
     expect(b.attempts[0].percent).toBe(80);

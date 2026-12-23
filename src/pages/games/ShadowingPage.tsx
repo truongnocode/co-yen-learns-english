@@ -77,7 +77,7 @@ const ShadowingPage = () => {
 
   const handleRecord = async () => {
     if (!isRecordingSupported()) {
-      alert("Trình duyệt không hỗ trợ ghi âm. Hãy dùng Chrome hoặc Safari.");
+      toast({ title: "Máy này chưa thu âm được", description: "Em đọc to theo cô rồi bấm sang câu tiếp nhé." });
       return;
     }
     if (recording) {

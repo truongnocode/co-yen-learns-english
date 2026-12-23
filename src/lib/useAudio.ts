@@ -1,5 +1,8 @@
 import { useRef, useCallback } from "react";
 
+/** Safari before 14.1 has only the prefixed name. */
+const Context = () => window.AudioContext ?? (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+
 type SoundType = "correct" | "wrong" | "timeout" | "tick" | "urgentTick" | "finish";
 
 export function useAudio() {
@@ -7,7 +10,7 @@ export function useAudio() {
 
   const getCtx = useCallback(() => {
     if (!ctxRef.current) {
-      ctxRef.current = new AudioContext();
+      ctxRef.current = new (Context())();
     }
     if (ctxRef.current.state === "suspended") ctxRef.current.resume();
     return ctxRef.current;

@@ -36281,7 +36281,7 @@
       "signs": [
         {
           "sign": "(Biển báo - xem hình)",
-          "image": "data/images/extracted/grade10/test172/img-001.emf",
+          "image": "data/images/extracted/grade10/test172/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "Anyone is allowed to enter without restrictions.",
@@ -90756,7 +90756,7 @@
         },
         {
           "sign": "[Restaurant notice]",
-          "image": "data/images/extracted/grade10/test260/img-002.emf",
+          "image": "data/images/extracted/grade10/test260/img-002.png",
           "q": "What does the notice say?",
           "opts": [
             "The restaurant is old.",
@@ -170100,7 +170100,7 @@
       "signs": [
         {
           "sign": "AUTHORIZED PERSONNEL ONLY – PASS REQUIRED",
-          "image": "data/images/extracted/grade10/test476/img-001.emf",
+          "image": "data/images/extracted/grade10/test476/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "Everyone can enter the area freely without needing a pass.",

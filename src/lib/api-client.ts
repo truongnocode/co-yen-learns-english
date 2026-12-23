@@ -98,7 +98,7 @@ export async function gradeSpeaking(
   targetText: string,
 ): Promise<SpeakingVerdict> {
   const form = new FormData();
-  form.append("audio", audio, "speech.webm");
+  form.append("audio", audio, audio.type.includes("mp4") ? "speech.m4a" : "speech.webm");
   form.append("target", targetText);
   const res = await fetch(`${BASE_URL}/api/grade/speaking`, {
     method: "POST",

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { ArrowRight } from 'lucide-react';
@@ -9,6 +9,7 @@ import { DataNote, TeacherBar } from '@/components/admin/teacherUi';
 import { modeText, whenText } from '@/components/admin/teacherFormat';
 import { classLabel, examName, pupilKey, SKILL_LABEL, skillOf, type TeacherRow } from '@/lib/teacherData';
 import { loadSubmission, saveTeacherReview } from '@/lib/examSubmissions';
+import { within } from '@/lib/within';
 import { Waiting, vnNumber } from '@/noel/ui';
 
 interface Draft { score: number | null; half: boolean; comment: string }
@@ -63,7 +64,7 @@ export default function TeacherGrading() {
     {bar}
     <GradeOne key={current.id} row={current} draft={drafts[current.id] ?? BLANK} last={queue.length === 1} onDraft={value => setDrafts(old => ({ ...old, [current.id]: value }))}
       onSkip={() => { setSkipped(old => [...old.filter(id => id !== current.id), current.id]); next(); }}
-      onSaved={() => { setDone(n => n + 1); announceReview(current.id); next(); }} />
+      onSaved={() => { setDone(n => n + 1); next(); }} />
     <div className="adm-foot">{practice}{unchecked > 0 && <button type="button" className="txt" onClick={checkMore}>Tìm thêm bài cũ hơn</button>}</div>
   </>;
 }
@@ -73,6 +74,8 @@ function GradeOne({ row, draft, last, onDraft, onSkip, onSaved }: { row: Teacher
   const { toast } = useToast();
   const [saving, setSaving] = useState(false);
   const [failed, setFailed] = useState(false);
+  const latest = useRef(draft);
+  useEffect(() => { latest.current = draft; }, [draft]);
   const { data, isLoading, isError, refetch } = useQuery({ queryKey: ['teacher-submission', row.id], queryFn: () => loadSubmission(row.id), staleTime: Infinity, retry: 1, refetchOnWindowFocus: false });
   const value = draft.score === null ? null : draft.score + (draft.half && draft.score < 10 ? 0.5 : 0);
   const manual = data?.questions.filter(q => q.status === 'manual') ?? [];
@@ -85,9 +88,14 @@ function GradeOne({ row, draft, last, onDraft, onSkip, onSaved }: { row: Teacher
     if (!user || !ready || saving) return;
     setSaving(true); setFailed(false);
     try {
-      await saveTeacherReview(row.id, { comment: draft.comment.trim(), writingScore: value, reviewedBy: user.email || user.uid });
-      toast({ title: `Đã lưu bài của ${row.studentName}` });
-      onSaved();
+      // Lưu xong muộn thì bài vẫn rời hàng chờ. Cô đã sửa thêm sau lúc bấm lưu thì giữ bài lại.
+      const finished = await within(saveTeacherReview(row.id, { comment: draft.comment.trim(), writingScore: value, reviewedBy: user.email || user.uid }).then(() => {
+        toast({ title: `Đã lưu bài của ${row.studentName}` });
+        const same = latest.current === draft;
+        if (same) announceReview(row.id);
+        return same;
+      }));
+      if (finished) onSaved(); else setSaving(false);
     } catch { setFailed(true); setSaving(false); }
   }
   const addQuick = (quick: string) => {

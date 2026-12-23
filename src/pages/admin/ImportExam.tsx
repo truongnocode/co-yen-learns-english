@@ -14,6 +14,7 @@ import {
   saveImportResult,
 } from "@/lib/api-client";
 import type { Exam, ImportResult, SgkUnit } from "@/lib/content-schema";
+import { within } from "@/lib/within";
 
 type Mode = "exam" | "sgk_unit";
 
@@ -73,13 +74,14 @@ export default function ImportExamPage() {
   async function onSave() {
     if (!preview) return;
     setSaving(true);
+    // Lưu xong muộn cũng báo; nếu cô đã mở hoặc sửa đề khác thì giữ nguyên đề đó.
+    const saved = saveImportResult(preview.result, overwrite).then(() => {
+      toast({ title: "Đã lưu đề" });
+      setPreview((shown) => (shown === preview ? null : shown));
+      setFile((chosen) => (chosen === file ? null : chosen));
+    });
     try {
-      await saveImportResult(preview.result, overwrite);
-      toast({
-        title: "Đã lưu đề",
-      });
-      setPreview(null);
-      setFile(null);
+      await within(saved);
     } catch (e) {
       const err = e as Error & { status?: number };
       if (err.status === 409) {

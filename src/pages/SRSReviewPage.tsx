@@ -38,7 +38,7 @@ const SRSReviewPage = () => {
       if (Object.keys(srsData).length === 0) {
         const allWords = Array.from(vMap.keys());
         srsData = initSRSItems(allWords);
-        await updateDoc(doc(db, "progress", user.uid), { srsData });
+        void updateDoc(doc(db, "progress", user.uid), { srsData }).catch(() => {});
       }
 
       const due = getDueWords(srsData);
@@ -46,13 +46,13 @@ const SRSReviewPage = () => {
     }).finally(() => setLoading(false));
   }, [user, grade]);
 
-  const handleRate = async (quality: number) => {
+  const handleRate = (quality: number) => {
     if (!user) return;
     const item = dueItems[current];
     const updated = updateSRS(item, quality);
 
-    // Update Firestore
-    await updateDoc(doc(db, "progress", user.uid), {
+    // Saved in the background: the next card must not wait for the connection.
+    void updateDoc(doc(db, "progress", user.uid), {
       [`srsData.${item.word}`]: updated,
     }).catch(() => {});
 

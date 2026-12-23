@@ -162,7 +162,8 @@ export async function saveImportResult(
 
   if (!overwrite) {
     const snap = await getDoc(ref);
-    if (snap.exists()) {
+    // A pending write is this teacher's own save, still waiting for the connection.
+    if (snap.exists() && !snap.metadata.hasPendingWrites) {
       const err = new Error(
         `Document already exists at ${docPath}. Pass overwrite=true to replace.`,
       );

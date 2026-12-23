@@ -11,6 +11,7 @@ import {
   type VideoLessonRhythmBoundary,
   type VideoLessonRhythmChunk,
 } from "@/lib/videoLessons";
+import { within } from "@/lib/within";
 
 export default function VideoLessonReviewPage() {
   const { lessonId } = useParams<{ lessonId: string }>();
@@ -97,11 +98,11 @@ export default function VideoLessonReviewPage() {
     if (!lessonId || !lesson) return;
     setSaving(true);
     try {
-      await saveVideoLessonReview({
+      await within(saveVideoLessonReview({
         lessonId,
         lines,
         rhythmSource: lesson.rhythmSource,
-      });
+      }));
       setDirty(false);
       toast({
         title: "Đã lưu",

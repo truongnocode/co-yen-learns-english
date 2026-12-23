@@ -54,8 +54,11 @@ Mở <http://localhost:5173>.
 | `bun run dev` | Vite dev server (HMR), port 5173 |
 | `bun run build` | Build production vào `dist/` (đồng thời tạo `404.html` cho SPA routing) |
 | `bun run preview` | Xem thử bản build |
-| `bun run test` | Vitest (unit test) |
-| `bun run lint` | ESLint |
+| `bun run check` | **Chạy trước mỗi lần push**: typecheck + lint + test |
+| `bun run typecheck` | TypeScript (strict) cho app và file cấu hình |
+| `bun run lint` | ESLint, cảnh báo cũng tính là lỗi |
+| `bun run test` | Vitest: `*.test.ts` chạy Node, `*.test.tsx` chạy jsdom; không đọc `.env.local` nên không chạm Firebase thật |
+| `bun run check:bundle` | Sau khi build: báo lỗi nếu JS/CSS lần mở đầu vượt ngân sách |
 
 ### Worker (nếu cần test tính năng AI cục bộ)
 ```bash
@@ -72,7 +75,7 @@ npm run dev          # wrangler dev trên port 8787
 CI/CD tự động qua `.github/workflows/deploy.yml`:
 
 1. Push lên nhánh `main`.
-2. GitHub Actions chạy: `bun install --frozen-lockfile` → `bun run lint` → `bun run test` → `bun run build` → upload `dist/` lên GitHub Pages.
+2. GitHub Actions chạy song song hai việc: **check** (typecheck, lint, test, kiểu của Worker) và **build** (build + `check:bundle`). Cả hai đạt thì mới đưa `dist/` lên GitHub Pages. Pull request cũng chạy hai việc này nhưng không deploy.
 3. Pages phục vụ tại custom domain `tienganhcoyen.online` (file `public/CNAME`).
 
 ### Secrets cần có trên GitHub repo (Settings → Secrets and variables → Actions)
@@ -217,10 +220,10 @@ Sau khi nạp key, các route `/api/grade/speaking`, `/api/import/exam`, `/api/i
 - Nhánh khác hiện có: `security-key-rotation`, `v2-migration`.
 
 ### Quy ước
-- Push `main` = deploy production. Cân nhắc test (`bun run test && bun run lint`) trước khi push.
+- Push `main` = deploy production. Chạy `bun run check` trước khi push.
 - `.env.local` và `serviceAccount.json` **gitignored** — không bao giờ commit key thật.
 - Toàn bộ source + nội dung JSON nằm trong git → bản thân repo public trên GitHub là một bản backup. Để backup riêng: `git clone --mirror` hoặc đẩy thêm remote.
-- File lớn: `public/data/grade10_tests.json` ~9 MB — vẫn nằm trong git (không phải LFS).
+- File lớn: `public/data/grade10_tests.json` ~9 MB — vẫn nằm trong git (không phải LFS). Sửa đề thì sửa file này; học sinh không tải nó mà tải từng đề do build chia ra.
 
 ---
 

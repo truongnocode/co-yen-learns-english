@@ -136,18 +136,10 @@ export default {
         "3xl": "calc(var(--radius) + 16px)",
       },
       keyframes: {
-        "accordion-down": {
-          from: { height: "0", opacity: "0" },
-          to: { height: "var(--radix-accordion-content-height)", opacity: "1" },
-        },
-        "accordion-up": {
-          from: { height: "var(--radix-accordion-content-height)", opacity: "1" },
-          to: { height: "0", opacity: "0" },
-        },
+        "grow-x": { from: { transform: "scaleX(0)" } },
       },
       animation: {
-        "accordion-down": "accordion-down 0.2s ease-out",
-        "accordion-up": "accordion-up 0.2s ease-out",
+        "grow-x": "grow-x 0.8s ease-out",
       },
     },
   },

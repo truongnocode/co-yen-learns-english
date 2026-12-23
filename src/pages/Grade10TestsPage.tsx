@@ -1,7 +1,7 @@
 import { useParams } from "react-router-dom";
 import { useEffect, useLayoutEffect, useState, useCallback, useRef, useMemo, type ReactNode, type SetStateAction } from "react";
 import { Check, ChevronLeft, ChevronRight, LayoutGrid, Search, X } from "lucide-react";
-import { loadGrade10Tests } from "@/data/loader";
+import { loadAllGrade10Titles, loadGrade10Test, loadGrade10Titles } from "@/data/loader";
 import {
   type MCQuestion,
   type Grade10Test,
@@ -102,7 +102,7 @@ const NEXT_NAME: Record<string, string> = { "Đề dự đoán Ninh Bình": "đ�
 const Grade10TestsPage = () => {
   const { collection } = useParams<{ collection?: string }>();
   const activeCollection = collection ? COLLECTIONS[collection] : undefined;
-  const [data, setData] = useState<Record<string, TestData> | null>(null);
+  const [titles, setTitles] = useState<Record<string, string> | null>(null);
   const [loading, setLoading] = useState(true);
   const [selectedTest, setSelectedTest] = useState<string | null>(null);
   const [query, setQuery] = useState("");
@@ -110,8 +110,13 @@ const Grade10TestsPage = () => {
   const [shown, setShown] = useState(SEARCH_STEP);
   const listScroll = useRef(0);
 
+  // Hiện ngay các đề có sẵn; đề cô đăng từ khu quản trị thêm vào khi tải xong.
   useEffect(() => {
-    loadGrade10Tests().then(d => setData(d as Record<string, TestData>)).finally(() => setLoading(false));
+    let live = true;
+    const show = (next: Record<string, string>) => { if (live) setTitles(next); };
+    loadGrade10Titles().then(show, () => { /* báo «Không có dữ liệu» */ }).finally(() => { if (live) setLoading(false); });
+    loadAllGrade10Titles().then(show, () => { /* đã báo ở trên */ });
+    return () => { live = false; };
   }, []);
 
   // Vào đề thì lên đầu trang; quay lại danh sách thì về đúng chỗ vừa chọn.
@@ -125,12 +130,12 @@ const Grade10TestsPage = () => {
     s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d"), []);
 
   const allTests = useMemo(() => {
-    if (!data) return [] as TestItem[];
+    if (!titles) return [] as TestItem[];
     const entries = activeCollection
       ? activeCollection.keys
-          .filter((k) => data[k])
-          .map((k) => [k, data[k]] as [string, TestData])
-      : Object.entries(data);
+          .filter((k) => titles[k])
+          .map((k): [string, string] => [k, titles[k]])
+      : Object.entries(titles);
     return entries.sort(([a], [b]) => {
       // Sort by numeric suffix: test001, test002, ... test1, test2, ... legacy at the end.
       const na = parseInt(a.replace(/^test/, ""), 10);
@@ -139,8 +144,8 @@ const Grade10TestsPage = () => {
       if (isNaN(na)) return 1;
       if (isNaN(nb)) return -1;
       return na - nb;
-    }).map(([key, test]): TestItem => ({ key, title: test.title || key, ...testGroup(key, test.title || key) }));
-  }, [data, activeCollection]);
+    }).map(([key, title]): TestItem => ({ key, title, ...testGroup(key, title) }));
+  }, [titles, activeCollection]);
 
   // selectedTest: đọc lại trạng thái mỗi lần quay về danh sách.
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -155,9 +160,9 @@ const Grade10TestsPage = () => {
   }, [allTests, query, normalize, filter, states]);
 
   if (loading) return <PageShell><Waiting /></PageShell>;
-  if (!data) return <PageShell><Waiting>Không có dữ liệu.</Waiting></PageShell>;
+  if (!titles) return <PageShell><Waiting>Không có dữ liệu.</Waiting></PageShell>;
 
-  if (selectedTest) return <TestExamGate key={selectedTest} examId={selectedTest} test={data[selectedTest]} onBack={() => setSelectedTest(null)} />;
+  if (selectedTest) return <TestPaper key={selectedTest} examId={selectedTest} onBack={() => setSelectedTest(null)} />;
 
   const open = (key: string) => { listScroll.current = window.scrollY; setSelectedTest(key); };
   const count = (state: "todo" | TestState) => allTests.filter(t => (states.get(t.key) ?? "todo") === state).length;
@@ -224,10 +229,31 @@ const TestRow = ({ test, color, state, onClick }: { test: TestItem; color: numbe
   </button>
 );
 
+/** Tải nội dung một đề khi em mở đề đó. */
+function TestPaper({ examId, onBack }: { examId: string; onBack: () => void }) {
+  const [test, setTest] = useState<TestData | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [tries, setTries] = useState(0);
+  useEffect(() => {
+    let live = true;
+    setFailed(false);
+    loadGrade10Test(examId).then(paper => { if (live) setTest(paper); }, () => { if (live) setFailed(true); });
+    return () => { live = false; };
+  }, [examId, tries]);
+  if (test) return <TestExamGate examId={examId} test={test} onBack={onBack} />;
+  return <PageShell><main className="nx-wrap g10">
+    <button type="button" className="nx-back" onClick={onBack}><ChevronLeft aria-hidden /> Chọn đề khác</button>
+    {failed
+      ? <div className="g10-next"><p role="alert">Chưa tải được đề. Em kiểm tra mạng rồi thử lại nhé.</p><button type="button" className="go" onClick={() => setTries(n => n + 1)}>Thử lại</button></div>
+      : <Waiting />}
+  </main></PageShell>;
+}
+
 function flattenQuestions(test: TestData) {
   const result: FlatQuestion[] = [];
+  const { cloze } = test.partB;
   test.partA.questions.forEach(q => result.push({ ...q, context: "Part A: Ngữ pháp & Từ vựng" }));
-  if (test.partB.cloze) test.partB.cloze.questions.forEach(q => result.push({ ...q, context: "Part B: Điền từ vào đoạn văn", passage: test.partB.cloze.passage }));
+  if (cloze) cloze.questions.forEach(q => result.push({ ...q, context: "Part B: Điền từ vào đoạn văn", passage: cloze.passage }));
   if (test.partB.signs) test.partB.signs.forEach((s: Grade10SignQuestion) => result.push({ q: s.q, opts: s.opts, ans: s.ans, explain: s.explain, context: "Part B: Đọc biển báo", sign: s.sign }));
   [test.partB.reading1, test.partB.reading2].forEach(r => {
     if (r) r.questions.forEach(q => result.push({ ...q, context: `Part B: Đọc hiểu · ${r.title}`, passage: r.passage }));

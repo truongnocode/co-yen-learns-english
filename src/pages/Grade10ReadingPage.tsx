@@ -48,7 +48,7 @@ const MCQQuiz = ({ questions, passage, title, instruction, onExit, settings }: Q
   useScrollTop(`${current}:${finished}`);
 
   const computeScoreFromAnswers = (ans: (number | null)[]) => {
-    return ans.reduce((s, a, i) => s + (a === questions[i]?.ans ? 1 : 0), 0);
+    return ans.reduce<number>((s, a, i) => s + (a === questions[i]?.ans ? 1 : 0), 0);
   };
 
   const handleTimeUp = () => {
@@ -97,7 +97,7 @@ const MCQQuiz = ({ questions, passage, title, instruction, onExit, settings }: Q
           setCurrent(c => c + 1);
           setSelected(null);
         } else {
-          const finalScore = newAnswers.reduce((s, a, i) => s + (a === questions[i]?.ans ? 1 : 0), 0);
+          const finalScore = newAnswers.reduce<number>((s, a, i) => s + (a === questions[i]?.ans ? 1 : 0), 0);
           setScore(finalScore);
           setFinished(true);
         }

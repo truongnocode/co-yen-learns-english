@@ -96,7 +96,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
         await getRedirectResult(auth);
       } catch (err) {
         setAuthError(firebaseErrorMessage(err));
-        console.warn("getRedirectResult:", err?.code || err);
+        console.warn("getRedirectResult:", (err as { code?: string })?.code || err);
       }
       if (disposed) return;
       unsub = onAuthStateChanged(auth, handleAuthState);

@@ -192,7 +192,7 @@ async function toError(res: Response): Promise<Error> {
     }
   }
   const msg =
-    (body && typeof body === "object" && "error" in body && String(body.error)) ||
+    (typeof body === "object" && body !== null && "error" in body && String(body.error)) ||
     (typeof body === "string" && body) ||
     `HTTP ${res.status}`;
   const err = new Error(msg);

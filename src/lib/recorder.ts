@@ -6,7 +6,7 @@ let mediaRecorder: MediaRecorder | null = null;
 let chunks: Blob[] = [];
 
 export const isRecordingSupported = (): boolean =>
-  !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
+  !!navigator.mediaDevices && "getUserMedia" in navigator.mediaDevices && "MediaRecorder" in window;
 
 export const startRecording = async (): Promise<void> => {
   const stream = await navigator.mediaDevices.getUserMedia({ audio: true });

@@ -15,7 +15,7 @@ English learning platform for Vietnamese students (grades 3–10). Production: *
 
 ## Tech stack
 
-- **Frontend**: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, React Router 6, TanStack Query, Framer Motion, Recharts
+- **Frontend**: React 18, TypeScript, Vite, Tailwind CSS, Radix (toast), React Router 6, TanStack Query, Recharts (teacher analytics only)
 - **Auth & DB**: Firebase Auth (Google), Firestore
 - **Backend API**: Cloudflare Worker (Hono) — handles AI content import, writing grading, speech scoring
 - **AI**: Gemini (structured outputs for content extraction + writing feedback + pronunciation scoring) — migrated from Claude+Whisper 2026-04-15
@@ -27,7 +27,7 @@ English learning platform for Vietnamese students (grades 3–10). Production: *
 .
 ├── src/                    # React app
 │   ├── pages/              # Route pages (dashboard, grade/*, practice/*, admin/*)
-│   ├── components/         # Reusable UI (shadcn + custom)
+│   ├── components/         # Reusable UI
 │   ├── contexts/           # AuthContext
 │   ├── data/               # Content loader + TypeScript types
 │   ├── lib/                # firebase.ts, answerMatch, utils
@@ -37,7 +37,8 @@ English learning platform for Vietnamese students (grades 3–10). Production: *
 │   └── images/signs/       # Sign-reading exam visuals
 ├── workers/                # Cloudflare Worker(s) — created in Phase 3
 │   └── content-importer/
-├── scripts/                # One-off migration scripts
+├── scripts/                # Build helpers (vite/), bundle budget, one-off migration scripts
+├── .archive/               # Retired source files kept for their content, not built
 ├── .claude/skills/         # content-processor skill (PDF/DOCX → JSON)
 └── .github/workflows/      # CI/CD
 ```
@@ -64,7 +65,10 @@ The app runs at <http://localhost:5173>.
 | `bun run dev` | Vite dev server with HMR |
 | `bun run build` | Production build to `dist/` (also creates `404.html` for GitHub Pages SPA routing) |
 | `bun run test` | Vitest unit tests |
-| `bun run lint` | ESLint |
+| `bun run lint` | ESLint; warnings fail too |
+| `bun run typecheck` | TypeScript (strict) for the app and the config files |
+| `bun run check` | Typecheck + lint + tests: run this before every push |
+| `bun run check:bundle` | After a build: fails when the first-visit JS/CSS is over the size budget |
 | `bun run preview` | Preview the production build locally |
 
 ## Content pipeline
@@ -73,15 +77,15 @@ Adding a new exam used to require hand-editing `public/data/grade10_tests.json`.
 
 1. Teacher logs in to `/admin` (Firebase custom claim `admin: true`)
 2. Uploads a Word/PDF exam paper on `/admin/import`
-3. Worker forwards the file to Claude API with a structured-output schema (`src/lib/content-schema.ts`)
+3. Worker forwards the file to Gemini with a structured-output schema (`src/lib/content-schema.ts`)
 4. Preview → edit → save to Firestore `exams/{grade}/{examId}`
-5. Students fetch via `src/lib/content-loader.ts` (Firestore-first, JSON fallback)
+5. Students fetch via `src/data/loader.ts` (shipped JSON + published Firestore content on top)
 
 Legacy JSON files in `public/data/` remain as the bootstrap dataset (never deleted, per project policy).
 
 ## Deployment
 
-- `main` branch push triggers GitHub Actions (`.github/workflows/deploy.yml`) which builds via Bun and publishes `dist/` to GitHub Pages
+- `main` branch push triggers GitHub Actions (`.github/workflows/deploy.yml`): checks (types, lint, tests, Worker types) and the build with its size budget run side by side, and `dist/` is published to GitHub Pages only when both pass. Pull requests run the same checks without deploying
 - Firebase config and API base URL are injected from repo secrets (`VITE_FIREBASE_*`, `VITE_API_BASE_URL`)
 - Cloudflare Worker is deployed separately via `wrangler deploy` (see `workers/content-importer/README.md`)
 - Custom domain `tienganhcoyen.online` is configured via `public/CNAME`

@@ -8,7 +8,7 @@ vi.mock('@/lib/examSubmissions', () => ({ isDraftSubmission: (row: {state?: stri
 const row = { id: 'a1', version: 1, uid: 'student', studentName: 'Nguyễn Minh Anh', className: '6A1', grade: 6, examId: 'paper1', examTitle: 'Đề 01', mode: 'test', startedAt: 1000, finishedAt: 61000, correct: 1, total: 2, manual: 1, score: 5, questions: [{ id: 'q3', number: '3', section: 'Writing', prompt: 'Write about a friend.', context: '', options: [], answer: '<img src=x onerror=alert(1)> My friend is kind.', expected: [], status: 'manual' }] };
 beforeEach(() => {
   vi.clearAllMocks();
-  vi.mocked(loadSubmissionPage).mockResolvedValue({ rows: [row, { ...row, id: 'a2', studentName: 'Lan', grade: 9, className: '9B', mode: 'practice' }] as never, cursor: undefined, hasMore: false });
+  vi.mocked(loadSubmissionPage).mockResolvedValue({ rows: [row, { ...row, id: 'a2', studentName: 'Lan', grade: 9, className: '9B', mode: 'practice' }] as never, cursor: undefined as never, hasMore: false });
   vi.mocked(loadSubmission).mockResolvedValue(row as never);
   vi.mocked(watchSubmission).mockImplementation((_id, receive) => { receive(row as never); return vi.fn(); });
   vi.mocked(loadTeacherReview).mockResolvedValue(null);

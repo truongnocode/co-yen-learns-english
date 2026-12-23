@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { beforeEach, describe, expect, it } from 'vitest';
 import { examSignature, grade10AttemptKey, newGrade10Attempt, restoreGrade10Attempt } from './grade10Attempt';
 const identity = { studentName: 'Test Student', className: '10A1' };

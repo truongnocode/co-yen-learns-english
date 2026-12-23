@@ -4,8 +4,8 @@
     {
       "name": "coyen-dev",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["vite", "--port", "8080"],
-      "port": 8080
+      "runtimeArgs": ["vite"],
+      "port": 5173
     }
   ]
 }

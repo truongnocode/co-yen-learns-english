@@ -20,30 +20,28 @@ declare global {
 
 // ---- Puter TTS (silent, no popup) ----
 
-let puterStatus: "unknown" | "ready" | "unavailable" = "unknown";
+let puterReady = false;
+
+// Loaded in the background and only by pages that speak: as a blocking <script> in
+// index.html it held up the first paint of every page whenever puter.com was slow.
+const loadPuterScript = () => new Promise<void>((resolve, reject) => {
+  const script = document.createElement("script");
+  script.src = "https://js.puter.com/v2/";
+  script.async = true;
+  script.onload = () => resolve();
+  script.onerror = () => reject(new Error("Puter.js failed to load"));
+  document.head.appendChild(script);
+});
 
 const initPuter = async (): Promise<void> => {
-  if (puterStatus !== "unknown") return;
   try {
-    if (!window.puter?.ai?.txt2speech) {
-      puterStatus = "unavailable";
-      return;
-    }
+    if (!window.puter) await loadPuterScript();
     // Only use Puter if user already has a session (no popup)
-    const isSignedIn = await window.puter.auth?.isSignedIn?.();
-    if (isSignedIn) {
-      // Verify TTS actually works with a silent test
-      await window.puter.ai.txt2speech(" ");
-      puterStatus = "ready";
-      console.log("Puter TTS: ready (user signed in)");
-    } else {
-      puterStatus = "unavailable";
-      console.log("Puter TTS: skipped (no session, using Web Speech API)");
-    }
-  } catch {
-    puterStatus = "unavailable";
-    console.log("Puter TTS: unavailable, falling back to Web Speech API");
-  }
+    if (!window.puter?.ai?.txt2speech || !await window.puter.auth?.isSignedIn?.()) return;
+    // Verify TTS actually works with a silent test
+    await window.puter.ai.txt2speech(" ");
+    puterReady = true;
+  } catch { /* Web Speech API stays in use */ }
 };
 
 const speakPuter = async (text: string): Promise<void> => {
@@ -52,7 +50,7 @@ const speakPuter = async (text: string): Promise<void> => {
     audio.play();
   } catch (err) {
     console.warn("Puter TTS failed, falling back:", err);
-    puterStatus = "unavailable";
+    puterReady = false;
     speakWebSpeech(text);
   }
 };
@@ -102,7 +100,6 @@ const resolveBestVoice = async (): Promise<SpeechSynthesisVoice | null> => {
   }
 
   voiceResolved = true;
-  if (bestVoice) console.log(`Web Speech API voice: ${bestVoice.name} (${bestVoice.lang})`);
   return bestVoice;
 };
 
@@ -162,17 +159,6 @@ export const speakUS = async (text: string, rate = 0.85): Promise<void> => {
   if (!speakText) return;
 
   speechSynthesis.cancel();
-  if (puterStatus === "unknown") await initPuter();
-  if (puterStatus === "ready") {
-    await speakPuter(speakText);
-  } else {
-    await speakWebSpeech(speakText, rate);
-  }
-};
-
-/**
- * Immediate speak (non-async, for click handlers).
- */
-export const speakImmediate = (text: string, rate = 0.85): void => {
-  speakUS(text, rate);
+  if (puterReady) await speakPuter(speakText);
+  else await speakWebSpeech(speakText, rate);
 };

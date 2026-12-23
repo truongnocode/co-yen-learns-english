@@ -5,6 +5,7 @@ import { Check, Play } from 'lucide-react';
 import PageShell from '@/components/PageShell';
 import ExamCollections from '@/components/ExamCollections';
 import GradeSelectDialog from '@/components/GradeSelectDialog';
+import ProfileError from '@/components/ProfileError';
 import { useAuth } from '@/contexts/AuthContext';
 import { loadSGKData } from '@/data/loader';
 import { checkAndUpdateStreak, getDailyTasks } from '@/lib/daily';
@@ -47,20 +48,20 @@ function Trail({ stops }: { stops: TrailStop[] }) {
 /** «Đường đi» — trang chính của em: việc đang làm và các chặng tiếp theo, dựng từ dữ liệu thật. */
 export default function DashboardPage() {
   const navigate = useNavigate();
-  const { user, profile, selectGrade, loading: authLoading } = useAuth();
+  const { user, profile, selectGrade, loading: authLoading, profileError } = useAuth();
   const [progress, setProgress] = useState<UserProgress | null>(null);
   const [loading, setLoading] = useState(true);
   const [exams, setExams] = useState(false);
   const grade = profile?.grade ?? null;
 
   useEffect(() => {
-    if (authLoading) return;
+    if (authLoading || profileError) return;
     if (!user) { navigate('/'); return; }
     getProgress(user.uid).then(async p => {
       const { streak } = await checkAndUpdateStreak(user.uid, p);
       setProgress({ ...p, dailyStreak: streak, lastActiveDate: new Date().toISOString().slice(0, 10) });
     }).catch(() => {}).finally(() => setLoading(false));
-  }, [user, authLoading, navigate]);
+  }, [user, authLoading, profileError, navigate]);
 
   const sgk = useQuery({ queryKey: ['sgk', grade], queryFn: () => loadSGKData(grade!), enabled: !!grade && grade <= 9, staleTime: Infinity });
   const pet = useQuery({ queryKey: ['pet', user?.uid], queryFn: () => getPetData(user!.uid), enabled: !!user });
@@ -73,6 +74,7 @@ export default function DashboardPage() {
     attempts: localAttempts(),
   }) : [], [grade, sgk.data, progress]);
 
+  if (user && profileError) return <ProfileError />;
   if (loading || authLoading || !user || (grade !== null && grade <= 9 && sgk.isLoading)) return <PageShell><Waiting>Đang thắp đèn đường đi…</Waiting></PageShell>;
 
   const name = (profile?.studentName || user.displayName || '').trim().split(/\s+/).pop() || 'em';

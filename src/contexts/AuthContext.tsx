@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import {
   browserLocalPersistence,
   getRedirectResult,
@@ -13,10 +13,14 @@ import {
 import { auth, googleProvider } from "@/lib/firebase";
 import { getUserProfile, createUserProfile, setUserGrade, completeOnboarding as saveOnboarding, type UserProfile } from "@/lib/progress";
 
+const PROFILE_WAIT_MS = 8_000;
+
 interface AuthContextType {
   user: User | null;
   profile: UserProfile | null;
   loading: boolean;
+  /** The profile could not be read: `profile` is null although the student may have one. */
+  profileError: boolean;
   authError: string | null;
   signInWithGoogle: () => Promise<void>;
   logout: () => Promise<void>;
@@ -33,23 +37,40 @@ export const useAuth = () => {
   return ctx;
 };
 
+const readOrCreateProfile = async (u: User): Promise<UserProfile> =>
+  await getUserProfile(u.uid) ?? await createUserProfile(u.uid, { displayName: u.displayName || "", photoURL: u.photoURL || "" });
+
 export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const [user, setUser] = useState<User | null>(null);
   const [profile, setProfile] = useState<UserProfile | null>(null);
   const [loading, setLoading] = useState(true);
+  const [profileError, setProfileError] = useState(false);
   const [authError, setAuthError] = useState<string | null>(null);
   const googleRedirectInFlight = useRef(false);
 
-  const loadProfile = async (u: User) => {
-    let p = await getUserProfile(u.uid);
-    if (!p) {
-      p = await createUserProfile(u.uid, {
-        displayName: u.displayName || "",
-        photoURL: u.photoURL || "",
-      });
-    }
-    setProfile(p);
-  };
+  const profileRequest = useRef(0);
+
+  /**
+   * Never rejects and takes PROFILE_WAIT_MS at most, so no page waits forever. A profile that
+   * arrives later is still used, unless a newer request or a change of account replaced this one.
+   */
+  const loadProfile = useCallback(async (u: User) => {
+    const request = ++profileRequest.current;
+    const show = (p: UserProfile | null) => {
+      if (request !== profileRequest.current) return;
+      setProfile(p);
+      setProfileError(!p);
+    };
+    let timer: number | undefined;
+    const late = new Promise<void>((done) => {
+      timer = window.setTimeout(() => { show(null); done(); }, PROFILE_WAIT_MS);
+    });
+    const read = readOrCreateProfile(u).then(show, (err) => {
+      console.warn("profile read failed:", err);
+      show(null);
+    }).finally(() => window.clearTimeout(timer));
+    await Promise.race([read, late]);
+  }, []);
 
   useEffect(() => {
     let disposed = false;
@@ -106,7 +127,15 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       disposed = true;
       unsub?.();
     };
-  }, []);
+  }, [loadProfile]);
+
+  // Back online: try again without making the open page wait.
+  useEffect(() => {
+    if (!user || !profileError) return;
+    const retry = () => void loadProfile(user);
+    window.addEventListener("online", retry);
+    return () => window.removeEventListener("online", retry);
+  }, [user, profileError, loadProfile]);
 
   const signInWithGoogle = async () => {
     googleRedirectInFlight.current = true;
@@ -135,7 +164,9 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
 
   const logout = async () => {
     await signOut(auth);
+    profileRequest.current++;
     setProfile(null);
+    setProfileError(false);
   };
 
   const selectGrade = async (grade: number) => {
@@ -146,8 +177,12 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
 
   const completeOnboarding = async (data: { studentName: string; grade: number; phone: string }) => {
     if (!user) return;
+    // Without a profile (it could not be read) make sure the document exists: saving only updates it.
+    const current = profile ?? await readOrCreateProfile(user);
     await saveOnboarding(user.uid, data);
-    setProfile((prev) => prev ? { ...prev, ...data } : prev);
+    profileRequest.current++;
+    setProfile({ ...current, ...data });
+    setProfileError(false);
   };
 
   const refreshProfile = async () => {
@@ -155,7 +190,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   };
 
   return (
-    <AuthContext.Provider value={{ user, profile, loading, authError, signInWithGoogle, logout, selectGrade, completeOnboarding, refreshProfile }}>
+    <AuthContext.Provider value={{ user, profile, loading, profileError, authError, signInWithGoogle, logout, selectGrade, completeOnboarding, refreshProfile }}>
       {children}
     </AuthContext.Provider>
   );

@@ -4,6 +4,7 @@ import { Play } from 'lucide-react';
 import PageShell from '@/components/PageShell';
 import GradeTree from '@/components/GradeTree';
 import ExamCollections from '@/components/ExamCollections';
+import ProfileError from '@/components/ProfileError';
 import { TEACHER } from '@/data/teacher';
 import { useAuth } from '@/contexts/AuthContext';
 import { isOnboarded } from '@/lib/progress';
@@ -17,7 +18,7 @@ import { Bear, Sheet, Waiting } from '@/noel/ui';
 export default function Index({ change = false }: { change?: boolean }) {
   const navigate = useNavigate();
   const [params] = useSearchParams();
-  const { user, profile, selectGrade, loading } = useAuth();
+  const { user, profile, selectGrade, loading, profileError } = useAuth();
   const onboarded = isOnboarded(profile);
   const [grade, setGrade] = useState<number | null>(null);
   const [saving, setSaving] = useState(false);
@@ -26,7 +27,7 @@ export default function Index({ change = false }: { change?: boolean }) {
 
   // Máy đã có em học: đừng nháy cổng vào trong lúc tải hồ sơ.
   const known = useState(() => { try { return localStorage.getItem('coyen:onboarded') === '1'; } catch { return false; } })[0];
-  useEffect(() => { if (loading) return; try { if (onboarded) localStorage.setItem('coyen:onboarded', '1'); else localStorage.removeItem('coyen:onboarded'); } catch { /* chỉ để khỏi nháy */ } }, [loading, onboarded]);
+  useEffect(() => { if (loading || profileError) return; try { if (onboarded) localStorage.setItem('coyen:onboarded', '1'); else localStorage.removeItem('coyen:onboarded'); } catch { /* chỉ để khỏi nháy */ } }, [loading, profileError, onboarded]);
 
   const enter = async () => {
     if (!grade) return;
@@ -34,6 +35,7 @@ export default function Index({ change = false }: { change?: boolean }) {
     if (user && profile?.grade !== grade) { setSaving(true); await selectGrade(grade).catch(() => {}); setSaving(false); }
     navigate('/dashboard');
   };
+  if (!change && !params.get('cong') && known && profileError) return <ProfileError withNavbar={false} />;
   if (!change && !params.get('cong') && (onboarded || (loading && known))) return <PageShell withNavbar={false}><Waiting>Đang mở đường đi của em…</Waiting></PageShell>;
   return <PageShell withNavbar={change && onboarded} scene="full">
     <main className={`page gate ${change && onboarded ? 'nx-top' : ''}`}>

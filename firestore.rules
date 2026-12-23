@@ -14,27 +14,20 @@ service cloud.firestore {
       return isSignedIn()
         && request.auth.token.email in ["truongnq.vie@gmail.com", "buiyen.701@gmail.com"];
     }
-    // Guest mode cấp identity ẩn danh cho MỌI khách vãng lai, nên
-    // isSignedIn() một mình không còn là rào chắn. isPermanent() phân biệt
-    // tài khoản thật (Google) với tài khoản ẩn danh.
-    function isPermanent() {
-      return isSignedIn() && request.auth.token.firebase.sign_in_provider != 'anonymous';
-    }
 
     // ─── Per-user documents: users / progress / pets ─────────────────────
-    // Đọc chéo (leaderboard/analytics) chỉ dành cho tài khoản thật hoặc
-    // admin — khách ẩn danh KHÔNG được liệt kê dữ liệu của người khác,
-    // chỉ đọc/ghi doc của chính mình. Ghi: chỉ chính chủ tạo/sửa doc của
-    // mình; admin được sửa users để kiểm duyệt; không ai được xoá.
+    // Có tên và số điện thoại phụ huynh: chỉ chính chủ và cô giáo đọc được.
+    // Ghi: chỉ chính chủ tạo/sửa doc của mình; admin được sửa users để
+    // kiểm duyệt; không ai được xoá.
     match /users/{uid} {
-      allow read:   if isOwner(uid) || isPermanent() || isAdmin();
+      allow read:   if isOwner(uid) || isAdmin();
       allow create: if isOwner(uid);
       allow update: if isOwner(uid) || isAdmin();
       allow delete: if false;
     }
 
     match /progress/{uid} {
-      allow read:   if isOwner(uid) || isPermanent() || isAdmin();
+      allow read:   if isOwner(uid) || isAdmin();
       allow create, update: if isOwner(uid);
       allow delete: if false;
     }

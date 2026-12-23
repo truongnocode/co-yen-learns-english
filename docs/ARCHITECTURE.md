@@ -256,12 +256,13 @@ Tệp `firestore.rules` là cốt lõi kiểm soát quyền. Tóm tắt:
 | `teacher_notes/{grade}` | mở từng lời dặn: mọi user đã đăng nhập; liệt kê: chỉ admin | tạo/sửa: chỉ admin; xoá: cấm |
 | `exam_submissions/{id}` | chủ bài hoặc admin | tạo: chủ bài; sửa: chủ bài, chỉ khi bài còn làm dở và `revision` tăng; xoá: cấm |
 | `exam_submissions/{id}/reviews/teacher` | chủ bài hoặc admin | tạo/sửa: chỉ admin, chỉ khi bài đã nộp; xoá: cấm |
-| `exam_leaderboard/{id}` | công khai, không cần đăng nhập | tạo/sửa: chủ bài hoặc admin, phải khớp từng trường với bài đã nộp; xoá: cấm |
+| `exam_leaderboard/{id}` | công khai, không cần đăng nhập | tạo/sửa: chủ bài hoặc admin, phải khớp từng trường với bài đã nộp và bài không bị cô gỡ; xoá: chỉ admin |
+| `exam_leaderboard_hidden/{id}` | chỉ admin | tạo: chỉ admin, chỉ khi bài đã nộp, chỉ gồm `hiddenAt`, `hiddenBy`; xoá: chỉ admin; sửa: cấm |
 | `speaking_attempts/{uid}/items/{attemptId}` | chính chủ hoặc admin | tạo: chính chủ; sửa/xoá: cấm (append-only) |
 | `writing_attempts/{uid}/items/{attemptId}` | chính chủ hoặc admin | tạo: chính chủ; sửa/xoá: cấm (append-only) |
 | mọi path khác | cấm | cấm |
 
-Helper trong rules: `isSignedIn()`, `isOwner(uid)` (`request.auth.uid == uid`), `isAdmin()` (`request.auth.token.email` nằm trong danh sách hai email giáo viên ghi ngay trong `firestore.rules`).
+Helper trong rules: `isSignedIn()`, `isOwner(uid)` (`request.auth.uid == uid`), `isAdmin()` (`request.auth.token.email` nằm trong danh sách hai email giáo viên ghi ngay trong `firestore.rules`, và `email_verified` là `true`; đăng nhập Google luôn có).
 
 > Bảng xếp hạng `/leaderboard` đọc `exam_leaderboard` nên không cần đăng nhập, không đọc `users`/`progress`. Rules trong repo chỉ có hiệu lực trên production sau khi deploy bằng tay (lệnh ở [OPERATIONS.md §5](./OPERATIONS.md#5-cấu-hình-firebase)) — CI **không** tự deploy rules.
 
@@ -334,7 +335,7 @@ Mọi đề/unit/lời giải đã sinh **trước đây** vẫn nằm trong `pu
 
 > Để bật lại: tạo Gemini API key (<https://aistudio.google.com/apikey>), nạp vào Worker bằng `npx wrangler secret put GEMINI_API_KEY` rồi `npm run deploy`. Chi tiết ở [OPERATIONS.md](./OPERATIONS.md).
 
-Model Gemini đang khai báo trong code: `gemini-2.5-flash` (`workers/content-importer/src/gemini.ts`). Script sinh lời giải xoay vòng nhiều model nếu bị rate-limit.
+Model Gemini đang khai báo trong code: `gemini-3.5-flash-lite` (`workers/content-importer/src/gemini.ts`). Script sinh lời giải xoay vòng nhiều model nếu bị rate-limit.
 
 ---
 

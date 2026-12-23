@@ -23,7 +23,7 @@ const server = vi.hoisted(() => {
     mayWrite(path: string, next: Data, after: Map<string, Data>) {
       if (path.startsWith('exam_leaderboard/')) {
         const source = after.get(path.replace('exam_leaderboard', 'exam_submissions'));
-        return !!source && (source.uid === server.uid || server.teacher) && (source.state ?? 'submitted') === 'submitted' && source.total! > 0
+        return !after.has(path.replace('exam_leaderboard', 'exam_leaderboard_hidden')) && !!source && (source.uid === server.uid || server.teacher) && (source.state ?? 'submitted') === 'submitted' && source.total! > 0
           && Object.keys(next).sort().join() === [...PUBLIC].sort().join() && PUBLIC.every(key => next[key] === source[key]);
       }
       const valid = Object.keys(next).every(key => FIELDS.includes(key)) && next.uid === server.uid && next.receivedAt === 'SERVER_TIME'
@@ -283,6 +283,19 @@ describe('a paper the teacher already has', () => {
     resultScreen('no-answer');
     expect(await screen.findByText(SENT)).toBeInTheDocument();
     expect(finals()).toEqual(['no-answer']);
+  });
+  it.each(['off', 'off-2'])('stays off the ranking, and is not sent twice, when the teacher took it off before the answer arrived: %s', async arrived => {
+    if (arrived === 'off-2') await sendExamProgress('off', draft('anon-a', { studentName: 'Minh An' }));
+    server.drop = { path: `exam_submissions/${arrived}`, reply: true };
+    await expect(sendExamSubmission('off', paper('anon-a'))).rejects.toMatchObject({ code: 'unavailable' });
+    expect(ranked()).toEqual([arrived]);
+    server.docs.delete(`exam_leaderboard/${arrived}`); server.docs.set(`exam_leaderboard_hidden/${arrived}`, {}); server.refusals = 0;
+    resultScreen('off');
+    expect(await screen.findByText(SENT)).toBeInTheDocument();
+    expect(server.refusals).toBe(0);
+    expect(finals()).toEqual([arrived]);
+    expect(ranked()).toEqual([]);
+    expect(waiting()).toEqual([]);
   });
   it('is found by a third account when it arrived under the second id', async () => {
     await sendExamProgress('third', draft('anon-a'));

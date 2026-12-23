@@ -31,7 +31,7 @@ function decode(value) {
 }
 const safeFields = ['version', 'studentName', 'className', 'grade', 'examId', 'examTitle', 'mode', 'score', 'finishedAt', 'state', 'total'];
 let pageToken = '', scanned = 0;
-const writes = [], byGrade = {};
+const found = [], byGrade = {};
 do {
   const params = new URLSearchParams({ pageSize: '500', ...(pageToken ? { pageToken } : {}) });
   safeFields.forEach(f => params.append('mask.fieldPaths', f));
@@ -39,14 +39,23 @@ do {
   for (const item of page.documents || []) {
     scanned++;
     const summary = publicExamResult(Object.fromEntries(Object.entries(item.fields || {}).map(([k, v]) => [k, decode(v)])));
-    if (!summary) continue;
-    byGrade[summary.grade] = (byGrade[summary.grade] || 0) + 1;
-    writes.push({ update: { name: `${root}/exam_leaderboard/${item.name.split('/').at(-1)}`, fields: Object.fromEntries(Object.entries(summary).map(([k, v]) => [k, typeof v === 'string' ? { stringValue: v } : Number.isInteger(v) ? { integerValue: String(v) } : { doubleValue: v }])) } });
+    if (summary) found.push({ id: item.name.split('/').at(-1), grade: summary.grade, update: { name: `${root}/exam_leaderboard/${item.name.split('/').at(-1)}`, fields: Object.fromEntries(Object.entries(summary).map(([k, v]) => [k, typeof v === 'string' ? { stringValue: v } : Number.isInteger(v) ? { integerValue: String(v) } : { doubleValue: v }])) } });
   }
   pageToken = page.nextPageToken || '';
 } while (pageToken);
+// Results the teacher took off the ranking stay off. This script is not held back by the Security Rules, so read
+// them last: one may be taken off during the scan.
+const hidden = new Set();
+for (let token = ''; ;) {
+  const page = await request(`${base}/exam_leaderboard_hidden?${new URLSearchParams({ pageSize: '500', ...(token ? { pageToken: token } : {}) })}`);
+  for (const item of page.documents || []) hidden.add(item.name.split('/').at(-1));
+  if (!(token = page.nextPageToken || '')) break;
+}
+const ranked = found.filter(({ id }) => !hidden.has(id));
+for (const { grade } of ranked) byGrade[grade] = (byGrade[grade] || 0) + 1;
+const writes = ranked.map(({ update }) => ({ update }));
 if (publish) for (let i = 0; i < writes.length; i += 400) await request(`${base}:commit`, { writes: writes.slice(i, i + 400) });
-const report = { at: new Date().toISOString(), project, published: publish, scanned, eligible: writes.length, byGrade, excluded: scanned - writes.length };
+const report = { at: new Date().toISOString(), project, published: publish, scanned, eligible: writes.length, hiddenByTeacher: hidden.size, byGrade, excluded: scanned - writes.length };
 await mkdir('tmp/exam-results', { recursive: true });
 await writeFile('tmp/exam-results/leaderboard-backfill.json', JSON.stringify(report, null, 2));
 console.log(JSON.stringify(report, null, 2));

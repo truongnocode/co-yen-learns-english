@@ -77,7 +77,8 @@ const examRoutes = EXAM_ROUTES.flatMap(({ path, grades, collection }) =>
   })),
 );
 
-const queryClient = new QueryClient();
+// Mất mạng mà để mặc định thì truy vấn bị treo, trang tưởng là "chưa có gì". Cứ chạy để biết là lỗi mạng.
+const queryClient = new QueryClient({ defaultOptions: { queries: { networkMode: "always", refetchOnReconnect: true } } });
 
 // Các trang có thanh điều hướng; trang làm bài, trò chơi và khu cô giáo thì không.
 const WITH_NAVBAR = /^\/(dashboard|grades|grade\/\d+|practice|progress|leaderboard|pet|video-lessons)\/?$/;

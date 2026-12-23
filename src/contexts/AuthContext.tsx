@@ -12,7 +12,7 @@ import {
 } from "firebase/auth";
 import { auth, googleProvider } from "@/lib/firebase";
 import { getUserProfile, createUserProfile, setUserGrade, completeOnboarding as saveOnboarding, type UserProfile } from "@/lib/progress";
-import { within } from "@/lib/within";
+import { NoAnswerError, within } from "@/lib/within";
 
 interface AuthContextType {
   user: User | null;
@@ -70,9 +70,17 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     });
   }, []);
 
+  // One sign-up at a time: each call that starts before the first one is done would make another account.
+  const guestSignIn = useRef<Promise<void> | null>(null);
+  const signInGuest = useCallback(() => {
+    guestSignIn.current ??= (async () => {
+      try { await signInAnonymously(auth); } finally { guestSignIn.current = null; }
+    })();
+    return guestSignIn.current;
+  }, []);
+
   useEffect(() => {
     let disposed = false;
-    let anonInFlight = false;
     let unsub: (() => void) | undefined;
     const isAdminRoute = window.location.pathname.startsWith("/admin");
 
@@ -88,12 +96,9 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
         // Guest mode: any visitor without a Google session gets an anonymous Firebase
         // identity so progress, pet, etc. work device-locally without an explicit login.
         // The auth state listener will fire again once signInAnonymously completes.
-        if (anonInFlight) return;
-        anonInFlight = true;
         try {
-          await signInAnonymously(auth);
+          await signInGuest();
         } catch (err) {
-          anonInFlight = false;
           console.warn("anonymous sign-in failed:", err);
           setUser(null);
           setProfile(null);
@@ -101,7 +106,6 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
         }
         return;
       }
-      anonInFlight = false;
       if (disposed) return;
       setAuthError(null);
       setUser(u);
@@ -125,7 +129,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       disposed = true;
       unsub?.();
     };
-  }, [loadProfile]);
+  }, [loadProfile, signInGuest]);
 
   // Back online: try again without making the open page wait.
   useEffect(() => {
@@ -134,6 +138,17 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     window.addEventListener("online", retry);
     return () => window.removeEventListener("online", retry);
   }, [user, profileError, loadProfile]);
+
+  /** The guest sign-in failed when the page opened. A success reaches `handleAuthState` as usual. */
+  const retryGuest = useCallback(() => {
+    if (loading || auth.currentUser || window.location.pathname.startsWith("/admin")) return;
+    signInGuest().catch((err) => console.warn("anonymous sign-in failed:", err));
+  }, [loading, signInGuest]);
+  useEffect(() => {
+    if (user || loading) return;
+    window.addEventListener("online", retryGuest);
+    return () => window.removeEventListener("online", retryGuest);
+  }, [user, loading, retryGuest]);
 
   const signInWithGoogle = async () => {
     googleRedirectInFlight.current = true;
@@ -168,14 +183,14 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   };
 
   const selectGrade = async (grade: number) => {
-    if (!user) return;
+    if (!user) { retryGuest(); throw new NoAnswerError(); }
     await within(setUserGrade(user.uid, grade).then(() => {
       if (isCurrent(user)) setProfile((prev) => prev ? { ...prev, grade } : null);
     }));
   };
 
   const completeOnboarding = async (data: { studentName: string; grade: number; phone: string }) => {
-    if (!user) return;
+    if (!user) { retryGuest(); throw new NoAnswerError(); }
     const save = async () => {
       // Without a profile (it could not be read) make sure the document exists: saving only updates it.
       const current = profile ?? await readOrCreateProfile(user);

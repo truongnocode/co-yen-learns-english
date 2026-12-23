@@ -24,7 +24,7 @@ const GrammarPage = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    loadSGKData(grade).then(data => setUnit(data.units[unitKey!] || null)).finally(() => setLoading(false));
+    loadSGKData(grade).then(data => setUnit(data.units[unitKey!] || null)).catch(() => { /* báo «Không tìm thấy bài học» */ }).finally(() => setLoading(false));
   }, [grade, unitKey]);
 
   if (loading) return <LoadingPage />;

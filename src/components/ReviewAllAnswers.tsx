@@ -10,6 +10,7 @@ interface ReviewQuestion {
   explain?: string;
   selected: number | null; // user's answer, null = unanswered
   sign?: string;
+  image?: string;
 }
 
 interface ReviewAllAnswersProps {
@@ -54,7 +55,7 @@ const ReviewAllAnswers = ({ questions }: ReviewAllAnswersProps) => {
                   )}
                 </div>
 
-                {q.sign && <SignVisual sign={q.sign} className="mb-2" />}
+                {(q.sign || q.image) && <SignVisual sign={q.sign} image={q.image} className="mb-2" />}
 
                 <p className="mb-2 text-base font-semibold leading-relaxed text-foreground">{q.q}</p>
 

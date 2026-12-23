@@ -2,7 +2,7 @@ import {
   collection,
   doc,
   getDoc,
-  getDocs,
+  getDocsFromServer,
   orderBy,
   query,
   serverTimestamp,
@@ -130,7 +130,8 @@ function normalizeLessonLines(lines: VideoLessonLine[]): VideoLessonLine[] {
 }
 
 export async function listVideoLessons(): Promise<VideoLesson[]> {
-  const snap = await getDocs(query(collection(db, "video_lessons"), orderBy("updatedAt", "desc")));
+  // FromServer: offline, getDocs would answer with an empty list instead of an error.
+  const snap = await getDocsFromServer(query(collection(db, "video_lessons"), orderBy("updatedAt", "desc")));
   return snap.docs.map((d) => ({ id: d.id, ...(d.data() as Omit<VideoLesson, "id">) }));
 }
 

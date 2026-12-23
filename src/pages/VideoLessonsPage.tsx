@@ -25,11 +25,13 @@ const VideoLessonsPage = () => {
   const [lessons, setLessons] = useState<VideoLesson[]>([]);
   const [progressMap, setProgressMap] = useState<Record<string, VideoLessonProgress>>({});
   const [loading, setLoading] = useState(true);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     if (authLoading) return;
     let cancelled = false;
     setLoading(true);
+    setFailed(false);
     (async () => {
       const rows = await listVideoLessons();
       if (cancelled) return;
@@ -37,13 +39,13 @@ const VideoLessonsPage = () => {
       if (user) {
         const pairs = await Promise.all(
           rows.map(async (lesson) => [lesson.id, await getVideoLessonProgress(user.uid, lesson.id)] as const),
-        );
+        ).catch(() => []); // Vẫn mở được bài, chỉ thiếu vòng tiến độ.
         if (!cancelled) setProgressMap(Object.fromEntries(pairs));
       } else {
         setProgressMap({});
       }
       setLoading(false);
-    })().catch(() => setLoading(false));
+    })().catch(() => { if (!cancelled) { setFailed(true); setLoading(false); } });
     return () => {
       cancelled = true;
     };
@@ -109,8 +111,8 @@ const VideoLessonsPage = () => {
         ) : visibleLessons.length === 0 ? (
           <div className="lp-lost" style={{ minHeight: "50vh" }}>
             <Bear />
-            <h1>Chưa có bài video</h1>
-            <p>Cô Yến sẽ thêm bài sớm thôi.</p>
+            <h1>{failed ? "Chưa tải được bài video" : "Chưa có bài video"}</h1>
+            <p>{failed ? "Em kiểm tra mạng rồi mở lại trang nhé." : "Cô Yến sẽ thêm bài sớm thôi."}</p>
           </div>
         ) : selectedGroup ? (
           // ─── Topic detail: the lessons inside the chosen topic ───

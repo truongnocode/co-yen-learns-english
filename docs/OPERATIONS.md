@@ -161,11 +161,12 @@ Project hiện tại: **`english-class-28f06`**.
 
 ### Firestore
 - Database mode: Native.
-- Deploy security rules từ `firestore.rules`:
+- Deploy security rules từ `firestore.rules` (làm bằng tay, push `main` không deploy rules):
   ```bash
-  firebase deploy --only firestore:rules
+  npx firebase-tools login      # lần đầu, bằng tài khoản có quyền trên project
+  npx firebase-tools deploy --only firestore:rules --project english-class-28f06
   ```
-  (`firebase.json` đã trỏ `firestore.rules`.) Rules là lớp bảo mật chính — kiểm soát ai đọc/ghi collection nào (xem [ARCHITECTURE.md §6](./ARCHITECTURE.md#6-firebase-auth--firestore)).
+  (`firebase.json` đã trỏ `firestore.rules`; repo không có `.firebaserc` nên phải ghi `--project`.) Không có CLI thì mở Firebase Console → Firestore Database → Rules, dán toàn bộ `firestore.rules`, bấm Publish. Rules là lớp bảo mật chính — kiểm soát ai đọc/ghi collection nào (xem [ARCHITECTURE.md §6](./ARCHITECTURE.md#6-firebase-auth--firestore)).
 
 ### Web API key
 Key client trong `.env.local` / repo secrets được giới hạn HTTP referrer (`tienganhcoyen.online`, `truongnocode.github.io`, `localhost:5173`) tại Google Cloud Console → Credentials. Đây là cách Firebase thiết kế — bảo mật thực sự nằm ở Firestore rules, không phải ở việc giấu key.
@@ -174,16 +175,13 @@ Key client trong `.env.local` / repo secrets được giới hạn HTTP referrer
 
 ## 6. Cấp quyền admin cho giáo viên
 
-Quyền admin là custom claim `admin: true` trong ID token.
+Quyền admin là danh sách email Google, không phải custom claim. Thêm hoặc bớt một giáo viên thì sửa email (chữ thường) ở cả ba nơi:
 
-```bash
-# Cần Firebase service account JSON
-#   - set GOOGLE_APPLICATION_CREDENTIALS=path\to\serviceAccount.json
-#   - HOẶC đặt serviceAccount.json ở thư mục gốc repo (gitignored)
-node scripts/grant-admin.mjs teacher@example.com
-```
+1. `isAdmin()` trong `firestore.rules`, rồi deploy rules (§5).
+2. `ADMIN_EMAILS` trong `src/lib/admin.ts`, rồi push `main`.
+3. `ADMIN_EMAILS` trong `workers/content-importer/src/auth.ts`, rồi deploy Worker (§4).
 
-Sau khi cấp, giáo viên phải **đăng xuất và đăng nhập lại** (hoặc refresh ID token) để claim mới có hiệu lực. Trang `/admin` đọc `user.getIdTokenResult().claims.admin` để gate.
+`scripts/grant-admin.mjs` (cấp claim `admin: true`, cần service account) hiện không có tác dụng với cả ba nơi này.
 
 > Lấy service account: Firebase Console → Project settings → Service accounts → Generate new private key. File này CỰC KỲ nhạy cảm, không bao giờ commit.
 
@@ -262,9 +260,9 @@ git clone https://github.com/truongnocode/co-yen-learns-english.git ten-trung-ta
 
 ### Bước 5 — Nội dung + admin
 1. Nội dung gốc trong `public/data/*.json` đi kèm sẵn. Để đưa lên Firestore mới: `node scripts/migrate-json-to-firestore.mjs` (cần service account của project mới).
-2. Cấp admin cho giáo viên: `node scripts/grant-admin.mjs <email>` (service account project mới).
+2. Cấp admin cho giáo viên: thay danh sách email ở ba nơi theo §6.
 
-> Điểm cần thay khi clone (checklist nhanh): `wrangler.jsonc` (name/vars/routes), `public/CNAME`, 8 repo secrets, service account + Firebase config của project mới. Code không cần sửa.
+> Điểm cần thay khi clone (checklist nhanh): `wrangler.jsonc` (name/vars/routes), `public/CNAME`, 8 repo secrets, service account + Firebase config của project mới, danh sách email giáo viên (§6).
 
 ---
 
@@ -275,12 +273,12 @@ git clone https://github.com/truongnocode/co-yen-learns-english.git ten-trung-ta
 | App trắng trang, console "Missing environment variable VITE_FIREBASE_*" | Thiếu repo secret / `.env.local` | Điền đủ biến `VITE_FIREBASE_*` |
 | Deep link (vd `/grade/10/tests`) bị 404 trên Pages | Thiếu `dist/404.html` | Đảm bảo script `build` chạy bước copy `index.html → 404.html` |
 | Đăng nhập Google báo `auth/unauthorized-domain` | Domain chưa nằm trong authorized domains | Thêm domain vào Firebase Auth |
-| Trang admin báo "Không có quyền" dù đã cấp admin | Token cũ chưa có claim | Đăng xuất + đăng nhập lại |
+| Trang admin báo "Tài khoản này chưa có quyền" | Email không có trong `src/lib/admin.ts` | Thêm email theo §6 |
 | Import file / chấm phát âm báo lỗi "Gemini API key không hợp lệ" | `GEMINI_API_KEY` trống/đã gỡ (trạng thái hiện tại) | Nạp lại key (xem [§7](#7-bật-lại-tính-năng-ai-gemini-key)) — đây là tính năng tạm tắt, không phải bug |
-| Ghi Firestore bị từ chối (permission denied) | Sai security rules hoặc thiếu claim admin | Kiểm tra `firestore.rules` đã deploy; với `grade10_vocab/*`, `grade10_grammar/*` cần bổ sung rule (hiện chưa có) |
+| Ghi Firestore bị từ chối (permission denied) | Rules trên production cũ hơn repo, hoặc email không có trong `isAdmin()` | Deploy lại `firestore.rules` (§5); kiểm tra danh sách email (§6) |
 | `batch-import.ts` không gọi được Claude | `CLAUDE_EXE` trỏ sai phiên bản | Sửa đường dẫn `CLAUDE_EXE` ở `scripts/batch-import.ts` cho khớp phiên bản Claude Code đã cài |
 | `curl api.../health` không trả về | Worker chưa deploy / route chưa gắn | `npm run deploy` + kiểm tra `routes` trong `wrangler.jsonc` |
 
 ## Cô dặn học sinh
 
-Khu cô giáo → Hôm nay → «Dặn học sinh» ghi `teacher_notes/{khối}` (tối đa 200 chữ). Học sinh khối đó thấy ở đầu «Đường đi» trong 14 ngày. Quyền nằm ở `firestore.rules`; đổi luật thì chạy `npx firebase-tools deploy --only firestore:rules`.
+Khu cô giáo → Hôm nay → «Dặn học sinh» ghi `teacher_notes/{khối}` (tối đa 200 chữ). Học sinh khối đó thấy ở đầu «Đường đi» trong 14 ngày. Quyền nằm ở `firestore.rules`; đổi luật thì deploy lại rules (§5).

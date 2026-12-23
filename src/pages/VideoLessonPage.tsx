@@ -23,6 +23,7 @@ import {
   type VideoLessonRhythmChunk,
   type VideoLessonProgress,
 } from "@/lib/videoLessons";
+import { saveProblem, within } from "@/lib/within";
 import { Sheet } from "@/noel/ui";
 import { LearnPage, LoadingPage, LostPage } from "./learnParts";
 
@@ -79,11 +80,11 @@ const VideoLessonPage = () => {
       setProgress(saved);
       setCurrentIndex(safeIndex);
       setLoading(false);
-    })().catch((e) => {
+    })().catch(() => {
       toast({
         variant: "destructive",
         title: "Không tải được bài học",
-        description: (e as Error).message,
+        description: "Em kiểm tra mạng rồi mở lại bài nhé.",
       });
       setLoading(false);
     });
@@ -160,12 +161,12 @@ const VideoLessonPage = () => {
       setProgress(next);
       if (!user || !lessonId) return;
       try {
-        await saveVideoLessonProgress(user.uid, lessonId, next);
+        await within(saveVideoLessonProgress(user.uid, lessonId, next));
       } catch (e) {
         toast({
           variant: "destructive",
           title: "Chưa lưu được tiến độ",
-          description: (e as Error).message,
+          description: saveProblem(e),
         });
       }
     },
@@ -254,14 +255,15 @@ const VideoLessonPage = () => {
     });
   };
 
-  const markLearned = async () => {
+  const markLearned = () => {
     if (!progress || !currentLine) return;
     clearBlockTimers();
     clearLineStopTimer();
     setLinePlaying(false);
     const nextCompleted = Array.from(new Set([...progress.completedLineIds, currentLine.id]));
     const nextIndex = Math.min(currentIndex + 1, Math.max(lines.length - 1, 0));
-    await commitProgress({
+    // Saved in the background: the next line must not wait for the connection.
+    void commitProgress({
       ...progress,
       completedLineIds: nextCompleted,
       currentLineIndex: nextIndex,

@@ -5,7 +5,8 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { collectionGroup, getDocs, orderBy, query } from "firebase/firestore";
+import { collection, getDocsFromServer } from "firebase/firestore";
+import { SUPPORTED_GRADES } from "@/data/types";
 import { db } from "@/lib/firebase";
 import { TeacherBar } from "@/components/admin/teacherUi";
 import { useToast } from "@/hooks/use-toast";
@@ -30,9 +31,10 @@ export default function ExamListPage() {
     setLoading(true);
     setFailed(false);
     try {
-      // collectionGroup("tests") matches every `exams/grade{N}/tests` collection.
-      const snap = await getDocs(query(collectionGroup(db, "tests"), orderBy("updatedAt", "desc")));
-      const parsed: ExamRow[] = snap.docs.map((d) => {
+      // One grade at a time: firestore.rules opens `exams/{grade}/tests`, not a collection group.
+      // FromServer: offline, getDocs would answer with empty lists instead of an error.
+      const snaps = await Promise.all(SUPPORTED_GRADES.map((grade) => getDocsFromServer(collection(db, `exams/grade${grade}/tests`))));
+      const parsed: ExamRow[] = snaps.flatMap((snap) => snap.docs).map((d) => {
         const data = d.data() as {
           title?: string;
           grade?: number;
@@ -55,10 +57,10 @@ export default function ExamListPage() {
           partACount: data.partA?.questions?.length ?? 0,
         };
       });
-      setRows(parsed);
-    } catch (e) {
+      setRows(parsed.sort((a, b) => (b.updatedAt?.getTime() ?? 0) - (a.updatedAt?.getTime() ?? 0)));
+    } catch {
       setFailed(true);
-      toast({ variant: "destructive", title: "Không tải được danh sách", description: (e as Error).message });
+      toast({ variant: "destructive", title: "Không tải được danh sách", description: "Kiểm tra mạng rồi mở lại trang nhé." });
     } finally {
       setLoading(false);
     }

@@ -199,6 +199,7 @@ function CameraOverlay({
         }
       } catch (e) {
         console.error("Camera error:", e);
+        if (!cancelled) setPoseError("Chưa mở được camera. Em cho phép trang này dùng camera rồi mở lại nhé.");
         return;
       }
 
@@ -237,11 +238,11 @@ function CameraOverlay({
           poseLandmarkerRef.current = poseLandmarker;
           setPoseReady(true);
         } else {
-          setPoseError("Không thể khởi tạo pose detection");
+          setPoseError("Chưa tải được phần nhận cử chỉ. Em kiểm tra mạng rồi mở lại nhé.");
         }
       } catch (e) {
         console.error("MediaPipe load error:", e);
-        if (!cancelled) setPoseError("Lỗi tải MediaPipe: " + (e instanceof Error ? e.message : String(e)));
+        if (!cancelled) setPoseError("Chưa tải được phần nhận cử chỉ. Em kiểm tra mạng rồi mở lại nhé.");
       }
     }
 
@@ -441,9 +442,9 @@ function CameraOverlay({
         <div className="lp-cam__vid">
           <video ref={videoRef} playsInline muted />
           <canvas ref={canvasRef} width={640} height={480} />
-          {!cameraReady && <p className="mid">Đang mở camera…</p>}
+          {!cameraReady && !poseError && <p className="mid">Đang mở camera…</p>}
           {cameraReady && !poseReady && !poseError && <p>Đang tải phần nhận cử chỉ…</p>}
-          {poseError && <p role="alert">{poseError}</p>}
+          {poseError && <p role="alert" className={cameraReady ? undefined : "mid"}>{poseError}</p>}
         </div>
         {option("B")}
       </div>
@@ -481,7 +482,7 @@ const CameraPage = () => {
 
   const [gradeData, setGradeData] = useState<SGKData | Record<string, unknown> | null>(null);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [failed, setFailed] = useState(false);
   const [showOverlay, setShowOverlay] = useState(false);
   const [questions, setQuestions] = useState<CameraQuestion[]>([]);
 
@@ -498,8 +499,8 @@ const CameraPage = () => {
           const [vocab, grammar] = await Promise.all([loadGrade10Vocab(), loadGrade10Grammar()]);
           setGradeData({ vocabTopics: vocab, grammarTopics: grammar });
         }
-      } catch (e) {
-        setError((e as Error).message);
+      } catch {
+        setFailed(true);
       } finally {
         setLoading(false);
       }
@@ -546,7 +547,7 @@ const CameraPage = () => {
   }
 
   if (loading) return <PageShell><Waiting /></PageShell>;
-  if (error) return <LostPage title={`Chưa tải được bài: ${error}`} />;
+  if (failed) return <LostPage title="Chưa tải được bài. Em kiểm tra mạng rồi mở lại nhé." />;
 
   return (
     <PageShell>

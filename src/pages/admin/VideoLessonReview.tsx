@@ -11,6 +11,7 @@ import {
   type VideoLessonRhythmBoundary,
   type VideoLessonRhythmChunk,
 } from "@/lib/videoLessons";
+import { saveProblem, within } from "@/lib/within";
 
 export default function VideoLessonReviewPage() {
   const { lessonId } = useParams<{ lessonId: string }>();
@@ -20,7 +21,8 @@ export default function VideoLessonReviewPage() {
   const [lines, setLines] = useState<VideoLessonLine[]>([]);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
-  const [dirty, setDirty] = useState(false);
+  const [savedLines, setSavedLines] = useState(lines);
+  const dirty = lines !== savedLines;
 
   useEffect(() => {
     if (!lessonId) return;
@@ -28,7 +30,9 @@ export default function VideoLessonReviewPage() {
     getVideoLesson(lessonId)
       .then((row) => {
         setLesson(row);
-        setLines(row?.lines.map(cloneLine) ?? []);
+        const loaded = row?.lines.map(cloneLine) ?? [];
+        setLines(loaded);
+        setSavedLines(loaded);
       })
       .catch((error) => {
         toast({
@@ -55,7 +59,6 @@ export default function VideoLessonReviewPage() {
 
   const updateLine = (lineIndex: number, updater: (line: VideoLessonLine) => VideoLessonLine) => {
     setLines((current) => current.map((line, index) => (index === lineIndex ? updater(cloneLine(line)) : line)));
-    setDirty(true);
   };
 
   const toggleBoundary = (lineIndex: number, chunkIndex: number) => {
@@ -97,12 +100,11 @@ export default function VideoLessonReviewPage() {
     if (!lessonId || !lesson) return;
     setSaving(true);
     try {
-      await saveVideoLessonReview({
+      await within(saveVideoLessonReview({
         lessonId,
         lines,
         rhythmSource: lesson.rhythmSource,
-      });
-      setDirty(false);
+      }).then(() => setSavedLines(lines)));
       toast({
         title: "Đã lưu",
         description: `${lines.length} câu đã được cập nhật.`,
@@ -111,7 +113,7 @@ export default function VideoLessonReviewPage() {
       toast({
         variant: "destructive",
         title: "Chưa lưu được",
-        description: (error as Error).message,
+        description: saveProblem(error),
       });
     } finally {
       setSaving(false);

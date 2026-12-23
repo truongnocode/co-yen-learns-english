@@ -10,7 +10,8 @@ const millis = (value: unknown) => typeof value === 'number' ? value : (value as
 export async function loadTeacherNote(grade: number): Promise<TeacherNote | null> {
   const snapshot = await getDoc(doc(db, 'teacher_notes', String(grade)));
   if (!snapshot.exists()) return null;
-  const { text, updatedAt } = snapshot.data();
+  // A note still waiting to be sent has no server time yet: count it as written now.
+  const { text, updatedAt } = snapshot.data({ serverTimestamps: 'estimate' });
   return typeof text === 'string' ? { text: text.slice(0, NOTE_MAX), updatedAt: millis(updatedAt) } : null;
 }
 export async function saveTeacherNote(grade: number, text: string) {

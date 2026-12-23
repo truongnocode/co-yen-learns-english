@@ -58,6 +58,16 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // Chuyên đề từ vựng / ngữ pháp lớp 10, đè lên JSON có sẵn (src/data/loader.ts).
+    match /grade10_vocab/{topicId} {
+      allow read:  if isSignedIn();
+      allow write: if isAdmin();
+    }
+    match /grade10_grammar/{topicId} {
+      allow read:  if isSignedIn();
+      allow write: if isAdmin();
+    }
+
     // Video lessons: cô giáo tạo bài từ URL YouTube; học sinh đọc để luyện thuộc.
     match /video_lessons/{lessonId} {
       allow read:  if isSignedIn();

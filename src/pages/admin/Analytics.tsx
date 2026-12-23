@@ -27,6 +27,9 @@ import {
   type StudentSummary,
 } from "@/lib/analytics";
 
+// recharts needs it to exist. iPadOS before 13.4 has none: the charts then keep their first size.
+if (!("ResizeObserver" in window)) Object.assign(window, { ResizeObserver: class { observe() {} unobserve() {} disconnect() {} } });
+
 export default function AnalyticsPage() {
   const { toast } = useToast();
   const [bundle, setBundle] = useState<AnalyticsBundle | null>(null);
@@ -41,11 +44,11 @@ export default function AnalyticsPage() {
       try {
         const b = await loadAnalytics();
         setBundle(b);
-      } catch (e) {
+      } catch {
         toast({
           variant: "destructive",
           title: "Không tải được số liệu",
-          description: (e as Error).message,
+          description: "Kiểm tra mạng rồi mở lại trang nhé.",
         });
       } finally {
         setLoading(false);

@@ -1,4 +1,4 @@
-import { doc, getDoc, setDoc, updateDoc, arrayUnion, increment, collection, getDocs } from "firebase/firestore";
+import { doc, getDoc, setDoc, updateDoc, arrayUnion, increment } from "firebase/firestore";
 import { db } from "./firebase";
 import type { SRSItem } from "./srs";
 
@@ -94,7 +94,9 @@ export const updateUserProfile = async (
 export const getProgress = async (uid: string): Promise<UserProgress> => {
   const snap = await getDoc(doc(db, "progress", uid));
   if (snap.exists()) return snap.data() as UserProgress;
-  await setDoc(doc(db, "progress", uid), defaultProgress);
+  // Not awaited: offline it would never settle. Firestore sends writes in the order they were made,
+  // so an update made after this one still finds the document.
+  void setDoc(doc(db, "progress", uid), defaultProgress).catch(() => {});
   return defaultProgress;
 };
 
@@ -106,11 +108,16 @@ export const saveQuizResult = async (
   total: number
 ) => {
   const ref = doc(db, "progress", uid);
-  const snap = await getDoc(ref);
+  const entry = { date: new Date().toISOString(), grade, unit, score, total };
+  const snap = await getDoc(ref).catch(() => null);
+  if (!snap) {
+    // Offline the document cannot be read. Queue the result all the same, only without the high score.
+    await updateDoc(ref, { quizzesDone: increment(1), quizHistory: arrayUnion(entry) });
+    return;
+  }
   const current = snap.exists() ? (snap.data() as UserProgress) : defaultProgress;
 
   const newHighScore = Math.max(current.highScore, Math.round((score / total) * 100));
-  const entry = { date: new Date().toISOString(), grade, unit, score, total };
 
   if (snap.exists()) {
     await updateDoc(ref, {
@@ -145,47 +152,6 @@ export const calcXP = (p: UserProgress): number => {
   const streak = p.dailyStreak || 0;
   const multiplier = streak >= 8 ? 2 : streak >= 4 ? 1.5 : 1;
   return Math.round(base * multiplier);
-};
-
-// --- Leaderboard ---
-
-export interface LeaderboardEntry {
-  uid: string;
-  displayName: string;
-  photoURL: string;
-  grade: number | null;
-  xp: number;
-}
-
-export const getLeaderboard = async (gradeFilter?: number): Promise<LeaderboardEntry[]> => {
-  // Fetch all users and their progress in parallel
-  const [usersSnap, progressSnap] = await Promise.all([
-    getDocs(collection(db, "users")),
-    getDocs(collection(db, "progress")),
-  ]);
-
-  const progressMap = new Map<string, UserProgress>();
-  progressSnap.forEach((d) => progressMap.set(d.id, d.data() as UserProgress));
-
-  const entries: LeaderboardEntry[] = [];
-  usersSnap.forEach((d) => {
-    const profile = d.data() as UserProfile;
-    if (gradeFilter && profile.grade !== gradeFilter) return;
-    const progress = progressMap.get(d.id) || defaultProgress;
-    const xp = calcXP(progress);
-    if (xp > 0) {
-      entries.push({
-        uid: d.id,
-        displayName: profile.displayName,
-        photoURL: profile.photoURL,
-        grade: profile.grade,
-        xp,
-      });
-    }
-  });
-
-  entries.sort((a, b) => b.xp - a.xp);
-  return entries.slice(0, 20);
 };
 
 // --- Weekly Missions ---

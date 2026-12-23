@@ -326,7 +326,7 @@ const VocabPage = () => {
   useEffect(() => {
     loadSGKData(grade).then(data => {
       setUnit(data.units[unitKey!] || null);
-    }).finally(() => setLoading(false));
+    }).catch(() => { /* báo «Không tìm thấy bài học» */ }).finally(() => setLoading(false));
   }, [grade, unitKey]);
 
   if (loading) return <LoadingPage />;

@@ -215,6 +215,7 @@ const Grade10ReadingPage = () => {
   useEffect(() => {
     Promise.all([loadGrade10Reading(), loadGrade10Writing()])
       .then(([r, w]) => { setReadingData(r as Grade10ReadingData); setWritingData(w); })
+      .catch(() => { /* báo «Chưa có bài nào» */ })
       .finally(() => setLoading(false));
   }, []);
   useScrollTop(`${activeSection}:${activeSubIdx}`);

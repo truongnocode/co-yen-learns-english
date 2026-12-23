@@ -2,8 +2,8 @@ import { useState, useEffect, useCallback } from "react";
 import { useParams } from "react-router-dom";
 import { Check, Timer } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
-import type { VocabItem } from "@/data/types";
-import { EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
+import { bookGrade, type VocabItem } from "@/data/types";
+import { EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -31,14 +31,14 @@ const WordMatchGame = () => {
 
   // Load random 6 words
   useEffect(() => {
-    loadSGKData(grade).then((data) => {
+    loadSGKData(bookGrade(grade)).then((data) => {
       const allWords: VocabItem[] = [];
       Object.values(data.units).forEach((u) => allWords.push(...u.vocabulary));
       const picked = shuffle(allWords).slice(0, 6);
       setWords(picked);
       setEnOrder(shuffle([0, 1, 2, 3, 4, 5]));
       setViOrder(shuffle([0, 1, 2, 3, 4, 5]));
-    }).finally(() => setLoading(false));
+    }).catch(() => { /* báo ở dưới */ }).finally(() => setLoading(false));
   }, [grade]);
 
   // Timer
@@ -84,6 +84,7 @@ const WordMatchGame = () => {
   };
 
   if (loading) return <LoadingPage />;
+  if (!words.length) return <LostPage title="Chưa mở được bài này. Em kiểm tra mạng, hoặc chọn bài khác nhé." />;
 
   const clock = <span className="lp-num"><Timer aria-hidden />{timer} giây</span>;
 

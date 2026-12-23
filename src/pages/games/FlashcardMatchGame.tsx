@@ -2,10 +2,10 @@ import { useState, useEffect, useCallback, type CSSProperties } from "react";
 import { useParams } from "react-router-dom";
 import { Timer } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
-import type { VocabItem } from "@/data/types";
+import { bookGrade, type VocabItem } from "@/data/types";
 import { filterWithEmoji } from "@/data/emojiMap";
 import { Pic } from "@/noel/ui";
-import { EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
+import { EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
 
 /** Màu lưng thẻ. */
 const BACKS = [["#FF6B7A", "#C9253A"], ["#FFD45E", "#D48E00"], ["#B79BFF", "#6E4CE0"], ["#7FE3FF", "#2AA7CC"]]
@@ -44,8 +44,7 @@ const FlashcardMatchGame = () => {
 
   // Load data & build cards
   useEffect(() => {
-    const effectiveGrade = grade === 10 ? 9 : grade;
-    loadSGKData(effectiveGrade)
+    loadSGKData(bookGrade(grade))
       .then((data) => {
         const allWords: VocabItem[] = [];
         Object.values(data.units).forEach((u) => allWords.push(...u.vocabulary));
@@ -59,6 +58,7 @@ const FlashcardMatchGame = () => {
         });
         setCards(shuffle(cardList));
       })
+      .catch(() => { /* báo ở dưới */ })
       .finally(() => setLoading(false));
   }, [grade]);
 
@@ -126,6 +126,7 @@ const FlashcardMatchGame = () => {
   };
 
   if (loading) return <LoadingPage />;
+  if (!cards.length) return <LostPage title="Chưa mở được bài này. Em kiểm tra mạng, hoặc chọn bài khác nhé." />;
 
   const getFeedbackText = () => {
     if (flips <= 14) return "Trí nhớ siêu đẳng!";

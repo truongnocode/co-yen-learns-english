@@ -250,18 +250,25 @@ Tệp `firestore.rules` là cốt lõi kiểm soát quyền. Tóm tắt:
 | `pets/{uid}` | chính chủ hoặc admin | tạo/sửa: chính chủ; xoá: cấm |
 | `exams/{grade}/tests/{examId}` | mọi user đã đăng nhập (kể cả ẩn danh) | chỉ admin |
 | `sgk/{grade}/units/{unitId}` | mọi user đã đăng nhập (kể cả ẩn danh) | chỉ admin |
+| `grade10_vocab/{topicId}`, `grade10_grammar/{topicId}` | mọi user đã đăng nhập (kể cả ẩn danh) | chỉ admin |
+| `video_lessons/{lessonId}` | mọi user đã đăng nhập (kể cả ẩn danh) | chỉ admin |
+| `video_lesson_progress/{uid}/lessons/{lessonId}` | chính chủ hoặc admin | tạo/sửa: chính chủ; xoá: cấm |
+| `teacher_notes/{grade}` | mở từng lời dặn: mọi user đã đăng nhập; liệt kê: chỉ admin | tạo/sửa: chỉ admin; xoá: cấm |
+| `exam_submissions/{id}` | chủ bài hoặc admin | tạo: chủ bài; sửa: chủ bài, chỉ khi bài còn làm dở và `revision` tăng; xoá: cấm |
+| `exam_submissions/{id}/reviews/teacher` | chủ bài hoặc admin | tạo/sửa: chỉ admin, chỉ khi bài đã nộp; xoá: cấm |
+| `exam_leaderboard/{id}` | công khai, không cần đăng nhập | tạo/sửa: chủ bài hoặc admin, phải khớp từng trường với bài đã nộp; xoá: cấm |
 | `speaking_attempts/{uid}/items/{attemptId}` | chính chủ hoặc admin | tạo: chính chủ; sửa/xoá: cấm (append-only) |
 | `writing_attempts/{uid}/items/{attemptId}` | chính chủ hoặc admin | tạo: chính chủ; sửa/xoá: cấm (append-only) |
 | mọi path khác | cấm | cấm |
 
-Helper trong rules: `isSignedIn()`, `isOwner(uid)` (`request.auth.uid == uid`), `isAdmin()` (`request.auth.token.admin == true`), `isPermanent()` (đã đăng nhập và `sign_in_provider != 'anonymous'` — phân biệt tài khoản thật với khách ẩn danh do guest mode tự cấp).
+Helper trong rules: `isSignedIn()`, `isOwner(uid)` (`request.auth.uid == uid`), `isAdmin()` (`request.auth.token.email` nằm trong danh sách hai email giáo viên ghi ngay trong `firestore.rules`), `isPermanent()` (đã đăng nhập và `sign_in_provider != 'anonymous'` — phân biệt tài khoản thật với khách ẩn danh do guest mode tự cấp).
 
-> Hệ quả của việc siết guest mode: khách ẩn danh không liệt kê được `users`/`progress` của người khác, nên **leaderboard chỉ hiển thị với tài khoản Google** (component `Leaderboard` tự degrade về trạng thái rỗng, không vỡ UI). Rules trong repo chỉ có hiệu lực trên production sau khi chạy `firebase deploy --only firestore:rules` (xem [OPERATIONS.md](./OPERATIONS.md)) — CI **không** tự deploy rules.
+> Bảng xếp hạng `/leaderboard` đọc `exam_leaderboard` nên không cần đăng nhập, không đọc `users`/`progress`. Rules trong repo chỉ có hiệu lực trên production sau khi deploy bằng tay (lệnh ở [OPERATIONS.md §5](./OPERATIONS.md#5-cấu-hình-firebase)) — CI **không** tự deploy rules.
 
-> Lưu ý: có thêm collection `grade10_vocab/{topicId}` và `grade10_grammar/{topicId}` được `api-client.ts::saveImportResult` và `loader.ts` dùng. Hiện chưa có rule riêng cho hai path này nên chúng rơi vào quy tắc "cấm mọi path khác" — chỉ ghi/đọc được nếu bổ sung rule. Đề thi và unit SGK (`exams/*`, `sgk/*`) là hai loại đã có rule đầy đủ và đang hoạt động.
+> `grade10_vocab/{topicId}` và `grade10_grammar/{topicId}` được `loader.ts` đọc và `api-client.ts::saveImportResult` ghi. Trang `/admin/import` chưa có mục chọn hai loại này.
 
 ### Quyền admin
-Là **custom claim** `admin: true` trong ID token, được cấp bằng `scripts/grant-admin.mjs <email>` (cần Firebase service account — xem [OPERATIONS.md](./OPERATIONS.md)). Sau khi cấp, giáo viên phải đăng xuất/đăng nhập lại để token mới có claim.
+Là **danh sách email giáo viên**, ghi ở ba nơi và phải giống nhau: `isAdmin()` trong `firestore.rules`, `ADMIN_EMAILS` trong `src/lib/admin.ts` (cửa vào `/admin`) và `ADMIN_EMAILS` trong `workers/content-importer/src/auth.ts` (Worker). Custom claim `admin: true` do `scripts/grant-admin.mjs` cấp hiện không nơi nào kiểm tra. Cách thêm giáo viên: [OPERATIONS.md §6](./OPERATIONS.md#6-cấp-quyền-admin-cho-giáo-viên).
 
 ---
 

@@ -24,7 +24,7 @@ const PhoneticsPage = () => {
       Object.values(data.units).forEach((u) => allWords.push(...u.vocabulary));
       setVocabulary(allWords);
       setQuestions(buildPhonetics(allWords));
-    }).finally(() => setLoading(false));
+    }).catch(() => { /* báo «Chưa có bài ngữ âm» */ }).finally(() => setLoading(false));
   }, [grade]);
 
   const handleSelect = (idx: number) => {

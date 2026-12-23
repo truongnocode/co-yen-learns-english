@@ -3,7 +3,7 @@
  * and saves to Firestore.
  */
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Upload } from "lucide-react";
 import { TeacherBar } from "@/components/admin/teacherUi";
@@ -14,6 +14,7 @@ import {
   saveImportResult,
 } from "@/lib/api-client";
 import type { Exam, ImportResult, SgkUnit } from "@/lib/content-schema";
+import { saveProblem, within } from "@/lib/within";
 
 type Mode = "exam" | "sgk_unit";
 
@@ -32,6 +33,8 @@ export default function ImportExamPage() {
   const [saving, setSaving] = useState(false);
   const [preview, setPreview] = useState<Preview | null>(null);
   const [overwrite, setOverwrite] = useState(false);
+  const shown = useRef(preview);
+  useEffect(() => { shown.current = preview; }, [preview]);
 
   const canSubmit = !!file && !busy && (mode === "exam" || (!!unitKey && grade >= 3));
 
@@ -73,13 +76,18 @@ export default function ImportExamPage() {
   async function onSave() {
     if (!preview) return;
     setSaving(true);
-    try {
-      await saveImportResult(preview.result, overwrite);
-      toast({
-        title: "Đã lưu đề",
-      });
+    // Lưu xong muộn cũng báo; nếu cô đã sửa thêm hoặc mở đề khác thì giữ nguyên phần đang hiện.
+    const saved = saveImportResult(preview.result, overwrite).then(() => {
+      if (shown.current !== preview) {
+        toast({ title: "Đã lưu bản trước khi cô sửa", description: "Muốn lưu phần vừa sửa, cô đánh dấu «Thay bản cũ» rồi bấm lưu." });
+        return;
+      }
+      toast({ title: "Đã lưu đề" });
       setPreview(null);
       setFile(null);
+    });
+    try {
+      await within(saved);
     } catch (e) {
       const err = e as Error & { status?: number };
       if (err.status === 409) {
@@ -92,7 +100,7 @@ export default function ImportExamPage() {
         toast({
           variant: "destructive",
           title: "Chưa lưu được",
-          description: err.message,
+          description: saveProblem(err),
         });
       }
     } finally {

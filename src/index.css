@@ -153,6 +153,8 @@
 
   /* Instant taps (no legacy 300ms delay) + own the tap-highlight; interactive
      elements provide their own :active feedback below. */
+  /* Safari 13 bỏ cả dòng đặt lại nút của Tailwind vì không hiểu :where(). */
+  button { background-color: transparent; background-image: none; }
   button, a, [role="button"], label, summary {
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;

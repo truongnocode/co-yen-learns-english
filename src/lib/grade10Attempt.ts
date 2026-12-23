@@ -30,7 +30,8 @@ export function examSignature(test: unknown) {
 export function newGrade10Attempt(count: number, identity: StudentIdentity): Grade10Attempt {
   return { id: newSubmissionId(), identity, startedAt: Date.now(), revision: Date.now(), finishedAt: 0, current: 0, selected: null, submitted: false, score: 0, finished: false, partCAnswers: [], partCSubmitted: false, showPartC: false, partCScore: 0, reviewMode: 'instant', timeLimit: 0, userAnswers: Array(count).fill(null), timerStarted: false, timerStartedAt: 0 };
 }
-export function restoreGrade10Attempt(key: string, signature: string, options: string[][], writingCount: number): Grade10Attempt | null {
+/** `signatures`: the one of this paper, then those of earlier versions with the same questions and options. */
+export function restoreGrade10Attempt(key: string, signatures: string[], options: string[][], writingCount: number): Grade10Attempt | null {
   try {
     const raw = JSON.parse(localStorage.getItem(key) || 'null');
     if (!raw) return null;
@@ -38,7 +39,7 @@ export function restoreGrade10Attempt(key: string, signature: string, options: s
     // short-lived format using the existing paper key and bounds checks below;
     // once resumed, the canonical signature is persisted. Never discard answers.
     const legacySignature = typeof raw.signature === 'string' && /^[0-9a-f]{1,8}$/.test(raw.signature);
-    if (!legacySignature && raw.signature !== signature) { console.warn('Exam resume: paper content signature changed. Saved attempt retained.'); return null; }
+    if (!legacySignature && !signatures.includes(raw.signature)) { console.warn('Exam resume: paper content signature changed. Saved attempt retained.'); return null; }
     const result = schema.safeParse(raw.attempt); if (!result.success) { console.warn('Exam resume: invalid saved fields', result.error.issues.map(issue => issue.path.join('.'))); return null; }
     const a = result.data;
     if (a.current >= options.length || a.userAnswers.length !== options.length || a.partCAnswers.length > writingCount || a.userAnswers.some((answer, i) => answer !== null && answer >= options[i].length) || a.selected !== null && a.selected >= options[a.current].length || a.score > options.length || a.partCScore > writingCount) { console.warn('Exam resume: saved question positions no longer match this paper.'); return null; }

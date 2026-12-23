@@ -285,6 +285,14 @@ describe('one question per screen', () => {
     expect(screen.getByRole('link', { name: /Đề 02.*đã nộp/ })).toHaveAttribute('href', '/grade/6/tests/vedec-2026-02?mode=test');
     expect(screen.getByRole('link', { name: /Đề 03/ })).not.toHaveTextContent(/làm dở|đã nộp/);
   });
+  it.each([['the catalog', '/grade/6/tests', '/grade/6/tests'], ['one paper', '/grade/6/tests/vedec-2026-01', '/grade/6/tests/:examId']])('says in Vietnamese that %s could not be loaded, whatever the browser reports', async (_page, url, path) => {
+    const open = () => render(<MemoryRouter initialEntries={[url]}><Routes><Route path={path} element={<Grade6TestsPage />} /></Routes></MemoryRouter>);
+    vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new TypeError('Failed to fetch')));
+    open(); expect((await screen.findByRole('alert')).querySelector('p')!.textContent).toBe('Không tải được đề. Em hãy thử lại.');
+    cleanup();
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, headers: { get: () => 'application/json' }, json: async () => JSON.parse('<html>') }));
+    open(); expect((await screen.findByRole('alert')).querySelector('p')!.textContent).toBe('Không tải được đề. Em hãy thử lại.');
+  });
 });
 
 describe('November 2026 collection', () => {

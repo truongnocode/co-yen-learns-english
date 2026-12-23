@@ -190,6 +190,7 @@ describe("aggregateAnalytics", () => {
             null,
             { date: "2026-04-10T09:00:00.000Z", grade: 10, unit: "1", score: 5, total: 0 }, // total=0
             { date: "", grade: 10, unit: "1", score: 5, total: 10 }, // empty date
+            { date: 1, grade: 10, unit: "1", score: 5, total: 10 }, // date is not text
             { date: "2026-04-11T09:00:00.000Z", grade: 10, unit: "1", score: 8, total: 10 }, // good
           ],
         },

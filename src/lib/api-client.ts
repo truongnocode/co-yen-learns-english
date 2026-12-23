@@ -98,7 +98,7 @@ export async function gradeSpeaking(
   targetText: string,
 ): Promise<SpeakingVerdict> {
   const form = new FormData();
-  form.append("audio", audio, "speech.webm");
+  form.append("audio", audio, audio.type.includes("mp4") ? "speech.m4a" : "speech.webm");
   form.append("target", targetText);
   const res = await fetch(`${BASE_URL}/api/grade/speaking`, {
     method: "POST",
@@ -162,7 +162,8 @@ export async function saveImportResult(
 
   if (!overwrite) {
     const snap = await getDoc(ref);
-    if (snap.exists()) {
+    // A pending write is this teacher's own save, still waiting for the connection.
+    if (snap.exists() && !snap.metadata.hasPendingWrites) {
       const err = new Error(
         `Document already exists at ${docPath}. Pass overwrite=true to replace.`,
       );

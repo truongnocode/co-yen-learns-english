@@ -36,7 +36,7 @@ function NameSheet({ onClose }: { onClose: () => void }) {
 
 /** «Của em»: cây thông treo điểm các đề đã nộp, nhật ký kèm lời cô, số liệu học và bạn đồng hành. */
 export default function ProgressPage() {
-  const { user, profile } = useAuth();
+  const { user, profile, loading: authLoading } = useAuth();
   const [rename, setRename] = useState(false);
   const [all, setAll] = useState(false);
   const progressQuery = useQuery({ queryKey: ['progress', user?.uid], queryFn: () => getProgress(user!.uid), enabled: !!user, staleTime: 60_000 });
@@ -45,6 +45,7 @@ export default function ProgressPage() {
   const recent = subs.slice(0, 12);
   const { data: reviews = {} } = useQuery({ queryKey: ['my-reviews', user?.uid, recent.map(s => s.id).join()], queryFn: () => loadMyReviews(recent.map(s => s.id)), enabled: recent.length > 0, staleTime: 60_000 });
   const { data: pet } = useQuery({ queryKey: ['pet', user?.uid], queryFn: () => getPetData(user!.uid), enabled: !!user });
+  if (!user && !authLoading) return <PageShell><div className="nx-wait"><p role="alert">Chưa kết nối được. Em kiểm tra mạng rồi tải lại trang nhé.</p><button type="button" className="go mt-5" onClick={() => window.location.reload()}>Tải lại</button></div></PageShell>;
   if (!user || progressQuery.isLoading || subsQuery.isLoading) return <PageShell><Waiting>Đang trang trí cây thông…</Waiting></PageShell>;
 
   const progress = progressQuery.data;
@@ -77,8 +78,8 @@ export default function ProgressPage() {
           <p className="tree__cap">{hung.length >= SPOTS.length ? 'Cây thông đã đầy quả châu!' : hung.length ? 'Nộp thêm đề để treo thêm quả châu.' : 'Mỗi đề em nộp là một quả châu.'}</p>
         </div>
         <div>
-          <p className="statline">{subs.length ? <>Em đã nộp <b>{subs.length} đề</b>{average !== null && <>, điểm trung bình <b>{vnNumber(average)}</b></>}. </> : <>Em chưa nộp đề nào. </>}Em biết <b>{progress?.wordsLearned?.length ?? 0} từ</b>, làm <b>{progress?.quizzesDone ?? 0} bài tập</b>, được <b>{progress ? calcXP(progress) : 0} điểm</b>.</p>
-          {subsQuery.isError && <p className="dim mt-3" role="alert">Chưa tải được bài đã nộp. Em mở lại trang nhé.</p>}
+          <p className="statline">{!subsQuery.data ? null : subs.length ? <>Em đã nộp <b>{subs.length} đề</b>{average !== null && <>, điểm trung bình <b>{vnNumber(average)}</b></>}. </> : <>Em chưa nộp đề nào. </>}{progress && <>Em biết <b>{progress.wordsLearned?.length ?? 0} từ</b>, làm <b>{progress.quizzesDone ?? 0} bài tập</b>, được <b>{calcXP(progress)} điểm</b>.</>}</p>
+          {(subsQuery.isError || progressQuery.isError) && <p className="dim mt-3" role="alert">Chưa tải được hết bài của em. Em kiểm tra mạng rồi mở lại trang nhé.</p>}
           {diary.length > 0 && <div className="tl">
             {diary.slice(0, all ? 60 : 5).map(row => <div className="tl__i" key={row.key}>
               <span className="sc num">{row.score}</span>{row.to ? <Link to={row.to}><b>{row.title}</b></Link> : <b>{row.title}</b>}

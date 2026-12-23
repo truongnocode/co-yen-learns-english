@@ -28,7 +28,7 @@ const Grade10VocabPage = () => {
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   useEffect(() => {
-    loadGrade10Vocab().then(setData).finally(() => setLoading(false));
+    loadGrade10Vocab().then(setData).catch(() => { /* báo «Không có dữ liệu» */ }).finally(() => setLoading(false));
   }, []);
   useScrollTop(`${selectedTopic}:${current}:${finished}`);
 

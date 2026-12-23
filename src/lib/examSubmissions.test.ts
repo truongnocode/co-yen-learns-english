@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { hasSubmissionReceipt, resendPendingSubmissions, sendExamSubmission, sendExamProgress, queueExamProgress, type ExamSubmission } from './examSubmissions';
-const mock = vi.hoisted(() => ({ read: vi.fn(), write: vi.fn(), transaction: vi.fn() }));
+import { hasSubmissionReceipt, loadSubmissionPage, resendPendingSubmissions, sendExamSubmission, sendExamProgress, queueExamProgress, type ExamSubmission } from './examSubmissions';
+const mock = vi.hoisted(() => ({ read: vi.fn(), write: vi.fn(), transaction: vi.fn(), list: vi.fn() }));
 vi.mock('./firebase', () => ({ db: {} }));
 vi.mock('firebase/firestore', () => ({
-  onSnapshot: vi.fn(), collection: vi.fn(), doc: vi.fn((...args) => args.slice(1).join('/')), getDoc: vi.fn(), getDocs: vi.fn(), limit: vi.fn(), orderBy: vi.fn(), query: vi.fn(), startAfter: vi.fn(), setDoc: vi.fn(), serverTimestamp: () => 'SERVER_TIME',
+  onSnapshot: vi.fn(), collection: vi.fn(), doc: vi.fn((...args) => args.slice(1).join('/')), getDoc: vi.fn(), getDocs: async () => ({ docs: [], size: 0 }), getDocsFromServer: mock.list, limit: vi.fn(), orderBy: vi.fn(), query: vi.fn(), startAfter: vi.fn(), setDoc: vi.fn(), serverTimestamp: () => 'SERVER_TIME',
   runTransaction: (...args: unknown[]) => mock.transaction(...args),
 }));
 const submission: ExamSubmission = { version: 1, uid: 'owner', studentName: 'Test Student', className: '6A1', grade: 6, examId: 'paper', examTitle: 'Paper', mode: 'test', startedAt: 1, finishedAt: 2, correct: 0, total: 0, manual: 1, score: 0, questions: [{ id: 'q1', number: '1', section: 'Writing', prompt: 'Write', context: '', options: [], answer: 'My essay.', expected: [], status: 'manual' }] };
@@ -69,5 +69,15 @@ describe('persistent idempotent exam delivery', () => {
     await expect(sendExamSubmission('attempt-conflict', submission)).rejects.toThrow('phiên đăng nhập khác');
     expect(mock.write).not.toHaveBeenCalled();
     expect(hasSubmissionReceipt('owner', 'attempt-conflict')).toBe(false);
+  });
+});
+describe('the list of papers for the teacher', () => {
+  it('fails offline instead of telling the teacher that nobody handed in anything', async () => {
+    mock.list.mockRejectedValueOnce(Object.assign(new Error('Failed to get documents from server.'), { code: 'unavailable' }));
+    await expect(loadSubmissionPage()).rejects.toMatchObject({ code: 'unavailable' });
+  });
+  it('reads a page of papers from the server', async () => {
+    mock.list.mockResolvedValueOnce({ docs: [{ id: 'a', data: () => submission }], size: 1 });
+    await expect(loadSubmissionPage()).resolves.toMatchObject({ rows: [{ id: 'a', studentName: 'Test Student' }], hasMore: false });
   });
 });

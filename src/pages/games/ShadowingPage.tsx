@@ -2,15 +2,16 @@ import { useState, useEffect, useRef } from "react";
 import { useParams } from "react-router-dom";
 import { ChevronRight, Mic, Sparkles, Square, Volume2 } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
-import type { VocabItem } from "@/data/types";
+import { bookGrade, type VocabItem } from "@/data/types";
 import { speakUS } from "@/lib/tts";
 import { startRecording, stopRecording, isRecordingSupported, getAudioUrl } from "@/lib/recorder";
 import { SpeakingFeedback } from "@/components/SpeakingFeedback";
 import { gradeSpeaking, type SpeakingVerdict } from "@/lib/api-client";
 import { useAuth } from "@/contexts/AuthContext";
 import { useToast } from "@/hooks/use-toast";
+import { within } from "@/lib/within";
 import { Bear, Say, orn } from "@/noel/ui";
-import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
+import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -44,12 +45,22 @@ const ShadowingPage = () => {
   const [verdict, setVerdict] = useState<SpeakingVerdict | null>(null);
   const [scoring, setScoring] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  /** Changes with every new recording or sentence, so that a late verdict is not shown for the wrong one. */
+  const take = useRef(0);
+  const starting = useRef(false);
+  const left = useRef(false);
   const { user } = useAuth();
   const { toast } = useToast();
 
+  // Leaving the page turns the microphone off.
+  useEffect(() => {
+    left.current = false;
+    return () => { left.current = true; stopRecording().catch(() => {}); };
+  }, []);
+
   // Build sentences from vocabulary
   useEffect(() => {
-    loadSGKData(grade).then((data) => {
+    loadSGKData(bookGrade(grade)).then((data) => {
       const items: { en: string; vi: string }[] = [];
       Object.values(data.units).forEach((u) => {
         u.vocabulary.forEach((v: VocabItem) => items.push({ en: v.en, vi: v.vi }));
@@ -65,7 +76,7 @@ const ShadowingPage = () => {
         });
       }
       setSentences(phrases.slice(0, 8));
-    }).finally(() => setLoading(false));
+    }).catch(() => { /* báo ở dưới */ }).finally(() => setLoading(false));
   }, [grade]);
 
   const speak = () => {
@@ -74,7 +85,7 @@ const ShadowingPage = () => {
 
   const handleRecord = async () => {
     if (!isRecordingSupported()) {
-      alert("Trình duyệt không hỗ trợ ghi âm. Hãy dùng Chrome hoặc Safari.");
+      toast({ title: "Máy này chưa thu âm được", description: "Em đọc to theo cô rồi bấm sang câu tiếp nhé." });
       return;
     }
     if (recording) {
@@ -82,11 +93,27 @@ const ShadowingPage = () => {
       setRecording(false);
       setRecordingBlob(blob);
       setRecordingUrl(getAudioUrl(blob));
-    } else {
+    } else if (!starting.current) {
+      // A second tap while the browser asks for the microphone would open it twice and leave one on.
+      starting.current = true;
       setRecordingUrl(null);
       setRecordingBlob(null);
       setVerdict(null);
-      await startRecording();
+      setScoring(false);
+      take.current++;
+      try {
+        await startRecording();
+      } catch {
+        toast({
+          variant: "destructive",
+          title: "Chưa thu âm được",
+          description: "Em cho phép trang này dùng micro rồi bấm lại nhé.",
+        });
+        return;
+      } finally {
+        starting.current = false;
+      }
+      if (left.current) { stopRecording().catch(() => {}); return; }
       setRecording(true);
       // Auto-play the sentence while recording
       speak();
@@ -105,23 +132,26 @@ const ShadowingPage = () => {
     }
     const target = sentences[current]?.en;
     if (!target) return;
+    const mine = take.current;
     setScoring(true);
     setVerdict(null);
     try {
-      const v = await gradeSpeaking(recordingBlob, target);
-      setVerdict(v);
-    } catch (e) {
-      toast({
+      const v = await within(gradeSpeaking(recordingBlob, target), 60_000);
+      if (mine === take.current) setVerdict(v);
+    } catch {
+      if (mine === take.current) toast({
         variant: "destructive",
         title: "Chấm điểm thất bại",
-        description: (e as Error).message,
+        description: "Em kiểm tra mạng rồi thử lại sau ít phút nhé.",
       });
     } finally {
-      setScoring(false);
+      if (mine === take.current) setScoring(false);
     }
   };
 
   const nextSentence = () => {
+    take.current++;
+    setScoring(false);
     if (current < sentences.length - 1) {
       setCurrent((c) => c + 1);
       setPhase("listen");
@@ -144,6 +174,7 @@ const ShadowingPage = () => {
   const showText = phase === "mumble" || phase === "shadow";
 
   if (loading) return <LoadingPage />;
+  if (!sentences.length) return <LostPage title="Chưa mở được bài này. Em kiểm tra mạng, hoặc chọn bài khác nhé." />;
 
   if (phase === "done") return (
     <LearnPage title="Luyện nói theo">

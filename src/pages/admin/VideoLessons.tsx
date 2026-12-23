@@ -4,6 +4,7 @@ import { Loader2, Upload } from "lucide-react";
 import { TeacherBar } from "@/components/admin/teacherUi";
 import { useToast } from "@/hooks/use-toast";
 import { importVideoLesson, listVideoLessons, type VideoLesson } from "@/lib/videoLessons";
+import { NoAnswerError, saveProblem, within } from "@/lib/within";
 
 function sourceLabel(source: VideoLesson["source"]) {
   if (source === "caption") return "Phụ đề chuẩn";
@@ -23,11 +24,11 @@ export default function VideoLessonsAdminPage() {
     setLoading(true);
     try {
       setLessons(await listVideoLessons());
-    } catch (e) {
+    } catch {
       toast({
         variant: "destructive",
         title: "Không tải được bài video",
-        description: (e as Error).message,
+        description: "Kiểm tra mạng rồi mở lại trang nhé.",
       });
     } finally {
       setLoading(false);
@@ -50,17 +51,20 @@ export default function VideoLessonsAdminPage() {
       let okCount = 0;
       let lastId: string | null = null;
       const errors: string[] = [];
+      let offline = false;
       for (const lesson of lessons) {
         try {
-          lastId = await importVideoLesson(lesson as Parameters<typeof importVideoLesson>[0]);
+          lastId = await within(importVideoLesson(lesson as Parameters<typeof importVideoLesson>[0]));
           okCount++;
         } catch (e) {
-          errors.push(`${lesson?.videoId ?? lesson?.title ?? "?"}: ${(e as Error).message}`);
+          errors.push(`${lesson?.videoId ?? lesson?.title ?? "?"}: ${saveProblem(e)}`);
+          offline = e instanceof NoAnswerError;
+          if (offline) break; // các bài sau cũng sẽ phải chờ
         }
       }
       setLastCreatedId(lastId);
-      await refresh();
       if (okCount > 0) {
+        if (!offline) await refresh(); // mất mạng thì danh sách tải về thiếu bài
         toast({
           title: `Đã nhập ${okCount}/${lessons.length} bài học`,
           description: errors.length ? `Lỗi ${errors.length} bài: ${errors.slice(0, 2).join("; ")}` : "Tất cả bài đã sẵn sàng cho học sinh.",

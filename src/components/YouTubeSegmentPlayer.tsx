@@ -1,5 +1,6 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
+import { SERVER_WAIT_MS } from "@/lib/within";
 import "@/pages/learn.css";
 
 interface Segment {
@@ -70,6 +71,8 @@ function loadYouTubeApi(): Promise<void> {
       const tag = document.createElement("script");
       tag.src = "https://www.youtube.com/iframe_api";
       tag.async = true;
+      // Let the next lesson try again instead of waiting for a script that never came.
+      tag.onerror = () => { tag.remove(); youtubeApiPromise = null; };
       document.head.appendChild(tag);
     }
   });
@@ -99,6 +102,7 @@ const YouTubeSegmentPlayer = forwardRef<YouTubeSegmentPlayerHandle, YouTubeSegme
     const playerRef = useRef<YTPlayer | null>(null);
     const timerRef = useRef<ReturnType<typeof setInterval> | number | null>(null);
     const [ready, setReady] = useState(false);
+    const [late, setLate] = useState(false);
 
     const clearTimer = () => {
       if (timerRef.current) clearInterval(timerRef.current);
@@ -108,6 +112,8 @@ const YouTubeSegmentPlayer = forwardRef<YouTubeSegmentPlayerHandle, YouTubeSegme
     useEffect(() => {
       let cancelled = false;
       setReady(false);
+      setLate(false);
+      const lateTimer = setTimeout(() => setLate(true), SERVER_WAIT_MS);
 
       loadYouTubeApi().then(() => {
         if (cancelled || !hostRef.current || !window.YT?.Player) return;
@@ -144,6 +150,7 @@ const YouTubeSegmentPlayer = forwardRef<YouTubeSegmentPlayerHandle, YouTubeSegme
 
       return () => {
         cancelled = true;
+        clearTimeout(lateTimer);
         clearTimer();
         playerRef.current?.destroy();
         playerRef.current = null;
@@ -216,7 +223,7 @@ const YouTubeSegmentPlayer = forwardRef<YouTubeSegmentPlayerHandle, YouTubeSegme
         <div className="pointer-events-none">
           <div ref={hostRef} style={{ width: "100%", height: "100%" }} />
         </div>
-        {!ready && <div className="lp-yt__wait">Đang tải video…</div>}
+        {!ready && <div className="lp-yt__wait">{late ? "Chưa tải được video. Em kiểm tra mạng rồi mở lại bài nhé." : "Đang tải video…"}</div>}
       </div>
     );
   },

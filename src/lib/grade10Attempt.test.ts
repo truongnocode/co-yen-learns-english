@@ -15,8 +15,10 @@ describe('grade 10 content matching', () => {
     const key = grade10AttemptKey('test1', identity);
     const attempt = { ...newGrade10Attempt(2, identity), current: 1, userAnswers: [0, null] };
     localStorage.setItem(key, JSON.stringify({ signature: 'abc123', attempt }));
-    expect(restoreGrade10Attempt(key, 'v2:changed-order', [['A', 'B'], ['C', 'D']], 0)).toEqual(attempt);
+    expect(restoreGrade10Attempt(key, ['v2:changed-order'], [['A', 'B'], ['C', 'D']], 0)).toEqual(attempt);
     localStorage.setItem(key, JSON.stringify({ signature: 'v2:different-content', attempt }));
-    expect(restoreGrade10Attempt(key, 'v2:changed-order', [['A', 'B'], ['C', 'D']], 0)).toBeNull();
+    expect(restoreGrade10Attempt(key, ['v2:changed-order'], [['A', 'B'], ['C', 'D']], 0)).toBeNull();
+    // The paper got a better picture: its questions are the same.
+    expect(restoreGrade10Attempt(key, ['v2:changed-order', 'v2:different-content'], [['A', 'B'], ['C', 'D']], 0)).toEqual(attempt);
   });
 });

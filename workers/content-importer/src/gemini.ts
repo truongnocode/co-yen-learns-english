@@ -15,7 +15,8 @@
 import { z, type ZodTypeAny } from "zod";
 import { zodToJsonSchema } from "zod-to-json-schema";
 
-const GEMINI_MODEL = "gemini-2.5-flash";
+// Google shut gemini-2.5-flash down on 2026-12-01 and routes its requests here.
+const GEMINI_MODEL = "gemini-3.5-flash-lite";
 const FILES_UPLOAD_URL = "https://generativelanguage.googleapis.com/upload/v1beta/files";
 const GENERATE_URL = (model: string) =>
   `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;

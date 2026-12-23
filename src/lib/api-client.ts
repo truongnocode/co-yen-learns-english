@@ -98,7 +98,9 @@ export async function gradeSpeaking(
   targetText: string,
 ): Promise<SpeakingVerdict> {
   const form = new FormData();
-  form.append("audio", audio, audio.type.includes("mp4") ? "speech.m4a" : "speech.webm");
+  // Safari before 18.4 records MP4. Gemini's list of audio types names that audio/m4a, not audio/mp4.
+  const mp4 = audio.type.includes("mp4");
+  form.append("audio", mp4 ? new Blob([audio], { type: "audio/m4a" }) : audio, mp4 ? "speech.m4a" : "speech.webm");
   form.append("target", targetText);
   const res = await fetch(`${BASE_URL}/api/grade/speaking`, {
     method: "POST",

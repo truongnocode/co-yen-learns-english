@@ -73,6 +73,10 @@ await check('another pupil cannot alter public summary', 403, await request(`${b
 await check('owner cannot forge a different public score', 403, await request(`${base}:commit`, owner.idToken, 'POST', { writes: [write(publicPath, { ...publicSummary, score: 0 })] }));
 await check('private answers cannot be added to public projection', 403, await request(`${base}:commit`, owner.idToken, 'POST', { writes: [write(publicPath, { ...publicSummary, questions: submission.questions })] }));
 await check('owner cannot publish a result without a source paper', 403, await request(`${base}:commit`, owner.idToken, 'POST', { writes: [write(`exam_leaderboard/codex-missing-${crypto.randomUUID()}`, publicSummary)] }));
+const hiddenPath = publicPath.replace('exam_leaderboard/', 'exam_leaderboard_hidden/');
+await check('pupil cannot take a result off the rankings', 403, await request(`${base}:commit`, owner.idToken, 'POST', { writes: [write(hiddenPath, { hiddenBy: 'truongnq.vie@gmail.com' }, 'hiddenAt')] }));
+await check('pupil cannot delete own public summary', 403, await request(`${base}:commit`, owner.idToken, 'POST', { writes: [{ delete: `${documentBase}/${publicPath}` }] }));
+await check('pupil cannot read what the teacher took off', 403, await request(`${base}/${hiddenPath}`, owner.idToken));
 await check('signed-out visitor cannot read answers behind public ranking', 403, await request(`${base}/${draftPath}`, null));
 await mkdir('tmp/exam-results', { recursive: true });
 await writeFile('tmp/exam-results/permissions-smoke.json', JSON.stringify({ at: new Date().toISOString(), project, submissionId: id, draftPath, results }, null, 2));

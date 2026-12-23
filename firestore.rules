@@ -12,6 +12,7 @@ service cloud.firestore {
     }
     function isAdmin() {
       return isSignedIn()
+        && request.auth.token.email_verified == true
         && request.auth.token.email in ["truongnq.vie@gmail.com", "buiyen.701@gmail.com"];
     }
 
@@ -167,8 +168,22 @@ service cloud.firestore {
           && target.mode == source.mode && target.score == source.score
           && target.finishedAt == source.finishedAt;
       }
-      allow create, update: if matchesFinalSnapshot();
-      allow delete: if false;
+      // existsAfter: hiện lại = xoá dấu gỡ và ghi lại điểm trong cùng một giao dịch.
+      allow create, update: if matchesFinalSnapshot()
+        && !existsAfter(/databases/$(database)/documents/exam_leaderboard_hidden/$(submissionId));
+      allow delete: if isAdmin();
+    }
+
+    // Kết quả cô đã gỡ khỏi bảng xếp hạng (tên giả, tên xúc phạm). Chỉ gỡ được bài
+    // đã nộp: dấu gỡ trên bài đang làm sẽ làm hỏng lần nộp của học sinh.
+    match /exam_leaderboard_hidden/{submissionId} {
+      allow read, delete: if isAdmin();
+      allow create: if isAdmin()
+        && request.resource.data.keys().hasOnly(['hiddenAt', 'hiddenBy'])
+        && request.resource.data.hiddenAt == request.time
+        && request.resource.data.hiddenBy == request.auth.token.email
+        && get(/databases/$(database)/documents/exam_submissions/$(submissionId)).data.get('state', 'submitted') == 'submitted';
+      allow update: if false;
     }
 
     // Lời cô dặn từng khối lớp, hiện trên «Đường đi» của học sinh khối đó.

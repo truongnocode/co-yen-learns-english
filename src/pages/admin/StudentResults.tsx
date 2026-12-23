@@ -1,8 +1,11 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useAuth } from '@/contexts/AuthContext';
 import { isDraftSubmission, watchSubmission, loadSubmissionPage, loadTeacherReview, saveTeacherReview, type SubmissionRecord, type TeacherReview } from '@/lib/examSubmissions';
+import { publicExamResult, type LeaderboardEntry } from '@/lib/examLeaderboard';
+import { hideResult, isHiddenResult, showResult } from '@/lib/examLeaderboardStore';
 import { classLabel, examName, pupilKey } from '@/lib/teacherData';
 import { announceReview } from '@/components/admin/teacherContext';
 import { saveProblem, within } from '@/lib/within';
@@ -61,6 +64,30 @@ export default function StudentResults() {
   </>;
 }
 
+/** Gỡ một kết quả khỏi bảng xếp hạng công khai (tên giả, tên xúc phạm), hoặc cho hiện lại. */
+function RankingSwitch({ id, entry }: { id: string; entry: LeaderboardEntry }) {
+  const { user } = useAuth();
+  const client = useQueryClient();
+  const [busy, setBusy] = useState(false);
+  const [failure, setFailure] = useState('');
+  const key = ['leaderboard-hidden', id];
+  // Không đọc được (luật mới chưa đăng, mất mạng) thì coi như chưa gỡ: gỡ thêm lần nữa vẫn đúng.
+  const { data: hidden = false, isFetching } = useQuery({ queryKey: key, queryFn: () => within(isHiddenResult(id)), retry: false, refetchOnWindowFocus: false, refetchOnReconnect: false });
+  async function change() {
+    setBusy(true); setFailure('');
+    const work = hidden ? showResult(id, entry) : hideResult(id, user?.email ?? '');
+    // Xong muộn thì nút vẫn đổi theo. Bỏ bản đã nhớ của bảng xếp hạng để cô mở ra là thấy ngay.
+    try { await within(work.then(() => { setFailure(''); client.setQueryData(key, !hidden); client.removeQueries({ queryKey: ['exam-leaderboard', entry.grade] }); })); }
+    catch (error) { setFailure(`${hidden ? 'Chưa cho hiện lại được.' : 'Chưa gỡ được.'} ${saveProblem(error)}`); }
+    finally { setBusy(false); }
+  }
+  return <div className="mt-4">
+    <button type="button" className="ghost" disabled={busy || isFetching} onClick={() => void change()}>{hidden ? 'Cho hiện lại trên bảng xếp hạng' : 'Gỡ khỏi bảng xếp hạng'}</button>
+    {hidden && <p role="status" className="dim adm-words">Các bạn không còn thấy kết quả này trên bảng xếp hạng.</p>}
+    {failure && <p role="alert" className="adm-alert">{failure}</p>}
+  </div>;
+}
+
 export function StudentResultDetail() {
   const { resultId } = useParams();
   const { user } = useAuth();
@@ -91,6 +118,7 @@ export function StudentResultDetail() {
     finally { setSaving(false); }
   }
   const draft = !!row && isDraftSubmission(row);
+  const ranked = row && publicExamResult(row);
   const questions = row ? row.questions.filter(q => !onlyWrong || q.status === 'incorrect') : [];
   const back = () => { if ((window.history.state?.idx ?? 0) > 0) navigate(-1); else navigate('/admin/results'); };
   return <>
@@ -101,6 +129,7 @@ export function StudentResultDetail() {
       <h1 className="t-name"><Link className="adm-plain" to={`/admin/students/${encodeURIComponent(pupilKey(row))}`}>{row.studentName}</Link></h1>
       <p className="t-say" style={{ fontSize: '1.4rem', marginTop: 10 }}>{draft ? 'Điểm tạm tính' : 'Điểm tự động'}: {vnNumber(row.score)}/10 · Đúng {row.correct}/{row.total}</p>
       <p className="dim adm-strong mt-2"><b className={draft ? 'st-me' : 'st-ok'}>{draft ? `Đang làm dở · ${row.answered ?? 0}/${row.questions.length} câu / bài` : 'Đã nộp'}</b> · {whenText(row.finishedAt)} · {duration(row.startedAt, row.finishedAt)} · {row.mode === 'test' ? 'Kiểm tra' : 'Luyện tập, xem đáp án ngay'}</p>
+      {ranked && <RankingSwitch key={row.id} id={row.id} entry={ranked} />}
       <div className="t-two">
         <div>
           <h2>Bài làm<small>{row.questions.length} câu</small></h2>

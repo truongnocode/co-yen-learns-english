@@ -90,19 +90,20 @@ function writeFinal(id: string, submission: ExamSubmission, triedIds: string[] =
     }
     const ref = doc(db, 'exam_submissions', id);
     const existing = await transaction.get(ref);
-    let final = submission;
     if (existing.exists()) {
       // Only a teacher's account gets here: for anyone else the rules refuse to read another account's paper.
       if (existing.data().uid !== submission.uid) throw new OtherAccountError();
-      if (!isDraftSubmission(existing.data())) final = existing.data() as ExamSubmission;
-      else if ((existing.data().revision ?? 0) >= (submission.revision ?? 0)) throw new Error('Có tiến trình mới hơn. Hãy tải lại bài trước khi nộp.');
+      // It was ranked in the transaction that finished it. If it is not ranked now, the teacher took it off: the
+      // rules would refuse it, and that would send the paper out again under a second id.
+      if (!isDraftSubmission(existing.data())) return existing.data() as StudentIdentity;
+      if ((existing.data().revision ?? 0) >= (submission.revision ?? 0)) throw new Error('Có tiến trình mới hơn. Hãy tải lại bài trước khi nộp.');
     }
     // Another tab was refused in the meantime and took the second id.
     if (secondIdOf(id)) throw new Error('second id');
-    if (!existing.exists() || isDraftSubmission(existing.data())) transaction.set(ref, { ...submission, receivedAt: serverTimestamp() });
-    const publicResult = publicExamResult(final);
+    transaction.set(ref, { ...submission, receivedAt: serverTimestamp() });
+    const publicResult = publicExamResult(submission);
     if (publicResult) transaction.set(doc(db, 'exam_leaderboard', id), publicResult);
-    return final;
+    return submission;
   });
 }
 /**

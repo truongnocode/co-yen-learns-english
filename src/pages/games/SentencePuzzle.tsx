@@ -4,7 +4,7 @@ import { Volume2 } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
 import { speakUS } from "@/lib/tts";
 import { sentencesOf, splitSentence } from "@/lib/sentences";
-import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
+import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
 
 const TILE_COLORS = ["", "lp-tile--pink", "lp-tile--gold", "lp-tile--violet", "lp-tile--pine"];
 
@@ -52,7 +52,7 @@ const SentencePuzzle = () => {
       const sentences = sentencesOf(data);
       setPool(sentences);
       setPuzzles(pick(sentences));
-    }).finally(() => setLoading(false));
+    }).catch(() => { /* báo ở dưới */ }).finally(() => setLoading(false));
   }, [grade]);
 
   useEffect(() => {
@@ -93,6 +93,7 @@ const SentencePuzzle = () => {
   };
 
   if (loading) return <LoadingPage />;
+  if (!puzzles.length) return <LostPage title="Chưa mở được bài này. Em kiểm tra mạng, hoặc chọn bài khác nhé." />;
 
   const p = puzzles[current];
 

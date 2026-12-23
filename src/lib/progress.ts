@@ -94,7 +94,9 @@ export const updateUserProfile = async (
 export const getProgress = async (uid: string): Promise<UserProgress> => {
   const snap = await getDoc(doc(db, "progress", uid));
   if (snap.exists()) return snap.data() as UserProgress;
-  await setDoc(doc(db, "progress", uid), defaultProgress);
+  // Not awaited: offline it would never settle. Firestore sends writes in the order they were made,
+  // so an update made after this one still finds the document.
+  void setDoc(doc(db, "progress", uid), defaultProgress).catch(() => {});
   return defaultProgress;
 };
 
@@ -106,11 +108,16 @@ export const saveQuizResult = async (
   total: number
 ) => {
   const ref = doc(db, "progress", uid);
-  const snap = await getDoc(ref);
+  const entry = { date: new Date().toISOString(), grade, unit, score, total };
+  const snap = await getDoc(ref).catch(() => null);
+  if (!snap) {
+    // Offline the document cannot be read. Queue the result all the same, only without the high score.
+    await updateDoc(ref, { quizzesDone: increment(1), quizHistory: arrayUnion(entry) });
+    return;
+  }
   const current = snap.exists() ? (snap.data() as UserProgress) : defaultProgress;
 
   const newHighScore = Math.max(current.highScore, Math.round((score / total) * 100));
-  const entry = { date: new Date().toISOString(), grade, unit, score, total };
 
   if (snap.exists()) {
     await updateDoc(ref, {

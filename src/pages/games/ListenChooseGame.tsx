@@ -4,7 +4,7 @@ import { Volume2 } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
 import type { VocabItem } from "@/data/types";
 import { speakUS } from "@/lib/tts";
-import { Answers, Bulbs, EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
+import { Answers, Bulbs, EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -45,7 +45,7 @@ const ListenChooseGame = () => {
         return { word, options, correctIdx: options.indexOf(word.vi) };
       });
       setQuestions(qs);
-    }).finally(() => setLoading(false));
+    }).catch(() => { /* báo ở dưới */ }).finally(() => setLoading(false));
   }, [grade]);
 
   // Auto-speak
@@ -66,6 +66,7 @@ const ListenChooseGame = () => {
   };
 
   if (loading) return <LoadingPage />;
+  if (!questions.length) return <LostPage title="Chưa mở được bài này. Em kiểm tra mạng, hoặc chọn bài khác nhé." />;
 
   const q = questions[current];
 

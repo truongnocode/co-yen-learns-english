@@ -51,6 +51,7 @@ export default function Grade10WritingPage() {
   useEffect(() => {
     loadGrade10Writing()
       .then(setData)
+      .catch(() => { /* báo «Chưa có bài viết nào» */ })
       .finally(() => setLoading(false));
   }, []);
   useScrollTop(active);

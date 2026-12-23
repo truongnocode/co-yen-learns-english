@@ -14,7 +14,7 @@ import QuizSettingsBar, { type ReviewMode } from "@/components/QuizSettingsBar";
 import CountdownTimer from "@/components/CountdownTimer";
 import ReviewAllAnswers from "@/components/ReviewAllAnswers";
 import PageBack from "@/components/PageBack";
-import { Answers, LoadingPage, QuizScreen, SettingsButton } from "./learnParts";
+import { Answers, LoadingPage, LostPage, QuizScreen, SettingsButton } from "./learnParts";
 
 const DynamicTestPage = () => {
   const { user, profile } = useAuth();
@@ -36,7 +36,7 @@ const DynamicTestPage = () => {
   const [timeLimit, setTimeLimit] = useState(0);
 
   useEffect(() => {
-    loadSGKData(grade).then(setData).finally(() => setLoading(false));
+    loadSGKData(grade).then(setData).catch(() => { /* báo ở dưới */ }).finally(() => setLoading(false));
   }, [grade]);
 
   const unitKeys = data ? Object.keys(data.units) : [];
@@ -61,8 +61,9 @@ const DynamicTestPage = () => {
     setFinished(true);
     if (user) {
       const finalScore = currentAnswers.filter((a, i) => a === questions[i]?.ans).length;
-      saveQuizResult(user.uid, grade, "dynamic", finalScore, questions.length);
-      getProgress(user.uid).then(p => completeDailyTask(user.uid, "quizDone", p)).catch(() => {});
+      // One after the other: for a new pupil getProgress would otherwise write an empty document over the result.
+      saveQuizResult(user.uid, grade, "dynamic", finalScore, questions.length)
+        .then(() => getProgress(user.uid)).then(p => completeDailyTask(user.uid, "quizDone", p)).catch(() => {});
     }
   }, [user, questions, grade]);
 
@@ -96,8 +97,8 @@ const DynamicTestPage = () => {
     setFinished(true);
     if (user) {
       const finalScore = answers.filter((a, i) => a === questions[i]?.ans).length;
-      saveQuizResult(user.uid, grade, "dynamic", finalScore, questions.length);
-      getProgress(user.uid).then(p => completeDailyTask(user.uid, "quizDone", p)).catch(() => {});
+      saveQuizResult(user.uid, grade, "dynamic", finalScore, questions.length)
+        .then(() => getProgress(user.uid)).then(p => completeDailyTask(user.uid, "quizDone", p)).catch(() => {});
     }
   }, [user, answers, questions, grade]);
 
@@ -112,6 +113,7 @@ const DynamicTestPage = () => {
   };
 
   if (loading) return <LoadingPage />;
+  if (!data) return <LostPage title="Chưa mở được bài này. Em kiểm tra mạng, hoặc chọn bài khác nhé." />;
 
   // ─── Đang làm: mỗi màn một câu ───
   const q = questions[current];

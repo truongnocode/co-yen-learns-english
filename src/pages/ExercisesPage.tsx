@@ -30,7 +30,7 @@ const ExercisesPage = () => {
     loadSGKData(grade).then(data => {
       const u = data.units[unitKey!];
       if (u) { setUnit(u); setAnswers(new Array(u.exercises.length).fill(null)); }
-    }).finally(() => setLoading(false));
+    }).catch(() => { /* báo «Không tìm thấy bài học» */ }).finally(() => setLoading(false));
   }, [grade, unitKey]);
 
   const exercises = useMemo(() => unit?.exercises || [], [unit]);
@@ -46,8 +46,9 @@ const ExercisesPage = () => {
     setFinished(true);
     if (user) {
       const finalScore = currentAnswers.filter((a, i) => a === exercises[i]?.ans).length;
-      saveQuizResult(user.uid, grade, unitKey!, finalScore, exercises.length);
-      getProgress(user.uid).then(p => completeDailyTask(user.uid, "quizDone", p)).catch(() => {});
+      // One after the other: for a new pupil getProgress would otherwise write an empty document over the result.
+      saveQuizResult(user.uid, grade, unitKey!, finalScore, exercises.length)
+        .then(() => getProgress(user.uid)).then(p => completeDailyTask(user.uid, "quizDone", p)).catch(() => {});
     }
   }, [user, exercises, grade, unitKey]);
 
@@ -55,8 +56,8 @@ const ExercisesPage = () => {
     setFinished(true);
     if (user) {
       const finalScore = answers.filter((a, i) => a === exercises[i]?.ans).length;
-      saveQuizResult(user.uid, grade, unitKey!, finalScore, exercises.length);
-      getProgress(user.uid).then(p => completeDailyTask(user.uid, "quizDone", p)).catch(() => {});
+      saveQuizResult(user.uid, grade, unitKey!, finalScore, exercises.length)
+        .then(() => getProgress(user.uid)).then(p => completeDailyTask(user.uid, "quizDone", p)).catch(() => {});
     }
   }, [user, answers, exercises, grade, unitKey]);
 

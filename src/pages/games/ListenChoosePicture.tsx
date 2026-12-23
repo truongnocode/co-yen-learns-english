@@ -5,7 +5,7 @@ import { loadSGKData } from "@/data/loader";
 import type { VocabItem } from "@/data/types";
 import { filterWithEmoji } from "@/data/emojiMap";
 import { speakUS } from "@/lib/tts";
-import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
+import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
 
 /** Màu bốn ô tranh. */
 const TILES = [["#FFD45E", "#C08300"], ["#8BE6FF", "#2497BC"], ["#FFA3CF", "#CC3D82"], ["#C3AEFF", "#7353DE"]]
@@ -60,6 +60,7 @@ const ListenChoosePicture = () => {
         });
         setQuestions(qs);
       })
+      .catch(() => { /* báo ở dưới */ })
       .finally(() => setLoading(false));
   }, [grade]);
 
@@ -92,6 +93,7 @@ const ListenChoosePicture = () => {
   };
 
   if (loading) return <LoadingPage />;
+  if (!questions.length) return <LostPage title="Chưa mở được bài này. Em kiểm tra mạng, hoặc chọn bài khác nhé." />;
 
   const q = questions[current];
 

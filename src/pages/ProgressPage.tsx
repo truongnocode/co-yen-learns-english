@@ -36,7 +36,7 @@ function NameSheet({ onClose }: { onClose: () => void }) {
 
 /** «Của em»: cây thông treo điểm các đề đã nộp, nhật ký kèm lời cô, số liệu học và bạn đồng hành. */
 export default function ProgressPage() {
-  const { user, profile } = useAuth();
+  const { user, profile, loading: authLoading } = useAuth();
   const [rename, setRename] = useState(false);
   const [all, setAll] = useState(false);
   const progressQuery = useQuery({ queryKey: ['progress', user?.uid], queryFn: () => getProgress(user!.uid), enabled: !!user, staleTime: 60_000 });
@@ -45,6 +45,7 @@ export default function ProgressPage() {
   const recent = subs.slice(0, 12);
   const { data: reviews = {} } = useQuery({ queryKey: ['my-reviews', user?.uid, recent.map(s => s.id).join()], queryFn: () => loadMyReviews(recent.map(s => s.id)), enabled: recent.length > 0, staleTime: 60_000 });
   const { data: pet } = useQuery({ queryKey: ['pet', user?.uid], queryFn: () => getPetData(user!.uid), enabled: !!user });
+  if (!user && !authLoading) return <PageShell><div className="nx-wait"><p role="alert">Chưa kết nối được. Em kiểm tra mạng rồi tải lại trang nhé.</p><button type="button" className="go mt-5" onClick={() => window.location.reload()}>Tải lại</button></div></PageShell>;
   if (!user || progressQuery.isLoading || subsQuery.isLoading) return <PageShell><Waiting>Đang trang trí cây thông…</Waiting></PageShell>;
 
   const progress = progressQuery.data;

@@ -8,14 +8,14 @@ import { getDueWords, updateSRS, initSRSItems, type SRSItem } from "@/lib/srs";
 import { wordTypeLabels, type VocabItem } from "@/data/types";
 import { speakUS } from "@/lib/tts";
 import { getEmoji } from "@/data/emojiMap";
-import { doc, updateDoc } from "firebase/firestore";
+import { doc, FieldPath, updateDoc } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import { ORN_COLORS, orn, ornSize } from "@/noel/ui";
-import { Bulbs, EndScreen, LearnPage, LoadingPage } from "./learnParts";
+import { Bulbs, EndScreen, LearnPage, LoadingPage, LostPage } from "./learnParts";
 
 const SRSReviewPage = () => {
   const navigate = useNavigate();
-  const { user, profile } = useAuth();
+  const { user, profile, loading: authLoading } = useAuth();
   const grade = profile?.grade || 6;
 
   const [dueItems, setDueItems] = useState<SRSItem[]>([]);
@@ -24,9 +24,11 @@ const SRSReviewPage = () => {
   const [flipped, setFlipped] = useState(false);
   const [reviewed, setReviewed] = useState(0);
   const [loading, setLoading] = useState(true);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     if (!user) return;
+    setFailed(false);
     Promise.all([getProgress(user.uid), loadSGKData(grade)]).then(async ([progress, data]) => {
       // Build vocab lookup
       const vMap = new Map<string, VocabItem>();
@@ -43,7 +45,7 @@ const SRSReviewPage = () => {
 
       const due = getDueWords(srsData);
       setDueItems(due.slice(0, 20)); // Max 20 per session
-    }).finally(() => setLoading(false));
+    }).catch(() => setFailed(true)).finally(() => setLoading(false));
   }, [user, grade]);
 
   const handleRate = (quality: number) => {
@@ -52,9 +54,8 @@ const SRSReviewPage = () => {
     const updated = updateSRS(item, quality);
 
     // Saved in the background: the next card must not wait for the connection.
-    void updateDoc(doc(db, "progress", user.uid), {
-      [`srsData.${item.word}`]: updated,
-    }).catch(() => {});
+    // FieldPath, not a dotted key: words such as "P.E." contain dots.
+    void updateDoc(doc(db, "progress", user.uid), new FieldPath("srsData", item.word), updated).catch(() => {});
 
     setReviewed((r) => r + 1);
     setFlipped(false);
@@ -66,7 +67,9 @@ const SRSReviewPage = () => {
     }
   };
 
+  if (!user && !authLoading) return <LostPage title="Chưa kết nối được. Em kiểm tra mạng rồi tải lại trang nhé." />;
   if (loading) return <LoadingPage />;
+  if (failed) return <LostPage title="Chưa mở được bài này. Em kiểm tra mạng, hoặc chọn bài khác nhé." />;
 
   const item = current >= 0 ? dueItems[current] : null;
   const vocab = item ? vocabMap.get(item.word) : null;

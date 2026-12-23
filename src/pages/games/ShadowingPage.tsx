@@ -9,8 +9,9 @@ import { SpeakingFeedback } from "@/components/SpeakingFeedback";
 import { gradeSpeaking, type SpeakingVerdict } from "@/lib/api-client";
 import { useAuth } from "@/contexts/AuthContext";
 import { useToast } from "@/hooks/use-toast";
+import { within } from "@/lib/within";
 import { Bear, Say, orn } from "@/noel/ui";
-import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage } from "../learnParts";
+import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -65,7 +66,7 @@ const ShadowingPage = () => {
         });
       }
       setSentences(phrases.slice(0, 8));
-    }).finally(() => setLoading(false));
+    }).catch(() => { /* báo ở dưới */ }).finally(() => setLoading(false));
   }, [grade]);
 
   const speak = () => {
@@ -108,13 +109,13 @@ const ShadowingPage = () => {
     setScoring(true);
     setVerdict(null);
     try {
-      const v = await gradeSpeaking(recordingBlob, target);
+      const v = await within(gradeSpeaking(recordingBlob, target), 60_000);
       setVerdict(v);
-    } catch (e) {
+    } catch {
       toast({
         variant: "destructive",
         title: "Chấm điểm thất bại",
-        description: (e as Error).message,
+        description: "Em kiểm tra mạng rồi thử lại sau ít phút nhé.",
       });
     } finally {
       setScoring(false);
@@ -144,6 +145,7 @@ const ShadowingPage = () => {
   const showText = phase === "mumble" || phase === "shadow";
 
   if (loading) return <LoadingPage />;
+  if (!sentences.length) return <LostPage title="Chưa mở được bài này. Em kiểm tra mạng, hoặc chọn bài khác nhé." />;
 
   if (phase === "done") return (
     <LearnPage title="Luyện nói theo">

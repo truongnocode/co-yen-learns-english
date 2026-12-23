@@ -40,7 +40,7 @@ const Grade10GrammarPage = () => {
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   useEffect(() => {
-    loadGrade10Grammar().then(setData).finally(() => setLoading(false));
+    loadGrade10Grammar().then(setData).catch(() => { /* báo «Không có dữ liệu» */ }).finally(() => setLoading(false));
   }, []);
 
   // Reset timer when topic changes

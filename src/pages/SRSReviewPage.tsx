@@ -5,7 +5,7 @@ import { useAuth } from "@/contexts/AuthContext";
 import { getProgress } from "@/lib/progress";
 import { loadSGKData } from "@/data/loader";
 import { getDueWords, updateSRS, initSRSItems, type SRSItem } from "@/lib/srs";
-import { wordTypeLabels, type VocabItem } from "@/data/types";
+import { bookGrade, wordTypeLabels, type VocabItem } from "@/data/types";
 import { speakUS } from "@/lib/tts";
 import { getEmoji } from "@/data/emojiMap";
 import { doc, FieldPath, updateDoc } from "firebase/firestore";
@@ -29,7 +29,7 @@ const SRSReviewPage = () => {
   useEffect(() => {
     if (!user) return;
     setFailed(false);
-    Promise.all([getProgress(user.uid), loadSGKData(grade)]).then(async ([progress, data]) => {
+    Promise.all([getProgress(user.uid), loadSGKData(bookGrade(grade))]).then(async ([progress, data]) => {
       // Build vocab lookup
       const vMap = new Map<string, VocabItem>();
       Object.values(data.units).forEach((u) => u.vocabulary.forEach((v) => vMap.set(v.en, v)));

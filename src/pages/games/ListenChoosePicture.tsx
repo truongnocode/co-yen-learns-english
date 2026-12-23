@@ -2,7 +2,7 @@ import { useState, useEffect, type CSSProperties } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { Volume2 } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
-import type { VocabItem } from "@/data/types";
+import { bookGrade, type VocabItem } from "@/data/types";
 import { filterWithEmoji } from "@/data/emojiMap";
 import { speakUS } from "@/lib/tts";
 import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
@@ -45,8 +45,7 @@ const ListenChoosePicture = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const effectiveGrade = grade === 10 ? 9 : grade;
-    loadSGKData(effectiveGrade)
+    loadSGKData(bookGrade(grade))
       .then((data) => {
         const allWords: VocabItem[] = [];
         Object.values(data.units).forEach((u) => allWords.push(...u.vocabulary));

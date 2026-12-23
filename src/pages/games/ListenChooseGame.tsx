@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { Volume2 } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
-import type { VocabItem } from "@/data/types";
+import { bookGrade, type VocabItem } from "@/data/types";
 import { speakUS } from "@/lib/tts";
 import { Answers, Bulbs, EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
 
@@ -34,7 +34,7 @@ const ListenChooseGame = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    loadSGKData(grade).then((data) => {
+    loadSGKData(bookGrade(grade)).then((data) => {
       const allWords: VocabItem[] = [];
       Object.values(data.units).forEach((u) => allWords.push(...u.vocabulary));
       const picked = shuffle(allWords).slice(0, 10);

@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback, type CSSProperties } from "react";
 import { useParams } from "react-router-dom";
 import { Timer } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
-import type { VocabItem } from "@/data/types";
+import { bookGrade, type VocabItem } from "@/data/types";
 import { filterWithEmoji } from "@/data/emojiMap";
 import { Pic } from "@/noel/ui";
 import { EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
@@ -44,8 +44,7 @@ const FlashcardMatchGame = () => {
 
   // Load data & build cards
   useEffect(() => {
-    const effectiveGrade = grade === 10 ? 9 : grade;
-    loadSGKData(effectiveGrade)
+    loadSGKData(bookGrade(grade))
       .then((data) => {
         const allWords: VocabItem[] = [];
         Object.values(data.units).forEach((u) => allWords.push(...u.vocabulary));

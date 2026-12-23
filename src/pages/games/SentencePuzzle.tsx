@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { Volume2 } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
+import { bookGrade } from "@/data/types";
 import { speakUS } from "@/lib/tts";
 import { sentencesOf, splitSentence } from "@/lib/sentences";
 import { Bulbs, EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
@@ -48,7 +49,7 @@ const SentencePuzzle = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    loadSGKData(grade).then((data) => {
+    loadSGKData(bookGrade(grade)).then((data) => {
       const sentences = sentencesOf(data);
       setPool(sentences);
       setPuzzles(pick(sentences));

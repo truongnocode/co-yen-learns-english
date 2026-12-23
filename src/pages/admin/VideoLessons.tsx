@@ -24,11 +24,11 @@ export default function VideoLessonsAdminPage() {
     setLoading(true);
     try {
       setLessons(await listVideoLessons());
-    } catch (e) {
+    } catch {
       toast({
         variant: "destructive",
         title: "Không tải được bài video",
-        description: (e as Error).message,
+        description: "Kiểm tra mạng rồi mở lại trang nhé.",
       });
     } finally {
       setLoading(false);

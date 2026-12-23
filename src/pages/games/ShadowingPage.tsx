@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { useParams } from "react-router-dom";
 import { ChevronRight, Mic, Sparkles, Square, Volume2 } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
-import type { VocabItem } from "@/data/types";
+import { bookGrade, type VocabItem } from "@/data/types";
 import { speakUS } from "@/lib/tts";
 import { startRecording, stopRecording, isRecordingSupported, getAudioUrl } from "@/lib/recorder";
 import { SpeakingFeedback } from "@/components/SpeakingFeedback";
@@ -45,12 +45,14 @@ const ShadowingPage = () => {
   const [verdict, setVerdict] = useState<SpeakingVerdict | null>(null);
   const [scoring, setScoring] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  /** Changes with every new recording or sentence, so that a late verdict is not shown for the wrong one. */
+  const take = useRef(0);
   const { user } = useAuth();
   const { toast } = useToast();
 
   // Build sentences from vocabulary
   useEffect(() => {
-    loadSGKData(grade).then((data) => {
+    loadSGKData(bookGrade(grade)).then((data) => {
       const items: { en: string; vi: string }[] = [];
       Object.values(data.units).forEach((u) => {
         u.vocabulary.forEach((v: VocabItem) => items.push({ en: v.en, vi: v.vi }));
@@ -87,7 +89,18 @@ const ShadowingPage = () => {
       setRecordingUrl(null);
       setRecordingBlob(null);
       setVerdict(null);
-      await startRecording();
+      setScoring(false);
+      take.current++;
+      try {
+        await startRecording();
+      } catch {
+        toast({
+          variant: "destructive",
+          title: "Chưa thu âm được",
+          description: "Em cho phép trang này dùng micro rồi bấm lại nhé.",
+        });
+        return;
+      }
       setRecording(true);
       // Auto-play the sentence while recording
       speak();
@@ -106,23 +119,26 @@ const ShadowingPage = () => {
     }
     const target = sentences[current]?.en;
     if (!target) return;
+    const mine = take.current;
     setScoring(true);
     setVerdict(null);
     try {
       const v = await within(gradeSpeaking(recordingBlob, target), 60_000);
-      setVerdict(v);
+      if (mine === take.current) setVerdict(v);
     } catch {
-      toast({
+      if (mine === take.current) toast({
         variant: "destructive",
         title: "Chấm điểm thất bại",
         description: "Em kiểm tra mạng rồi thử lại sau ít phút nhé.",
       });
     } finally {
-      setScoring(false);
+      if (mine === take.current) setScoring(false);
     }
   };
 
   const nextSentence = () => {
+    take.current++;
+    setScoring(false);
     if (current < sentences.length - 1) {
       setCurrent((c) => c + 1);
       setPhase("listen");

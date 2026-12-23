@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 import { useAuth } from "@/contexts/AuthContext";
 import { loadSGKData } from "@/data/loader";
-import type { MCQuestion, SGKData } from "@/data/types";
+import { bookGrade, type MCQuestion, type SGKData } from "@/data/types";
 import { generateMixedTest, generateTest } from "@/lib/testGenerator";
 import { analyzeDiagnostics, guessCategory, type QuestionResult } from "@/lib/diagnostics";
 import { saveQuizResult, getProgress } from "@/lib/progress";
@@ -36,7 +36,7 @@ const DynamicTestPage = () => {
   const [timeLimit, setTimeLimit] = useState(0);
 
   useEffect(() => {
-    loadSGKData(grade).then(setData).catch(() => { /* báo ở dưới */ }).finally(() => setLoading(false));
+    loadSGKData(bookGrade(grade)).then(setData).catch(() => { /* báo ở dưới */ }).finally(() => setLoading(false));
   }, [grade]);
 
   const unitKeys = data ? Object.keys(data.units) : [];

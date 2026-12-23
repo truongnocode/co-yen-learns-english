@@ -7,7 +7,7 @@
  * in `lib/progress.ts`), so no schema changes required.
  */
 
-import { collection, getDocs } from "firebase/firestore";
+import { collection, getDocsFromServer } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import type { UserProfile, UserProgress } from "@/lib/progress";
 
@@ -76,8 +76,9 @@ function formatDate(d: Date): string {
 
 export async function loadAnalytics(): Promise<AnalyticsBundle> {
   const [usersSnap, progressSnap] = await Promise.all([
-    getDocs(collection(db, "users")),
-    getDocs(collection(db, "progress")),
+    // FromServer: offline, getDocs would answer with empty lists instead of an error.
+    getDocsFromServer(collection(db, "users")),
+    getDocsFromServer(collection(db, "progress")),
   ]);
 
   const profiles = new Map<string, UserProfile>();

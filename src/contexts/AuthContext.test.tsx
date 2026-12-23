@@ -8,13 +8,14 @@ import Index from '@/pages/Index';
 import OnboardingPage from '@/pages/OnboardingPage';
 import { PET_SPECIES } from '@/data/pets';
 
-const mock = vi.hoisted(() => ({ read: vi.fn(), create: vi.fn(), save: vi.fn(), grade: vi.fn(), progress: vi.fn(), streak: vi.fn(), pet: vi.fn(), auth: { currentUser: { uid: 'student-1' } } }));
+const mock = vi.hoisted(() => ({ read: vi.fn(), create: vi.fn(), save: vi.fn(), grade: vi.fn(), progress: vi.fn(), streak: vi.fn(), pet: vi.fn(), guest: vi.fn(), listen: vi.fn(), auth: { currentUser: { uid: 'student-1' } as { uid: string } | null } }));
 vi.mock('@/lib/firebase', () => ({ auth: mock.auth, db: {}, googleProvider: {} }));
 vi.mock('firebase/auth', () => ({
   browserLocalPersistence: {},
   setPersistence: async () => {},
   getRedirectResult: async () => null,
-  onAuthStateChanged: (_auth: unknown, listener: (user: unknown) => void) => { listener({ uid: 'student-1', displayName: '', photoURL: '', isAnonymous: true }); return () => {}; },
+  onAuthStateChanged: (_auth: unknown, listener: (user: unknown) => void) => { mock.listen(listener); listener(mock.auth.currentUser && guest); return () => {}; },
+  signInAnonymously: mock.guest,
 }));
 vi.mock('@/lib/progress', async (original) => ({
   ...await original<typeof import('@/lib/progress')>(),
@@ -25,6 +26,7 @@ vi.mock('@/lib/pet', () => ({ getPetData: async () => null, createPet: mock.pet 
 vi.mock('@/lib/teacherNotes', () => ({ loadTeacherNote: async () => null, freshNote: () => null }));
 vi.mock('@/components/PageShell', () => ({ default: ({ children }: { children: React.ReactNode }) => children }));
 
+const guest = { uid: 'student-1', displayName: '', photoURL: '', isAnonymous: true };
 const lan = { displayName: 'Lan', photoURL: '', grade: 10, createdAt: '2026-09-01', studentName: 'Lan', phone: '0987654321' };
 const offline = () => Promise.reject(new Error('client is offline'));
 /** A Firestore write while offline: it neither succeeds nor fails until the connection returns. */
@@ -104,6 +106,47 @@ describe('student profile', () => {
     expect(mock.create).toHaveBeenCalledTimes(1);
     expect(mock.save).toHaveBeenCalledTimes(1);
     expect(state()).toBe('Minh');
+  });
+});
+
+describe('guest sign-in', () => {
+  /** The first sign-in fails; the next one works and tells the listener, as Firebase does. */
+  const failOnce = () => {
+    mock.auth.currentUser = null;
+    mock.guest.mockImplementationOnce(offline).mockImplementation(async () => { mock.auth.currentUser = guest; mock.listen.mock.calls[0][0](guest); });
+  };
+
+  it('tries again when the connection returns', async () => {
+    failOnce();
+    mock.read.mockResolvedValue(lan);
+    await open();
+    expect(state()).toBe('new student');
+    await act(async () => { window.dispatchEvent(new Event('online')); });
+    await settle();
+    expect(state()).toBe('Lan');
+    await act(async () => { window.dispatchEvent(new Event('online')); });
+    await settle();
+    expect(mock.guest).toHaveBeenCalledTimes(2);
+  });
+
+  it('does not lose the form of a pupil who is not signed in yet', async () => {
+    failOnce();
+    mock.read.mockResolvedValue({ displayName: '', photoURL: '', grade: null, createdAt: '2026-12-23' });
+    mock.save.mockResolvedValue(undefined);
+    await open(<Routes><Route path="/onboarding" element={<OnboardingPage />} /><Route path="/dashboard" element={<DashboardPage />} /></Routes>, '/onboarding?lop=10');
+    fireEvent.change(screen.getByLabelText('Tên của em'), { target: { value: 'Lan' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Tiếp tục' }));
+    fireEvent.change(screen.getByLabelText(/Số điện thoại/), { target: { value: '0987654321' } });
+    fireEvent.click(screen.getByRole('checkbox'));
+    fireEvent.click(screen.getByRole('button', { name: 'Tiếp tục' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Bắt đầu học' }));
+    await settle();
+    expect(screen.getByRole('alert')).toHaveTextContent('Chưa lưu được. Em kiểm tra mạng rồi bấm lại nhé.');
+    expect(mock.save).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: 'Bắt đầu học' }));
+    await settle();
+    expect(mock.save).toHaveBeenCalledTimes(1);
+    expect(screen.getByRole('heading', { name: /Chào Lan/ })).toBeVisible();
   });
 });
 

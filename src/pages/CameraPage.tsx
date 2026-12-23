@@ -199,6 +199,7 @@ function CameraOverlay({
         }
       } catch (e) {
         console.error("Camera error:", e);
+        if (!cancelled) setPoseError("Chưa mở được camera. Em cho phép trang này dùng camera rồi mở lại nhé.");
         return;
       }
 
@@ -441,9 +442,9 @@ function CameraOverlay({
         <div className="lp-cam__vid">
           <video ref={videoRef} playsInline muted />
           <canvas ref={canvasRef} width={640} height={480} />
-          {!cameraReady && <p className="mid">Đang mở camera…</p>}
+          {!cameraReady && !poseError && <p className="mid">Đang mở camera…</p>}
           {cameraReady && !poseReady && !poseError && <p>Đang tải phần nhận cử chỉ…</p>}
-          {poseError && <p role="alert">{poseError}</p>}
+          {poseError && <p role="alert" className={cameraReady ? undefined : "mid"}>{poseError}</p>}
         </div>
         {option("B")}
       </div>

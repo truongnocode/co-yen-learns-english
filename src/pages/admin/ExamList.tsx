@@ -5,7 +5,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { collection, getDocs } from "firebase/firestore";
+import { collection, getDocsFromServer } from "firebase/firestore";
 import { SUPPORTED_GRADES } from "@/data/types";
 import { db } from "@/lib/firebase";
 import { TeacherBar } from "@/components/admin/teacherUi";
@@ -32,7 +32,8 @@ export default function ExamListPage() {
     setFailed(false);
     try {
       // One grade at a time: firestore.rules opens `exams/{grade}/tests`, not a collection group.
-      const snaps = await Promise.all(SUPPORTED_GRADES.map((grade) => getDocs(collection(db, `exams/grade${grade}/tests`))));
+      // FromServer: offline, getDocs would answer with empty lists instead of an error.
+      const snaps = await Promise.all(SUPPORTED_GRADES.map((grade) => getDocsFromServer(collection(db, `exams/grade${grade}/tests`))));
       const parsed: ExamRow[] = snaps.flatMap((snap) => snap.docs).map((d) => {
         const data = d.data() as {
           title?: string;
@@ -57,9 +58,9 @@ export default function ExamListPage() {
         };
       });
       setRows(parsed.sort((a, b) => (b.updatedAt?.getTime() ?? 0) - (a.updatedAt?.getTime() ?? 0)));
-    } catch (e) {
+    } catch {
       setFailed(true);
-      toast({ variant: "destructive", title: "Không tải được danh sách", description: (e as Error).message });
+      toast({ variant: "destructive", title: "Không tải được danh sách", description: "Kiểm tra mạng rồi mở lại trang nhé." });
     } finally {
       setLoading(false);
     }

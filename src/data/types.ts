@@ -146,6 +146,9 @@ export type Grade10TestsData = Record<string, Grade10Test>;
 export const SUPPORTED_GRADES = [3, 4, 5, 6, 7, 8, 9, 10] as const;
 export type SupportedGrade = (typeof SUPPORTED_GRADES)[number];
 
+/** «Ôn vào 10» không có sách riêng: trò chơi và ôn từ dùng sách lớp 9. */
+export const bookGrade = (grade: number) => grade === 10 ? 9 : grade;
+
 export const gradeConfig: Record<number, { label: string; emoji: string; gradient: string }> = {
   3: { label: "Lớp 3", emoji: "🌈", gradient: "from-pink-400 to-rose-500" },
   4: { label: "Lớp 4", emoji: "🌟", gradient: "from-rose-400 to-orange-500" },

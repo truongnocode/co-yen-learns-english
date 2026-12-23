@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from "react";
 import { useParams } from "react-router-dom";
 import { Check, Timer } from "lucide-react";
 import { loadSGKData } from "@/data/loader";
-import type { VocabItem } from "@/data/types";
+import { bookGrade, type VocabItem } from "@/data/types";
 import { EndScreen, GameActions, LearnPage, LoadingPage, LostPage } from "../learnParts";
 
 function shuffle<T>(arr: T[]): T[] {
@@ -31,7 +31,7 @@ const WordMatchGame = () => {
 
   // Load random 6 words
   useEffect(() => {
-    loadSGKData(grade).then((data) => {
+    loadSGKData(bookGrade(grade)).then((data) => {
       const allWords: VocabItem[] = [];
       Object.values(data.units).forEach((u) => allWords.push(...u.vocabulary));
       const picked = shuffle(allWords).slice(0, 6);

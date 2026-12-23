@@ -108,7 +108,7 @@ export function aggregateAnalytics(
 
   for (const { uid, progress: p } of progressRows) {
     const profile = profiles.get(uid);
-    const displayName = profile?.displayName || "(Unknown)";
+    const displayName = String(profile?.displayName || "(Unknown)");
     const grade = profile?.grade ?? null;
 
     const quizHistory = Array.isArray(p.quizHistory) ? p.quizHistory : [];
@@ -118,8 +118,10 @@ export function aggregateAnalytics(
 
     for (const entry of quizHistory) {
       if (!entry || typeof entry !== "object") continue;
-      const { date, unit, score, total } = entry;
-      if (!date || typeof score !== "number" || typeof total !== "number" || total <= 0) continue;
+      const { date, score, total } = entry;
+      const unit = entry.unit == null ? undefined : String(entry.unit);
+      // Pupils write these rows themselves, so a broken one must not stop the whole page.
+      if (!date || typeof date !== "string" || typeof score !== "number" || typeof total !== "number" || total <= 0) continue;
 
       const percent = Math.round((score / total) * 100);
       attempts.push({

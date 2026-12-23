@@ -84,6 +84,27 @@ describe('grade 10 compact presentation', () => {
     expect(await screen.findByText(/^✓ Đã gửi kết quả cho cô/)).toBeInTheDocument();
     expect(sendExamSubmission).toHaveBeenCalledWith(expect.any(String), expect.objectContaining({ grade: 10, examId: 'test1', correct: 2, total: 2, score: 10, questions: expect.arrayContaining([expect.objectContaining({ answer: 'has many flowers', status: 'correct' })]) }));
   });
+  it('never hands in a paper that ends before it starts when the clock of the device was set back', async () => {
+    render(<MemoryRouter><Grade10TestsPage /></MemoryRouter>);
+    fireEvent.click(await screen.findByRole('button', { name: /Practice Test 1/ }));
+    fireEvent.change(await screen.findByRole('textbox', { name: 'Họ và tên học sinh' }), { target: { value: 'Minh Anh' } });
+    fireEvent.change(screen.getByRole('textbox', { name: 'Lớp / nhóm học' }), { target: { value: '10A1' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Bắt đầu làm bài' }));
+    const anHourAgo = Date.now() - 3_600_000;
+    const clock = vi.spyOn(Date, 'now').mockReturnValue(anHourAgo);
+    try {
+      fireEvent.click(screen.getByRole('button', { name: 'A. went' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Kiểm tra' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Hoàn thành' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Làm Part C →' }));
+      fireEvent.change(screen.getByRole('textbox'), { target: { value: 'has many flowers' } });
+      fireEvent.click(screen.getByRole('button', { name: 'Nộp bài' }));
+    } finally { clock.mockRestore(); }
+    expect(await screen.findByText(/^✓ Đã gửi kết quả cho cô/)).toBeInTheDocument();
+    const sent = vi.mocked(sendExamSubmission).mock.calls[0][1];
+    expect(sent.startedAt).toBeGreaterThan(anHourAgo);
+    expect(sent.finishedAt).toBe(sent.startedAt);
+  });
   it('shows papers the teacher published once they arrive, and lets the student retry a failed download', async () => {
     vi.mocked(loadAllGrade10Titles).mockResolvedValue({ test1: 'Practice Test 1', test2: 'Practice Test 2' });
     vi.mocked(loadGrade10Test).mockRejectedValueOnce(new Error('offline'));

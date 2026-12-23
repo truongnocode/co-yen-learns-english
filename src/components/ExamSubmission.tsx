@@ -1,7 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
 import { hasSubmissionReceipt, readStudentIdentity, rememberStudentIdentity, resendPendingSubmissions, sendExamSubmission, validIdentity, type ExamSubmission as Submission, type StudentIdentity } from '@/lib/examSubmissions';
+import { saveProblem } from '@/lib/within';
 import '@/pages/grade6-tests.css';
+
+const isConnectionProblem = (error: unknown) => !navigator.onLine || ['unavailable', 'deadline-exceeded', 'auth/network-request-failed'].includes((error as { code?: string }).code ?? '');
 
 export function StudentIdentityFields({ value, onChange }: { value: StudentIdentity; onChange: (value: StudentIdentity) => void }) {
   return <div className="ex-fields">
@@ -14,7 +17,7 @@ export function PendingExamSubmissions() {
   const { user } = useAuth();
   useEffect(() => {
     if (!user) return;
-    const sync = () => { void resendPendingSubmissions(user.uid); };
+    const sync = () => { void resendPendingSubmissions(user.uid, user.isAnonymous); };
     sync(); window.addEventListener('online', sync); window.addEventListener('pagehide', sync);
     const interval = window.setInterval(sync, 15000);
     return () => { window.clearInterval(interval); window.removeEventListener('online', sync); window.removeEventListener('pagehide', sync); };
@@ -34,7 +37,7 @@ export default function ExamSubmission({ id, value, identity: initialIdentity, a
     const clean = { studentName: identity.studentName.trim(), className: identity.className.trim() };
     rememberStudentIdentity(clean);
     try { await sendExamSubmission(id, { ...value, ...clean, uid: user.uid }); setStatus('sent'); }
-    catch { setStatus('error'); setError('Chưa gửi được cho cô. Kiểm tra kết nối rồi bấm Gửi lại. Bài làm vẫn ở trên thiết bị này.'); }
+    catch (reason) { setStatus('error'); setError(`Chưa gửi được cho cô. ${isConnectionProblem(reason) ? 'Kiểm tra kết nối rồi bấm Gửi lại.' : saveProblem(reason)} Bài làm vẫn ở trên thiết bị này.`); }
   }, [id, value, identity, user]);
   useEffect(() => {
     if (autoSend && !autoStarted.current && user && validIdentity(identity) && status !== 'sent') { autoStarted.current = true; void send(); }

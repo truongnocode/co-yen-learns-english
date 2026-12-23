@@ -10,9 +10,10 @@ import { EXAM_COLLECTIONS, isValidCollectionExamId, type ExamCollectionId, type 
 import { readStudentIdentity, type StudentIdentity } from '@/lib/examSubmissions';
 import './grade6-tests.css';
 
+const LOAD_FAILED = 'Không tải được đề. Em hãy thử lại.';
 async function getData<T,>(collection: ExamCollectionId, grade: ExamGrade, path: string, signal: AbortSignal): Promise<T> {
   const response = await fetch(`/data/${EXAM_COLLECTIONS[collection].folder(grade)}/${path}`, { signal, cache: 'no-cache' });
-  if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) throw new Error('Không tải được đề. Em hãy thử lại.');
+  if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) throw new Error(LOAD_FAILED);
   return response.json();
 }
 
@@ -43,7 +44,7 @@ function ExamCatalog({ grade, collection }: { grade: ExamGrade; collection: Exam
   const [identity] = useState(readStudentIdentity);
   useEffect(() => {
     const controller = new AbortController(); setError('');
-    getData<ExamSummary[]>(collection, grade, 'index.json', controller.signal).then(setExams).catch(e => { if (!controller.signal.aborted) setError(e.message); });
+    getData<ExamSummary[]>(collection, grade, 'index.json', controller.signal).then(setExams).catch(() => { if (!controller.signal.aborted) setError(LOAD_FAILED); });
     return () => controller.abort();
   }, [collection, grade, retry]);
   const lesson = config.noun === 'bài';
@@ -94,7 +95,7 @@ function ExamDetail({ examId, grade, collection }: { examId: string; grade: Exam
   useEffect(() => {
     const controller = new AbortController(); setExam(null); setError('');
     if (!isValidCollectionExamId(collection, grade, examId)) { setError(`Không tìm thấy ${EXAM_COLLECTIONS[collection].noun} này.`); return; }
-    getData<Grade6Exam>(collection, grade, examId + '.json', controller.signal).then(setExam).catch(e => { if (!controller.signal.aborted) setError(e.message); });
+    getData<Grade6Exam>(collection, grade, examId + '.json', controller.signal).then(setExam).catch(() => { if (!controller.signal.aborted) setError(LOAD_FAILED); });
     return () => controller.abort();
   }, [collection, examId, grade, retry]);
   const back = <Link to={`/grade/${grade}/${config.segment}`} className="nx-back"><ChevronLeft aria-hidden /> Chọn {config.noun} khác</Link>;

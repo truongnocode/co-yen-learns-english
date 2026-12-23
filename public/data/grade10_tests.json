@@ -10432,17 +10432,17 @@
       },
       "signs": [
         {
-          "sign": "NO LITTERING",
+          "sign": "PUT YOUR RUBBISH IN THE BIN",
           "image": "data/images/extracted/grade10/test013/img-001.png",
           "q": "What does the sign say?",
           "opts": [
             "You must buy a bin here.",
-            "You should keep the environment clean.",
+            "You can leave your rubbish on the ground.",
             "Do not touch the trash.",
-            "No littering is allowed here."
+            "Please put your rubbish in the bin."
           ],
           "ans": 3,
-          "explain": "Biển báo \"No Littering\" (Cấm xả rác) có nghĩa là không được phép vứt rác bừa bãi. Đáp án D diễn đạt đúng ý nghĩa này."
+          "explain": "Hình vẽ một người đang bỏ rác vào thùng, nhắc mọi người bỏ rác đúng nơi quy định. Đáp án D diễn đạt đúng ý nghĩa này."
         },
         {
           "sign": "DO NOT OPERATE WITHOUT PROPER TRAINING",
@@ -10669,7 +10669,10 @@
         ],
         "wordCount": "100-120"
       }
-    }
+    },
+    "formerSignatures": [
+      "v2:bbe1393c"
+    ]
   },
   "test017": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường THCS Phúc Thắng, Xã Rạng Đông (Năm học 2026–2027)",
@@ -136350,6 +136353,9 @@
   },
   "test393": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường TH&THCS Đồn Xá, xã Bình Mỹ (Năm học 2026–2027)",
+    "formerSignatures": [
+      "v2:83337ded"
+    ],
     "grade": 10,
     "partA": {
       "instruction": "Circle the letter A, B, C, or D to indicate the correct answer to each of the following questions.",
@@ -136553,17 +136559,17 @@
           "explain": "Biển báo cấm đỗ xe (No Parking) chỉ thị không được dừng/đỗ xe tại khu vực đó."
         },
         {
-          "sign": "STAFF ONLY – AUTHORISED PERSONNEL ONLY BEYOND THIS POINT",
+          "sign": "NO ENTRY",
           "image": "data/images/extracted/grade10/test393/img-002.png",
           "q": "What does the notice say?",
           "opts": [
-            "This is a restricted area, and only approved employees may enter.",
+            "People are not allowed to enter this area.",
             "All visitors must register at this point before entering.",
             "Customers must ask a staff member for assistance at this door.",
             "This is the main emergency exit for all personnel, including guests."
           ],
           "ans": 0,
-          "explain": "'Staff Only – Authorised Personnel Only Beyond This Point' có nghĩa đây là khu vực chỉ dành cho nhân viên được cấp phép; A là giải thích chính xác nhất."
+          "explain": "Biển có hình người bị gạch chéo trong vòng tròn đỏ là biển cấm người đi vào: không ai được phép vào khu vực này. Đáp án A diễn đạt đúng nghĩa cấm này."
         }
       ],
       "reading1": {
@@ -165917,7 +165923,7 @@
           "opts": [
             "Pedro's Pizza Bar isn't open at weekends.",
             "The third time you visit, you get a free pizza.",
-            "Three pizzas cost the same as two.",
+            "You can buy only three pizzas this week.",
             "You get a free pizza if you buy two pizzas at the same time."
           ],
           "ans": 3,
@@ -166134,7 +166140,10 @@
         ],
         "wordCount": "100-120 words"
       }
-    }
+    },
+    "formerSignatures": [
+      "v2:bcb1288c"
+    ]
   },
   "test463": {
     "title": "Đề ôn thi tuyển sinh lớp 10 THPT năm học 2026-2027 - Trường THCS Giao Long, xã Giao Hưng",
@@ -168062,17 +168071,17 @@
           "explain": "Biển báo thông báo hạn chót (deadline) nộp đơn cho chuyến đi là thứ Năm. Đáp án D diễn đạt chính xác: \"The last day for returning completed forms for the trip is Thursday.\""
         },
         {
-          "sign": "NO PLUG / UNPLUG SIGN",
+          "sign": "DO NOT PLUG IN OR UNPLUG",
           "image": "data/images/extracted/grade10/test469/img-002.png",
           "q": "What does this sign say?",
           "opts": [
             "You must plug in your devices here.",
-            "Please unplug electrical appliances when not in use.",
+            "You must not plug in or unplug anything here.",
             "Electricity is free in this area.",
-            "Do not touch the wires."
+            "Please turn off the lights when you leave."
           ],
           "ans": 1,
-          "explain": "Biển cấm cắm điện yêu cầu rút phích cắm các thiết bị điện khi không sử dụng để tiết kiệm điện và đảm bảo an toàn."
+          "explain": "Vòng tròn đỏ gạch chéo là biển cấm, bên trong có hình phích cắm và ổ điện: không được cắm hay rút phích cắm ở đây. Đáp án B đúng."
         }
       ],
       "reading1": {
@@ -168288,7 +168297,10 @@
         ],
         "wordCount": "100-120"
       }
-    }
+    },
+    "formerSignatures": [
+      "v2:399fe789"
+    ]
   },
   "test468": {
     "title": "Đề Thi Tuyển Sinh Lớp 10 THPT – Trường THCS Thanh Bình, Xã Thanh Bình (2026-2027)",

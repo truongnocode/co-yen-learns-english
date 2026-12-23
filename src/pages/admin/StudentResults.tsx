@@ -5,7 +5,7 @@ import { useAuth } from '@/contexts/AuthContext';
 import { isDraftSubmission, watchSubmission, loadSubmissionPage, loadTeacherReview, saveTeacherReview, type SubmissionRecord, type TeacherReview } from '@/lib/examSubmissions';
 import { classLabel, examName, pupilKey } from '@/lib/teacherData';
 import { announceReview } from '@/components/admin/teacherContext';
-import { within } from '@/lib/within';
+import { saveProblem, within } from '@/lib/within';
 import { ScoreBall, TeacherBar } from '@/components/admin/teacherUi';
 import { modeText, whenText } from '@/components/admin/teacherFormat';
 import { vnNumber } from '@/noel/ui';
@@ -72,7 +72,7 @@ export function StudentResultDetail() {
   const [saving, setSaving] = useState(false);
   const [savedReview, setSavedReview] = useState<TeacherReview | null>(null);
   const saved = savedReview === review;
-  const [saveFailed, setSaveFailed] = useState(false);
+  const [failure, setFailure] = useState('');
   const [retry, setRetry] = useState(0);
   const [onlyWrong, setOnlyWrong] = useState(false);
   useEffect(() => {
@@ -84,10 +84,10 @@ export function StudentResultDetail() {
   const badScore = review.writingScore !== null && (!Number.isFinite(review.writingScore) || review.writingScore < 0 || review.writingScore > 10);
   async function save() {
     if (!resultId || !user || !row || isDraftSubmission(row) || badScore) return;
-    setSaving(true); setSavedReview(null); setSaveFailed(false);
+    setSaving(true); setSavedReview(null); setFailure('');
     // Lưu xong muộn cũng báo «Đã lưu», trừ khi cô đã sửa thêm.
     try { await within(saveTeacherReview(resultId, { ...review, reviewedBy: user.email || user.uid }).then(() => { setSavedReview(review); announceReview(resultId); })); }
-    catch { setSaveFailed(true); }
+    catch (error) { setFailure(saveProblem(error)); }
     finally { setSaving(false); }
   }
   const draft = !!row && isDraftSubmission(row);
@@ -126,7 +126,7 @@ export function StudentResultDetail() {
             <label className="adm-field mt-4">Nhận xét<textarea maxLength={5000} rows={4} value={review.comment} onChange={e => setReview({ ...review, comment: e.target.value })} className="adm-input" /></label>
             <button type="button" onClick={() => void save()} disabled={saving || badScore} className="go mt-5">{saving ? 'Đang lưu…' : 'Lưu nhận xét'}</button>
             {saved && <p role="status" className="st-ok mt-3">Đã lưu nhận xét.</p>}
-            {saveFailed && !saved && <p role="alert" className="adm-alert">Chưa lưu được nhận xét. Cô kiểm tra mạng rồi bấm lưu lại nhé.</p>}
+            {failure && !saved && <p role="alert" className="adm-alert">Chưa lưu được nhận xét. {failure}</p>}
           </fieldset>
           <p className="dim adm-words">Điểm này lưu riêng, không cộng vào điểm máy chấm.</p>
         </section>

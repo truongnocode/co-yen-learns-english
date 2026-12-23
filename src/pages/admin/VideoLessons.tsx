@@ -4,7 +4,7 @@ import { Loader2, Upload } from "lucide-react";
 import { TeacherBar } from "@/components/admin/teacherUi";
 import { useToast } from "@/hooks/use-toast";
 import { importVideoLesson, listVideoLessons, type VideoLesson } from "@/lib/videoLessons";
-import { NoAnswerError, within } from "@/lib/within";
+import { NoAnswerError, saveProblem, within } from "@/lib/within";
 
 function sourceLabel(source: VideoLesson["source"]) {
   if (source === "caption") return "Phụ đề chuẩn";
@@ -51,18 +51,20 @@ export default function VideoLessonsAdminPage() {
       let okCount = 0;
       let lastId: string | null = null;
       const errors: string[] = [];
+      let offline = false;
       for (const lesson of lessons) {
         try {
           lastId = await within(importVideoLesson(lesson as Parameters<typeof importVideoLesson>[0]));
           okCount++;
         } catch (e) {
-          errors.push(`${lesson?.videoId ?? lesson?.title ?? "?"}: ${(e as Error).message}`);
-          if (e instanceof NoAnswerError) break; // mất mạng: các bài sau cũng sẽ phải chờ
+          errors.push(`${lesson?.videoId ?? lesson?.title ?? "?"}: ${saveProblem(e)}`);
+          offline = e instanceof NoAnswerError;
+          if (offline) break; // các bài sau cũng sẽ phải chờ
         }
       }
       setLastCreatedId(lastId);
       if (okCount > 0) {
-        await refresh();
+        if (!offline) await refresh(); // mất mạng thì danh sách tải về thiếu bài
         toast({
           title: `Đã nhập ${okCount}/${lessons.length} bài học`,
           description: errors.length ? `Lỗi ${errors.length} bài: ${errors.slice(0, 2).join("; ")}` : "Tất cả bài đã sẵn sàng cho học sinh.",

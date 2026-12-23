@@ -9,7 +9,7 @@ import { DataNote, TeacherBar } from '@/components/admin/teacherUi';
 import { modeText, whenText } from '@/components/admin/teacherFormat';
 import { classLabel, examName, pupilKey, SKILL_LABEL, skillOf, type TeacherRow } from '@/lib/teacherData';
 import { loadSubmission, saveTeacherReview } from '@/lib/examSubmissions';
-import { within } from '@/lib/within';
+import { saveProblem, within } from '@/lib/within';
 import { Waiting, vnNumber } from '@/noel/ui';
 
 interface Draft { score: number | null; half: boolean; comment: string }
@@ -25,6 +25,8 @@ export default function TeacherGrading() {
   const [skipped, setSkipped] = useState<string[]>([]);
   const [done, setDone] = useState(0);
   const [drafts, setDrafts] = useState<Record<string, Draft>>({});
+  const latest = useRef(drafts);
+  useEffect(() => { latest.current = drafts; }, [drafts]);
   const [currentId, setCurrentId] = useState('');
 
   // Bài được mở đích danh đứng đầu; bài «Để sau» xuống cuối hàng.
@@ -62,20 +64,18 @@ export default function TeacherGrading() {
 
   return <>
     {bar}
-    <GradeOne key={current.id} row={current} draft={drafts[current.id] ?? BLANK} last={queue.length === 1} onDraft={value => setDrafts(old => ({ ...old, [current.id]: value }))}
+    <GradeOne key={current.id} row={current} draft={drafts[current.id] ?? BLANK} last={queue.length === 1} unchanged={draft => (latest.current[current.id] ?? BLANK) === draft} onDraft={value => setDrafts(old => ({ ...old, [current.id]: value }))}
       onSkip={() => { setSkipped(old => [...old.filter(id => id !== current.id), current.id]); next(); }}
       onSaved={() => { setDone(n => n + 1); next(); }} />
     <div className="adm-foot">{practice}{unchecked > 0 && <button type="button" className="txt" onClick={checkMore}>Tìm thêm bài cũ hơn</button>}</div>
   </>;
 }
 
-function GradeOne({ row, draft, last, onDraft, onSkip, onSaved }: { row: TeacherRow; draft: Draft; last: boolean; onDraft: (draft: Draft) => void; onSkip: () => void; onSaved: () => void }) {
+function GradeOne({ row, draft, last, unchanged, onDraft, onSkip, onSaved }: { row: TeacherRow; draft: Draft; last: boolean; unchanged: (draft: Draft) => boolean; onDraft: (draft: Draft) => void; onSkip: () => void; onSaved: () => void }) {
   const { user } = useAuth();
   const { toast } = useToast();
   const [saving, setSaving] = useState(false);
-  const [failed, setFailed] = useState(false);
-  const latest = useRef(draft);
-  useEffect(() => { latest.current = draft; }, [draft]);
+  const [failure, setFailure] = useState('');
   const { data, isLoading, isError, refetch } = useQuery({ queryKey: ['teacher-submission', row.id], queryFn: () => loadSubmission(row.id), staleTime: Infinity, retry: 1, refetchOnWindowFocus: false });
   const value = draft.score === null ? null : draft.score + (draft.half && draft.score < 10 ? 0.5 : 0);
   const manual = data?.questions.filter(q => q.status === 'manual') ?? [];
@@ -86,17 +86,17 @@ function GradeOne({ row, draft, last, onDraft, onSkip, onSaved }: { row: Teacher
 
   async function save() {
     if (!user || !ready || saving) return;
-    setSaving(true); setFailed(false);
+    setSaving(true); setFailure('');
     try {
       // Lưu xong muộn thì bài vẫn rời hàng chờ. Cô đã sửa thêm sau lúc bấm lưu thì giữ bài lại.
       const finished = await within(saveTeacherReview(row.id, { comment: draft.comment.trim(), writingScore: value, reviewedBy: user.email || user.uid }).then(() => {
         toast({ title: `Đã lưu bài của ${row.studentName}` });
-        const same = latest.current === draft;
+        const same = unchanged(draft);
         if (same) announceReview(row.id);
         return same;
       }));
       if (finished) onSaved(); else setSaving(false);
-    } catch { setFailed(true); setSaving(false); }
+    } catch (error) { setFailure(saveProblem(error)); setSaving(false); }
   }
   const addQuick = (quick: string) => {
     const before = draft.comment.trim();
@@ -133,7 +133,7 @@ function GradeOne({ row, draft, last, onDraft, onSkip, onSaved }: { row: Teacher
       <h2 style={{ marginTop: 26 }}><label htmlFor="adm-comment">Lời cô</label></h2>
       <div className="quick">{QUICK.map(quick => <button key={quick} type="button" onClick={() => addQuick(quick)}>+ {quick}</button>)}</div>
       <textarea id="adm-comment" className="memo" maxLength={5000} value={draft.comment} placeholder="Cô nhắn gì cho bạn?" onChange={e => onDraft({ ...draft, comment: e.target.value })} />
-      {failed && <p role="alert" className="adm-alert">Chưa lưu được. Cô kiểm tra mạng rồi bấm lưu lại nhé.</p>}
+      {failure && <p role="alert" className="adm-alert">Chưa lưu được. {failure}</p>}
       <div className="t-acts">
         <button type="button" className="go" disabled={!ready || saving} onClick={() => void save()}>{saving ? 'Đang lưu…' : last ? 'Lưu bài này' : 'Lưu, sang bài tiếp'}{!saving && !last && <ArrowRight aria-hidden />}</button>
         {!last && <button type="button" className="ghost" disabled={saving} onClick={onSkip}>Để sau</button>}

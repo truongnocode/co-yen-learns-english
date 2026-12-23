@@ -11,7 +11,7 @@ import {
   type VideoLessonRhythmBoundary,
   type VideoLessonRhythmChunk,
 } from "@/lib/videoLessons";
-import { within } from "@/lib/within";
+import { saveProblem, within } from "@/lib/within";
 
 export default function VideoLessonReviewPage() {
   const { lessonId } = useParams<{ lessonId: string }>();
@@ -113,7 +113,7 @@ export default function VideoLessonReviewPage() {
       toast({
         variant: "destructive",
         title: "Chưa lưu được",
-        description: (error as Error).message,
+        description: saveProblem(error),
       });
     } finally {
       setSaving(false);
